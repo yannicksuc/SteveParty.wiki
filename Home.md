@@ -31,72 +31,52 @@ Que vous organisiez une soirée multijoueur ou que vous conceviez des expérienc
 
 ## 🚀 Premiers Pas
 ### Installation
-1. **Téléchargez** la dernière version de SteveParty Mod depuis [[notre page GitHub](https://chatgpt.com/c/678b72fa-1014-8006-a549-d7ed75d17504#)](#).
+1. **Téléchargez** la dernière version de SteveParty Mod depuis [[notre page GitHub](https://github.com/yannicksuc/SteveParty/releases)](#).
 2. Placez le fichier `.jar` dans le dossier `mods` de Minecraft.
 3. Lancez Minecraft avec Fabric.
 4. Commencez à construire votre jeu de société de rêve !
 
-> **Remarque :** Ce mod nécessite Fabric Loader et API. Pour des instructions détaillées, consultez le [[Guide d’Installation](https://chatgpt.com/c/678b72fa-1014-8006-a549-d7ed75d17504#)](#).
+> **Remarque :** Ce mod nécessite Fabric Loader et API. Pour des instructions détaillées, consultez le [[Site Officiel de FabricMC](https://fabricmc.net/)](#).
 
 ---
 
 ## 🌟 Fonctionnalités Principales
 ### 🛠️ Outils de Création de Parties
-- **PartyController** : Gérez le déroulement de votre jeu avec des commandes intuitives.
-- **StepController** : Personnalisez les phases de jeu, y compris les lancers, événements et mini-jeux.
+- **PartyController** : Gérez le déroulement de votre jeu avec ce bloc intuitif.
+- **StepController** : Influencez sur les phases de jeu avec trois modes différents : Précédent, Relancer, Suivant.
 
 ### 🎲 Entités Personnalisées
-- **HidingTrader** : Un villageois personnalisable avec des échanges uniques pour vos boutiques immersives.
-- **DiceEntity** : Un dé flottant magique qui ajoute du hasard à vos jeux.
-- **Tokenized Entities** : Transformez n’importe quel mob ou joueur en pièce de jeu.
+- **HidingTrader** : Un villageois personnalisable pour créer des boutiques uniques et thématiques.
+- **DiceEntity** : Un dé flottant magique qui ajoute du hasard à vos jeux et permet de faire avancer vos pions entre autre.
+- **Tokenized Entities** : Transformez n’importe quel mob ou joueur en pièce de jeu, son IA est desactivé, sa taille fixée à 1m². Transportez le à l'aide de laisse ou stockez les dans un Token Item.
 
-### 🎨 Tuiles Interactives
-- **BoardSpaces** : Conception de tuiles avec jusqu’à 15 comportements uniques grâce à des cartouches.
-- **TriggerPoints** : Points d’action déclenchant des événements personnalisés.
-
-### 🌈 Améliorations Visuelles et Sonores
-- **Particules Personnalisées** : Des effets impressionnants pour améliorer le gameplay.
-- **Sons Uniques** : Une ambiance audio immersive pour les actions et événements.
-- **Animations** : Des visuels dynamiques pour les lancers de dés, déclencheurs, et plus encore.
+### 🎨 Espaces de Plateau Interactives
+Un Espaces de Plateau peut prendre jusqu’à 15 comportements différents grâce à des cartouches et au signal de redstone envoyé. 
+- **Tiles** : Il peut être une destination et il compte comme un déplacement en moins.
+- **TriggerPoints** : Il ne peut pas être une destination et il ne compte pas comme un déplacement en moins.
 
 ---
 
 ## 🎒 Entités et Objets
 ### 🛍️ HidingTrader
-Un marchand masqué adorable inspiré des commerçants de Mario Party. Utilisez-le pour :
+Un marchand masqué adorable, imaginé pour transposer dans minecraft les commerçants de Mario Party. Utilisez-le pour :
 - Créer des **boutiques personnalisées** pour vos joueurs.
-- Réagir aux **signaux de redstone** et autres déclencheurs.
-- Ajouter de la personnalité et des fonctionnalités à votre jeu !
+- TODO
 
 ### 🎲 DiceEntity
-Apportez du hasard avec :
-- Des dés jetables qui flottent et s’animent.
-- Des faces configurables pour des règles personnalisées.
+-TODO Craft et exemple
 
 ### 🛠️ WrenchItem
 Un outil polyvalent pour :
-- Modifier les BoardSpaces.
-- Déboguer et ajuster les mécaniques.
+- Modifier les BoardSpaces et interagir avec leurs cartouches.
+- TODO Tuto utilisation
 
 ### 🎯 Tokenized Entities
 Transformez n’importe quel mob ou joueur en pièce de jeu :
-- Entièrement interactif.
-- Statuts et visuels uniques.
+- Suffit de clicker
+-TODO Craft et exemple
 
 ---
-
-## 🎮 Mécaniques de Jeu
-### 🎯 Déroulement des Jeux de Société
-Contrôlez le rythme et la structure de vos jeux :
-- Utilisez le **StepController** pour les phases comme les lancers de dés, les mini-jeux et les tours bonus.
-- Intégrez parfaitement les pièces, tuiles et déclencheurs pour un gameplay dynamique.
-
-### 🔧 Tuiles et Déclencheurs
-- Personnalisez les tuiles avec des comportements tels que :
-  - Téléportation des pièces.
-  - Effets aléatoires.
-  - Récompenses spécifiques aux joueurs.
-- Utilisez les TriggerPoints pour des événements basés sur la proximité.
 
 ### 🌍 Multijoueur et Intégration de Modpack
 - Conçu pour fonctionner dans des environnements multijoueurs.
