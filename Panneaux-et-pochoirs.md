@@ -117,6 +117,7 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
 
 <img src="media/panneaux-icone-pistolet-a-pochoirs.png" width="64"> <img src="media/panneaux-pistolet-tir.jpg" width="480" alt="Joueur qui peint au Pistolet à pochoirs">
 
+- **Apparence** : un marteau-tambour en bois (fût en bois, peaux de tambour jaune pastel), façon Paint Hammer.
 - **Obtenir** (ne s'empile pas) :
   ```
   III      I = lingot de fer
@@ -126,7 +127,7 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
 - **Utiliser**
   - **Accroupi + clic droit** : ouvre le chargeur. 1re ligne = 9 pochoirs, 2e ligne = 9 piles de colorants.
   - **Accroupi + molette** (pistolet en main principale) : change de pochoir ou de couleur. **G** (touche réglable « Pistolet à pochoirs : pochoir / couleur ») choisit ce que la molette change.
-  - HUD au-dessus de la barre d'action : pochoir et couleur choisis, celui que la molette change est encadré en jaune.
+  - Petit HUD juste au-dessus de la barre d'objets (au-dessus des cœurs en survie) : pochoir et couleur choisis (sans le nom du pochoir), celui que la molette change est encadré en jaune.
   - La liste des couleurs se termine par **Graver** (pas de peinture) : sur un panneau, le motif est gravé.
   - Clic droit : peint comme pochoir + colorant, sur un panneau ou une face de bloc. 1 colorant de la pile choisie par tir.
 - **Astuces**

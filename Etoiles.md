@@ -34,7 +34,7 @@ Les fragments d'étoile, en 6 couleurs, font tourner la [[Forge à dés|Forge-a-
 - **Obtenir** : 9 fragments d'une couleur en carré 3×3 → 1 bloc. Se défait en 9 fragments.
 - **Utiliser** : bloc décoratif **lumineux** (niveau **15**), **translucide comme du verre** : un plasma calme et animé laisse passer la vue, les scintillements restent opaques. La couleur reste la sienne, avec seulement de légères nuances.
   - **12 variantes** animées par couleur, tirées au hasard pour chaque bloc posé : un mur ne se répète pas.
-  - **Noir** : une nuit étoilée, plus opaque, aux étoiles qui scintillent chacune à son rythme, parfois une étoile filante.
+  - **Noir** : une nuit étoilée, plus opaque, aux étoiles qui scintillent chacune à son rythme (sans étoile filante) ; environ 1 bloc sur 7 porte une grande étoile à 4 branches.
   - De temps en temps, de petites éruptions de lumière autour du bloc : des croissants en pixel art (comme l'attaque balayante) qui tracent un arc autour de lui, blancs ou or pâle pour le noir. Plus rares quand les blocs sont serrés.
   - Deux blocs de même couleur côte à côte se fondent (pas de face entre eux).
   - Plein pour marcher dessus, mais on n'y étouffe pas et aucun mob n'y apparaît. Se casse vite à la main (dureté 0,5), son d'améthyste.
