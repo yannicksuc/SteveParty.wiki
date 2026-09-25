@@ -6,8 +6,14 @@ La Forge à dés (Dice Forge) grave des dés sur mesure : vous choisissez les fa
 
 ## Obtenir
 
-- **Forge à dés** : pas de recette pour l'instant, onglet créatif **Fête de Steve**. Se casse à la pioche et se récupère.
-- **Noyau de gravité** : pas de recette non plus, voir [[Étoiles|Etoiles]].
+- **Forge à dés** : 1 forge. Se casse à la pioche et se récupère.
+
+  | | | |
+  |---|---|---|
+  | | [Super étoile](Etoiles#super-étoile-power-star) | |
+  | obsidienne | haut fourneau | obsidienne |
+  | obsidienne | lingot de netherite | obsidienne |
+- **Noyau de gravité** : obsidiennes pleureuses, 4 fragments d'étoile noirs et un noyau lourd, voir [[Étoiles|Etoiles]].
 
 ## 1. Poser la forge et insérer le noyau
 

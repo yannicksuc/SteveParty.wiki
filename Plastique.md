@@ -7,7 +7,7 @@ Blocs de construction façon jouet, en 16 couleurs, qui **flottent** : ils remon
 ## Granulés de plastique
 
 - **Obtenir** : cuire de la **canne à sucre** au four (10 s, 0,1 XP) → 1 granulé.
-- **Utiliser** : base de tous les blocs de plastique et du panneau routier.
+- **Utiliser** : base de tous les blocs de plastique et du panneau routier ; aussi dans la [[Cartouche|Plateau-et-cases]] (2) et le [[Jeton|Pions]] (4).
 
 <img src="media/plastique-recette-bloc.png" width="560" alt="Canne à sucre au four puis 4 granulés, 1 colorant et 1 éclat d'améthyste donnent 4 blocs">
 
@@ -20,7 +20,7 @@ Blocs de construction façon jouet, en 16 couleurs, qui **flottent** : ils remon
   - reteindre : 8 blocs de plastique (toutes couleurs) autour d'un colorant → **8 blocs** ;
   - 4 plots en carré 2×2 → 1 bloc.
 - **Utiliser** : bloc plein, dureté 1 (comme le bambou). Plus rapide à la pioche, mais récupérable à la main. Non inflammable.
-- **Textures connectées** : les blocs voisins de même couleur fusionnent en une seule pièce, avec une bordure seulement autour de la pièce. Une pièce fait au plus **4×2×4** blocs (4 en largeur sur X et Z, 2 en hauteur). En rendu vanilla, les pièces se découpent en partant du bord de la construction ; avec **Sodium / Iris**, elles suivent une **grille fixe de 4×2×4 blocs** du monde : un carré 2×2 posé à cheval sur une ligne de cette grille s'affiche en deux pièces. Une double dalle compte comme un bloc plein de sa couleur ; une demi-dalle ne rejoint jamais une pièce.
+- **Textures connectées** : les blocs voisins de même couleur fusionnent en une seule pièce, avec une bordure seulement autour de la pièce. Une pièce fait au plus **4×2×4** blocs (4 en largeur sur X et Z, 2 en hauteur). En rendu vanilla, les pièces se découpent en partant du bord de la construction ; avec **Sodium / Iris**, elles suivent une **grille fixe de 4×2×4 blocs** du monde : un carré 2×2 posé à cheval sur une ligne de cette grille s'affiche en deux pièces. Une double dalle compte comme un bloc plein de sa couleur. Dalles, escaliers et murets suivent la même règle (voir plus bas).
 
 <img src="media/plastique-pieces.jpg" width="100%" alt="Un bloc seul, un 2×2 fusionné, un pavé 4×2×4">
 
@@ -49,6 +49,7 @@ Blocs de construction façon jouet, en 16 couleurs, qui **flottent** : ils remon
 | Barrière en plastique | `P#P` / `P#P` (P = 4 blocs d'une couleur, # = 2 bâtons) | 3 |
 
 - Dalles, escaliers et murets se comportent comme leurs équivalents en pierre : ils **ne flottent pas** et **coupent** les colonnes de bulles.
+- **Textures connectées** aussi : deux formes de même couleur se raccordent là où leurs faces sont dans le même plan, tournées du même côté, sur toute la longueur de l'arête (dalles de même moitié côte à côte, escaliers alignés, poteaux de muret empilés, murets en ligne, dos d'escalier ou dessus de dalle haute contre un bloc plein). Sinon (côté d'une demi-dalle contre un bloc), chacune garde sa bordure. Elles comptent dans les pièces de 4×2×4.
 - Les barrières se relient entre elles et aux autres barrières, et portent les panneaux routiers. Même texture connectée que les blocs : une pièce fait au plus 4 barrières de long et 2 de haut.
 
 ## Panneau routier en plastique

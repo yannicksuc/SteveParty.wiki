@@ -26,7 +26,14 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 - **Utiliser** : se pose dans 8 directions (pas de 45°, selon le regard). Hauteur 2 px.
 
 **Tuile simple**
-- **Obtenir** : inventaire créatif uniquement (pas de recette).
+- **Obtenir** : 1 tuile.
+
+  | | | |
+  |---|---|---|
+  | tapis | tapis | tapis |
+  | | plaque de pression légère | |
+
+  (tapis = n'importe quelle couleur)
 - **Utiliser** : comme la Case, mais une seule cartouche (la redstone n'a donc aucun effet sur elle).
 
 **Point de déclenchement**
@@ -55,18 +62,14 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 | Cartouche | Obtenir | Rôle donné à la case |
 |---|---|---|
-| Cartouche | 4 fer + 2 papier (ci-dessous) | aucun : juste des destinations |
-| Cartouche de départ | créatif uniquement | case de départ d'un pion |
-| Cartouche de pause | créatif uniquement | arrête le pion qui passe |
-| Cartouche d'inventaire | créatif uniquement | donne ou prend des objets |
+| Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations |
+| Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion |
+| Cartouche de pause | Cartouche + teinture rouge (sans forme) | arrête le pion qui passe |
+| Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets |
 
-Recette de la Cartouche :
+Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 
-| | |
-|---|---|
-| lingot de fer | lingot de fer |
-| papier | papier |
-| lingot de fer | lingot de fer |
+<img src="media/plateau-recette-cartouche.png" width="336" alt="Recette de la Cartouche : 2 redstone, 2 papier, 2 granulés de plastique">
 
 **Destinations (toutes les cartouches)**
 - **Utiliser** : cartouche en main droite, clic droit sur un bloc = ajoute la destination ; re-clic = la retire. Tout se passe dans une seule dimension.

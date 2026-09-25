@@ -60,7 +60,13 @@ Tenez une vraie boutique : un [[Marchand caché|Marchand-cache]] vend les offres
 
 ## Caisse enregistreuse (Cash Register)
 
-- **Obtenir** : pas de recette, onglet créatif du mod. Se récupère avec une pioche en fer ou mieux (sinon rien ne tombe).
+- **Obtenir** : 1 caisse. Se récupère avec une pioche en fer ou mieux (sinon rien ne tombe).
+
+  | | | |
+  |---|---|---|
+  | bouton en pierre | bouton en pierre | bouton en pierre |
+  | lingot d'or | coffre | lingot d'or |
+  | lingot de fer | lingot de fer | lingot de fer |
 - **Utiliser** : 27 emplacements. Après chaque vente, le paiement réellement donné par le client (composants compris) est rangé dans les caisses liées, dans l'ordre. Si toutes sont pleines ou absentes, le paiement **tombe au sol** près du marchand : il n'est jamais détruit.
 - **Redstone** : à chaque vente, **chaque** caisse liée émet un signal de puissance 15 pendant 4 ticks (0,2 s).
 - **Astuces** :
@@ -71,7 +77,13 @@ Tenez une vraie boutique : un [[Marchand caché|Marchand-cache]] vend les offres
 
 <img src="media/boutiques-icone-cle.png" width="64" alt="Clé du Marchand">
 
-- **Obtenir** : pas de recette, onglet créatif du mod. Ne s'empile pas.
+- **Obtenir** : 1 clé, en colonne. Ne s'empile pas.
+
+  | |
+  |---|
+  | [fragment d'étoile](Etoiles) (n'importe quelle couleur) |
+  | lingot d'or |
+  | pépite d'or |
 - **Utiliser** :
   - **Clic droit sur un marchand** : lie la clé à ce marchand (brillance). Re-clic sur le même marchand : délie la clé.
   - **Clic droit sur un bloc** avec une clé liée : lie ou délie ce bloc (étal, caisse, coffre…). La clé garde la liste des blocs liés, resynchronisée toutes les 0,5 s (plusieurs clés d'un même marchand restent d'accord).
@@ -92,10 +104,11 @@ Tenez une vraie boutique : un [[Marchand caché|Marchand-cache]] vend les offres
 - **Un client à la fois** : si un autre joueur est en train d'acheter, message « Le marchand est occupé. ». L'écran d'échange se ferme si le client meurt, change de dimension ou s'éloigne (portée normale + 4 blocs).
 - **Contre la triche** : le stock est revérifié au moment de prendre l'objet ; une offre sans stock ou verrouillée est grisée en direct (vérifiée toutes les 0,5 s).
 - **Marchand mort** : son propriétaire et tous ses liens sont oubliés ; les blocs peuvent être repris par un autre marchand.
+- **Boutique protégée** (marchand avec propriétaire) : ses étals, caisses et coffres de stock liés ne peuvent être **cassés** que par le propriétaire (ou un opérateur en créatif) ; ses coffres de stock ne s'ouvrent que pour le propriétaire, un joueur en créatif ou un opérateur. Les explosions les épargnent, les entonnoirs (et wagonnets à entonnoir) n'y prennent rien. Refus : « Ce bloc appartient à la boutique d'un autre joueur. »
 - **Bloc cassé** : ses liens sont supprimés ; un bloc reposé au même endroit repart non lié.
 
 ## Astuces
 
 - Le marchand n'ouvre son écran que s'il a **au moins un coffre de stock lié** et **au moins une offre** sur un étal lié.
-- Rien n'empêche un autre joueur de **casser** l'étal, la caisse ou le coffre (le contenu tombe au sol) : protégez la boutique vous-même.
+- Une boutique **sans propriétaire** n'est pas protégée : n'importe qui peut casser ses blocs (le contenu tombe au sol).
 - Voir aussi : [[Marchand caché|Marchand-cache]] pour obtenir un marchand et tout sur son carton.

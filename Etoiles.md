@@ -23,7 +23,8 @@ Les fragments d'étoile, en 6 couleurs, font tourner la [[Forge à dés|Forge-a-
 - **Utiliser** :
   - [[Forge à dés|Forge-a-des]] : 4 fragments de couleurs différentes par dé, 1 de chaque consommé ; le **noir** n'est jamais consommé et peut être répété. Ils font aussi monter le noyau (noir = 64).
   - apprivoiser une [[Mula|Mula]] : fragment de **sa couleur**, clic droit ;
-  - Super étoile, blocs, potion de chance (ci-dessous).
+  - Super étoile, blocs, potion de chance, noyau de gravité (4 noirs) (ci-dessous) ;
+  - [[Clé du Marchand|Boutiques]] : 1 fragment de n'importe quelle couleur.
 - **Astuces** : un seul fragment noir remplace pour toujours un emplacement de la forge. 4 noirs = forge au niveau maximal.
 
 ## Blocs de fragments d'étoile
@@ -43,7 +44,7 @@ Les fragments d'étoile, en 6 couleurs, font tourner la [[Forge à dés|Forge-a-
 - **Obtenir** (sans forme) :
   - 1 fragment de chaque couleur : **bleu, vert, jaune, rouge, violet** → 1 Super étoile ;
   - ou **5 fragments noirs** → 1 Super étoile.
-- **Utiliser** : objet **rare**, toujours brillant (enchanté). Pas d'autre usage en jeu pour l'instant : c'est un trophée.
+- **Utiliser** : objet **rare**, toujours brillant (enchanté). Ingrédient de la [[Forge à dés|Forge-a-des]] (en haut au centre).
 
 <p>
 <img src="media/etoiles-recette-super-etoile.png" width="336" alt="5 fragments de couleur : Super étoile">
@@ -52,7 +53,13 @@ Les fragments d'étoile, en 6 couleurs, font tourner la [[Forge à dés|Forge-a-
 
 ## Noyau de gravité (Gravity Core)
 
-- **Obtenir** : pas de recette pour l'instant, onglet créatif **Fête de Steve**. Se casse à la **pioche en diamant** ou mieux, très lentement (dureté 50) ; résiste à toutes les explosions.
+- **Obtenir** : 1 noyau. Se casse à la **pioche en diamant** ou mieux, très lentement (dureté 50) ; résiste à toutes les explosions.
+
+  | | | |
+  |---|---|---|
+  | obsidienne pleureuse | fragment d'étoile noir | obsidienne pleureuse |
+  | fragment d'étoile noir | noyau lourd | fragment d'étoile noir |
+  | obsidienne pleureuse | fragment d'étoile noir | obsidienne pleureuse |
 - **Utiliser** :
   - dans la [[Forge à dés|Forge-a-des]] : clic droit sur la forge pour l'activer ;
   - **posé** : bloc lumineux (niveau 15), étincelles et sons d'améthyste. Il **attire** tout ce qui est à **8 blocs** (force constante dans cette zone) et le fait tourner en orbite à **2 blocs**, à sa hauteur. Même règles que la forge : pas de dégâts de chute dans le champ, l'armure résiste (netherite complète : aucun effet), [[Mulas|Mula]] et [[pions|Pions]] jamais attirés.

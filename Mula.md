@@ -8,7 +8,7 @@ Petite créature d'étoile volante (inspirée des Lumas). Elle mange la nourritu
 
 ## Obtenir
 
-- **Œuf d'apparition de Mula** (onglet créatif du mod) : couleur tirée au hasard, bleu / rouge / vert / jaune / violet à parts égales, **noir 1 chance sur 100**.
+- **Œuf d'apparition de Mula** (onglet créatif du mod ; icône dessinée dont les étoiles scintillent une à une) : couleur tirée au hasard, bleu / rouge / vert / jaune / violet à parts égales, **noir 1 chance sur 100**.
 - **Éphéméride** (nuit d'étoiles filantes) : des groupes de 3 à 5 Mulas tombent du ciel, voir [[Éphéméride|Ephemeride]].
 - Pas d'apparition naturelle ailleurs. Pas de reproduction.
 
@@ -21,7 +21,7 @@ Petite créature d'étoile volante (inspirée des Lumas). Elle mange la nourritu
 | <img src="media/mula-fragment-green.png" width="32"> | Vert | Fragment d'étoile vert | — |
 | <img src="media/mula-fragment-yellow.png" width="32"> | Jaune | Fragment d'étoile jaune | — |
 | <img src="media/mula-fragment-purple.png" width="32"> | Violet | Fragment d'étoile violet | — |
-| <img src="media/mula-fragment-black.png" width="32"> | Noir | Fragment d'étoile noir | Rare (1 %), halo violet, lâche **1 seul** fragment en éclatant et s'envole à **500-2000 blocs** |
+| <img src="media/mula-fragment-black.png" width="32"> | Noir | Fragment d'étoile noir | Rare (1 %), halo blanc, lâche **1 seul** fragment en éclatant et s'envole à **500-2000 blocs** |
 
 ## Nourrir
 
@@ -37,7 +37,7 @@ Une Mula mange **uniquement ce qui est de sa couleur ET comestible**. L'infobull
 | Noir | Algue séchée (1), cookie (2), ragoût de champignons (6), ragoût de lapin (10), steak (8), mouton cuit (6) | Graines de pastèque |
 
 - **Potions** (à boire) : mangées par la Mula dont la couleur est la plus proche de celle du liquide (liquide très sombre = noir). Valeur = somme sur les effets de **minutes × (niveau × 2)** ; un effet instantané compte 1 minute. Ex. Force II 1:30 → 1 × (2 × 2) = **4**. La fiole vide revient au joueur. Une fiole d'eau (sans effet) est refusée.
-- **Utiliser** : clic droit avec l'aliment → la barre d'action affiche `Feed level: X/40 - <objet>: +N`. 1 repas par seconde max.
+- **Utiliser** : clic droit avec l'aliment → la barre d'action affiche `Satiété : X/40 - <objet> : +N`. 1 repas par seconde max.
 - Tout le reste (colorant, minerai, mauvaise couleur, repas trop rapide) : elle secoue la tête.
 - Un joueur à moins de 5 blocs qui tient sa nourriture : elle se tourne vers lui, les yeux brillants.
 
@@ -48,6 +48,8 @@ Une Mula mange **uniquement ce qui est de sa couleur ET comestible**. L'infobull
 ## Grossir et éclater
 
 - Satiété max : **40**. La taille suit la satiété : ×1 à vide → **×3** pleine.
+- **Halo** à sa couleur (blanc pour la noire), qui enfle doucement à chaque repas et battement ; ses lumières intérieures (les repas absorbés) restent au centre du corps.
+- Au-delà de **70 %** (28/40), une grosse Mula ne **tremble** que si un joueur est à moins de **2 blocs** ou juste après un repas (~4 s) ; sinon le battement et le halo annoncent seuls l'éclatement.
 - À 40 : elle **éclate**, lâche **64 fragments d'étoile** de sa couleur (noire : **1**), puis part en **étoile filante**.
 - L'étoile vole 4 à 10 s et retombe à **100-400 blocs** (noire : **500-2000**), dans une direction au hasard ; plus l'arc est haut, plus c'est loin.
 - **Renaissance** là où l'étoile atterrit, dès que le chunk est chargé : même Mula (couleur, propriétaire, nom), ventre vide, 2,5 blocs au-dessus du sol. Survit aux redémarrages.
@@ -124,7 +126,7 @@ La nuit, des Mulas tenues **en laisse** par un joueur peuvent l'emporter dans le
 
 ## Sons
 
-Voix d'Allay, légèrement différente pour chaque Mula. Repas : son d'Allay qui prend un objet puis carillon d'améthyste. Refus : petit son grave. Éclatement : cri aigu + scintillement de feu d'artifice. Apprivoisement / renaissance : son d'Allay joyeux + carillon.
+Voix d'Allay, légèrement différente pour chaque Mula. Au quotidien, comme un Luma, elle scintille toutes les **2,5 à 7 s** (**8 à 16 s** au repos) : carillons, petits arpèges, pépiements, bulles. Repas : son d'Allay qui prend un objet puis carillon d'améthyste. Refus : petit son grave. Éclatement : cri aigu + scintillement de feu d'artifice. Apprivoisement / renaissance : son d'Allay joyeux + carillon.
 
 ## Commandes (op, niveau 2)
 

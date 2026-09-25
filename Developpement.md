@@ -7,7 +7,7 @@ Compiler, tester et lancer un serveur + client de dev. JDK 21, tout passe par le
 | Commande | Effet |
 |---|---|
 | `./gradlew build` | compile le mod → `build/libs/steveparty-0.1-SNAPSHOT.jar` |
-| `./gradlew runGametest` | tests en jeu (Fabric GameTest) sur un serveur dédié : **261 tests** dans 24 classes (`src/gametest`), rapport `build/gametest/junit.xml` |
+| `./gradlew runGametest` | tests en jeu (Fabric GameTest) sur un serveur dédié : **~300 tests** dans 29 classes (`src/gametest`), rapport `build/gametest/junit.xml` |
 | `./gradlew runDatagen` | régénère `src/main/generated` (recettes, modèles, tables de butin, tags) |
 | `./gradlew runClient` | client solo (Sodium, Iris et REI chargés en dev) |
 | `./gradlew runServer` / `runClientJoin` | serveur de dev / client qui le rejoint, au premier plan |
@@ -23,9 +23,11 @@ Compiler, tester et lancer un serveur + client de dev. JDK 21, tout passe par le
 | `.\scripts\dev.ps1 tail server\|client` | suit le log (Ctrl+C arrête le suivi, pas le processus) |
 | `.\scripts\dev.ps1 cmd "<commande>"` | lance une commande serveur par RCON et affiche la réponse |
 | `-Port 25581` | vise le serveur d'un autre checkout / worktree (RCON = port + 10) |
+| `-Foreground` | garde la fenêtre du client devant ; par défaut il s'ouvre en fenêtré, **derrière** les autres fenêtres, sans prendre le focus ni la souris |
 
 - Réglages dans `gradle/dev-server.gradle` : dossier `run-server/`, port **25580** (RCON 25590), mode hors ligne, créatif, paisible, jour éternel, beau temps, `LordFinn` op. Port par checkout : `-PdevServerPort=25581` ou `devServerPort=` dans `gradle.properties`.
 - Logs et état dans `.dev-launch/`.
+- **Mods de dev** (optionnel) : les jars de `dev-mods/` (ignoré par git) sont chargés en dev seulement ; un `local.gradle` (ignoré par git) ajoute des réglages propres à la machine.
 
 ## Plateau de démo
 
@@ -36,3 +38,15 @@ python scripts/demo-board/build_demo_board.py
 ```
 
 Construit une boucle de 20 cases (2 départs, 2 cases bleues et 2 rouges reliées à un coffre d'émeraudes), un contrôleur de fête, un contrôleur de pas avec leviers, 2 pions et un kit (dés, baguette, pion, clé, cartouches) pour `LordFinn`.
+
+## Monde de test
+
+```
+python scripts/test-world/build_test_world.py
+.\scripts\dev.ps1 cmd "forceload add 1936 1952 2095 2079"
+.\scripts\dev.ps1 cmd "reload"
+.\scripts\dev.ps1 cmd "function steveparty_test:build"
+.\scripts\dev.ps1 cmd "function steveparty_test:welcome"
+```
+
+Zone à part (x 1936..2095, z 1952..2079, sol y 99) avec chaque fonction du mod : un plateau de 30 cases orientées avec diagonales, une zone de départ à 4 cases de départ (un pion chacune) et un raccourci dangereux (5 émeraudes par case, un piège « pause » piloté par routeur + levier) ; à l'est, un terrain de 20×20 par thème (dés, boutiques, mât d'arrivée, plastique, panneaux, blocs, divers, coffres de chaque objet, enclos des Mulas autour d'une Forge à dés active). `welcome` (joueur connecté) donne le kit, met le jour et téléporte au plateau.

@@ -22,7 +22,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   - Clic droit avec un Catalogue de mini-jeux : l'insère (l'ancien vous revient).
   - Accroupi + clic droit main vide : reprend le catalogue (refusé tant que le contrôleur est alimenté).
 - **Redstone** : un front montant **démarre** la partie (si aucune n'est en cours). Il n'émet aucun signal.
-- **Astuces** : touche **M** (par défaut) pour déplacer le HUD. Le contrôleur ne voit que les cases de départ à 100 blocs ou moins, dans les chunks chargés.
+- **Astuces** : touche **M** (par défaut) pour déplacer le HUD ; **F1** le cache ; il disparaît quand le contrôleur est cassé ou la partie finie. Le contrôleur ne voit que les cases de départ à 100 blocs ou moins, dans les chunks chargés.
 
 ## Contrôleur de pas (Step Controller)
 
@@ -52,7 +52,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - **Utiliser** : clic droit dans le vide → 91 emplacements, **pages de mini-jeu uniquement**. Puis l'insérer dans le Contrôleur de fête.
 
 **Page de mini-jeu**
-- **Obtenir** : inventaire créatif uniquement (pas de recette).
+- **Obtenir** (sans forme) : papier + teinture cyan.
 - **Utiliser** : clic droit sur une [[Plateforme de téléportation|Objets-divers]] = l'ajoute à la page (re-clic = retire). Renommez la page à l'enclume : son nom s'affiche pendant le tirage.
 - **Astuces** : la page n'est jouable que si ses plateformes ont assez de places pour les équipes du moment.
 
@@ -74,7 +74,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - Seules les pages dont les plateformes accueillent ces équipes sont gardées ; une répartition est tirée au hasard (« Chacun pour soi » si pas d'équipe A).
 - Roulette de 12 à 19 noms dans la barre d'action, puis le mini-jeu choisi en titre.
 - Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
-- **Astuces** : le [[Livre « Here we go »|Objets-divers]] téléporte au mini-jeu tiré.
+- **Astuces** : le [[Livre « Here we go »|Objets-divers]] (mode « mini-jeu ») téléporte chaque joueur sur une plateforme « Here we come » de la page tirée, selon son équipe.
 
 **Pion absent** (non chargé, mort, ou propriétaire déconnecté)
 - Son tour l'attend **60 s** (rappel toutes les 5 s) ; s'il revient à temps, le tour se joue.

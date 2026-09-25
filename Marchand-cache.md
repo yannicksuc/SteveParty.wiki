@@ -44,7 +44,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 </p>
 
 - **Déguisement** : le carton prend les textures du bloc imité (n'importe quel cube plein). Fermé, il fait les sons de ce bloc quand on le frappe ou le tue.
-- **Ouvert / fermé** : ses 4 rabats s'ouvrent un par un (1,6 s) et le marchand sort dès qu'un joueur (pas spectateur) est à **15 blocs ou moins**, accroupi ou non. Sinon il se referme (1,1 s).
+- **Ouvert / fermé** : ses 4 rabats s'ouvrent un par un (1,6 s) et le marchand sort dès qu'un joueur (pas spectateur) est à **15 blocs ou moins**. Un joueur **accroupi** ne le fait pas sortir (sauf s'il porte un bandana). Sinon il se referme (1,1 s).
 - **Toujours fermé** : s'il est tenu **en laisse**, et pendant 20 s après un vol de bandana.
 - **Alignement** : en se fermant il se recale au centre du bloc libre le plus proche (avec un sol plein dessous) et tourne d'un quart de tour exact : il ressemble à un vrai bloc. Fermé, on ne peut pas le pousser.
 - Sons : « pouf » de poisson-globe à l'ouverture, puis son de pose du bloc à la fermeture.
@@ -78,7 +78,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 </p>
 
 - Le Bandana s'équipe sur la **tête** (aucune protection). Ne s'empile pas. Pas de recette : on l'obtient seulement en le volant.
-- Les marchands **ignorent** les joueurs qui en portent un : ils ne les regardent pas, ne leur font pas de petites animations et ne sont pas contents de les voir. Ils s'ouvrent quand même pour eux et leur vendent normalement.
+- Les marchands **ignorent** les joueurs qui en portent un : ils ne les regardent pas, ne leur font pas de petites animations et ne sont pas contents de les voir. Ils s'ouvrent quand même pour eux, même accroupis, et leur vendent normalement.
 
 ## Petites animations
 
@@ -123,4 +123,6 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 
 - Pour une boutique discrète, déguisez-le comme les blocs autour (foin au marché, planches dans une échoppe).
 - Une laisse le garde fermé : pratique pour le déplacer sans qu'il s'ouvre.
+- Accroupi, on passe près de lui sans le faire sortir.
+- Un marchand transformé en [[pion|Pions]] reste sorti et ne vend rien.
 - Tué, il oublie son propriétaire et tous ses liens de boutique.

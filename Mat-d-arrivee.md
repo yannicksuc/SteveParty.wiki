@@ -88,12 +88,12 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 
 <p>
 <img src="media/mat-details-cle.jpg" width="260" alt="Détails affichés avec la clé en main">
-<img src="media/mat-socle-ports.jpg" width="400" alt="Panneau du socle avec la clé en main">
+<img src="media/mat-socle-ports.jpg" width="400" alt="Panneau du socle avec la clé en main : prise arrière, autres côtés, comparateur">
 </p>
 
 - **Clé en main** (à 10 blocs, en regardant la colonne) :
   - au-dessus du mât : le but (ou celui de chaque segment, 8 lignes max, ✔ si atteint), les joueurs suivis, les 3 meilleurs scores ;
-  - près du socle : état et total, ce que fait chaque port, le mode du comparateur ;
+  - près du socle : état et total, la prise arrière, « Autres côtés : impulsion = remise à 0 », le mode du comparateur ;
   - un mât sans socle affiche « Pas de socle sous ce mât ».
 
 ## Redstone
@@ -103,11 +103,12 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 | **Prise arrière** (entrée) | **Signal = pause** (défaut) | Signal présent : rien n'est compté, points et sorties restent. |
 | | **Signal = comptage** | Ne compte que tant que le signal est là. |
 | | **Ignorée** | Compte toujours. |
-| **Plaque rouge, à droite vue de face** (entrée) | **Port marqué** (défaut) / **Tous les côtés** sauf l'arrière | Front montant : tous les points à **0**. |
+| **Tous les autres côtés** (entrée : avant, gauche, droite, dessus, dessous) | – | Front montant : tous les points à **0** (un signal continu ne remet à 0 qu'une fois). |
 | **Comparateur sur le socle** (sortie) | **Une impulsion par point** (défaut) | Signal 15 pendant 2 ticks à chaque point. |
 | | **Progression (0-15)** | Progression vers le but du segment posé sur le socle : 0 au départ, 15 atteint. Proportionnelle pour `≥`, `=` et `>` ; tout ou rien pour `<` et `≤`. |
 | **Comparateur sur un segment** (sortie) | – | **15** tant que son but est atteint, sinon 0. |
 
+- Le socle n'a qu'une marque : la **prise arrière**, en bas du dos, qui s'allume en rouge quand elle reçoit un signal.
 - Bouton **Remettre à 0** dans l'écran : les points reviennent à 0 à la validation.
 - Pause et reprise jouent un son de balise (sauf en mode « ignorée »). La remise à 0 fait un clic.
 
@@ -165,4 +166,4 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 - Comparateur sur un segment + porte ou piston : l'arrivée s'ouvre quand le but est atteint. En mode par segment, un comparateur par palier.
 - Progression (0-15) sur le socle + ligne de lampes : une jauge de score.
 
-> Anciens socles : ils gardent leur fonctionnement (sélecteur, comptage tant que l'arrière est alimenté, remise à 0 par n'importe quel côté, critère de scoreboard) et leurs scores. Les anciens mâts dont tous les segments avaient le même but passent en « un seul but », sinon en « un but par segment ».
+> Anciens socles : ils gardent leur fonctionnement (sélecteur, comptage tant que l'arrière est alimenté, critère de scoreboard) et leurs scores ; l'ancien réglage « Entrée de remise à 0 » est ignoré (remise à 0 par tout côté sauf l'arrière). Les anciens mâts dont tous les segments avaient le même but passent en « un seul but », sinon en « un but par segment ».

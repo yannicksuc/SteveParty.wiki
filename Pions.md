@@ -6,8 +6,6 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de jetons ; on l
 
 ## Baguette de jetons (Tokenizer Wand)
 
-<img src="media/pions-sort-baguette.jpg" width="480" alt="Le sort de pion sur une vache">
-
 - **Obtenir** (non empilable) :
 
   | |
@@ -15,14 +13,38 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de jetons ; on l
   | [Boule de cristal en grenat](Objets-divers) |
   | bloc d'or |
   | bâton de Blaze |
-- **Utiliser** : clic droit sur un mob → le **sort de pion** s'ouvre en bas de l'écran, sans mettre le jeu en pause.
-  - Curseur de taille : **0,25 à 2,00 blocs**, pas de 0,05, défaut 1,00. C'est la plus grande dimension du mob (hauteur, ou largeur s'il est plus large). Aperçu en direct sur le mob + anneau de particules à la future hauteur.
-  - Molette ou flèches : ajuster · Entrée : lancer · Échap : annuler.
-  - Le sort se ferme si vous vous éloignez à plus de 10 blocs ou lâchez la baguette.
-- **Résultat** : le mob perd son IA, devient invulnérable, garde son nom affiché ; vous en êtes le propriétaire. Animation d'écrasement + Lévitation II pendant 6,5 s. Recharge de la baguette : 0,5 s.
-- **Redimensionner** : même clic droit sur un de vos pions → « Sort de redimensionnement » (couleur conservée).
+- **Apparence** : baguette dorée inspirée de celle de Kamek (manche, collerette, pavillon et joyau rouge vitreux et lumineux). En main, un carré, deux ronds et un triangle de couleur tournent autour du joyau.
+- **Utiliser** : clic droit sur un mob → le **sort de pion** « Pionificus ! » s'ouvre, sans mettre le jeu en pause.
+  - Baguette en main, le clic droit sur un mob est **toujours** pour la baguette : pas d'échange avec un villageois, pas de monture, pas de nourriture (même si le sort est refusé).
+  - **Clic droit dans le vide** (maintenu) : une flammèche magique part tout droit de la baguette, là où vous visez, sur **32 blocs** (~1 s). Elle s'arrête au premier mob ou bloc touché ; si ce mob peut devenir un pion, le sort s'ouvre sur lui. Relâché avant, ou rien de valable touché : elle fait pschitt.
+
+### Le sort « Pionificus ! »
+
+1. **Charge** (0,4 s) : des formes de Kamek convergent vers la baguette et le mob ; un **cercle guide** pointillé apparaît autour du mob.
+2. **Tracer** : maintenez le clic gauche ou droit et dessinez un cercle à main levée, n'importe où sur l'écran (le clic qui a ouvert le sort peut continuer à dessiner). Un gribouillis qui ne fait pas le tour : « Ce n'est pas un cercle : recommence ».
+3. **Relâcher = lancer** : le trait devient un cercle net, centré sur le mob, puis le sort part.
+
+| Cercle dessiné | Taille du pion (plus grande dimension) |
+|---|---|
+| sur le guide | **1 bloc** |
+| 2× le guide | **2 blocs** (maximum) |
+| plus petit | proportionnel, **0,25 bloc** minimum (pas de 0,05) |
+
+- Le guide garde toujours la même taille à l'écran, quel que soit le mob ou sa distance. Aucun chiffre affiché : le dessin décide.
+- La caméra suit le mob s'il bouge. S'il s'éloigne à plus de **30 blocs** ou sort de votre vue, le sort part aussitôt avec le cercle en cours.
+- **Échap** annule (tant que le cercle n'est pas tracé) ; lâcher la baguette ou la mort du mob aussi.
+- **Transformation** : flux de formes de la baguette au mob, puis le mob grandit ou rétrécit en gelée (écrasement / étirement, 2 s), avec sons de sort (carillons, « boing », scintillement).
+- **Résultat** : le mob devient un [pion](#un-pion-est-une-figurine), invulnérable, garde son nom affiché ; vous en êtes le propriétaire. Lévitation II pendant 6,5 s. Recharge de la baguette : 0,5 s.
+- **Redimensionner** : même clic droit sur un de vos pions → « Sort de redimensionnement », même tracé (couleur conservée, pas de lévitation).
 - Impossible sur le Dragon de l'Ender et le Wither.
-- **Astuces** : il n'y a pas de sort inverse : un pion reste un pion.
+
+## Un pion est une figurine
+
+- **Immobile et muet** : pas d'IA, aucun son, aucune animation au repos (pattes et tête au repos). Il ne se tourne que dans la direction où le plateau le déplace.
+- Ne se pousse pas, ne se tient pas en laisse, ne pond pas d'œufs et ne lâche pas d'écailles.
+- **Nourrir ou échanger ne fait rien** (pas de cœurs, pas d'écran d'échange d'un villageois). Tondre, brosser, traire marchent toujours.
+- Mula ou [[Marchand caché|Marchand-cache]] en pion : ni danse, ni voix, ni animation ; le marchand reste sorti de son carton et ne vend rien.
+- **Redevenir un mob** (op) : `/data merge entity <mob> {Tokenized:0b}` : il retrouve son IA et sa voix.
 
 ## Nom, couleur et socle
 
@@ -41,7 +63,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de jetons ; on l
   | Granulés de plastique | | |
   | Granulés de plastique | boîte de Shulker | Granulés de plastique |
 - **Utiliser** :
-  - Jeton vide, clic droit sur un pion : il est rangé dedans (le Jeton s'appelle « Token of … »). Seulement **votre** pion (ou en créatif / opérateur).
+  - Jeton vide, clic droit sur un pion : il est rangé dedans (le Jeton s'appelle « Jeton de … » et son icône prend la couleur du nom). Seulement **votre** pion (ou en créatif / opérateur). Marche même sur un mob qui a sa propre action (le coffre d'un lama, une monture).
   - Jeton plein, clic droit sur un bloc : le pion réapparaît dessus, taille, propriétaire et couleur conservés.
 - **Astuces** : c'est **la** façon de déplacer un pion à la main (la baguette ne déplace plus). Posez-le sur une [[case de départ|Plateau-et-cases]] pour l'inscrire à la partie.
 
@@ -52,7 +74,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de jetons ; on l
   - en partie : seulement le pion dont c'est le tour.
   - S'il y en a plusieurs, le plus proche du dé. Départ 1,5 s après le lancer.
 - Taper un pion :
-  - au repos, hors partie : rappel « Pour me déplacer, stocke-moi dans un Token » ;
+  - au repos, hors partie : rappel « Pour me déplacer, stocke-moi dans un Jeton » ;
   - en mouvement : affiche les pas restants et relance un déplacement bloqué.
 - Un pion ne subit aucun dégât (seuls `/kill`, le vide… l'éliminent).
 - Parcours, bifurcations, pauses : [[Plateau et cases|Plateau-et-cases]].

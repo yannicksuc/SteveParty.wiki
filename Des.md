@@ -59,6 +59,7 @@ Un **dé forgé** ne peut pas servir à faire un dé double ou triple.
 - **Astuces** :
   - Un dé Infinité est réutilisable à vie : c'est le dé du maître du jeu.
   - N'importe qui peut faire disparaître un dé en le frappant accroupi.
+  - `/kill` et le vide retirent aussi un dé (un dé Infinité revient à son propriétaire s'il est connecté).
 
 ## Faces de dé
 

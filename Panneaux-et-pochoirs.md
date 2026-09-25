@@ -150,7 +150,7 @@ Les recettes à matériau exigent **le même bloc** partout (pas de panneau moit
 | Pierre gravée | ` R ` `RRR` (roche) → 1 | Au sol ou sur poteau | Vraie gravure, linteau, pioche |
 | Panneau routier en plastique | bloc de plastique au-dessus de granulés de plastique → 2 | Sur poteau, suspendu, à plat | 6 plaques, flotte |
 
-### Chevalet
+### Chevalet (Easel Sign)
 
 - **Obtenir** : `PPP` / `PPP` / `S S`, P = planches (toute essence, mods compris), S = bâton → 2.
 - **Utiliser** : se pose sur un bloc solide. Contre le côté d'une barrière ou d'un muret, il se pose au sol, dos contre elle.

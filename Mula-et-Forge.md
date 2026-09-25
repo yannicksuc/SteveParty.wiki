@@ -38,10 +38,10 @@ Une [[Forge à dés|Forge-a-des]] avec son noyau de gravité devient la maison d
 | 4 | Dentelle de Lissajous (Lissajous Lace) | Entrelacs 3:2 dans l'air | Pirouette |
 | 5 | Escalier étoilé (Starlit Staircase) | Hélice qui monte puis redescend | Mains tendues |
 | 6 | Planètes et lunes (Planets and Moons) | Grand cercle lent + petites boucles rapides | Pirouette |
-| 7 | Tournesol (Sunflower Bloom) | Spirale d'angle d'or qui respire | Balancement |
+| 7 | Tournesol en fleur (Sunflower Bloom) | Spirale d'angle d'or qui respire | Balancement |
 | 8 | Comète tressée (Braided Comet) | Trois brins qui se croisent dessus-dessous | Mains tendues |
 | 9 | Valse au clair de lune (Moonlight Waltz) | Couples main dans la main qui tournent en cercle | Mains tendues |
-| 10 | Nova cardiaque (Heartbeat Nova) | L'anneau bat comme un cœur, tout le monde saute ensemble | Pirouette |
+| 10 | Nova battement de cœur (Heartbeat Nova) | L'anneau bat comme un cœur, tout le monde saute ensemble | Pirouette |
 
 ## Explosion du noyau : réaction en chaîne
 
