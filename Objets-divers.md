@@ -1,6 +1,6 @@
 # Objets divers
 
-Tout ce qui ne rentre pas dans une autre page : téléportation, Looting Box, bloc de villageois, chaussures, ventouse, clé, boule de grenat, enchantement Maître du jeu, catalogue.
+Tout ce qui ne rentre pas dans une autre page : téléportation, Looting Box, [bloc de villageois](#bloc-de-villageois), chaussures, ventouse, clé, boule de grenat, enchantement Maître du jeu, catalogue.
 
 <img src="media/divers-hero.jpg" width="660">
 
@@ -11,7 +11,7 @@ Tout ce qui ne rentre pas dans une autre page : téléportation, Looting Box, bl
 | Plateforme de téléportation | téléporte le joueur qui marche dessus | établi |
 | Livres « Here we go » / « Here we come » | règlent la plateforme | établi |
 | Boîte à butin (Looting Box) | lâche des objets quand on la frappe en sautant | établi |
-| Bloc de villageois | villageois compressé, donne un [Marchand caché](Marchand-cache) | piston |
+| Bloc de villageois | villageois écrasé, vivant, ~70 réactions ; donne un [Marchand caché](Marchand-cache) | piston |
 | Chaussures de triple saut | 2e et 3e sauts plus hauts | établi |
 | Ventouse (Plunger) | rend un mob muet | établi |
 | Clé (Wrench) | ouvre les blocs à cartouches, relie les cases | établi |
@@ -84,10 +84,45 @@ Tout ce qui ne rentre pas dans une autre page : téléportation, Looting Box, bl
 
 <img src="media/marchand-piston.jpg" width="600" alt="Piston au-dessus d'un villageois, avant et après">
 
-- **Obtenir** : un piston qui pousse **vers le bas** sur un villageois adulte (piston posé juste au-dessus de sa tête, pieds du villageois 2 blocs sous le piston, sur une case d'air) le transforme en bloc. Le bloc se récupère en le cassant (instantané).
+Un villageois écrasé en bloc, vivant : il garde le villageois dedans et réagit à ce qui se passe autour.
+
+- **Obtenir** : un piston (collant ou non) **tourné vers le bas**, dont le corps est **2 blocs au-dessus des pieds** d'un villageois **adulte** (tête du villageois juste sous le piston), s'étend sur lui : il devient un bloc là où étaient ses pieds (case d'air ou remplaçable seulement).
+- **Il garde le villageois** : métier, niveau, échanges, expérience, nom, ragots, inventaire. L'infobulle de l'objet dit qui est dedans (« Écrasé dedans : Fermier »).
+  - Le villageois suit le bloc quand il tombe, est poussé par un piston ou ramassé.
+  - **Piston collant** qui se rétracte, tête contre le bloc : le villageois ressort, le même (il retrouve lit et poste de travail).
+- **Casser** : sans outil, mais **1,5 s** à la main : il supplie, tremble, pleure, puis fait ses adieux et son petit fantôme s'envole. Il tombe en objet qui garde le villageois.
 - **Utiliser**
-  - Tombe comme du sable. Sons de villageois. Parle au joueur le plus proche (10 blocs) : posé, cassé, sous l'eau, en feu, en hauteur, entouré d'herbe ou de pierre.
+  - Tombe comme du sable. Parle au joueur le plus proche (10 blocs) : posé, sous l'eau, en feu, en hauteur, entouré d'herbe ou de pierre.
   - Tomber dessus d'au moins **10 blocs** (+2 blocs par point de dureté du bloc plein en dessous : pierre 13, obsidienne 110) casse les deux blocs et révèle un [[Marchand caché|Marchand-cache]]. Pas en aventure ni en spectateur.
+
+### Réactions
+
+Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animations, sons et parfois une phrase dans la barre d'action. Une réaction plus importante interrompt la précédente ; chacune a son temps de recharge.
+
+<img src="media/divers-villageois-visages.png" width="712" alt="Les 16 visages du bloc de villageois">
+
+| Quand… | Il… |
+|---|---|
+| un joueur arrive (4,5 blocs) / repart | saute de joie / fait coucou ; « encore toi ? » s'il revient vite, boude si on part aussitôt |
+| on le fixe 3 s / 9 s | rougit et détourne les yeux / concours de regard, qu'il perd |
+| on s'accroupit près de lui, ou on spamme l'accroupi | louche, méfiant / salue en retour |
+| on saute devant lui | saute aussi ; à force, fête du saut |
+| on tient une arme / une émeraude, un diamant, de l'or / un bloc de villageois | tremble / yeux avides / crise existentielle |
+| on mange, boit une potion, jette un objet, met une armure, se téléporte | bave, s'étonne, « ooh », siffle, « whoa » |
+| on pose un bloc contre lui / on construit autour | « mon espace ! » / approuve |
+| clic droit main vide | « hmm ? » ; **5 clics en 3 s** : agacé ; **10 en 5 s** : il voit des étoiles |
+| clic droit avec émeraude / nourriture / pain, carotte, patate, betterave / chair putréfiée… / fleur | tourne de joie / grignote / cœurs / « beurk » / renifle et rougit ; sinon il refuse |
+| frappé (aventure) ou touché par un projectile | « aïe » ; 3 coups en 4 s : râle ; 6 en 6 s : s'évanouit ; boule de neige : grelotte |
+| on marche dessus / on atterrit de haut | « ouf » / crêpe |
+| un joueur se blesse, meurt / un monstre meurt | grimace / pleure / applaudit |
+| nuit sans personne / matin | bâille et s'endort (ronfle, parle en dormant ; réveillé en sursaut) / s'étire |
+| pluie / éclair | ronchonne et s'ébroue / panique |
+| zombie ou illageois / zombie villageois / chat / golem de fer / villageois / marchand ambulant | panique / « cousin ?! » / cœurs / son héros / commérages / jaloux |
+| cloche ou corne de chèvre / bloc musical / jukebox / feu d'artifice / explosion | se cache / hoche la tête en rythme / **danse** (déchaîné sur Pigstep) / émerveillé / soufflé |
+
+- Quand rien ne se passe : regarde autour, siffle, éternue, a le hoquet… rarement une pirouette, un breakdance ou un déguisement en pierre.
+- Clins d'œil : clic droit avec un **bloc d'émeraude** (jackpot) ; le **64e** clic droit de sa vie ; « hmm » écrit dans le chat près de lui : il répond.
+- **Commande** (op) : `/villagerblock <pos> react <réaction>` joue une réaction tout de suite (recharge ignorée, noms proposés par l'autocomplétion : `greet`, `dizzy`, `faint`…) ; `/villagerblock <pos> mode <none|sleep|dance|dance_funky>`.
 
 ## Chaussures de triple saut (Triple Jump Shoes)
 

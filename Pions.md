@@ -20,7 +20,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de jetons ; on l
 
 ### Le sort « Pionificus ! »
 
-1. **Charge** (0,4 s) : des formes de Kamek convergent vers la baguette et le mob ; un **cercle guide** pointillé apparaît autour du mob.
+1. **Charge** (0,4 s) : des formes de Kamek convergent vers la baguette et le mob ; un **cercle guide** pointillé apparaît autour du mob et le curseur se place sur son bord, du côté de la main qui tient la baguette.
 2. **Tracer** : maintenez le clic gauche ou droit et dessinez un cercle à main levée, n'importe où sur l'écran (le clic qui a ouvert le sort peut continuer à dessiner). Un gribouillis qui ne fait pas le tour : « Ce n'est pas un cercle : recommence ».
 3. **Relâcher = lancer** : le trait devient un cercle net, centré sur le mob, puis le sort part.
 
@@ -31,7 +31,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de jetons ; on l
 | plus petit | proportionnel, **0,25 bloc** minimum (pas de 0,05) |
 
 - Le guide garde toujours la même taille à l'écran, quel que soit le mob ou sa distance. Aucun chiffre affiché : le dessin décide.
-- La caméra suit le mob s'il bouge. S'il s'éloigne à plus de **30 blocs** ou sort de votre vue, le sort part aussitôt avec le cercle en cours.
+- La caméra suit le mob de près s'il bouge. S'il s'éloigne à plus de **30 blocs** ou sort de votre vue, le sort part aussitôt avec le cercle en cours.
 - **Échap** annule (tant que le cercle n'est pas tracé) ; lâcher la baguette ou la mort du mob aussi.
 - **Transformation** : flux de formes de la baguette au mob, puis le mob grandit ou rétrécit en gelée (écrasement / étirement, 2 s), avec sons de sort (carillons, « boing », scintillement).
 - **Résultat** : le mob devient un [pion](#un-pion-est-une-figurine), invulnérable, garde son nom affiché ; vous en êtes le propriétaire. Lévitation II pendant 6,5 s. Recharge de la baguette : 0,5 s.
