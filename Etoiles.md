@@ -1,0 +1,67 @@
+# Étoiles
+
+Les fragments d'étoile, en 6 couleurs, font tourner la [[Forge à dés|Forge-a-des]], se compactent en blocs lumineux et s'assemblent en Super étoile.
+
+<img src="media/etoiles-fragments-scintillement.gif" width="480" alt="Les 6 fragments d'étoile qui scintillent de temps en temps">
+
+## Fragments d'étoile
+
+<img src="media/etoiles-fragments-et-blocs.png" width="440" alt="Les 6 fragments et leurs blocs">
+
+| Fragment | Scintille toutes les |
+|---|---|
+| **Fragment d'étoile jaune** | ~11 s |
+| **Fragment d'étoile rouge** | ~14 s |
+| **Fragment d'étoile bleu** | ~11 s |
+| **Fragment d'étoile vert** | ~14 s |
+| **Fragment d'étoile violet** | ~12 s |
+| **Fragment d'étoile noir** | ~2,5 s |
+
+- **Obtenir** :
+  - une [[Mula|Mula]] nourrie jusqu'à éclater lâche **64 fragments** de sa couleur (une Mula noire : **1**) ;
+  - 1 Bloc de fragments → 9 fragments.
+- **Utiliser** :
+  - [[Forge à dés|Forge-a-des]] : 4 fragments de couleurs différentes par dé, 1 de chaque consommé ; le **noir** n'est jamais consommé et peut être répété. Ils font aussi monter le noyau (noir = 64).
+  - apprivoiser une [[Mula|Mula]] : fragment de **sa couleur**, clic droit ;
+  - Super étoile, blocs, potion de chance (ci-dessous).
+- **Astuces** : un seul fragment noir remplace pour toujours un emplacement de la forge. 4 noirs = forge au niveau maximal.
+
+## Blocs de fragments d'étoile
+
+<img src="media/etoiles-blocs-nuit.jpg" width="560" alt="Les 6 blocs de fragments la nuit, un fragment de chaque couleur devant">
+
+- **Obtenir** : 9 fragments d'une couleur en carré 3×3 → 1 bloc. Se défait en 9 fragments.
+- **Utiliser** : bloc décoratif **translucide** et **lumineux** (niveau **15**), texture animée. Deux blocs de même couleur côte à côte se fondent (pas de face entre eux). Se casse vite à la main (dureté 0,5), son d'améthyste.
+- **Astuces** : attire le regard des Mulas curieuses ([[Mula|Mula]]).
+
+<img src="media/etoiles-recette-bloc.png" width="336" alt="9 fragments bleus : 1 bloc de fragments bleus">
+
+## Super étoile (Power Star)
+
+<img src="media/etoiles-icone-super-etoile.png" width="96" alt="La Super étoile">
+
+- **Obtenir** (sans forme) :
+  - 1 fragment de chaque couleur : **bleu, vert, jaune, rouge, violet** → 1 Super étoile ;
+  - ou **5 fragments noirs** → 1 Super étoile.
+- **Utiliser** : objet **rare**, toujours brillant (enchanté). Pas d'autre usage en jeu pour l'instant : c'est un trophée.
+
+<p>
+<img src="media/etoiles-recette-super-etoile.png" width="336" alt="5 fragments de couleur : Super étoile">
+<img src="media/etoiles-recette-super-etoile-noire.png" width="336" alt="5 fragments noirs : Super étoile">
+</p>
+
+## Noyau de gravité (Gravity Core)
+
+- **Obtenir** : pas de recette pour l'instant, onglet créatif **Fête de Steve**. Se casse à la **pioche en diamant** ou mieux, très lentement (dureté 50) ; résiste à toutes les explosions.
+- **Utiliser** :
+  - dans la [[Forge à dés|Forge-a-des]] : clic droit sur la forge pour l'activer ;
+  - **posé** : bloc lumineux (niveau 15), étincelles et sons d'améthyste. Il **attire** tout ce qui est à **8 blocs** (force constante dans cette zone) et le fait tourner en orbite à **2 blocs**, à sa hauteur. Même règles que la forge : pas de dégâts de chute dans le champ, l'armure résiste (netherite complète : aucun effet), [[Mulas|Mula]] et [[pions|Pions]] jamais attirés.
+- **Astuces** : un noyau posé ne monte pas et ne peut pas exploser : c'est une attraction fixe et sûre (manège à poules, ramasse-objets).
+
+## Potion de chance
+
+<img src="media/etoiles-potion-chance.png" width="282" alt="Potion étrange + fragment : potion de chance">
+
+- **Obtenir** : alambic, **Potion étrange** + **n'importe quel fragment d'étoile** → **Potion de chance** (Chance I, 5:00).
+- Versions jetable et persistante : poudre à canon puis souffle du dragon, comme toute potion.
+- **Astuces** : le Minecraft de base a la potion de chance mais aucune recette pour la brasser ; c'est la seule façon de l'obtenir en survie.

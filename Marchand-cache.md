@@ -1,0 +1,126 @@
+# Marchand caché
+
+Un villageois caché dans un carton déguisé en bloc : il sort la tête quand un joueur approche et vend les offres de votre [[boutique|Boutiques]].
+
+<img src="media/marchand-etats.jpg" width="100%" alt="Le même marchand : fermé en botte de foin, ouvert, sans bandana">
+
+*Fermé (déguisé en botte de foin) → ouvert → sans bandana.*
+
+## Obtenir un marchand
+
+**1. Le Bloc de villageois** <img src="media/marchand-icone-bloc-villageois.png" width="32" alt="Bloc de villageois">
+
+<img src="media/marchand-piston.jpg" width="600" alt="Piston au-dessus d'un villageois, avant et après">
+
+*Avant / après le piston.*
+
+- Un **piston tourné vers le bas** qui s'étend sur la tête d'un **villageois adulte** (pieds du villageois 2 blocs sous le piston) le transforme en Bloc de villageois. La case de ses pieds doit être vide (air, herbe haute…). Pas avec un bébé.
+- Aussi dans l'onglet créatif du mod. Pas de recette.
+- Le bloc tombe comme du sable, se casse d'un coup et se ramasse. Il parle (au joueur le plus proche, 10 blocs) : quand on le pose, dans l'eau, dans le feu, au-dessus du vide, entouré d'herbe ou de pierre.
+
+**2. La chute**
+
+- Posez le Bloc de villageois **sur le bloc à imiter**, puis **tombez dessus** de assez haut : les deux blocs disparaissent (sans rien lâcher) et un Marchand caché apparaît, déguisé en ce bloc, tourné vers vous.
+- Hauteur de chute minimale = **10 + 2 × dureté** du bloc sous le Bloc de villageois :
+
+  | Bloc à imiter | Chute minimale |
+  |---|---|
+  | Terre, botte de foin (0,5) | 11 blocs |
+  | Pierre (1,5) | 13 blocs |
+  | Planches, roche (2) | 14 blocs |
+  | Établi (2,5) | 15 blocs |
+  | Bloc d'or, ardoise des abîmes (3) | 16 blocs |
+  | Bloc de fer (5) | 20 blocs |
+  | Obsidienne (50) | 110 blocs |
+
+- Conditions : le bloc à imiter est un **cube plein** et cassable (pas de bedrock, barrière…), vous n'êtes **ni en aventure ni en spectateur**, et vous avez le droit de modifier cet endroit (protection du spawn, bordure du monde).
+- En commande : `/summon steveparty:hiding_trader ~ ~ ~ {blockState:'{"Name":"minecraft:hay_block"}'}` (sans `blockState`, il est déguisé en bloc d'or).
+
+## Le carton
+
+<p>
+<img src="media/marchand-ouverture-etabli.gif" width="240" alt="Ouverture et fermeture du carton déguisé en établi">
+<img src="media/marchand-deguisements.jpg" width="400" alt="Plusieurs marchands fermés, déguisés en blocs différents">
+</p>
+
+- **Déguisement** : le carton prend les textures du bloc imité (n'importe quel cube plein). Fermé, il fait les sons de ce bloc quand on le frappe ou le tue.
+- **Ouvert / fermé** : ses 4 rabats s'ouvrent un par un (1,6 s) et le marchand sort dès qu'un joueur (pas spectateur) est à **15 blocs ou moins**, accroupi ou non. Sinon il se referme (1,1 s).
+- **Toujours fermé** : s'il est tenu **en laisse**, et pendant 20 s après un vol de bandana.
+- **Alignement** : en se fermant il se recale au centre du bloc libre le plus proche (avec un sol plein dessous) et tourne d'un quart de tour exact : il ressemble à un vrai bloc. Fermé, on ne peut pas le pousser.
+- Sons : « pouf » de poisson-globe à l'ouverture, puis son de pose du bloc à la fermeture.
+- 20 points de vie, ne disparaît jamais tout seul.
+
+## Bandanas
+
+<img src="media/marchand-bandanas.jpg" width="640" alt="Les 5 couleurs de bandana">
+
+- Chaque marchand naît avec un bandana tiré au hasard parmi **5 couleurs** : Turquoise, Bleu, Rose, Orange, Jaune.
+
+**Voler le bandana**
+
+<p>
+<img src="media/marchand-vol-avant.jpg" width="160" alt="Marchand avec bandana">
+<img src="media/marchand-vol-choc.jpg" width="160" alt="Choqué, bandana volé">
+<img src="media/marchand-vol-ferme.jpg" width="160" alt="Il se cache">
+<img src="media/marchand-vol-rendu.jpg" width="160" alt="Bandana rendu">
+</p>
+
+- **Cisailles** + clic droit sur un marchand **ouvert** qui a son bandana : le bandana tombe (de sa couleur), les cisailles perdent 1 de durabilité (sauf en créatif). Il reste chauve, fait une tête choquée (1,3 s), puis **se cache 20 s**, même si vous êtes à côté. Un client en cours d'achat est renvoyé.
+- **Rendre un bandana** : clic droit avec un Bandana sur un marchand ouvert et chauve. Il le met, **prend sa couleur** et rit. Le bandana est consommé (sauf en créatif). Astuce : c'est la seule façon de changer la couleur d'un marchand.
+
+**Porter le bandana**
+
+<p>
+<img src="media/marchand-icones-bandanas.png" width="400" alt="Les 5 Bandanas (objet)">
+</p>
+<p>
+<img src="media/marchand-joueur-bandanas.jpg" width="500" alt="Joueur portant chaque bandana">
+</p>
+
+- Le Bandana s'équipe sur la **tête** (aucune protection). Ne s'empile pas. Pas de recette : on l'obtient seulement en le volant.
+- Les marchands **ignorent** les joueurs qui en portent un : ils ne les regardent pas, ne leur font pas de petites animations et ne sont pas contents de les voir. Ils s'ouvrent quand même pour eux et leur vendent normalement.
+
+## Petites animations
+
+- **Ouvert** : toutes les **6 à 15 s**, une animation au hasard (jamais deux fois la même d'affilée). Pas pendant les 3 s après l'ouverture, ni quand il marche ou qu'un client achète.
+
+  | | | | | |
+  |---|---|---|---|---|
+  | <img src="media/marchand-anim-peek.gif" width="120"><br>Coup d'œil | <img src="media/marchand-anim-coucou.gif" width="120"><br>Coucou | <img src="media/marchand-anim-shimmy.gif" width="120"><br>Déhanché | <img src="media/marchand-anim-tap.gif" width="120"><br>Tapotement | <img src="media/marchand-anim-yawn.gif" width="120"><br>Bâillement |
+  | <img src="media/marchand-anim-sneeze.gif" width="120"><br>Éternuement | <img src="media/marchand-anim-wave.gif" width="120"><br>Salut | <img src="media/marchand-anim-laugh.gif" width="120"><br>Rire | <img src="media/marchand-anim-balance.gif" width="120"><br>Équilibre | <img src="media/marchand-anim-bonk.gif" width="120"><br>Bonk (étoiles) |
+
+- **Réactions** : content quand un client ouvre l'écran d'échange, choqué quand on vole son bandana, rire quand on le lui rend.
+
+  <img src="media/marchand-anim-happy.gif" width="120" alt="Content"> <img src="media/marchand-anim-shocked.gif" width="120" alt="Choqué">
+
+- **Caché (rare)** : toutes les **30 à 90 s**, seulement si un joueur sans bandana est à 24 blocs ou moins, le carton trahit quelqu'un dedans.
+
+  | | | |
+  |---|---|---|
+  | <img src="media/marchand-cache-peek.gif" width="120"><br>Il jette un œil | <img src="media/marchand-cache-hop.gif" width="120"><br>Petit saut | <img src="media/marchand-cache-breath.gif" width="120"><br>Il respire |
+
+## Promenade
+
+<p>
+<img src="media/marchand-marche.gif" width="160" alt="Démarche du carton">
+<img src="media/marchand-errance.gif" width="400" alt="Marchands qui se promènent">
+</p>
+
+[▶ Vidéo complète](media/marchand-errance.mp4)
+
+- Un marchand **sans boutique** (aucun propriétaire, aucun bloc lié, aucun étal rattaché) se promène à **16 blocs** maximum de son point d'apparition, en se dandinant.
+- Seulement quand il est ouvert (donc avec un joueur à 15 blocs) et libre : pas de client, pas d'animation en cours, pas de laisse.
+- Il évite l'eau, le feu et les chutes de plus d'un bloc.
+- Dès qu'une clé lui est liée, il reste en place.
+
+## Acheter
+
+- **Clic droit** sur le marchand (ouvert ou fermé) : écran d'échange avec les offres de ses étals. Voir [[Boutiques|Boutiques]] pour l'installation, le stock et l'argent.
+- Un seul client à la fois (« Le marchand est occupé. »).
+- Clic droit avec une [[Clé du Marchand|Boutiques]], une laisse, des cisailles ou un bandana : action de l'objet à la place.
+
+## Astuces
+
+- Pour une boutique discrète, déguisez-le comme les blocs autour (foin au marché, planches dans une échoppe).
+- Une laisse le garde fermé : pratique pour le déplacer sans qu'il s'ouvre.
+- Tué, il oublie son propriétaire et tous ses liens de boutique.

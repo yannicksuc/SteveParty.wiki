@@ -1,0 +1,222 @@
+# Panneaux et pochoirs
+
+Découpe un motif 16x16 dans un pochoir, puis peins-le ou grave-le sur des panneaux, des murs, le sol ou le plafond.
+
+<img src="media/panneaux-types.jpg" width="800" alt="Les 5 panneaux côte à côte dans une prairie">
+
+*Chevalet, Grand panneau en bois, Panneau en bois découpé, Pierre gravée, Panneau routier en plastique.*
+
+| Objet / bloc | Rôle |
+|---|---|
+| Pochoir (Stencil) | Porte un motif 16x16 |
+| Fabrique de pochoirs (Stencil Maker) | Dessine le motif, garde ta bibliothèque |
+| Pistolet à pochoirs (Stencil Gun) | 9 pochoirs + 9 colorants, peint sans changer de main |
+| Chevalet, Grand panneau en bois, Panneau en bois découpé, Pierre gravée, Panneau routier en plastique | Les panneaux qui reçoivent un symbole |
+
+---
+
+## Pochoir
+
+<img src="media/panneaux-icone-pochoir.png" width="64">
+
+- **Obtenir**
+  - Craft (donne **2** pochoirs vierges) :
+    ```
+     N       N = pépite de fer
+    NPN      P = papier
+     N
+    ```
+  - **Copie** : 1 pochoir découpé + 1 à 8 pochoirs vierges, n'importe où dans la grille → autant de copies **+ 1** (l'original revient).
+  - **Coffres de structures** : 1 ou 2 pochoirs avec un motif tiré au hasard parmi les 50 de la bibliothèque (tableau ci-dessous).
+- **Utiliser** : pochoir dans une main, colorant dans l'autre, clic droit sur un panneau ou une face de bloc (voir [Peindre](#peindre)). Le pochoir n'est **jamais consommé**.
+- **Astuces**
+  - L'icône du pochoir montre son motif ; l'info-bulle donne son nom (ou « Motif personnalisé »).
+  - Un pochoir vierge ne peint ni ne grave rien.
+
+<details><summary>Chance de trouver des pochoirs, par coffre (26 coffres)</summary>
+
+| Coffre | Chance |
+|---|---|
+| Cartographe de village | 50 % |
+| Bibliothèque de fort, igloo | 40 % |
+| Tailleur de pierre, pyramide du désert, temple de la jungle, épave (cartes) | 35 % |
+| Donjon, puits de mine, manoir, avant-poste, trésor enfoui, grande ruine sous-marine, cité antique | 30 % |
+| Maisons de village (plaines, désert, savane, neige, taïga), épave (provisions), chambres des épreuves (provisions, couloir) | 25 % |
+| Couloir de fort, petite ruine sous-marine, portail en ruine, bastion (autres coffres) | 20 % |
+
+Coffres générés seulement ; une table remplacée par un datapack n'est pas modifiée.
+</details>
+
+---
+
+## Fabrique de pochoirs
+
+<img src="media/panneaux-editeur.jpg" width="560" alt="L'éditeur de la Fabrique de pochoirs">
+
+- **Obtenir** (se mine à la pioche) :
+  ```
+  i_i      i = lingot de fer
+   I       _ = dalle de pierre lisse
+           I = bloc de fer
+  ```
+- **Utiliser**
+  - Clic droit avec un pochoir → **un seul** pochoir entre (le reste de la pile reste en main). Le motif s'affiche sur le bloc.
+  - Clic droit → ouvre l'éditeur. Accroupi + clic droit → reprend le pochoir.
+  - Casser la fabrique fait tomber le pochoir.
+- **Éditeur**
+  - Grille 16x16 : **clic gauche = découper** un pixel, **clic droit = boucher**, glisser trace une ligne.
+  - Outils : Tout boucher, Tout découper, Inverser, Retourner, Renverser, Pivoter, Annuler / Rétablir (Ctrl+Z, Ctrl+Y ou Ctrl+Maj+Z, 64 étapes), Enregistrer / Oublier, Retirer.
+  - Le motif est enregistré sur le pochoir avec « Sauver » et à la fermeture.
+- **Bibliothèque** (à gauche de l'éditeur)
+  - Personnelle, gardée à la mort, **128 motifs** max.
+  - Se remplit toute seule : chaque pochoir à motif porté dans l'inventaire est appris (vérifié toutes les 2 s). « Enregistrer » ajoute le motif de la grille, « Oublier » le retire.
+  - Clic gauche sur un motif → le copie dans la grille (gratuit). Clic droit → **favori** (cadre doré, listé en premier).
+  - En créatif : les 50 motifs intégrés sont aussi listés.
+- **Astuces**
+  - Un motif trouvé une fois se recopie à volonté sur n'importe quel pochoir vierge, sans craft de copie.
+  - Molette pour faire défiler une longue bibliothèque.
+
+<img src="media/panneaux-motifs-bibliotheque.png" width="640">
+
+*Les 50 motifs intégrés (blanc = découpé).*
+
+---
+
+## Peindre
+
+<img src="media/panneaux-peindre.jpg" width="100%" alt="Le même chevalet gravé, peint en bleu, repeint en rouge">
+
+*Pochoir seul (gravé) → pochoir + colorant bleu → colorant rouge seul (repeint).*
+
+Un item dans chaque main, peu importe laquelle. Clic droit sur le panneau :
+
+| En main | Effet | Consommé |
+|---|---|---|
+| Pochoir + colorant | Peint le motif dans cette couleur | 1 colorant |
+| Pochoir seul | Grave le motif, sans peinture | rien |
+| Colorant seul | Repeint le symbole déjà là (et le ravive s'il était pâli) | 1 colorant |
+| Poche d'encre luisante | La peinture brille la nuit (symbole **peint** seulement) | 1 poche |
+| Éponge | La peinture ne brille plus | rien |
+| Éponge mouillée | Efface tout le symbole | rien |
+| Pinceau, maintenu | Pâlit le symbole d'un cran toutes les 0,5 s ; au 5e coup il disparaît | 1 usure par coup |
+| Pistolet à pochoirs | Peint (ou grave) sa sélection | 1 colorant (rien si « Graver ») |
+
+Rien n'est consommé si rien ne change (même motif, même couleur) ni en créatif.
+
+### Sur un mur, le sol ou le plafond
+
+- Pochoir + colorant (ou le pistolet) sur la **face pleine** de n'importe quel bloc → **Peinture au pochoir** : une couche fine devant la face. 1 colorant.
+- Il faut de la peinture : un mur ne se grave pas.
+- Le symbole est à l'endroit pour toi : droit sur un mur, tourné selon ton regard au sol et au plafond.
+- Se retouche comme un panneau (colorant, encre luisante, éponge). Pinceau ou éponge mouillée → elle disparaît.
+- Ne donne rien quand elle part. Elle part aussi si l'eau coule dessus, si un piston la pousse, ou si son bloc est cassé. On peut poser un bloc par-dessus.
+
+---
+
+## Pistolet à pochoirs
+
+<img src="media/panneaux-icone-pistolet-a-pochoirs.png" width="64"> <img src="media/panneaux-pistolet-tir.jpg" width="480" alt="Joueur qui peint au Pistolet à pochoirs">
+
+- **Obtenir** (ne s'empile pas) :
+  ```
+  III      I = lingot de fer
+  SR       S = pochoir (n'importe lequel)
+  I        R = poudre de redstone
+  ```
+- **Utiliser**
+  - **Accroupi + clic droit** : ouvre le chargeur. 1re ligne = 9 pochoirs, 2e ligne = 9 piles de colorants.
+  - **Accroupi + molette** (pistolet en main principale) : change de pochoir ou de couleur. **G** (touche réglable « Pistolet à pochoirs : pochoir / couleur ») choisit ce que la molette change.
+  - HUD au-dessus de la barre d'action : pochoir et couleur choisis, celui que la molette change est encadré en jaune.
+  - La liste des couleurs se termine par **Graver** (pas de peinture) : sur un panneau, le motif est gravé.
+  - Clic droit : peint comme pochoir + colorant, sur un panneau ou une face de bloc. 1 colorant de la pile choisie par tir.
+- **Astuces**
+  - La bombe de peinture de l'icône prend la couleur choisie ; l'info-bulle dit combien de colorants restent.
+  - Pistolet brûlé dans la lave ou détruit au sol : son contenu tombe, comme un sac.
+  - « Graver » ne marche pas sur un mur (il faut une couleur).
+
+---
+
+## Les panneaux
+
+Tous : **16 orientations** comme un panneau vanilla, peuvent être immergés, et **gardent leur symbole** (motif, couleur, lueur) et leur matériau une fois cassés. Clic molette = même panneau vierge du même matériau ; Ctrl + clic molette (créatif) = avec son symbole.
+
+Les recettes à matériau exigent **le même bloc** partout (pas de panneau moitié chêne, moitié bouleau). Le matériau donne le nom : « Chevalet (Planches de bouleau) ».
+
+| Panneau | Recette → quantité | Se pose | Particularité |
+|---|---|---|---|
+| Chevalet | `PPP` `PPP` `S S` (planches, bâtons) → 2 | Au sol | Toutes planches, mods compris |
+| Grand panneau en bois | 9 planches → 2 | Sur poteau, suspendu, à plat | Planche 24x18, symbole au centre |
+| Panneau en bois découpé | ` P ` `PPP` ` P ` → 2 | Sur poteau, suspendu, à plat | Se découpe à la hache |
+| Pierre gravée | ` R ` `RRR` (roche) → 1 | Au sol ou sur poteau | Vraie gravure, linteau, pioche |
+| Panneau routier en plastique | bloc de plastique au-dessus de granulés de plastique → 2 | Sur poteau, suspendu, à plat | 6 plaques, flotte |
+
+### Chevalet
+
+- **Obtenir** : `PPP` / `PPP` / `S S`, P = planches (toute essence, mods compris), S = bâton → 2.
+- **Utiliser** : se pose sur un bloc solide. Contre le côté d'une barrière ou d'un muret, il se pose au sol, dos contre elle.
+- **Astuces** : les 10 anciens chevalets à essence fixe (« Chevalet en chêne »…) restent pour les mondes qui en ont.
+
+### Grand panneau en bois
+
+- **Obtenir** : 9 planches identiques → 2.
+- **Utiliser** : voir [Poser un panneau](#poser-un-panneau). Le poteau reste droit, seule la planche tourne.
+
+### Panneau en bois découpé
+
+- **Obtenir** : ` P ` / `PPP` / ` P `, planches identiques → 2.
+- **Utiliser**
+  - Non découpé : un carré plein.
+  - **Pochoir + hache** (une dans chaque main), clic droit → la planche est découpée suivant le motif (1 pixel de bois par pixel découpé). 1 usure de hache.
+  - Éponge mouillée → rend la planche entière.
+- **Astuces** : ni colorant, ni encre, ni pinceau dessus : c'est la silhouette qui compte.
+
+### Pierre gravée
+
+- **Obtenir** : ` R ` / `RRR`, R = même roche → 1. Roches : pierre, granite, diorite, andésite, tuf, ardoise des abîmes, pierres taillées, pierre lisse, calcite, bloc de spéléothème, grès (et rouge, et lisses), netherrack, basalte, pierre noire, pierre de l'End, obsidienne, et les pierres des mods (tags `c:stones`, `c:cobblestones`, `c:sandstone_blocks`).
+- **Utiliser**
+  - Pioche requise. Se pose sur un bloc à dessus plein, ou sur une barrière / un muret.
+  - Le pochoir **creuse** vraiment le motif ; un colorant peint la gravure.
+- **Astuces**
+  - Pierres côte à côte, tournées dans le même sens (un des 4 côtés) : leurs sommets se soudent en **un seul linteau**.
+  - Un ou deux cailloux au pied, selon l'emplacement.
+
+### Panneau routier en plastique
+
+- **Obtenir** : un [[bloc de plastique|Plastique]] au-dessus de granulés de plastique → 2. La couleur du bloc = couleur de la plaque (16 couleurs).
+- **Utiliser**
+  - **[[Clé|Objets-divers]]** (main principale), clic droit → plaque suivante : ronde → carrée → losange → triangle → étoile → cœur.
+  - Se peint comme les autres.
+- **Astuces**
+  - Pas sur un poteau (au sol, au mur, au plafond) : il **flotte** comme le [[plastique|Plastique]]. Sous l'eau il remonte et se couche à la surface, s'aplatit sous un bloc qui l'arrête, se couche sur le magma qui l'attire vers le bas. Une chaîne le retient.
+  - Pas besoin de support dans ce cas : il ne tombe pas.
+
+---
+
+## Poser un panneau
+
+Grand panneau en bois, Panneau en bois découpé et Panneau routier en plastique :
+
+| Clic droit sur… | Résultat |
+|---|---|
+| Le dessus d'une barrière ou d'un muret, **accroupi** | Debout sur le poteau, 16 orientations |
+| Le côté d'une barrière ou d'un muret | Suspendu au poteau, tourné vers toi |
+| Toute autre face assez pleine (mur, sol, plafond, et dessus d'un poteau sans s'accroupir) | À plat contre elle ; au sol, le haut du symbole part loin de toi |
+
+- Poteau = toute barrière ou tout muret (mods compris, barrières en plastique aussi).
+- Le panneau tombe si son support part (sauf le plastique qui flotte).
+- Chevalet et Pierre gravée, eux, se posent seulement debout, au sol.
+
+---
+
+## Ce qui est consommé
+
+| Action | Coût |
+|---|---|
+| Peindre (pochoir, pistolet, panneau ou mur) | 1 colorant |
+| Graver, changer de plaque, éponge, éponge mouillée | rien |
+| Encre luisante | 1 poche |
+| Pinceau | 1 usure par coup (5 coups pour effacer) |
+| Découpe | 1 usure de hache |
+| Pochoir | jamais consommé (sauf dans le craft du pistolet) |
+
+Rien n'est dépensé si le résultat est identique, ni en créatif.

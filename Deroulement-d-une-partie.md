@@ -1,0 +1,92 @@
+# Déroulement d'une partie
+
+Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; un Contrôleur de pas avance, rejoue ou recule d'une étape.
+
+<img src="media/partie-poste-de-commande.jpg" width="660">
+
+**En bref** : [[pions|Pions]] liés aux [[cases de départ|Plateau-et-cases]] → levier sur le Contrôleur de fête → chacun lance un dé pour l'ordre → 10 manches (un tour par pion + un mini-jeu) → fin.
+
+## Contrôleur de fête (Party Controller)
+
+<img src="media/partie-controleur-de-fete.jpg" width="320">
+
+- **Obtenir** :
+
+  | | | |
+  |---|---|---|
+  | carte | verre teinté | torche de redstone |
+  | pied de champignon | fabricateur | pied de champignon |
+  | lingot de fer | redstone | lingot de fer |
+- **Utiliser** :
+  - Clic droit : suivre / ne plus suivre la partie (affiche le HUD des étapes) + résumé dans le chat (statut, participants, étape X sur Y).
+  - Clic droit avec un Catalogue de mini-jeux : l'insère (l'ancien vous revient).
+  - Accroupi + clic droit main vide : reprend le catalogue (refusé tant que le contrôleur est alimenté).
+- **Redstone** : un front montant **démarre** la partie (si aucune n'est en cours). Il n'émet aucun signal.
+- **Astuces** : touche **M** (par défaut) pour déplacer le HUD. Le contrôleur ne voit que les cases de départ à 100 blocs ou moins, dans les chunks chargés.
+
+## Contrôleur de pas (Step Controller)
+
+- **Obtenir** :
+
+  | | | |
+  |---|---|---|
+  | teinture bleue | sable | teinture rouge |
+  | lingot d'or | fiole | lingot d'or |
+  | lingot de fer | redstone | lingot de fer |
+- **Utiliser** : clic droit = change de mode :
+
+  | Mode (flèche) | Effet |
+  |---|---|
+  | haut | étape suivante |
+  | côté | recommencer l'étape en cours |
+  | bas | étape précédente (peut rouvrir une partie terminée) |
+- **Redstone** : un front montant agit sur le Contrôleur de fête **le plus proche à 64 blocs**. Aucune partie : son d'échec.
+- **Astuces** : c'est lui qui fait sortir d'un mini-jeu (mode haut).
+
+## Catalogue et pages de mini-jeux
+
+<img src="media/partie-catalogue-et-page.png" width="240">
+
+**Catalogue de mini-jeux**
+- **Obtenir** (sans forme) : livre et plume + carte + horloge + disque « otherside ».
+- **Utiliser** : clic droit dans le vide → 91 emplacements, **pages de mini-jeu uniquement**. Puis l'insérer dans le Contrôleur de fête.
+
+**Page de mini-jeu**
+- **Obtenir** : inventaire créatif uniquement (pas de recette).
+- **Utiliser** : clic droit sur une [[Plateforme de téléportation|Objets-divers]] = l'ajoute à la page (re-clic = retire). Renommez la page à l'enclume : son nom s'affiche pendant le tirage.
+- **Astuces** : la page n'est jouable que si ses plateformes ont assez de places pour les équipes du moment.
+
+## Les étapes
+
+<img src="media/partie-lancer-de-des.jpg" width="320">
+
+| # | Étape | Ce qui se passe | Fin de l'étape |
+|---|---|---|---|
+| 1 | Démarrage | Les pions **liés à une case de départ** entrent en jeu ; leurs propriétaires suivent la partie. Chat : « Le jeu a commencé ! » | automatique |
+| 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
+| 3 | Préparation | Crée **10 manches** : un tour par pion puis un mini-jeu, et la fin. « La fête peut commencer. » | 1 s après |
+| 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
+| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous). | Contrôleur de pas |
+| 6 | Fin | « La partie est terminée ! » Les pions sont libérés. | un nouveau front redstone relance une partie |
+
+**Équipes du mini-jeu** (d'après la case où se trouve chaque pion)
+- case rouge = équipe A, case bleue = équipe B, toute autre case = neutre, placé dans l'une ou l'autre.
+- Seules les pages dont les plateformes accueillent ces équipes sont gardées ; une répartition est tirée au hasard (« Chacun pour soi » si pas d'équipe A).
+- Roulette de 12 à 19 noms dans la barre d'action, puis le mini-jeu choisi en titre.
+- Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
+- **Astuces** : le [[Livre « Here we go »|Objets-divers]] téléporte au mini-jeu tiré.
+
+**Pion absent** (non chargé, mort, ou propriétaire déconnecté)
+- Son tour l'attend **60 s** (rappel toutes les 5 s) ; s'il revient à temps, le tour se joue.
+- Le message du chat propose **[Passer le tour]** et **[Exclure de la partie]** (cliquables).
+- Un serveur qui redémarre reprend l'étape en cours là où elle était.
+
+## Commandes
+
+| Commande | Effet | Qui |
+|---|---|---|
+| `/steveparty skip_turn [pion] [position du contrôleur]` | passe le tour en cours **s'il attend un pion absent** | participant (suit la partie ou possède un pion) à 100 blocs du contrôleur ; opérateur partout |
+| `/steveparty exclude <pion> [position du contrôleur]` | retire le pion et tous ses tours suivants ; si c'était son tour, la partie continue | participant à 100 blocs : pour son propre pion, ou pour le pion absent dont c'est le tour ; baguette [Maître du jeu](Pions) en main à 100 blocs : n'importe quel pion ; opérateur : partout |
+| `/move_token <nom> <1-10>` | fait avancer de N pas le mob portant ce nom, à 5 blocs ou moins | tout joueur |
+
+- `<pion>` = UUID du pion (proposé par l'autocomplétion). Sans position : la partie en cours la plus proche à 100 blocs.
