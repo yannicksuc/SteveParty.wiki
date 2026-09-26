@@ -98,7 +98,6 @@ Tenez une vraie boutique : un [[Marchand caché|Marchand-cache]] vend les offres
   |---|---|
   | Lié à aucun marchand | Tout joueur tenant une Clé du Marchand (pour l'installer). |
   | Lié à un marchand avec propriétaire | Le propriétaire, avec n'importe quelle Clé du Marchand en main. |
-  | Lié à un marchand sans propriétaire (vieille sauvegarde) | Un joueur tenant une clé liée à ce marchand. |
   | Toujours | Joueurs en créatif et opérateurs. |
 
 - **Un client à la fois** : si un autre joueur est en train d'acheter, message « Le marchand est occupé. ». L'écran d'échange se ferme si le client meurt, change de dimension ou s'éloigne (portée normale + 4 blocs).

@@ -165,4 +165,3 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 - Comparateur sur un segment + porte ou piston : l'arrivée s'ouvre quand le but est atteint. En mode par segment, un comparateur par palier.
 - Progression (0-15) sur le socle + ligne de lampes : une jauge de score.
 
-> Anciens socles : ils gardent leurs réglages (sélecteur, critère de scoreboard) et leurs scores. Ceux qui ne comptaient que tant que l'arrière était alimenté se **mettent en pause** quand il l'est : retirez le signal ou choisissez « ignoré » ; l'ancien réglage « Entrée de remise à 0 » est ignoré (remise à 0 par tout côté sauf l'arrière). Les anciens mâts dont tous les segments avaient le même but passent en « un seul but », sinon en « un but par segment ».

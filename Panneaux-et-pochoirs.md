@@ -156,8 +156,7 @@ Les recettes à matériau exigent **le même bloc** partout (pas de panneau moit
 
 - **Obtenir** : `PPP` / `PPP` / `S S`, P = planches (toute essence, mods compris), S = bâton → 2.
 - **Utiliser** : se pose sur un bloc solide. Contre le côté d'une barrière ou d'un muret, il se pose au sol, dos contre elle.
-- **Astuces** : les 10 anciens chevalets à essence fixe (« Chevalet en chêne »…) restent pour les mondes qui en ont.
-- **Identifiants** : `steveparty:easel_sign` et `steveparty:<bois>_easel_sign`. Les anciens `…traffic_sign` se chargent encore dans les mondes existants, mais les commandes doivent utiliser les nouveaux.
+- **Identifiants** : `steveparty:easel_sign` et `steveparty:<bois>_easel_sign`.
 
 ### Grand panneau en bois
 

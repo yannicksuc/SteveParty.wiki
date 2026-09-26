@@ -65,7 +65,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
 - **Utiliser** :
   - Jeton vide, clic droit sur un pion : il est rangé dedans (le Jeton s'appelle « Jeton de … » et son icône prend la couleur du nom). Seulement **votre** pion (ou en créatif / opérateur). Marche même sur un mob qui a sa propre action (le coffre d'un lama, une monture).
   - Jeton plein, clic droit sur un bloc : le pion réapparaît dessus, taille, propriétaire et couleur conservés.
-- **Astuces** : c'est **la** façon de déplacer un pion à la main (la baguette ne déplace plus). Posez-le sur une [[case de départ|Plateau-et-cases]] pour l'inscrire à la partie.
+- **Astuces** : c'est **la** façon de déplacer un pion à la main. Posez-le sur une [[case de départ|Plateau-et-cases]] pour l'inscrire à la partie.
 
 ## Déplacer un pion
 

@@ -21,7 +21,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 **2. La chute**
 
 - Posez le Bloc de villageois **sur le bloc à imiter**, puis **tombez dessus** de assez haut : les deux blocs disparaissent et un Marchand caché apparaît, déguisé en ce bloc, tourné vers vous.
-- Ce marchand **est le villageois écrasé** : il garde ses échanges (avec leurs utilisations et prix), métier, niveau, expérience, nom et santé ; le contenu de ses poches tombe au sol. Un Bloc de villageois vide (ancien, ou pris en créatif) donne un marchand ordinaire.
+- Ce marchand **est le villageois écrasé** : il garde ses échanges (avec leurs utilisations et prix), métier, niveau, expérience, nom et santé ; le contenu de ses poches tombe au sol. Un Bloc de villageois vide (pris en créatif) donne un marchand ordinaire.
 - Hauteur de chute minimale = **10 + 2 × dureté** du bloc sous le Bloc de villageois :
 
   | Bloc à imiter | Chute minimale |
