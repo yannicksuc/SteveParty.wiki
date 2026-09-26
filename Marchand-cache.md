@@ -118,6 +118,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 
 - **Clic droit** sur le marchand (ouvert ou fermé) : écran d'échange avec les offres de ses étals. Voir [[Boutiques|Boutiques]] pour l'installation, le stock et l'argent.
 - Un seul client à la fois (« Le marchand est occupé. »).
+- Sur le plateau, une [[Cartouche Boutique|Plateau-et-cases]] ouvre son écran au joueur dont le pion s'y arrête (marchand le plus proche, 32 blocs).
 - Clic droit avec une [[Clé du Marchand|Boutiques]], une laisse, des cisailles ou un bandana : action de l'objet à la place.
 
 ## Astuces

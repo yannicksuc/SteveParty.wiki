@@ -91,13 +91,14 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 <img src="media/plateau-cartouches.png" width="460">
 
-*Cartouche, Cartouche de départ, Cartouche Stop, Cartouche d'inventaire, Clé.*
+*Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche d'inventaire, Clé.*
 
 | Cartouche | Obtenir | Rôle donné à la case |
 |---|---|---|
 | Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations |
 | Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion |
 | Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe |
+| Cartouche Boutique | Cartouche + émeraude + pépite d'or (sans forme) | arrêt boutique chez le marchand le plus proche |
 | Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
@@ -126,6 +127,20 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 - Sa tuile devient une **case Stop**, marquée d'un panneau STOP rouge octogonal (une main levée sur les petites tuiles), teinté par la couleur de la cartouche. Un tampon le remplace.
 - **Utiliser** : un pion qui y passe y **termine son déplacement**, même s'il lui reste des pas : c'est une arrivée forcée, les effets et événements d'arrivée se déclenchent. Message : « ✋ Stop ! … doit s'arrêter ici ».
 - Marche aussi sur un Point de déclenchement.
+
+### Cartouche Boutique
+
+<img src="media/plateau-recette-cartouche-boutique.png" width="336" alt="Cartouche + émeraude + pépite d'or : Cartouche Boutique">
+
+Transforme une case en arrêt boutique, façon Mario Party.
+
+- **Dans un Point de déclenchement** (il devient jaune, une émeraude au-dessus) : tout pion qui passe s'arrête. Le point ne compte toujours pas comme une case.
+- **Dans une Tuile** (face jaune avec un sac de courses) : la boutique ne s'ouvre que si un pion y **termine** son déplacement.
+- Le joueur du pion reçoit alors, où qu'il soit, l'écran d'échange du **marchand le plus proche** (un [[Marchand caché|Marchand-cache]] qui possède des étals, à moins de **32 blocs**), qui brille et scintille pour tout le monde. Pendant une partie, le tour attend la fin des achats ; les autres joueurs voient « … fait ses achats… ».
+- **Achats** : jusqu'à N objets (**1** par défaut ; accroupi + molette avec la cartouche en main, de **1 à 9** ; c'est la cartouche qui fixe ce nombre). Bouton « Ne rien acheter » (« J'ai fini » après un achat) ; fermer l'écran revient au même.
+- **Jamais bloqué** : sans choix, la boutique ferme au bout de **60 s** (règle de jeu `stevepartyShopStopSeconds`, 5 à 600) ; si le joueur se déconnecte, meurt ou change de monde, le pion repart.
+- **Imposer un marchand** : origine de la [Clé](#relier-les-cases) sur la case, puis clic sur le marchand, un de ses étals ou une de ses caisses (recliquer le même revient au plus proche).
+- Sans marchand autour, ou pour un pion sans propriétaire connecté, le pion passe simplement. Le [diagnostic du plateau](#vue-du-plateau-et-diagnostic) signale les cases boutique sans marchand.
 
 ### Cartouche d'inventaire
 
@@ -200,7 +215,7 @@ La Clé a **3 modes**, affichés dans son nom et son info-bulle. **R** (réglabl
 <img src="media/plateau-vue-du-plateau.jpg" width="560" alt="Vue du plateau : chemins de chevrons, numéros de pas, Départ, « ? » à la bifurcation, « ! » à l'impasse, HUD">
 
 - **Clé en main** (l'une ou l'autre main), à moins de **48 blocs** : chaque lien est un chemin de chevrons qui défilent vers la case suivante, une couleur par branche. Chaque case porte une plaque : son nombre de pas depuis le départ le plus proche, « Départ » en vert, « ? » doré aux bifurcations, « ! » rouge aux impasses, « ! » orange aux cases injoignables. Le HUD résume le plateau. Vous seul la voyez.
-- **Diagnostic** : clic de Clé sur le [[Contrôleur de fête|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
+- **Diagnostic** : clic de Clé sur le [[Contrôleur de fête|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, cases boutique sans marchand, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
 
 <img src="media/plateau-diagnostic.jpg" width="660" alt="Diagnostic du plateau dans le chat">
 

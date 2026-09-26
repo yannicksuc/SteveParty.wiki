@@ -42,21 +42,9 @@ Tenez une vraie boutique : un [[Marchand caché|Marchand-cache]] vend les offres
   - Le prix doit correspondre **exactement** : une épée enchantée n'est pas une épée simple, un objet renommé n'est pas l'objet d'origine.
   - L'objet de la ligne du haut n'est qu'un modèle : la vente prend le même objet (mêmes composants) **dans les coffres liés**. Sans stock, l'offre est grisée.
   - **Emplacement Bloc du déguisement** (à droite) : mettez-y le bloc dont les marchands voisins sont déguisés. Les marchands ainsi déguisés, à 5 blocs ou moins, sont rattachés à l'étal (ils arrêtent de se promener). Ce rattachement n'est pas sauvegardé : pour vendre, liez quand même l'étal avec la clé.
-- **Bouton de mode** (sous l'emplacement du déguisement), un clic pour changer :
-
-  | Icône | Mode | Effet |
-  |---|---|---|
-  | Émeraude | Boutique libre | Achats illimités tant qu'il y a du stock. |
-  | Poudre de redstone | Une vente par signal, en attente | Offres verrouillées : grisées, avec « En attente d'un signal redstone ». |
-  | Torche de redstone | Une vente par signal, vente disponible | Une seule vente possible, puis l'étal se reverrouille. |
-
-- **Redstone** (entrée seulement, mode « Une vente par signal ») :
-  - Chaque front montant (le signal s'allume) sur l'étal autorise **1 vente**. Au maximum 1 vente en attente : les impulsions en trop sont perdues.
-  - Changer de mode reverrouille l'étal. Poser l'étal contre un bloc déjà alimenté ne compte pas comme une impulsion.
-
 - **Astuces** :
   - Se casse plus vite à la hache. Cassé, l'étal tombe avec ses couleurs et tout son contenu.
-  - Branchez un bouton, une plaque de pression ou un mini-jeu sur l'étal pour faire « gagner » un achat.
+  - Sur le plateau, une [[Cartouche Boutique|Plateau-et-cases]] fait s'arrêter les pions chez le marchand le plus proche.
 
 ## Caisse enregistreuse (Cash Register)
 
@@ -71,7 +59,7 @@ Tenez une vraie boutique : un [[Marchand caché|Marchand-cache]] vend les offres
 - **Redstone** : à chaque vente, **chaque** caisse liée émet un signal de puissance 15 pendant 4 ticks (0,2 s).
 - **Astuces** :
   - Cassée, la caisse lâche son contenu.
-  - Le signal de la caisse peut compter les ventes ou rallumer un « Une vente par signal » ailleurs.
+  - Le signal de la caisse peut compter les ventes.
 
 ## Clé du Marchand (Shopkeeper Key)
 
