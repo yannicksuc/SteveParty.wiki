@@ -10,7 +10,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 | Tuile avancée (Advanced Tile), bord doré | case dont la redstone choisit le rôle, compte comme un pas | 16 cartouches |
 | Point de déclenchement (Check Point) | point de passage, **ne compte pas** comme un pas | 16 cartouches |
 | Routeur redstone de cases | pilote la redstone d'autres cases | 1 cartouche |
-| Clé (Wrench) | relie les cases entre elles sur place | — |
+| Clé (Wrench) | relie les cases en traçant le chemin, montre le plateau | — |
 
 ## Cases
 
@@ -19,19 +19,18 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
   | | | |
   |---|---|---|
-  | tapis | tapis | tapis |
-  | plaque de pression légère | coffre | plaque de pression légère |
-
-  (tapis = n'importe quelle couleur)
+  | | comparateur | |
+  | lingot d'or | Tuile | lingot d'or |
+  | lingot d'or | coffre | lingot d'or |
 - **Utiliser** : 16 cartouches, la puissance redstone choisit l'active (voir plus bas).
 
 **Tuile**
-- **Obtenir** : 1 tuile.
+- **Obtenir** : 2 tuiles.
 
   | | | |
   |---|---|---|
   | tapis | tapis | tapis |
-  | | plaque de pression légère | |
+  | [granulés de plastique](Plastique) | plaque de pression légère | granulés de plastique |
 
   (tapis = n'importe quelle couleur)
 - **Utiliser** : comme la Tuile avancée, mais une seule cartouche (la redstone n'a donc aucun effet sur elle).
@@ -47,7 +46,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 - **Utiliser** : petit cube de verre flottant, lumière 7, sans collision. Un pion le traverse **sans dépenser de pas** : sert à faire des virages, des bifurcations ou des détours gratuits. Son rôle n'est jamais déclenché à l'arrivée (seul « Pause » agit, voir plus bas).
 
 **Commun à toutes les cases**
-- Ouvrir l'interface : clic droit avec une cartouche ou la Clé en main (l'une ou l'autre main).
+- Ouvrir l'interface : **accroupi** + clic droit avec la Clé, ou clic droit avec une cartouche en main.
 - Clic droit avec une teinture : colore la cartouche active (sans cartouche : rien).
 - Casser la case rend ses cartouches.
 - **Redstone** : sortie comparateur = remplissage de l'inventaire de cartouches.
@@ -62,9 +61,9 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 - Se pose sur presque tout :
   - dalle du bas, neige, tapis : la tuile descend sur leur surface ;
   - escalier : elle suit la pente à 45° ; les tuiles d'un escalier forment une rampe continue ;
-  - coin intérieur d'escalier : elle penche en diagonale ;
+  - coin intérieur ou extérieur d'escalier : elle penche en diagonale ;
   - bloc plein, dalle du haut, escalier à l'envers : à plat.
-- Les pions se tiennent sur la surface de la tuile.
+- Les pions se tiennent sur la surface de la tuile. Une tuile en pente se monte et se descend comme un escalier.
 
 ## Tailles
 
@@ -76,8 +75,8 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 | Petite | 1x1 : l'image couvre exactement le bloc |
 | Grande | exactement 2x2 blocs ; rien ne s'y pose, casser l'un de ses blocs casse la tuile |
 
-- **Changer de taille** : la tuile **seule** dans une grille d'artisanat → standard → petite → grande → standard (sans perte). Le nom et l'info-bulle indiquent la taille.
-- La grande tuile se pose sur les 2x2 blocs les plus proches du point visé, seulement s'ils sont libres ; un pion se tient en son milieu.
+- **Changer de taille** (même type de tuile, sans perte) : tailleur de pierre : 1 tuile → **2 petites** ; 2 petites (établi) → 1 standard ; 4 standard en carré 2×2 → **1 grande** ; une grande seule → ses 4 standard. Le nom et l'info-bulle indiquent la taille.
+- La grande tuile s'ancre sur le bloc visé (le plus haut sur une pente) et s'étend vers le bas de la pente, ou vers le côté visé à plat. Elle suit aussi pentes et coins ; un pion se tient en son milieu.
 
 ## Tamponner une tuile
 
@@ -152,7 +151,7 @@ Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
   | lingot d'or | torche de redstone | lingot d'or |
   | lingot d'or | coffre | lingot d'or |
   | lingot d'or | éclat d'améthyste | lingot d'or |
-- **Utiliser** : mettre une cartouche dont les destinations sont les cases à piloter (clic droit avec cartouche ou Clé en main pour ouvrir).
+- **Utiliser** : mettre une cartouche dont les destinations sont les cases à piloter (clic droit avec une cartouche, ou accroupi + clic droit avec la Clé, pour ouvrir).
 - **Redstone** : la puissance reçue par le routeur remplace celle des cases listées. Retirer le routeur : les cases reprennent leur propre redstone.
 - **Astuces** : un seul levier change tout un plateau à distance.
 
@@ -165,12 +164,51 @@ Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
   | redstone | lingot de fer |
   | redstone | redstone |
   | redstone | |
-- **Utiliser** :
-  1. Clic droit sur une case : la Clé se lie à sa cartouche active. Case vide : la cartouche est prise dans votre main gauche.
-  2. Clic droit sur d'autres blocs : ajoute / retire des destinations **directement** dans la case ; des flèches les montrent.
-  3. Re-clic sur la case liée : délie la Clé.
 - Casse en un coup tout bloc en [[plastique|Plastique]].
-- **Astuces** : plus rapide que de sortir la cartouche de la case pour la modifier.
+
+### Relier les cases
+
+<img src="media/plateau-cle-trace.jpg" width="480" alt="Mode Tracé : ligne fantôme verte « Lien 5 → 6 » vers la case visée">
+
+La Clé a **3 modes**, affichés dans son nom, son info-bulle et un HUD en haut à gauche. **R** (réglable) ou **accroupi + molette** : changer de mode.
+
+| Mode | Clic droit sur une case |
+|---|---|
+| **Tracé** | la relie à la précédente, qui devient l'origine suivante. Partir d'une case déjà reliée = embranchement ; finir sur une = jonction ; recliquer la première = **ferme la boucle**. |
+| **Éditer** | choisit l'origine, puis chaque clic ajoute / retire un lien depuis elle (bifurcations, Routeurs). |
+| **Couper** | retire tous les liens sortants de la case. |
+
+- **Maintenir le clic droit en balayant** les cases : relie tout un chemin. Vise une case jusqu'à **32 blocs**.
+- **Accroupi + clic droit** : sur une case ou un Routeur, son interface ; ailleurs, termine la chaîne.
+- Une ligne fantôme montre ce que fera le clic (vert, or, bleu, rouge, avec « Lien 7 → 8 », « Fermer la boucle »…), l'origine est encadrée, un son monte avec la chaîne.
+- **Annuler** : clic gauche dans le vide (accroupi : **rétablir**), 32 dernières actions. Ou `/steveparty board undo|redo`.
+- **Cartouches fournies automatiquement** (prises dans l'inventaire, gratuites en créatif). **Cartouche en main secondaire** : type des nouvelles cases ; un clic sur une case change son type, liens conservés.
+- Les tuiles se tournent seules vers leur destination.
+- **Relier à la pose** : Clé (en Tracé) en main secondaire, chaque case posée est reliée à la précédente et orientée (jusqu'à 10 blocs de l'origine). **Accroupi + R** : activer / désactiver.
+- **Tuile avancée** (ou point de déclenchement) comme origine : **accroupi + molette** choisit l'emplacement édité, quelle que soit la redstone.
+- **Coffres** : une cartouche d'inventaire posée par la Clé prend le coffre le plus proche (8 blocs) ; origine sur une case d'inventaire + clic sur un coffre = son coffre.
+
+### Vue du plateau et diagnostic
+
+<img src="media/plateau-vue-du-plateau.jpg" width="480" alt="Vue du plateau : flèches entre les cases, distances, départ, impasses">
+
+- **Clé en main** (l'une ou l'autre main) : chaque lien à moins de **48 blocs** est une flèche, chaque case montre sa distance en pas depuis le départ le plus proche. Départ **vert**, impasse **rouge**, case injoignable **orange**, bifurcation **violette**. Une ligne du HUD compte cases, impasses et injoignables. Vous seul la voyez.
+- **Diagnostic** : clic de Clé sur le [[Contrôleur de fête|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
+
+<img src="media/plateau-diagnostic.jpg" width="660" alt="Diagnostic du plateau dans le chat">
+
+### Commandes de plateau (opérateurs)
+
+<img src="media/plateau-modele-boucle.jpg" width="400" alt="Boucle posée par /steveparty board template loop">
+
+| Commande | Effet |
+|---|---|
+| `/steveparty board copy <de> <à>` | copie un morceau de plateau, par rapport à votre position |
+| `/steveparty board paste [0\|90\|180\|270] [keep_outside_links]` | le colle, tourné ; les liens internes suivent, ceux qui sortent sont coupés (ou gardés) ; annulable |
+| `/steveparty board template loop\|line <nombre> [espacement]` | pose devant vous des tuiles reliées et orientées, la première est un départ |
+| `/steveparty board translate <de> <à> <dx> <dy> <dz>` | après avoir déplacé des cases avec un autre outil (WorldEdit), déplace leurs liens et coffres |
+
+- Une case prise par Ctrl + clic molette arrive **sans ses liens**.
 
 ## Déplacement sur le plateau
 

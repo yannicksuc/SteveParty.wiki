@@ -14,7 +14,7 @@ Tout ce qui ne rentre pas dans une autre page : téléportation, Looting Box, [b
 | Bloc de villageois | villageois écrasé, vivant, ~70 réactions ; donne un [Marchand caché](Marchand-cache) | piston |
 | Chaussures de triple saut | 2e et 3e sauts plus hauts | établi |
 | Ventouse (Plunger) | rend un mob muet | établi |
-| Clé (Wrench) | ouvre les blocs à cartouches, relie les cases | établi |
+| Clé (Wrench) | relie les cases, montre le plateau, ouvre les blocs à cartouches | établi |
 | Boule de cristal en grenat | ingrédient de la [baguette de jetons](Pions) | établi |
 | Enchantement Maître du jeu | pouvoirs d'arbitre sur la baguette | butin |
 | Catalogue de mini-jeux | range les pages de mini-jeux ([Déroulement d'une partie](Deroulement-d-une-partie)) | établi |
@@ -156,8 +156,8 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   | redstone | | |
 
 - **Utiliser** (détails sur [[Plateau et cases|Plateau-et-cases]])
-  - Clic droit sur un bloc à cartouches (case, Looting Box…) : ouvre son inventaire.
-  - Relie une case à ses destinations : clic sur la case, puis clic sur chaque destination ; nouveau clic sur la case : délie.
+  - Ouvre les blocs à cartouches : clic droit (Looting Box, interrupteur…), **accroupi** + clic droit pour une case ou un Routeur (le clic simple y sert à relier).
+  - Relie les cases en traçant le chemin (modes Tracé, Éditer, Couper), annule / rétablit, montre le plateau et son diagnostic.
   - Démonte tout bloc en plastique d'un coup ([[Plastique|Plastique]]).
 
 ## Boule de cristal en grenat
