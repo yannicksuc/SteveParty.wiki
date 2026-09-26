@@ -15,7 +15,7 @@ Tout ce qui ne rentre pas dans une autre page : téléportation, Looting Box, [b
 | Chaussures de triple saut | 2e et 3e sauts plus hauts | établi |
 | Ventouse (Plunger) | rend un mob muet | établi |
 | Clé (Wrench) | relie les cases, montre le plateau, ouvre les blocs à cartouches | établi |
-| Boule de cristal en grenat | ingrédient de la [baguette de jetons](Pions) | établi |
+| Boule de cristal en grenat | ingrédient de la [baguette de pions](Pions) | établi |
 | Enchantement Maître du jeu | pouvoirs d'arbitre sur la baguette | butin |
 | Catalogue de mini-jeux | range les pages de mini-jeux ([Déroulement d'une partie](Deroulement-d-une-partie)) | établi |
 
@@ -93,7 +93,7 @@ Un villageois écrasé en bloc, vivant : il garde le villageois dedans et réagi
 - **Casser** : sans outil, mais **1,5 s** à la main : il supplie, tremble, pleure, puis fait ses adieux et son petit fantôme s'envole. Il tombe en objet qui garde le villageois.
 - **Utiliser**
   - Tombe comme du sable. Parle au joueur le plus proche (10 blocs) : posé, sous l'eau, en feu, en hauteur, entouré d'herbe ou de pierre.
-  - Tomber dessus d'au moins **10 blocs** (+2 blocs par point de dureté du bloc plein en dessous : pierre 13, obsidienne 110) casse les deux blocs et révèle un [[Marchand caché|Marchand-cache]]. Pas en aventure ni en spectateur.
+  - Tomber dessus d'au moins **10 blocs** (+2 blocs par point de dureté du bloc plein en dessous : pierre 13, obsidienne 110) casse les deux blocs et révèle un [[Marchand caché|Marchand-cache]]. Pas en aventure ni en spectateur. Ce marchand **est** le villageois écrasé (voir [Marchand caché](Marchand-cache)).
 
 ### Réactions
 
@@ -172,7 +172,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   | bloc de redstone | étoile du Nether | bloc de redstone |
   | | bloc de redstone | |
 
-- **Utiliser** : seul usage, la baguette de jetons (boule / bloc d'or / bâton de blaze, en colonne). Voir [[Pions|Pions]].
+- **Utiliser** : seul usage, la baguette de pions (boule / bloc d'or / bâton de blaze, en colonne). Voir [[Pions|Pions]].
 
 ## Enchantement Maître du jeu (Game Master)
 
@@ -186,7 +186,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   | évocateur tué par un joueur | 5 % |
   | illusionniste tué par un joueur | 25 % |
 
-- **Utiliser** : à l'enclume, sur la **baguette de jetons** uniquement (niveau 1). La baguette permet alors :
+- **Utiliser** : à l'enclume, sur la **baguette de pions** uniquement (niveau 1). La baguette permet alors :
   - de régler la taille du pion d'un autre joueur ;
   - `/steveparty exclude <pion>` sur n'importe quel pion d'une partie à moins de 100 blocs, sans y participer.
 

@@ -1,10 +1,10 @@
 # Pions
 
-N'importe quel mob devient un pion de jeu d'un coup de Baguette de jetons ; on le range et le pose avec un Jeton.
+N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le range et le pose avec un Jeton.
 
 <img src="media/pions-sur-les-cases.jpg" width="660">
 
-## Baguette de jetons (Tokenizer Wand)
+## Baguette de pions (Tokenizer Wand)
 
 - **Obtenir** (non empilable) :
 
@@ -81,7 +81,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de jetons ; on l
 
 ## Enchantement Maître du jeu (Game Master)
 
-- **Obtenir** : enchantement **trésor**, niveau I, uniquement sur la Baguette de jetons (enclume + livre). Jamais à la table d'enchantement ni chez les bibliothécaires.
+- **Obtenir** : enchantement **trésor**, niveau I, uniquement sur la Baguette de pions (enclume + livre). Jamais à la table d'enchantement ni chez les bibliothécaires.
 
   | Source | Chance |
   |---|---|

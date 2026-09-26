@@ -109,6 +109,6 @@ Tenez une vraie boutique : un [[Marchand caché|Marchand-cache]] vend les offres
 
 ## Astuces
 
-- Le marchand n'ouvre son écran que s'il a **au moins un coffre de stock lié** et **au moins une offre** sur un étal lié.
+- Le marchand n'ouvre son écran que s'il a **au moins un coffre de stock lié** et **au moins une offre** sur un étal lié, ou des échanges de villageois (marchand issu d'un [[Bloc de villageois|Marchand-cache]]).
 - Une boutique **sans propriétaire** n'est pas protégée : n'importe qui peut casser ses blocs (le contenu tombe au sol).
 - Voir aussi : [[Marchand caché|Marchand-cache]] pour obtenir un marchand et tout sur son carton.

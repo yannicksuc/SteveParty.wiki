@@ -218,7 +218,7 @@ La Clé a **3 modes**, affichés dans son nom, son info-bulle et un HUD en haut 
 
 <img src="media/plateau-bifurcation.jpg" width="320"> <img src="media/pions-sur-les-cases.jpg" width="320">
 
-- Chaque Tuile ou Tuile avancée atteinte = 1 pas ; un Point de déclenchement = 0 pas.
+- Chaque Tuile ou Tuile avancée atteinte = 1 pas ; un Point de déclenchement = 0 pas. Au passage d'un pion, la tuile lâche quelques scintillements de sa couleur.
 - Bifurcation : des flèches apparaissent pour le propriétaire du pion (sinon le joueur le plus proche) ; clic droit **main vide** sur une flèche pour choisir.
 - Destination à plus de 50 blocs : le pion s'y téléporte.
 - Fin des pas sur une case : son rôle s'active (son + effet de la cartouche). Détails : [[Pions|Pions]].

@@ -101,7 +101,6 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 | Port | Réglage | Effet |
 |---|---|---|
 | **Prise arrière** (entrée) | **Signal = pause** (défaut) | Signal présent : rien n'est compté, points et sorties restent. |
-| | **Signal = comptage** | Ne compte que tant que le signal est là. |
 | | **Ignorée** | Compte toujours. |
 | **Tous les autres côtés** (entrée : avant, gauche, droite, dessus, dessous) | – | Front montant : tous les points à **0** (un signal continu ne remet à 0 qu'une fois). |
 | **Comparateur sur le socle** (sortie) | **Une impulsion par point** (défaut) | Signal 15 pendant 2 ticks à chaque point. |
@@ -166,4 +165,4 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 - Comparateur sur un segment + porte ou piston : l'arrivée s'ouvre quand le but est atteint. En mode par segment, un comparateur par palier.
 - Progression (0-15) sur le socle + ligne de lampes : une jauge de score.
 
-> Anciens socles : ils gardent leur fonctionnement (sélecteur, comptage tant que l'arrière est alimenté, critère de scoreboard) et leurs scores ; l'ancien réglage « Entrée de remise à 0 » est ignoré (remise à 0 par tout côté sauf l'arrière). Les anciens mâts dont tous les segments avaient le même but passent en « un seul but », sinon en « un but par segment ».
+> Anciens socles : ils gardent leurs réglages (sélecteur, critère de scoreboard) et leurs scores. Ceux qui ne comptaient que tant que l'arrière était alimenté se **mettent en pause** quand il l'est : retirez le signal ou choisissez « ignoré » ; l'ancien réglage « Entrée de remise à 0 » est ignoré (remise à 0 par tout côté sauf l'arrière). Les anciens mâts dont tous les segments avaient le même but passent en « un seul but », sinon en « un but par segment ».

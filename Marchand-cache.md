@@ -20,7 +20,8 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 
 **2. La chute**
 
-- Posez le Bloc de villageois **sur le bloc à imiter**, puis **tombez dessus** de assez haut : les deux blocs disparaissent (sans rien lâcher) et un Marchand caché apparaît, déguisé en ce bloc, tourné vers vous.
+- Posez le Bloc de villageois **sur le bloc à imiter**, puis **tombez dessus** de assez haut : les deux blocs disparaissent et un Marchand caché apparaît, déguisé en ce bloc, tourné vers vous.
+- Ce marchand **est le villageois écrasé** : il garde ses échanges (avec leurs utilisations et prix), métier, niveau, expérience, nom et santé ; le contenu de ses poches tombe au sol. Un Bloc de villageois vide (ancien, ou pris en créatif) donne un marchand ordinaire.
 - Hauteur de chute minimale = **10 + 2 × dureté** du bloc sous le Bloc de villageois :
 
   | Bloc à imiter | Chute minimale |
@@ -116,6 +117,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 ## Acheter
 
 - **Clic droit** sur le marchand (ouvert ou fermé) : écran d'échange avec les offres de ses étals. Voir [[Boutiques|Boutiques]] pour l'installation, le stock et l'argent.
+- Un marchand issu d'un villageois propose **aussi ses échanges de villageois**, après ceux de ses étals, même sans boutique : utilisations limitées, réapprovisionnées une fois par jour, expérience et montée de niveau (nouveaux échanges de son métier), niveau affiché dans l'écran.
 - Un seul client à la fois (« Le marchand est occupé. »).
 - Clic droit avec une [[Clé du Marchand|Boutiques]], une laisse, des cisailles ou un bandana : action de l'objet à la place.
 

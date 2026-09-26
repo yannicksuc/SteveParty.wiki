@@ -27,7 +27,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | Page | En bref |
 |---|---|
 | [Plateau et cases](Plateau-et-cases) | Tuiles (poses, tailles, tampons), points de passage, cartouches, clé et routeur redstone : construire le parcours. |
-| [Pions](Pions) | N'importe quel mob devient un pion avec la baguette de jetons ; le ranger et le poser avec un jeton. |
+| [Pions](Pions) | N'importe quel mob devient un pion avec la baguette de pions ; le ranger et le poser avec un jeton. |
 | [Déroulement d'une partie](Deroulement-d-une-partie) | Contrôleur de fête, contrôleur de pas, tours, mini-jeux : lancer et mener une partie. |
 | [Dés](Des) | Dés simple, double et triple : lancer, résultats, recettes. |
 | [Forge à dés](Forge-a-des) | Graver ses propres faces de dé et forger des dés sur mesure. |
