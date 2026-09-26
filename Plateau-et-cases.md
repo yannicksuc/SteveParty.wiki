@@ -60,7 +60,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 - Orientation : 8 directions (pas de 45°), toujours selon votre regard au moment de la poser.
 - Se pose sur presque tout :
   - dalle du bas, neige, tapis : la tuile descend sur leur surface ;
-  - escalier : elle suit la pente à 45° ; les tuiles d'un escalier forment une rampe continue ;
+  - escalier : elle suit la pente à 45° en gardant une face carrée, sa base comble les marches ; les tuiles d'un escalier forment une rampe continue ;
   - coin intérieur ou extérieur d'escalier : elle penche en diagonale ;
   - bloc plein, dalle du haut, escalier à l'envers : à plat.
 - Les pions se tiennent sur la surface de la tuile. Une tuile en pente se monte et se descend comme un escalier.
