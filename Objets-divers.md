@@ -93,7 +93,7 @@ Un villageois écrasé en bloc, vivant : il garde le villageois dedans et réagi
 - **Casser** : sans outil, mais **1,5 s** à la main : il supplie, tremble, pleure, puis fait ses adieux et son petit fantôme s'envole. Il tombe en objet qui garde le villageois.
 - **Utiliser**
   - Tombe comme du sable. Parle au joueur le plus proche (10 blocs) : posé, sous l'eau, en feu, en hauteur, entouré d'herbe ou de pierre.
-  - Tomber dessus d'au moins **10 blocs** (+2 blocs par point de dureté du bloc plein en dessous : pierre 13, obsidienne 110) casse les deux blocs et révèle un [[Marchand caché|Marchand-cache]]. Pas en aventure ni en spectateur. Ce marchand **est** le villageois écrasé (voir [Marchand caché](Marchand-cache)).
+  - Tomber dessus d'au moins **10 blocs** (+2 blocs par point de dureté du bloc plein en dessous : pierre 13, obsidienne 110) casse les deux blocs et révèle un [[Marchand caché|Marchand-cache]]. Pas en aventure ni en spectateur. C'est un marchand neutre (système de [[boutique|Boutiques]]) : le villageois écrasé ne passe pas au marchand. Ses données ne restent que dans le bloc (reposé, ou libéré par un piston collant).
 
 ### Réactions
 
