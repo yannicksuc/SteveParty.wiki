@@ -10,7 +10,7 @@ Découpe un motif 16x16 dans un pochoir, puis peins-le ou grave-le sur des panne
 |---|---|
 | Pochoir (Stencil) | Porte un motif 16x16 |
 | Fabrique de pochoirs (Stencil Maker) | Dessine le motif, garde ta bibliothèque |
-| Pistolet à pochoirs (Stencil Gun) | 9 pochoirs + 9 colorants, peint sans changer de main |
+| Marteau à pochoirs (Stencil Hammer) | 9 pochoirs + 9 colorants, tamponne d'un coup de marteau |
 | Chevalet, Grand panneau en bois, Panneau en bois découpé, Pierre gravée, Panneau routier en plastique | Les panneaux qui reçoivent un symbole |
 
 ---
@@ -99,13 +99,13 @@ Un item dans chaque main, peu importe laquelle. Clic droit sur le panneau :
 | Éponge | La peinture ne brille plus | rien |
 | Éponge mouillée | Efface tout le symbole | rien |
 | Pinceau, maintenu | Pâlit le symbole d'un cran toutes les 0,5 s ; au 5e coup il disparaît | 1 usure par coup |
-| Pistolet à pochoirs | Peint (ou grave) sa sélection | 1 colorant (rien si « Graver ») |
+| Marteau à pochoirs | Peint (ou grave) sa sélection | 1 colorant (rien si « Graver ») |
 
 Rien n'est consommé si rien ne change (même motif, même couleur) ni en créatif.
 
 ### Sur un mur, le sol ou le plafond
 
-- Pochoir + colorant (ou le pistolet) sur la **face pleine** de n'importe quel bloc → **Peinture au pochoir** : une couche fine devant la face. 1 colorant.
+- Pochoir + colorant (ou le marteau) sur la **face pleine** de n'importe quel bloc → **Peinture au pochoir** : une couche fine devant la face. 1 colorant.
 - Il faut de la peinture : un mur ne se grave pas.
 - Le symbole est à l'endroit pour toi : droit sur un mur, tourné selon ton regard au sol et au plafond.
 - Se retouche comme un panneau (colorant, encre luisante, éponge). Pinceau ou éponge mouillée → elle disparaît.
@@ -113,26 +113,26 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
 
 ---
 
-## Pistolet à pochoirs
+## Marteau à pochoirs
 
-<img src="media/panneaux-icone-pistolet-a-pochoirs.png" width="64"> <img src="media/panneaux-pistolet-tir.jpg" width="480" alt="Joueur qui peint au Pistolet à pochoirs">
+<img src="media/panneaux-icone-marteau-a-pochoirs.png" width="96" alt="Marteau à pochoirs"> <img src="media/panneaux-recette-marteau.png" width="336" alt="Recette : cuir, planches, cuir / pochoir / bâton">
 
 - **Apparence** : un marteau-tambour en bois (fût en bois, peaux de tambour jaune pastel), façon Paint Hammer.
-- **Obtenir** (ne s'empile pas) :
+- **Obtenir** (ne s'empile pas), recette débloquée avec du cuir ou un pochoir :
   ```
-  III      I = lingot de fer
-  SR       S = pochoir (n'importe lequel)
-  I        R = poudre de redstone
+  LPL      L = cuir, P = planches (toute essence)
+   S       S = pochoir (n'importe lequel)
+   K       K = bâton
   ```
 - **Utiliser**
   - **Accroupi + clic droit** : ouvre le chargeur. 1re ligne = 9 pochoirs, 2e ligne = 9 piles de colorants.
-  - **Accroupi + molette** (pistolet en main principale) : change de pochoir ou de couleur. **G** (touche réglable « Pistolet à pochoirs : pochoir / couleur ») choisit ce que la molette change.
+  - **Accroupi + molette** (marteau en main principale) : change de pochoir ou de couleur. **G** (touche réglable « Marteau à pochoirs : pochoir / couleur ») choisit ce que la molette change.
   - Petit HUD juste au-dessus de la barre d'objets (au-dessus des cœurs en survie) : pochoir et couleur choisis (sans le nom du pochoir), celui que la molette change est encadré en jaune.
   - La liste des couleurs se termine par **Graver** (pas de peinture) : sur un panneau, le motif est gravé.
-  - Clic droit : peint comme pochoir + colorant, sur un panneau ou une face de bloc. 1 colorant de la pile choisie par tir.
+  - **Clic droit : frapper pour tamponner.** Le marteau s'élance puis frappe la surface visée : éclaboussure de peinture de la couleur choisie, le motif s'imprime en partant du point d'impact (« Graver » projette des miettes). Mêmes cibles que pochoir + colorant (panneau ou face de bloc), 1 colorant de la pile choisie par coup, un coup toutes les **0,45 s**.
 - **Astuces**
-  - La bombe de peinture de l'icône prend la couleur choisie ; l'info-bulle dit combien de colorants restent.
-  - Pistolet brûlé dans la lave ou détruit au sol : son contenu tombe, comme un sac.
+  - L'info-bulle dit combien de colorants restent.
+  - Marteau brûlé dans la lave ou détruit au sol : son contenu tombe, comme un sac.
   - « Graver » ne marche pas sur un mur (il faut une couleur).
 
 ---
@@ -213,11 +213,11 @@ Grand panneau en bois, Panneau en bois découpé et Panneau routier en plastique
 
 | Action | Coût |
 |---|---|
-| Peindre (pochoir, pistolet, panneau ou mur) | 1 colorant |
+| Peindre (pochoir, marteau, panneau ou mur) | 1 colorant |
 | Graver, changer de plaque, éponge, éponge mouillée | rien |
 | Encre luisante | 1 poche |
 | Pinceau | 1 usure par coup (5 coups pour effacer) |
 | Découpe | 1 usure de hache |
-| Pochoir | jamais consommé (sauf dans le craft du pistolet) |
+| Pochoir | jamais consommé (sauf dans le craft du marteau) |
 
 Rien n'est dépensé si le résultat est identique, ni en créatif.
