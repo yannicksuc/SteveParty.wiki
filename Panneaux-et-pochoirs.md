@@ -109,6 +109,7 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
 - Il faut de la peinture : un mur ne se grave pas.
 - Le symbole est à l'endroit pour toi : droit sur un mur, tourné selon ton regard au sol et au plafond.
 - Se retouche comme un panneau (colorant, encre luisante, éponge). Pinceau ou éponge mouillée → elle disparaît.
+- Ne se casse qu'avec un **outil** (pioche, hache, pelle, houe, cisailles), même en créatif : ni à la main ni avec un autre objet.
 - Ne donne rien quand elle part. Elle part aussi si l'eau coule dessus, si un piston la pousse, ou si son bloc est cassé. On peut poser un bloc par-dessus.
 
 ---
