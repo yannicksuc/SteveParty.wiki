@@ -176,7 +176,7 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 
 La Clé a **3 modes**, affichés dans son nom et son info-bulle. **R** (réglable) ou **accroupi + molette** : changer de mode.
 
-**HUD** au-dessus de la barre d'objets, dans le style de celui du Marteau à pochoirs : l'icône du mode (chevron = Tracé, clé = Éditer, cisailles = Couper), ce que fait le mode, et le résumé du plateau (vert si tout va bien, orange s'il y a des problèmes).
+**HUD** au-dessus de la barre d'objets, dans le style de celui du Marteau à pochoirs : l'icône du mode (chevron = Tracé, clé = Éditer, cisailles = Couper), ce que fait le mode, et le résumé du plateau (vert si tout va bien, orange s'il y a des problèmes). Une case montre la cartouche que la Clé mettra dans la prochaine case (celle de la main secondaire, sinon une Cartouche simple de l'inventaire) et combien il en reste ; en survie, s'il n'y en a plus, elle passe au rouge « Plus de Cartouche ». Trop large, le HUD passe sur deux lignes.
 
 | Mode | Clic droit sur une case |
 |---|---|
