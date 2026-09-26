@@ -6,16 +6,16 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 | Bloc / objet | Rôle | Emplacements |
 |---|---|---|
-| Case (Tile) | case normale, compte comme un pas | 16 cartouches |
-| Tuile simple (Simple Tile) | case à un seul rôle, compte comme un pas | 1 cartouche |
+| Tuile (Tile), bord gris | case à un seul rôle, compte comme un pas | 1 cartouche |
+| Tuile avancée (Advanced Tile), bord doré | case dont la redstone choisit le rôle, compte comme un pas | 16 cartouches |
 | Point de déclenchement (Check Point) | point de passage, **ne compte pas** comme un pas | 16 cartouches |
 | Routeur redstone de cases | pilote la redstone d'autres cases | 1 cartouche |
 | Clé (Wrench) | relie les cases entre elles sur place | — |
 
 ## Cases
 
-**Case**
-- **Obtenir** : 1 case.
+**Tuile avancée**
+- **Obtenir** : 1 tuile avancée.
 
   | | | |
   |---|---|---|
@@ -23,9 +23,9 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
   | plaque de pression légère | coffre | plaque de pression légère |
 
   (tapis = n'importe quelle couleur)
-- **Utiliser** : se pose dans 8 directions (pas de 45°, selon le regard). Hauteur 2 px.
+- **Utiliser** : 16 cartouches, la puissance redstone choisit l'active (voir plus bas).
 
-**Tuile simple**
+**Tuile**
 - **Obtenir** : 1 tuile.
 
   | | | |
@@ -34,7 +34,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
   | | plaque de pression légère | |
 
   (tapis = n'importe quelle couleur)
-- **Utiliser** : comme la Case, mais une seule cartouche (la redstone n'a donc aucun effet sur elle).
+- **Utiliser** : comme la Tuile avancée, mais une seule cartouche (la redstone n'a donc aucun effet sur elle).
 
 **Point de déclenchement**
 - **Obtenir** : 4 points.
@@ -53,6 +53,40 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 - **Redstone** : sortie comparateur = remplissage de l'inventaire de cartouches.
 
 <img src="media/plateau-interface-case.jpg" width="480" alt="Interface d'une case : grille de cartouches, emplacement actif">
+
+## Poser une tuile
+
+<img src="media/plateau-tuiles-escalier.jpg" width="400" alt="Tuiles en pente sur un escalier, un pion dessus"> <img src="media/plateau-tuiles-coins.jpg" width="420" alt="Tuiles en diagonale sur des coins intérieurs d'escalier">
+
+- Orientation : 8 directions (pas de 45°), toujours selon votre regard au moment de la poser.
+- Se pose sur presque tout :
+  - dalle du bas, neige, tapis : la tuile descend sur leur surface ;
+  - escalier : elle suit la pente à 45° ; les tuiles d'un escalier forment une rampe continue ;
+  - coin intérieur d'escalier : elle penche en diagonale ;
+  - bloc plein, dalle du haut, escalier à l'envers : à plat.
+- Les pions se tiennent sur la surface de la tuile.
+
+## Tailles
+
+<img src="media/plateau-tuiles-tailles.jpg" width="560" alt="Tuiles grande, petite et standard, avec un pion sur une grande tuile">
+
+| Taille | Surface |
+|---|---|
+| Standard | 2x2, centrée sur son bloc |
+| Petite | 1x1 : l'image couvre exactement le bloc |
+| Grande | exactement 2x2 blocs ; rien ne s'y pose, casser l'un de ses blocs casse la tuile |
+
+- **Changer de taille** : la tuile **seule** dans une grille d'artisanat → standard → petite → grande → standard (sans perte). Le nom et l'info-bulle indiquent la taille.
+- La grande tuile se pose sur les 2x2 blocs les plus proches du point visé, seulement s'ils sont libres ; un pion se tient en son milieu.
+
+## Tamponner une tuile
+
+<img src="media/plateau-tuiles-tamponnees.jpg" width="660" alt="Tuiles tamponnées : creeper vert, étoile jaune, cœur rose, rouge">
+
+- **Utiliser** : pochoir + teinture (une dans chaque main), ou le [[Marteau à pochoirs|Panneaux-et-pochoirs]] : la tuile prend la couleur de la teinture, motif dessiné dans une teinte plus foncée. 1 teinture (rien en créatif, rien si le look ne change pas).
+- **Sans cartouche** : le look reste sur la tuile.
+- **Avec une cartouche** : c'est la cartouche active qui est tamponnée. Elle garde son look une fois retirée (info-bulle « ✎ Tamponnée » + le motif), et la tuile retrouve alors le sien.
+- **Éponge mouillée** : efface le tampon.
 
 ## Cartouches
 
@@ -142,7 +176,7 @@ Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 
 <img src="media/plateau-bifurcation.jpg" width="320"> <img src="media/pions-sur-les-cases.jpg" width="320">
 
-- Chaque Case ou Tuile simple atteinte = 1 pas ; un Point de déclenchement = 0 pas.
+- Chaque Tuile ou Tuile avancée atteinte = 1 pas ; un Point de déclenchement = 0 pas.
 - Bifurcation : des flèches apparaissent pour le propriétaire du pion (sinon le joueur le plus proche) ; clic droit **main vide** sur une flèche pour choisir.
 - Destination à plus de 50 blocs : le pion s'y téléporte.
 - Fin des pas sur une case : son rôle s'active (son + effet de la cartouche). Détails : [[Pions|Pions]].
