@@ -77,7 +77,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
   - au repos, hors partie : rappel « Pour me déplacer, stocke-moi dans un Jeton » ;
   - en mouvement : affiche les pas restants et relance un déplacement bloqué.
 - Un pion ne subit aucun dégât (seuls `/kill`, le vide… l'éliminent).
-- Parcours, bifurcations, pauses : [[Plateau et cases|Plateau-et-cases]].
+- Parcours, bifurcations, cases Stop : [[Plateau et cases|Plateau-et-cases]].
 
 ## Enchantement Maître du jeu (Game Master)
 

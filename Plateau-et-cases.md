@@ -43,7 +43,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
   | éclat de prismarine | vitre bleu clair | éclat de prismarine |
   | vitre bleu clair | coffre | vitre bleu clair |
   | éclat de prismarine | vitre bleu clair | éclat de prismarine |
-- **Utiliser** : petit cube de verre flottant, lumière 7, sans collision. Un pion le traverse **sans dépenser de pas** : sert à faire des virages, des bifurcations ou des détours gratuits. Son rôle n'est jamais déclenché à l'arrivée (seul « Pause » agit, voir plus bas).
+- **Utiliser** : petit cube de verre flottant, lumière 7, sans collision. Un pion le traverse **sans dépenser de pas** : sert à faire des virages, des bifurcations ou des détours gratuits. Son rôle n'est jamais déclenché à l'arrivée (seul « Stop » agit, voir plus bas).
 
 **Commun à toutes les cases**
 - Ouvrir l'interface : **accroupi** + clic droit avec la Clé, ou clic droit avec une cartouche en main.
@@ -91,13 +91,13 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 <img src="media/plateau-cartouches.png" width="460">
 
-*Cartouche, Cartouche de départ, Cartouche de pause, Cartouche d'inventaire, Clé.*
+*Cartouche, Cartouche de départ, Cartouche Stop, Cartouche d'inventaire, Clé.*
 
 | Cartouche | Obtenir | Rôle donné à la case |
 |---|---|---|
 | Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations |
 | Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion |
-| Cartouche de pause | Cartouche + teinture rouge (sans forme) | arrête le pion qui passe |
+| Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe |
 | Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
@@ -122,8 +122,9 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
   - Teinture sur la case : recolore le pion lié (et la case).
 - **Astuces** : le Contrôleur de fête ne prend **que** les pions liés à une case de départ (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
 
-### Cartouche de pause
-- **Utiliser** : un pion en mouvement s'arrête sur la case, même s'il lui reste des pas. Il repart quand la case change de rôle (autre cartouche active par redstone ou routeur, ou cartouche changée).
+### Cartouche Stop
+- Sa tuile devient une **case Stop**, marquée d'un panneau STOP rouge octogonal (une main levée sur les petites tuiles), teinté par la couleur de la cartouche. Un tampon le remplace.
+- **Utiliser** : un pion qui y passe y **termine son déplacement**, même s'il lui reste des pas : c'est une arrivée forcée, les effets et événements d'arrivée se déclenchent. Message : « ✋ Stop ! … doit s'arrêter ici ».
 - Marche aussi sur un Point de déclenchement.
 
 ### Cartouche d'inventaire
@@ -143,7 +144,7 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 ## Choisir la cartouche active (redstone)
 
 - **Redstone** : la puissance reçue (0 à 15) choisit l'emplacement actif : puissance 0 = emplacement 1, puissance 1 = emplacement 2… L'interface surligne l'emplacement actif.
-- Le rôle, la couleur et les destinations suivent la cartouche active : une même case peut être bleue, puis rouge, puis une pause.
+- Le rôle, la couleur et les destinations suivent la cartouche active : une même case peut être bleue, puis rouge, puis une case Stop.
 - **Astuces** : un comparateur ou un compteur redstone permet des cases qui changent à chaque tour.
 
 ## Routeur redstone de cases
@@ -230,7 +231,7 @@ La Clé a **3 modes**, affichés dans son nom et son info-bulle. **R** (réglabl
 <img src="media/plateau-arrivee-bonus.jpg" width="440" alt="Arrivée sur une case bonus : étoiles dorées, anneau bleu, message">
 
 - **Passage** (pendant une partie) : un petit « plop » discret et quelques scintillements.
-- **Arrivée** sur la case finale (ou arrêt par une case Pause) : court jingle, gerbe de particules et anneau aux couleurs de la case, selon son rôle, et un message dans la barre d'action des joueurs de la partie.
+- **Arrivée** sur la case finale (ou arrêt par une case Stop) : court jingle, gerbe de particules et anneau aux couleurs de la case, selon son rôle, et un message dans la barre d'action des joueurs de la partie.
 
   | Rôle | Effet | Message |
   |---|---|---|
@@ -238,6 +239,6 @@ La Clé a **3 modes**, affichés dans son nom et son info-bulle. **R** (réglabl
   | malus (objet pris) | « womp » descendant, bouffées rouges | « ✖ … tombe sur une case malus… » |
   | objet (rien à donner ni prendre) | petit pas de bois, scintillements violets | « … tombe sur une case objet » |
   | départ | petite fanfare, étincelles | « ★ … revient sur la case départ ! » |
-  | pause | arrêt net en deux tons | « ✋ … doit s'arrêter ici ! » |
+  | Stop | arrêt net en deux tons | « ✋ Stop ! … doit s'arrêter ici » |
   | autre | confirmation en deux notes | « … s'arrête sur une case » |
 - **Hors partie** : un joueur ou un pion qui arrive sur une nouvelle case fait juste un « plop » discret.
