@@ -117,7 +117,7 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
 
 <img src="media/panneaux-icone-marteau-a-pochoirs.png" width="96" alt="Marteau à pochoirs"> <img src="media/panneaux-recette-marteau.png" width="336" alt="Recette : cuir, planches, cuir / pochoir / bâton">
 
-- **Apparence** : un marteau-tambour en bois (fût en bois, peaux de tambour jaune pastel), façon Paint Hammer.
+- **Apparence** : un marteau-tambour en bois (fût en bois, peaux de tambour jaune pastel), façon Paint Hammer. Ses peaux montrent le pochoir choisi dans la couleur choisie (empreinte sombre et translucide si « Graver », rien s'il est vide).
 - **Obtenir** (ne s'empile pas), recette débloquée avec du cuir ou un pochoir :
   ```
   LPL      L = cuir, P = planches (toute essence)
@@ -129,7 +129,7 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
   - **Accroupi + molette** (marteau en main principale) : change de pochoir ou de couleur. **G** (touche réglable « Marteau à pochoirs : pochoir / couleur ») choisit ce que la molette change.
   - Petit HUD juste au-dessus de la barre d'objets (au-dessus des cœurs en survie) : pochoir et couleur choisis (sans le nom du pochoir), celui que la molette change est encadré en jaune.
   - La liste des couleurs se termine par **Graver** (pas de peinture) : sur un panneau, le motif est gravé.
-  - **Clic droit : frapper pour tamponner.** Le marteau s'élance puis frappe la surface visée : éclaboussure de peinture de la couleur choisie, le motif s'imprime en partant du point d'impact (« Graver » projette des miettes). Mêmes cibles que pochoir + colorant (panneau ou face de bloc), 1 colorant de la pile choisie par coup, un coup toutes les **0,45 s**.
+  - **Clic droit : frapper pour tamponner.** Le marteau s'élance puis frappe la surface visée : bruit sourd de tambour en bois, éclaboussure de peinture de la couleur choisie, le motif s'imprime en partant du point d'impact (« Graver » projette des miettes). Mêmes cibles que pochoir + colorant (panneau ou face de bloc), 1 colorant de la pile choisie par coup, un coup toutes les **0,45 s**.
 - **Astuces**
   - L'info-bulle dit combien de colorants restent.
   - Marteau brûlé dans la lave ou détruit au sol : son contenu tombe, comme un sac.
