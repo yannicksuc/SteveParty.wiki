@@ -91,7 +91,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 <img src="media/plateau-cartouches.png" width="460">
 
-*Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche d'inventaire, Clé.*
+*Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche Avancer / Reculer, Cartouche d'inventaire, Clé.*
 
 | Cartouche | Obtenir | Rôle donné à la case |
 |---|---|---|
@@ -99,6 +99,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 | Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion |
 | Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe |
 | Cartouche Boutique | Cartouche + émeraude + pépite d'or (sans forme) | arrêt boutique chez le marchand le plus proche |
+| Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière |
 | Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
@@ -141,6 +142,17 @@ Transforme une case en arrêt boutique, façon Mario Party.
 - **Jamais bloqué** : sans choix, la boutique ferme au bout de **60 s** (règle de jeu `stevepartyShopStopSeconds`, 5 à 600) ; si le joueur se déconnecte, meurt ou change de monde, le pion repart.
 - **Imposer un marchand** : origine de la [Clé](#relier-les-cases) sur la case, puis clic sur le marchand, un de ses étals ou une de ses caisses (recliquer le même revient au plus proche).
 - Sans marchand autour, ou pour un pion sans propriétaire connecté, le pion passe simplement. Le [diagnostic du plateau](#vue-du-plateau-et-diagnostic) signale les cases boutique sans marchand.
+
+### Case Avancer / Reculer
+
+<img src="media/plateau-cases-avancer-reculer.jpg" width="400" alt="Faces vertes « 1 ⏩ », « 2 ⏩ »… et violet-rouge « ⏪ 1 », « ⏪ 2 »…"> <img src="media/plateau-recette-cartouche-avancer-reculer.png" width="282" alt="Cartouche + piston : Cartouche Avancer / Reculer">
+
+- **Obtenir** : Cartouche + piston (sans forme).
+- **Utiliser** : le pion qui **termine** son déplacement sur la tuile repart de **1 à 6** cases : en avant (face verte, « 3 ⏩ ») ou en arrière (face violet-rouge, « ⏪ 2 »). **Accroupi + molette**, cartouche en main principale : règle le nombre de cases et le sens. Ne fonctionne que pendant une partie.
+- **En avant** : le pion suit les liens comme un déplacement normal : son propriétaire choisit aux embranchements, les cases Stop l'arrêtent, une impasse termine le déplacement.
+- **En arrière** : il reprend le chemin par lequel il est venu (les 32 dernières cases), puis au-delà remonte les liens (vers la case départ quand plusieurs cases y mènent) ; il s'arrête sur une case départ ou quand plus rien n'y mène. Les points de déclenchement sont traversés sans s'y arrêter ; une case Stop ou un point de déclenchement Boutique le met en pause comme en avançant.
+- Les cases traversées font leur petit « pop » ; la case d'arrivée fait son propre effet (bonus, objet, boutique…) et le tour s'y termine.
+- **Pas d'enchaînement** : un pion qui arrive ainsi sur une autre case Avancer / Reculer s'y arrête simplement.
 
 ### Cartouche d'inventaire
 
