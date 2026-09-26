@@ -224,3 +224,20 @@ La Clé a **3 modes**, affichés dans son nom et son info-bulle. **R** (réglabl
 - Bifurcation : des flèches apparaissent pour le propriétaire du pion (sinon le joueur le plus proche) ; clic droit **main vide** sur une flèche pour choisir.
 - Destination à plus de 50 blocs : le pion s'y téléporte.
 - Fin des pas sur une case : son rôle s'active (son + effet de la cartouche). Détails : [[Pions|Pions]].
+
+### Retour des cases
+
+<img src="media/plateau-arrivee-bonus.jpg" width="440" alt="Arrivée sur une case bonus : étoiles dorées, anneau bleu, message">
+
+- **Passage** (pendant une partie) : un petit « plop » discret et quelques scintillements.
+- **Arrivée** sur la case finale (ou arrêt par une case Pause) : court jingle, gerbe de particules et anneau aux couleurs de la case, selon son rôle, et un message dans la barre d'action des joueurs de la partie.
+
+  | Rôle | Effet | Message |
+  |---|---|---|
+  | bonus (objet donné) | arpège montant, étoiles dorées | « ✦ … tombe sur une case bonus ! » |
+  | malus (objet pris) | « womp » descendant, bouffées rouges | « ✖ … tombe sur une case malus… » |
+  | objet (rien à donner ni prendre) | petit pas de bois, scintillements violets | « … tombe sur une case objet » |
+  | départ | petite fanfare, étincelles | « ★ … revient sur la case départ ! » |
+  | pause | arrêt net en deux tons | « ✋ … doit s'arrêter ici ! » |
+  | autre | confirmation en deux notes | « … s'arrête sur une case » |
+- **Hors partie** : un joueur ou un pion qui arrive sur une nouvelle case fait juste un « plop » discret.
