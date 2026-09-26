@@ -172,9 +172,11 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 
 ### Relier les cases
 
-<img src="media/plateau-cle-trace.jpg" width="480" alt="Mode Tracé : ligne fantôme verte « Lien 5 → 6 » vers la case visée">
+<img src="media/plateau-cle-trace.jpg" width="560" alt="Mode Tracé : chevrons verts « Lien 1 → 3 » vers la case visée, HUD au-dessus de la barre d'objets">
 
-La Clé a **3 modes**, affichés dans son nom, son info-bulle et un HUD en haut à gauche. **R** (réglable) ou **accroupi + molette** : changer de mode.
+La Clé a **3 modes**, affichés dans son nom et son info-bulle. **R** (réglable) ou **accroupi + molette** : changer de mode.
+
+**HUD** au-dessus de la barre d'objets, dans le style de celui du Marteau à pochoirs : l'icône du mode (chevron = Tracé, clé = Éditer, cisailles = Couper), ce que fait le mode, et le résumé du plateau (vert si tout va bien, orange s'il y a des problèmes).
 
 | Mode | Clic droit sur une case |
 |---|---|
@@ -184,19 +186,19 @@ La Clé a **3 modes**, affichés dans son nom, son info-bulle et un HUD en haut 
 
 - **Maintenir le clic droit en balayant** les cases : relie tout un chemin. Vise une case jusqu'à **32 blocs**.
 - **Accroupi + clic droit** : sur une case ou un Routeur, son interface ; ailleurs, termine la chaîne.
-- Une ligne fantôme montre ce que fera le clic (vert, or, bleu, rouge, avec « Lien 7 → 8 », « Fermer la boucle »…), l'origine est encadrée, un son monte avec la chaîne.
+- Des chevrons vers la case visée montrent ce que fera le clic, avec une étiquette (« Lien 7 → 8 », « Fermer la boucle »…) ; l'origine est encadrée, un son monte avec la chaîne. Chaque lien fait éclore une petite étoile ; fermer une boucle lance des confettis et un accord.
 - **Annuler** : clic gauche dans le vide (accroupi : **rétablir**), 32 dernières actions. Ou `/steveparty board undo|redo`.
 - **Cartouches fournies automatiquement** (prises dans l'inventaire, gratuites en créatif). **Cartouche en main secondaire** : type des nouvelles cases ; un clic sur une case change son type, liens conservés.
 - Les tuiles se tournent seules vers leur destination.
 - **Relier à la pose** : Clé (en Tracé) en main secondaire, chaque case posée est reliée à la précédente et orientée (jusqu'à 10 blocs de l'origine). **Accroupi + R** : activer / désactiver.
-- **Tuile avancée** (ou point de déclenchement) comme origine : **accroupi + molette** choisit l'emplacement édité, quelle que soit la redstone.
+- **Tuile avancée** (ou point de déclenchement) comme origine : la Clé agit sur l'emplacement **alimenté** par la redstone (puissance n = emplacement n) et suit ses changements. **Accroupi + molette** en choisit un autre (« Emplacement 7 (choisi) » au lieu de « Emplacement 5 (alimenté) ») ; changer d'origine revient à l'emplacement alimenté.
 - **Coffres** : une cartouche d'inventaire posée par la Clé prend le coffre le plus proche (8 blocs) ; origine sur une case d'inventaire + clic sur un coffre = son coffre.
 
 ### Vue du plateau et diagnostic
 
-<img src="media/plateau-vue-du-plateau.jpg" width="480" alt="Vue du plateau : flèches entre les cases, distances, départ, impasses">
+<img src="media/plateau-vue-du-plateau.jpg" width="560" alt="Vue du plateau : chemins de chevrons, numéros de pas, Départ, « ? » à la bifurcation, « ! » à l'impasse, HUD">
 
-- **Clé en main** (l'une ou l'autre main) : chaque lien à moins de **48 blocs** est une flèche, chaque case montre sa distance en pas depuis le départ le plus proche. Départ **vert**, impasse **rouge**, case injoignable **orange**, bifurcation **violette**. Une ligne du HUD compte cases, impasses et injoignables. Vous seul la voyez.
+- **Clé en main** (l'une ou l'autre main), à moins de **48 blocs** : chaque lien est un chemin de chevrons qui défilent vers la case suivante, une couleur par branche. Chaque case porte une plaque : son nombre de pas depuis le départ le plus proche, « Départ » en vert, « ? » doré aux bifurcations, « ! » rouge aux impasses, « ! » orange aux cases injoignables. Le HUD résume le plateau. Vous seul la voyez.
 - **Diagnostic** : clic de Clé sur le [[Contrôleur de fête|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
 
 <img src="media/plateau-diagnostic.jpg" width="660" alt="Diagnostic du plateau dans le chat">
