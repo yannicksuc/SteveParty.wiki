@@ -55,7 +55,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 ## Poser une tuile
 
-<img src="media/plateau-tuiles-escalier.jpg" width="400" alt="Tuiles en pente sur un escalier, un pion dessus"> <img src="media/plateau-tuiles-coins.jpg" width="420" alt="Tuiles en diagonale sur des coins intérieurs d'escalier">
+<img src="media/plateau-tuiles-escalier.jpg" width="320" alt="Tuiles en pente sur un escalier, vues de côté, la base comble les marches"> <img src="media/plateau-tuiles-coins.jpg" width="320" alt="Cuvette d'escaliers : tuiles sur les coins intérieurs et extérieurs">
 
 - Orientation : 8 directions (pas de 45°), toujours selon votre regard au moment de la poser.
 - Se pose sur presque tout :
@@ -67,7 +67,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 ## Tailles
 
-<img src="media/plateau-tuiles-tailles.jpg" width="560" alt="Tuiles grande, petite et standard, avec un pion sur une grande tuile">
+<img src="media/plateau-tuiles-tailles.jpg" width="480" alt="Tuiles grande, petite et standard, avec un pion sur une grande tuile"> <img src="media/plateau-tuiles-grandes-pente.jpg" width="340" alt="Grandes tuiles avancées sur un escalier de 2 de large">
 
 | Taille | Surface |
 |---|---|
@@ -75,7 +75,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 | Petite | 1x1 : l'image couvre exactement le bloc |
 | Grande | exactement 2x2 blocs ; rien ne s'y pose, casser l'un de ses blocs casse la tuile |
 
-- **Changer de taille** (même type de tuile, sans perte) : tailleur de pierre : 1 tuile → **2 petites** ; 2 petites (établi) → 1 standard ; 4 standard en carré 2×2 → **1 grande** ; une grande seule → ses 4 standard. Le nom et l'info-bulle indiquent la taille.
+- **Changer de taille** (même type de tuile, sans perte) : tailleur de pierre : 1 tuile → **2 petites** ; 2 petites (établi) → 1 standard ; 4 standard en carré 2×2 → **1 grande** ; une grande seule → ses 4 standard. Le nom, l'info-bulle et l'icône indiquent la taille (petite : demi-largeur, grande : 2×2 faces).
 - La grande tuile s'ancre sur le bloc visé (le plus haut sur une pente) et s'étend vers le bas de la pente, ou vers le côté visé à plat. Elle suit aussi pentes et coins ; un pion se tient en son milieu.
 
 ## Tamponner une tuile
@@ -103,6 +103,8 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 
 <img src="media/plateau-recette-cartouche.png" width="336" alt="Recette de la Cartouche : 2 redstone, 2 papier, 2 granulés de plastique">
+
+L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait celle-ci et comment s'en servir.
 
 **Destinations (toutes les cartouches)**
 - **Utiliser** : cartouche en main droite, clic droit sur un bloc = ajoute la destination ; re-clic = la retire. Tout se passe dans une seule dimension.
@@ -134,6 +136,8 @@ Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
   - objet positif : pris dans le coffre et donné au joueur (le trop-plein tombe à ses pieds) ;
   - objet négatif : pris au joueur et mis dans le coffre (ce qui ne rentre pas reste au joueur).
 - **Couleur automatique** (d'après le 1er emplacement) : positif = bleu, négatif = rouge, vide = violet.
+
+  <img src="media/plateau-couleurs-cases.jpg" width="480" alt="Raccourci de tuiles rouges (cartouches d'inventaire négatives) au milieu d'une boucle">
 - **Astuces** : bleu = case « bonne », rouge = « mauvaise », violet = neutre. Ces couleurs forment les équipes des mini-jeux (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
 
 ## Choisir la cartouche active (redstone)
