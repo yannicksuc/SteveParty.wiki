@@ -43,7 +43,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
   | éclat de prismarine | vitre bleu clair | éclat de prismarine |
   | vitre bleu clair | coffre | vitre bleu clair |
   | éclat de prismarine | vitre bleu clair | éclat de prismarine |
-- **Utiliser** : petit cube de verre flottant, lumière 7, sans collision. Un pion le traverse **sans dépenser de pas** : sert à faire des virages, des bifurcations ou des détours gratuits. Son rôle n'est jamais déclenché à l'arrivée (seul « Stop » agit, voir plus bas).
+- **Utiliser** : petit cube de verre flottant, lumière 7, sans collision. Un pion le traverse **sans dépenser de pas** : sert à faire des virages, des bifurcations ou des détours gratuits. Son rôle n'est jamais déclenché à l'arrivée (sauf « Stop » et « Boutique », voir plus bas).
 
 **Commun à toutes les cases**
 - Ouvrir l'interface : **accroupi** + clic droit avec la Clé, ou clic droit avec une cartouche en main.
@@ -128,8 +128,8 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 
 ### Cartouche Stop
 - Sa tuile devient une **case Stop**, marquée d'un panneau STOP rouge octogonal (une main levée sur les petites tuiles), teinté par la couleur de la cartouche. Un tampon le remplace.
-- **Utiliser** : un pion qui y passe y **termine son déplacement**, même s'il lui reste des pas : c'est une arrivée forcée, les effets et événements d'arrivée se déclenchent. Message : « ✋ Stop ! … doit s'arrêter ici ».
-- Marche aussi sur un Point de déclenchement.
+- **Utiliser** : un pion qui l'atteint y **termine son déplacement**, qu'il lui reste des pas ou non ; les pas restants sont perdus. C'est une arrivée forcée : l'arrivée Stop se joue (message « ✋ Stop ! … doit s'arrêter ici », niveau 10 du routeur) et le tour continue.
+- Marche aussi sur un Point de déclenchement : le déplacement s'y termine.
 
 ### Cartouche Boutique
 
@@ -151,8 +151,8 @@ Transforme une case en arrêt boutique, façon Mario Party.
 
 - **Obtenir** : Cartouche + piston (sans forme).
 - **Utiliser** : le pion qui **termine** son déplacement sur la tuile repart de **1 à 6** cases : en avant (face verte, « 3 ⏩ ») ou en arrière (face violet-rouge, « ⏪ 2 »). **Accroupi + molette**, cartouche en main principale : règle le nombre de cases et le sens. Ne fonctionne que pendant une partie.
-- **En avant** : le pion suit les liens comme un déplacement normal : son propriétaire choisit aux embranchements, les cases Stop l'arrêtent, une impasse termine le déplacement.
-- **En arrière** : il reprend le chemin par lequel il est venu (les 32 dernières cases), puis au-delà remonte les liens (vers la case départ quand plusieurs cases y mènent) ; il s'arrête sur une case départ ou quand plus rien n'y mène. Les points de déclenchement sont traversés sans s'y arrêter ; une case Stop ou un point de déclenchement Boutique le met en pause comme en avançant.
+- **En avant** : le pion suit les liens comme un déplacement normal : son propriétaire choisit aux embranchements, une case Stop termine le déplacement, une impasse aussi.
+- **En arrière** : il reprend le chemin par lequel il est venu (les 32 dernières cases), puis au-delà remonte les liens (vers la case départ quand plusieurs cases y mènent) ; il s'arrête sur une case départ ou quand plus rien n'y mène. Les points de déclenchement sont traversés sans s'y arrêter. En avant comme en arrière, une case Stop **termine** ce déplacement supplémentaire ; un point de déclenchement Boutique le met en pause le temps des achats.
 - Les cases traversées font leur petit « pop » ; la case d'arrivée fait son propre effet (bonus, objet, boutique…) et le tour s'y termine.
 - **Pas d'enchaînement** : un pion qui arrive ainsi sur une autre case Avancer / Reculer s'y arrête simplement.
 - S'il ne peut pas reculer du tout : « ⏪ … ne peut pas reculer plus loin ».
@@ -218,7 +218,7 @@ Transforme une case en arrêt boutique, façon Mario Party.
   | 13 | malus |
   | 12 | case objet vide |
   | 11 | départ |
-  | 10 | Stop (y compris un pion retenu en cours de déplacement) |
+  | 10 | case Stop (arrivée forcée) |
   | 9 | Rejouer |
   | 8 | Téléportation |
   | 7 | Avancer |
