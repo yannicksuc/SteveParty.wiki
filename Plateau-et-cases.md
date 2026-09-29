@@ -91,7 +91,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 <img src="media/plateau-cartouches.png" width="460">
 
-*Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche Avancer / Reculer, Cartouche d'inventaire, Clé.*
+*Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche Avancer / Reculer, Cartouche Rejouer, Cartouche d'inventaire, Clé.*
 
 | Cartouche | Obtenir | Rôle donné à la case |
 |---|---|---|
@@ -100,6 +100,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 | Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe |
 | Cartouche Boutique | Cartouche + émeraude + pépite d'or (sans forme) | arrêt boutique chez le marchand le plus proche |
 | Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière |
+| Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt |
 | Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
@@ -153,6 +154,17 @@ Transforme une case en arrêt boutique, façon Mario Party.
 - **En arrière** : il reprend le chemin par lequel il est venu (les 32 dernières cases), puis au-delà remonte les liens (vers la case départ quand plusieurs cases y mènent) ; il s'arrête sur une case départ ou quand plus rien n'y mène. Les points de déclenchement sont traversés sans s'y arrêter ; une case Stop ou un point de déclenchement Boutique le met en pause comme en avançant.
 - Les cases traversées font leur petit « pop » ; la case d'arrivée fait son propre effet (bonus, objet, boutique…) et le tour s'y termine.
 - **Pas d'enchaînement** : un pion qui arrive ainsi sur une autre case Avancer / Reculer s'y arrête simplement.
+- S'il ne peut pas reculer du tout : « ⏪ … ne peut pas reculer plus loin ».
+
+### Case Rejouer
+
+<img src="media/plateau-recette-cartouche-rejouer.png" width="282" alt="Cartouche + répéteur : Cartouche Rejouer">
+
+- **Obtenir** : *Cartouche Rejouer* = Cartouche + répéteur (sans forme).
+- Sa tuile montre un dé dans une flèche circulaire, vert citron (teignable).
+- **Utiliser** : quand un pion **termine** son déplacement sur cette case pendant le tour de son joueur, ce joueur **rejoue aussitôt** : arpège joyeux, spirale verte autour du pion, « 🎲 … rejoue ! » pour tous les joueurs de la partie, et la barre des étapes affiche un tour « Rejoue ».
+- Le dé dépensé revient dans l'inventaire (sauf en créatif ; un dé Infinité revient déjà tout seul) : on relance avec n'importe quel dé, forgé compris.
+- Ce tour en plus n'en donne pas d'autre : une case Rejouer atteinte pendant ce tour ne fait rien de plus (« … a déjà rejoué : pas de tour en plus »). Ensuite, l'ordre des tours reprend normalement.
 
 ### Cartouche d'inventaire
 
@@ -184,8 +196,26 @@ Transforme une case en arrêt boutique, façon Mario Party.
   | lingot d'or | coffre | lingot d'or |
   | lingot d'or | éclat d'améthyste | lingot d'or |
 - **Utiliser** : mettre une cartouche dont les destinations sont les cases à piloter (clic droit avec une cartouche, ou accroupi + clic droit avec la Clé, pour ouvrir).
-- **Redstone** : la puissance reçue par le routeur remplace celle des cases listées. Retirer le routeur : les cases reprennent leur propre redstone.
-- **Astuces** : un seul levier change tout un plateau à distance.
+- **Redstone (entrée)** : la puissance reçue par le routeur remplace celle des cases listées : elle choisit leur cartouche active. Retirer le routeur : les cases reprennent leur propre redstone.
+- **Redstone (sortie)** : un comparateur sur le routeur **capte les événements** de ses cases, en partie ou hors partie. Un pion qui s'arrête sur une case reliée : impulsion de **10 ticks** au niveau de son rôle ; un pion qui passe dessus : niveau **1** pendant **4 ticks**.
+
+  | Niveau | Événement |
+  |---|---|
+  | 15 | case simple (ou sans cartouche) |
+  | 14 | bonus |
+  | 13 | malus |
+  | 12 | case objet vide |
+  | 11 | départ |
+  | 10 | Stop (y compris un pion retenu en cours de déplacement) |
+  | 9 | Rejouer |
+  | 7 | Avancer |
+  | 6 | Reculer |
+  | 5 | arrêt Boutique (tuile boutique, ou pion retenu par un point de déclenchement boutique) |
+  | 1 | un pion passe |
+  | 0 | rien |
+
+  L'info-bulle et l'écran du routeur rappellent ce tableau. La sortie du comparateur n'alimente pas le routeur : menez-la ailleurs.
+- **Astuces** : un seul levier change tout un plateau à distance ; un comparateur + des lampes ou un piston réagissent à ce qui se passe sur le plateau.
 
 ## Clé
 
