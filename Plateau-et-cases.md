@@ -93,7 +93,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 *Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche Avancer / Reculer, Cartouche Rejouer, Cartouche Téléportation, Cartouche d'inventaire, Clé.*
 
-Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer d'un coup d'œil sur le plateau : Bonus en bleu, Malus en rouge, case Objet (rien à donner ni à prendre) en orange, Boutique et point de contrôle en jaune, Stop en anthracite, Avancer en vert, Reculer en rose-magenta, Rejouer en cyan et Téléportation en violet ; une case sans rôle reste blanche et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, sac, dé, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
+Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer d'un coup d'œil sur le plateau : Bonus en bleu, Malus en rouge, case Objet (rien à donner ni à prendre) en orange, Boutique et point de contrôle en jaune, Stop en anthracite, Avancer en vert, Reculer en rose-magenta, Rejouer en cyan et Téléportation en violet ; une case sans rôle reste blanche et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
 
 | Cartouche | Obtenir | Rôle donné à la case | Couleur |
 |---|---|---|---|
@@ -140,7 +140,7 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 Transforme une case en arrêt boutique, façon Mario Party.
 
 - **Dans un Point de déclenchement** (il devient jaune, une émeraude au-dessus) : tout pion qui passe s'arrête. Le point ne compte toujours pas comme une case.
-- **Dans une Tuile** (face jaune avec un sac de courses) : la boutique ne s'ouvre que si un pion y **termine** son déplacement.
+- **Dans une Tuile** : la boutique ne s'ouvre que si un pion y **termine** son déplacement. La case Boutique montre le Marchand caché qui sort la tête de son carton ouvert (bandana, sourcil, yeux et nez au-dessus du bord, ruban adhésif sur le devant, rabats ouverts), dans le jaune de sa cartouche ; sur une petite case, une tête plus petite au-dessus du carton.
 - Le joueur du pion reçoit alors, où qu'il soit, l'écran d'échange du **marchand le plus proche** (un [[Marchand caché|Marchand-cache]] qui possède des étals, à moins de **32 blocs**), qui brille et scintille pour tout le monde. Pendant une partie, le tour attend la fin des achats ; les autres joueurs voient « … fait ses achats… ».
 - **Achats** : jusqu'à N objets (**1** par défaut ; accroupi + molette avec la cartouche en main, de **1 à 9** ; c'est la cartouche qui fixe ce nombre). Bouton « Ne rien acheter » (« J'ai fini » après un achat) ; fermer l'écran revient au même.
 - **Jamais bloqué** : sans choix, la boutique ferme au bout de **60 s** (règle de jeu `stevepartyShopStopSeconds`, 5 à 600) ; si le joueur se déconnecte, meurt ou change de monde, le pion repart.
@@ -164,7 +164,7 @@ Transforme une case en arrêt boutique, façon Mario Party.
 <img src="media/plateau-recette-cartouche-rejouer.png" width="282" alt="Cartouche + répéteur : Cartouche Rejouer">
 
 - **Obtenir** : *Cartouche Rejouer* = Cartouche + répéteur (sans forme).
-- Sa tuile montre une flèche circulaire dessinée à la main (↻, trait épais) sur le biseau arrondi, cyan (teignable).
+- Sa tuile montre une flèche circulaire dessinée à la main (↻, trait épais) sur le biseau arrondi, cyan (teignable). L'icône de la cartouche est un dé qui roule.
 - **Utiliser** : quand un pion **termine** son déplacement sur cette case pendant le tour de son joueur, ce joueur **rejoue aussitôt** : arpège joyeux, spirale autour du pion, « 🎲 … rejoue ! » pour tous les joueurs de la partie, et l'interface de partie affiche « Rejoue ! ».
 - Le dé dépensé revient dans l'inventaire (sauf en créatif ; un dé Infinité revient déjà tout seul) : on relance avec n'importe quel dé, forgé compris.
 - Ce tour en plus n'en donne pas d'autre : une case Rejouer atteinte pendant ce tour ne fait rien de plus (« … a déjà rejoué : pas de tour en plus »). Ensuite, l'ordre des tours reprend normalement.
