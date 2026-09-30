@@ -4,7 +4,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 
 <img src="media/partie-poste-de-commande.jpg" width="660">
 
-**En bref** : [[pions|Pions]] liés aux [[cases de départ|Plateau-et-cases]] → levier sur le Contrôleur de fête → chacun lance un dé pour l'ordre → 10 manches (un tour par pion + un mini-jeu) → fin.
+**En bref** : [[pions|Pions]] liés aux [[cases de départ|Plateau-et-cases]] → « Lancer la partie » (ou levier) sur le Contrôleur de fête → chacun lance un dé pour l'ordre → les manches réglées (un tour par pion + un mini-jeu) → fin.
 
 ## Contrôleur de fête (Party Controller)
 
@@ -18,10 +18,16 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | pied de champignon | fabricateur | pied de champignon |
   | lingot de fer | redstone | lingot de fer |
 - **Utiliser** :
-  - Clic droit : suivre / ne plus suivre la partie (affiche l'[interface de partie](#interface-de-partie)) + résumé dans le chat (statut, participants, étape X sur Y).
+  - **Clic droit** : ouvre son tableau de bord à quatre onglets.
+    - **État** : avant la partie, une liste de vérifications (plateau, pions sur les cases de départ, catalogue de mini-jeux, monnaies, tours) ; cliquer une ligne mène à l'onglet qui la règle, et « Lancer la partie » ne s'active que lorsque tout est prêt. Pendant la partie : le tour, l'étape, ce qui se passe et le joueur en tête ; à la fin, le podium et « Nouvelle partie ».
+    - **Joueurs** : les pions dans l'ordre de jeu, leur joueur, leurs étoiles, leurs pièces et leur rang.
+    - **Mini-jeux** : l'emplacement du Catalogue de mini-jeux et ses pages (jouées, en cours, ou sans livre « Here we come ») ; « ! » rouge sur l'onglet s'il manque le catalogue.
+    - **Réglages** : l'objet compté comme **Étoile** (étoile du Nether par défaut) et comme **Pièce** (pépite d'or par défaut) : cliquer l'emplacement avec un objet pour le choisir (rien n'est pris), à main vide pour revenir au défaut ; et le nombre de tours (**1 à 50**), avant la partie.
+    - Les étoiles et pièces d'un joueur sont ces objets dans son inventaire ; classement aux étoiles puis aux pièces, les égalités partagent le rang. Les [[boutiques|Boutiques]] peuvent vendre contre la Pièce.
+    - Seul un joueur qui peut construire à cet endroit modifie les réglages ; pendant une partie, seuls un opérateur ou un [Maître du jeu](Pions). Tout le monde peut « Suivre » la partie pour afficher son [interface](#interface-de-partie).
   - Clic droit avec un Catalogue de mini-jeux : l'insère (l'ancien vous revient).
   - Accroupi + clic droit main vide : reprend le catalogue (refusé tant que le contrôleur est alimenté).
-- **Redstone** : un front montant **démarre** la partie (si aucune n'est en cours). Il n'émet aucun signal.
+- **Redstone** : un front montant **démarre** la partie aussi (si aucune n'est en cours). Il n'émet aucun signal.
 - **Astuces** : touche **M** (« Configurer l'interface de partie ») pour disposer l'interface. Le contrôleur ne voit que les cases de départ à 100 blocs ou moins, dans les chunks chargés.
 
 ## Contrôleur de pas (Step Controller)
@@ -62,7 +68,7 @@ Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
 
 - **Barre de tours** (en haut) : le tour en cours (« Tour 3/10 ») et l'ordre de jeu. Chaque pion y apparaît avec la tête de son joueur, encadrée de la couleur du pion. Le joueur dont c'est le tour a une plaque dorée à son nom ; ceux qui ont déjà joué ce tour sont grisés.
   - En dessous, une ligne dit ce qui se passe : « À toi de lancer le dé ! », le résultat du dé, « Déplacement » avec les pas restants qui diminuent pendant que le pion avance, « Rejoue ! » après une case Rejouer, la boutique, ou le compte à rebours d'un joueur absent.
-- **Classement** (à gauche), façon Mario Party : le rang de chaque joueur (1er, 2e…), ses points de [mâts d'arrivée](Mat-d-arrivee) et ses bonus en main : dés double, triple et dés forgés.
+- **Classement** (à gauche), façon Mario Party : le rang de chaque joueur (1er, 2e…), ses **étoiles** et ses **pièces** (icônes des objets réglés dans le contrôleur ; classement aux étoiles puis aux pièces) et ses bonus en main : dés double, triple et dés forgés.
 - Les changements sont animés : la plaque dorée glisse au joueur suivant, « +N » s'envole quand des points sont gagnés, les lignes du classement échangent leur place.
 - **Disposer** : touche **M** (« Configurer l'interface de partie ») ou commande **/partyhud**. On fait glisser les panneaux, on les agrandit par leur coin ou à la molette, ils s'aimantent aux bords et au centre ; on peut les masquer, et un bouton les réinitialise.
 - Ils s'écartent des barres de boss et des effets, disparaissent avec **F1**, et la disposition est gardée dans `config/steveparty-hud.json`.
@@ -75,7 +81,7 @@ Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
 |---|---|---|---|
 | 1 | Démarrage | Les pions **liés à une case de départ** entrent en jeu ; leurs propriétaires suivent la partie. Chat : « Le jeu a commencé ! » | automatique |
 | 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
-| 3 | Préparation | Crée **10 manches** : un tour par pion puis un mini-jeu, et la fin. « La fête peut commencer. » | 1 s après |
+| 3 | Préparation | Crée les **manches** réglées (onglet Réglages) : un tour par pion puis un mini-jeu, et la fin. « La fête peut commencer. » | 1 s après |
 | 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
 | 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous). | Contrôleur de pas |
 | 6 | Fin | « La partie est terminée ! » Les pions sont libérés. | un nouveau front redstone relance une partie |

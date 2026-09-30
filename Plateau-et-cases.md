@@ -164,7 +164,7 @@ Transforme une case en arrêt boutique, façon Mario Party.
 <img src="media/plateau-recette-cartouche-rejouer.png" width="282" alt="Cartouche + répéteur : Cartouche Rejouer">
 
 - **Obtenir** : *Cartouche Rejouer* = Cartouche + répéteur (sans forme).
-- Sa tuile montre un dé dans une flèche circulaire, cyan (teignable).
+- Sa tuile montre une flèche circulaire dessinée à la main (↻, trait épais) sur le biseau arrondi, cyan (teignable).
 - **Utiliser** : quand un pion **termine** son déplacement sur cette case pendant le tour de son joueur, ce joueur **rejoue aussitôt** : arpège joyeux, spirale autour du pion, « 🎲 … rejoue ! » pour tous les joueurs de la partie, et l'interface de partie affiche « Rejoue ! ».
 - Le dé dépensé revient dans l'inventaire (sauf en créatif ; un dé Infinité revient déjà tout seul) : on relance avec n'importe quel dé, forgé compris.
 - Ce tour en plus n'en donne pas d'autre : une case Rejouer atteinte pendant ce tour ne fait rien de plus (« … a déjà rejoué : pas de tour en plus »). Ensuite, l'ordre des tours reprend normalement.
