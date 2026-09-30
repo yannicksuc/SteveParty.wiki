@@ -48,7 +48,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 **Commun à toutes les cases**
 - Ouvrir l'interface : **accroupi** + clic droit avec la Clé, ou clic droit avec une cartouche en main.
 - Clic droit avec une teinture : colore la cartouche active (sans cartouche : rien).
-- Casser la case rend ses cartouches (avec Toucher de soie, la tuile les garde : voir [Tailles](#récupérer-une-tuile-avec-ses-cartouches)).
+- Casser la case rend ses cartouches (avec Toucher de soie, la tuile les garde : voir [plus bas](#récupérer-une-tuile-avec-ses-cartouches)).
 - **Redstone** : sortie comparateur = remplissage de l'inventaire de cartouches.
 
 <img src="media/plateau-interface-case.jpg" width="480" alt="Interface d'une case : grille de cartouches, emplacement actif">
