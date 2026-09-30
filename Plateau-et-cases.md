@@ -171,9 +171,9 @@ Transforme une case en arrêt boutique, façon Mario Party.
 
 ### Case Téléportation
 
-<img src="media/plateau-cases-teleportation.jpg" width="400" alt="Tuiles Téléportation : tourbillon violet et cyan"> <img src="media/plateau-recette-cartouche-teleportation.png" width="282" alt="Cartouche + perle de l'Ender : Cartouche Téléportation">
+<img src="media/plateau-recette-cartouche-teleportation.png" width="282" alt="Cartouche + perle de l'Ender : Cartouche Téléportation">
 
-- **Obtenir** : *Cartouche Téléportation* = Cartouche + perle de l'Ender (sans forme). Sa tuile montre un tourbillon violet et cyan (teignable).
+- **Obtenir** : *Cartouche Téléportation* = Cartouche + perle de l'Ender (sans forme). La case Téléportation affiche un tuyau vu de profil, dans la couleur de sa cartouche (violet par défaut), avec un reflet clair le long du bord et du corps, sur le même biseau arrondi que les autres cases.
 - **Utiliser** : quand un pion **termine son déplacement** dessus, il tourne sur lui-même, rétrécit dans une spirale d'étincelles et réapparaît dans un « pop » sur l'une de ses **cases d'arrivée**. Tous lisent « 🌀 … est téléporté ! ». Passer sur la case sans s'y arrêter ne fait rien. Marche en partie comme en jeu libre.
 - Son déplacement s'arrête là, **sans déclencher la case d'arrivée** (pas de bonus, d'objet, de boutique).
 - **Réglages de la cartouche** : clic droit dans le vide = arrivée **au hasard** ou **chacune à son tour** ; accroupi + clic droit dans le vide = jouer l'effet de la case d'arrivée (jamais une autre téléportation).
