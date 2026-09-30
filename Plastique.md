@@ -4,7 +4,7 @@ Blocs de construction façon jouet, en 16 couleurs, qui **flottent** : ils remon
 
 <img src="media/plastique-hero.jpg" width="640" alt="Blocs de plastique colorés qui flottent à la surface d'une mare">
 
-Voir aussi : [[Tuyaux|Tuyaux]] (tuyaux de téléportation en plastique).
+Voir aussi : [[Tuyaux|Tuyaux]] (tuyaux de téléportation en plastique ou en verre).
 
 ## Granulés de plastique
 
