@@ -114,22 +114,25 @@ Sans carte, la partie enchaîne le nombre de tours réglé, chacun suivi d'un mi
 - **Mode attente** (avec la [Clé](Plateau-et-cases#clé)) : la partie se fige à ce moment jusqu'à ce que la cloche reçoive un signal redstone.
 - Hors partie, elle réagit aux dés et aux arrivées de pions proches.
 
-### Podium
+### Podiums
 
-- **Obtenir** : 1 podium.
+Quatre podiums : **classique**, **d'or**, **d'argent** et **de bronze**.
 
-  | | | |
-  |---|---|---|
-  | lingot d'or | plaque de pression lourde | lingot d'or |
-  | bloc de quartz | redstone | bloc de quartz |
-  | bloc de quartz | bloc de quartz | bloc de quartz |
-- **Utiliser** : il termine le mini-jeu en cours et désigne les gagnants. Mode au clic droit main vide : « le premier arrivé gagne » (par défaut : le premier participant qui monte dessus gagne) ou « un signal redstone termine le mini-jeu ».
-- **Redstone** (dans les deux modes) : un signal termine le mini-jeu, et sa puissance désigne les gagnants :
-  - des participants sont debout sur le Podium : ce sont eux, quelle que soit la puissance ;
+- **Obtenir** :
+  - Podium : `GPG` / `QRQ` / `QQQ` (G = lingot d'or, P = plaque de pression lourde, Q = bloc de quartz, R = redstone) → 1.
+  - Podium d'or / d'argent / de bronze (sans forme) : un podium + un lingot d'or / de fer / de cuivre.
+- **Poser** : un podium se pose comme une dalle ; en poser un second dessus en fait un bloc plein, et on peut en empiler davantage pour le rehausser. Les podiums empilés forment **une seule colonne** : les joueurs se tiennent sur le bloc du haut, le bloc du bas garde les réglages de toute la colonne (mode, cartouche, bannière). Un podium plein, une fois cassé, rend deux dalles.
+- **Utiliser** : il termine le mini-jeu en cours et désigne les gagnants. Mode au clic droit main vide :
+  - « le premier arrivé gagne » (par défaut) : le podium **d'or** donne la 1re place et termine le mini-jeu ; **d'argent** la 2e place, **de bronze** la 3e (sans terminer le mini-jeu) ; le podium **classique** termine le mini-jeu au premier arrivé. Message « … prend la place … ! ».
+  - « un signal redstone termine le mini-jeu » : monter dessus ne fait rien.
+- **Redstone** : l'arrivée d'un joueur envoie une impulsion sur toutes les faces de chaque bloc de la colonne. Dans les deux modes, un signal reçu par n'importe quel bloc de la colonne termine le mini-jeu, et sa puissance désigne les gagnants :
+  - des participants sont debout sur le podium : ce sont eux, quelle que soit la puissance ;
   - sinon, mini-jeu par équipes : **1** = équipe A, **2** = équipe B ;
   - sinon, mini-jeu individuel : la puissance = le rang du joueur dans l'ordre de jeu (1 = le premier) ;
-  - sinon (puissance plus grande que le nombre de joueurs, ou autre puissance en jeu par équipes) : le participant le plus proche du Podium gagne, avec son équipe en jeu par équipes.
+  - sinon (puissance plus grande que le nombre de joueurs, ou autre puissance en jeu par équipes) : le participant le plus proche du podium gagne, avec son équipe en jeu par équipes.
+- Un comparateur lit le nombre de joueurs présents sur le podium.
 - Les gagnants reçoivent le contenu de sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) (Clé ou cartouche + clic droit pour l'emplacement).
+- **Bannière** : elle pend sur la face avant (une étiquette bordée sur une dalle). On la marque avec le [[Marteau à pochoirs|Panneaux-et-pochoirs]], ou avec un pochoir et une teinture (un dans chaque main) ; une éponge mouillée l'efface.
 - Hors partie, c'est une ligne d'arrivée : une impulsion à chaque arrivée, et le comparateur compte les joueurs dessus.
 
 ### Tirelire
@@ -155,7 +158,7 @@ Sans carte, la partie enchaîne le nombre de tours réglé, chacun suivi d'un mi
 | 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
 | 3 | Préparation | Crée la suite de la partie : les [cartes](#boucle-de-partie-pilotée-par-redstone) de l'onglet Cartes, ou sans carte les **manches** réglées (un tour par pion puis un mini-jeu), et la fin. « La fête peut commencer. » | 1 s après |
 | 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
-| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis téléportation des joueurs. | [Podium](#podium) ou Contrôleur de pas |
+| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis téléportation des joueurs. | [Podium](#podiums) ou Contrôleur de pas |
 | 6 | Fin | « La partie est terminée ! » Les pions sont libérés. | un nouveau front redstone relance une partie |
 
 **Équipes du mini-jeu** (d'après la case où se trouve chaque pion)
