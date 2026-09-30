@@ -18,11 +18,11 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | pied de champignon | fabricateur | pied de champignon |
   | lingot de fer | redstone | lingot de fer |
 - **Utiliser** :
-  - Clic droit : suivre / ne plus suivre la partie (affiche le HUD des étapes) + résumé dans le chat (statut, participants, étape X sur Y).
+  - Clic droit : suivre / ne plus suivre la partie (affiche l'[interface de partie](#interface-de-partie)) + résumé dans le chat (statut, participants, étape X sur Y).
   - Clic droit avec un Catalogue de mini-jeux : l'insère (l'ancien vous revient).
   - Accroupi + clic droit main vide : reprend le catalogue (refusé tant que le contrôleur est alimenté).
 - **Redstone** : un front montant **démarre** la partie (si aucune n'est en cours). Il n'émet aucun signal.
-- **Astuces** : touche **M** (par défaut) pour déplacer le HUD ; **F1** le cache ; il disparaît quand le contrôleur est cassé ou la partie finie. Le contrôleur ne voit que les cases de départ à 100 blocs ou moins, dans les chunks chargés.
+- **Astuces** : touche **M** (« Configurer l'interface de partie ») pour disposer l'interface. Le contrôleur ne voit que les cases de départ à 100 blocs ou moins, dans les chunks chargés.
 
 ## Contrôleur de pas (Step Controller)
 
@@ -56,6 +56,17 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - **Utiliser** : clic droit sur une [[Plateforme de téléportation|Objets-divers]] = l'ajoute à la page (re-clic = retire). Renommez la page à l'enclume : son nom s'affiche pendant le tirage.
 - **Astuces** : la page n'est jouable que si ses plateformes ont assez de places pour les équipes du moment.
 
+## Interface de partie
+
+Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
+
+- **Barre de tours** (en haut) : le tour en cours (« Tour 3/10 ») et l'ordre de jeu. Chaque pion y apparaît avec la tête de son joueur, encadrée de la couleur du pion. Le joueur dont c'est le tour a une plaque dorée à son nom ; ceux qui ont déjà joué ce tour sont grisés.
+  - En dessous, une ligne dit ce qui se passe : « À toi de lancer le dé ! », le résultat du dé, « Déplacement » avec les pas restants qui diminuent pendant que le pion avance, « Rejoue ! » après une case Rejouer, la boutique, ou le compte à rebours d'un joueur absent.
+- **Classement** (à gauche), façon Mario Party : le rang de chaque joueur (1er, 2e…), ses points de [mâts d'arrivée](Mat-d-arrivee) et ses bonus en main : dés double, triple et dés forgés.
+- Les changements sont animés : la plaque dorée glisse au joueur suivant, « +N » s'envole quand des points sont gagnés, les lignes du classement échangent leur place.
+- **Disposer** : touche **M** (« Configurer l'interface de partie ») ou commande **/partyhud**. On fait glisser les panneaux, on les agrandit par leur coin ou à la molette, ils s'aimantent aux bords et au centre ; on peut les masquer, et un bouton les réinitialise.
+- Ils s'écartent des barres de boss et des effets, disparaissent avec **F1**, et la disposition est gardée dans `config/steveparty-hud.json`.
+
 ## Les étapes
 
 <img src="media/partie-lancer-de-des.jpg" width="320">
@@ -88,5 +99,6 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 | `/steveparty skip_turn [pion] [position du contrôleur]` | passe le tour en cours **s'il attend un pion absent** | participant (suit la partie ou possède un pion) à 100 blocs du contrôleur ; opérateur partout |
 | `/steveparty exclude <pion> [position du contrôleur]` | retire le pion et tous ses tours suivants ; si c'était son tour, la partie continue | participant à 100 blocs : pour son propre pion, ou pour le pion absent dont c'est le tour ; baguette [Maître du jeu](Pions) en main à 100 blocs : n'importe quel pion ; opérateur : partout |
 | `/move_token <nom> <1-10>` | fait avancer de N pas le mob portant ce nom, à 5 blocs ou moins | tout joueur |
+| `/partyhud` | ouvre l'écran de disposition de l'[interface de partie](#interface-de-partie) (comme la touche **M**) | tout joueur (commande client) |
 
 - `<pion>` = UUID du pion (proposé par l'autocomplétion). Sans position : la partie en cours la plus proche à 100 blocs.
