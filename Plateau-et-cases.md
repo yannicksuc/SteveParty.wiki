@@ -48,7 +48,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 **Commun à toutes les cases**
 - Ouvrir l'interface : **accroupi** + clic droit avec la Clé, ou clic droit avec une cartouche en main.
 - Clic droit avec une teinture : colore la cartouche active (sans cartouche : rien).
-- Casser la case rend ses cartouches.
+- Casser la case rend ses cartouches (avec Toucher de soie, la tuile les garde : voir [Tailles](#récupérer-une-tuile-avec-ses-cartouches)).
 - **Redstone** : sortie comparateur = remplissage de l'inventaire de cartouches.
 
 <img src="media/plateau-interface-case.jpg" width="480" alt="Interface d'une case : grille de cartouches, emplacement actif">
@@ -77,6 +77,14 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 - **Changer de taille** (même type de tuile, sans perte) : tailleur de pierre : 1 tuile → **2 petites** ; 2 petites (établi) → 1 standard ; 4 standard en carré 2×2 → **1 grande** ; une grande seule → ses 4 standard. Le nom, l'info-bulle et l'icône indiquent la taille (petite : demi-largeur, grande : 2×2 faces).
 - La grande tuile s'ancre sur le bloc visé (le plus haut sur une pente) et s'étend vers le bas de la pente, ou vers le côté visé à plat. Elle suit aussi pentes et coins ; un pion se tient en son milieu.
+- Une tuile qui contient des cartouches ne peut pas changer de taille à l'établi (le tailleur de pierre, lui, les perd).
+
+### Récupérer une tuile avec ses cartouches
+
+- **Toucher de soie** : une tuile cassée à la pioche enchantée Toucher de soie (Tuile ou Tuile avancée, toute taille) donne **un seul objet** qui garde toutes ses cartouches, chacune dans son emplacement avec ses réglages (couleur, liens, nombre de cases…), son look tamponné et sa taille. Une grande tuile donne un seul objet, quel que soit le bloc cassé. Sans Toucher de soie, les cartouches tombent au sol.
+- **Reposée**, elle retrouve tout, et la redstone choisit sa cartouche active. Ses liens sortants mènent toujours aux cases suivantes, mais les liens des autres tuiles vers son ancienne place sont à refaire (le diagnostic du plateau les signale).
+- **Créatif** : Ctrl ou Maj + clic molette sur une tuile en donne une copie avec ses cartouches et son look ; posée, cette copie perd ses liens.
+- **L'objet** (en main, dans l'inventaire, au sol ou dans un cadre) montre la face de la tuile (pictogramme et couleur de sa cartouche, ou son look tamponné) ; avec plusieurs cartouches, il les montre tour à tour, une seconde chacune. Info-bulle : « Contient : N cartouches » et la liste (emplacement, nom, réglage principal).
 
 ## Tamponner une tuile
 
@@ -176,7 +184,7 @@ Transforme une case en arrêt boutique, façon Mario Party.
 - **Obtenir** : *Cartouche Téléportation* = Cartouche + perle de l'Ender (sans forme). La case Téléportation affiche un tuyau vu de profil, dans la couleur de sa cartouche (violet par défaut), avec un reflet clair le long du bord et du corps, sur le même biseau arrondi que les autres cases.
 - **Utiliser** : quand un pion **termine son déplacement** dessus, il tourne sur lui-même, rétrécit dans une spirale d'étincelles et réapparaît dans un « pop » sur l'une de ses **cases d'arrivée**. Tous lisent « 🌀 … est téléporté ! ». Passer sur la case sans s'y arrêter ne fait rien. Marche en partie comme en jeu libre.
 - Son déplacement s'arrête là, **sans déclencher la case d'arrivée** (pas de bonus, d'objet, de boutique).
-- **Réglages de la cartouche** : clic droit dans le vide = arrivée **au hasard** ou **chacune à son tour** ; accroupi + clic droit dans le vide = jouer l'effet de la case d'arrivée (jamais une autre téléportation).
+- **Réglages de la cartouche** : clic droit dans le vide = arrivée **au hasard** ou **chacune à son tour** ; accroupi + clic droit dans le vide = « La case d'arrivée déclenche son effet : oui / non » (jamais une autre téléportation).
 - **Relier les arrivées** : Clé en mode **Téléport** (voir [plus bas](#relier-les-cases)). Ces liens ne sont pas des chemins.
 - Sans arrivée, un pion qui s'y arrête y reste ; le diagnostic du plateau le signale.
 
