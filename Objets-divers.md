@@ -17,6 +17,7 @@ Tout ce qui ne rentre pas dans une autre page : téléportation, Looting Box, [b
 | Clé (Wrench) | relie les cases, montre le plateau, ouvre les blocs à cartouches | établi |
 | Boule de cristal en grenat | ingrédient de la [baguette de pions](Pions) | établi |
 | Enchantement Maître du jeu | pouvoirs d'arbitre sur la baguette | butin |
+| Cloche de partie, Podium, Tirelire, cartes de partie | piloter la partie à la redstone ([Déroulement d'une partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone)) | établi |
 | Catalogue de mini-jeux | range les pages de mini-jeux ([Déroulement d'une partie](Deroulement-d-une-partie)) | établi |
 
 ## Plateforme de téléportation (Teleportation Pad)

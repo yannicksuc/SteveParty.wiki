@@ -18,16 +18,17 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | pied de champignon | fabricateur | pied de champignon |
   | lingot de fer | redstone | lingot de fer |
 - **Utiliser** :
-  - **Clic droit** : ouvre son tableau de bord à quatre onglets.
+  - **Clic droit** : ouvre son tableau de bord à cinq onglets.
     - **État** : avant la partie, une liste de vérifications (plateau, pions sur les cases de départ, catalogue de mini-jeux, monnaies, tours) ; cliquer une ligne mène à l'onglet qui la règle, et « Lancer la partie » ne s'active que lorsque tout est prêt. Pendant la partie : le tour, l'étape, ce qui se passe et le joueur en tête ; à la fin, le podium et « Nouvelle partie ».
     - **Joueurs** : les pions dans l'ordre de jeu, leur joueur, leurs étoiles, leurs pièces et leur rang.
     - **Mini-jeux** : l'emplacement du Catalogue de mini-jeux et ses pages (jouées, en cours, ou sans livre « Here we come ») ; « ! » rouge sur l'onglet s'il manque le catalogue.
+    - **Cartes** : les [cartes de partie](#boucle-de-partie-pilotée-par-redstone), lues de gauche à droite. Sans carte, la partie suit le nombre de tours des Réglages.
     - **Réglages** : l'objet compté comme **Étoile** (étoile du Nether par défaut) et comme **Pièce** (pépite d'or par défaut) : cliquer l'emplacement avec un objet pour le choisir (rien n'est pris), à main vide pour revenir au défaut ; et le nombre de tours (**1 à 50**), avant la partie.
     - Les étoiles et pièces d'un joueur sont ces objets dans son inventaire ; classement aux étoiles puis aux pièces, les égalités partagent le rang. Les [[boutiques|Boutiques]] peuvent vendre contre la Pièce.
     - Seul un joueur qui peut construire à cet endroit modifie les réglages ; pendant une partie, seuls un opérateur ou un [Maître du jeu](Pions). Tout le monde peut « Suivre » la partie pour afficher son [interface](#interface-de-partie).
   - Clic droit avec un Catalogue de mini-jeux : l'insère (l'ancien vous revient).
   - Accroupi + clic droit main vide : reprend le catalogue (refusé tant que le contrôleur est alimenté).
-- **Redstone** : un front montant **démarre** la partie aussi (si aucune n'est en cours). Il n'émet aucun signal.
+- **Redstone** : un front montant **démarre** la partie aussi (si aucune n'est en cours). Un comparateur lit la **phase** : 0 repos, 1 préparation, 2 tour, 3 mini-jeu, 4 attente d'une cloche, 5 fin.
 - **Astuces** : touche **M** (« Configurer l'interface de partie ») pour disposer l'interface. Le contrôleur ne voit que les cases de départ à 100 blocs ou moins, dans les chunks chargés.
 
 ## Contrôleur de pas (Step Controller)
@@ -73,6 +74,71 @@ Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
 - **Disposer** : touche **M** (« Configurer l'interface de partie ») ou commande **/partyhud**. On fait glisser les panneaux, on les agrandit par leur coin ou à la molette, ils s'aimantent aux bords et au centre ; on peut les masquer, et un bouton les réinitialise.
 - Ils s'écartent des barres de boss et des effets, disparaissent avec **F1**, et la disposition est gardée dans `config/steveparty-hud.json`.
 
+## Boucle de partie pilotée par redstone
+
+<img src="media/partie-cartes.png" width="360" alt="Cartes de partie : Tour de jeu, Mini-jeu, Événement, Répéter">
+
+**Cartes de partie** (onglet « Cartes » du Contrôleur de fête, lues de gauche à droite) :
+
+| Carte | Obtenir (sans forme) → 4 | Effet |
+|---|---|---|
+| Tour de jeu | 2 papier + plume | chaque pion joue une fois |
+| Mini-jeu | 2 papier + émeraude | un mini-jeu du catalogue |
+| Événement | 2 papier + cloche | fait sonner les Cloches « Événement » ; canal = taille de la pile |
+| Répéter | 2 papier + horloge | rejoue les cartes depuis la carte Répéter précédente, autant de fois que de cartes dans la pile |
+
+Sans carte, la partie enchaîne le nombre de tours réglé, chacun suivi d'un mini-jeu.
+
+### Cloche de partie
+
+- **Obtenir** : 1 cloche.
+
+  | | | |
+  |---|---|---|
+  | | lingot d'or | |
+  | lingot d'or | redstone | lingot d'or |
+  | lingot de fer | plaque de pression en pierre | lingot de fer |
+- **Utiliser** : clic droit = choisir le moment où elle envoie une impulsion. Son comparateur donne une valeur liée au moment :
+
+  | Moment | Comparateur |
+  |---|---|
+  | Début de partie | nombre de pions |
+  | Début de manche | numéro de manche |
+  | Début de tour | rang du pion |
+  | Dé lancé | valeur du dé |
+  | Fin de tour | rang du pion |
+  | Mini-jeu tiré | 1 chacun pour soi, 2 équipes |
+  | Fin de mini-jeu | nombre de gagnants |
+  | Carte Événement | canal de la carte |
+  | Fin de partie | nombre de pions |
+- **Mode attente** (avec la [Clé](Plateau-et-cases#clé)) : la partie se fige à ce moment jusqu'à ce que la cloche reçoive un signal redstone.
+- Hors partie, elle réagit aux dés et aux arrivées de pions proches.
+
+### Podium
+
+- **Obtenir** : 1 podium.
+
+  | | | |
+  |---|---|---|
+  | lingot d'or | plaque de pression lourde | lingot d'or |
+  | bloc de quartz | redstone | bloc de quartz |
+  | bloc de quartz | bloc de quartz | bloc de quartz |
+- **Utiliser** : termine le mini-jeu. Mode au clic droit : **le premier arrivé gagne** (le premier participant qui monte dessus), ou **un signal redstone termine le mini-jeu** (ceux qui sont dessus gagnent). Les gagnants reçoivent le contenu de sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire).
+- Hors partie, c'est une ligne d'arrivée : une impulsion à chaque arrivée, et le comparateur compte les joueurs dessus.
+
+### Tirelire
+
+- **Obtenir** : 1 tirelire.
+
+  | | | |
+  |---|---|---|
+  | | pépite d'or | |
+  | terre cuite rose | coffre | terre cuite rose |
+  | terre cuite rose | redstone | terre cuite rose |
+- **Utiliser** : à chaque impulsion redstone, applique sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) : donne les objets du coffre lié, prend au joueur les objets marqués négatifs. Cible au clic droit : le joueur du tour, les gagnants du dernier mini-jeu, tous les joueurs de la partie, ou le joueur le plus proche.
+- En mode « tous les objets », c'est tout ou rien : de quoi vendre une étoile contre des pièces.
+- Comparateur : **15** si la dernière impulsion a réussi.
+
 ## Les étapes
 
 <img src="media/partie-lancer-de-des.jpg" width="320">
@@ -81,9 +147,9 @@ Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
 |---|---|---|---|
 | 1 | Démarrage | Les pions **liés à une case de départ** entrent en jeu ; leurs propriétaires suivent la partie. Chat : « Le jeu a commencé ! » | automatique |
 | 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
-| 3 | Préparation | Crée les **manches** réglées (onglet Réglages) : un tour par pion puis un mini-jeu, et la fin. « La fête peut commencer. » | 1 s après |
+| 3 | Préparation | Crée la suite de la partie : les [cartes](#boucle-de-partie-pilotée-par-redstone) de l'onglet Cartes, ou sans carte les **manches** réglées (un tour par pion puis un mini-jeu), et la fin. « La fête peut commencer. » | 1 s après |
 | 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
-| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous). | Contrôleur de pas |
+| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis téléportation des joueurs. | [Podium](#podium) ou Contrôleur de pas |
 | 6 | Fin | « La partie est terminée ! » Les pions sont libérés. | un nouveau front redstone relance une partie |
 
 **Équipes du mini-jeu** (d'après la case où se trouve chaque pion)
@@ -91,6 +157,7 @@ Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
 - Seules les pages dont les plateformes accueillent ces équipes sont gardées ; une répartition est tirée au hasard (« Chacun pour soi » si pas d'équipe A).
 - Roulette de 12 à 19 noms dans la barre d'action, puis le mini-jeu choisi en titre.
 - Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
+- Après la roulette, un compte à rebours de **3 s** téléporte les joueurs sur les plateformes « Here we come » de leur équipe (« Partez ! ») ; à la fin du mini-jeu, ils reviennent là où ils étaient.
 - **Astuces** : le [[Livre « Here we go »|Objets-divers]] (mode « mini-jeu ») téléporte chaque joueur sur une plateforme « Here we come » de la page tirée, selon son équipe.
 
 **Pion absent** (non chargé, mort, ou propriétaire déconnecté)
