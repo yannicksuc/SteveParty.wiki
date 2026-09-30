@@ -123,7 +123,13 @@ Sans carte, la partie enchaîne le nombre de tours réglé, chacun suivi d'un mi
   | lingot d'or | plaque de pression lourde | lingot d'or |
   | bloc de quartz | redstone | bloc de quartz |
   | bloc de quartz | bloc de quartz | bloc de quartz |
-- **Utiliser** : termine le mini-jeu. Mode au clic droit : **le premier arrivé gagne** (le premier participant qui monte dessus), ou **un signal redstone termine le mini-jeu** (ceux qui sont dessus gagnent). Les gagnants reçoivent le contenu de sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire).
+- **Utiliser** : il termine le mini-jeu en cours et désigne les gagnants. Mode au clic droit main vide : « le premier arrivé gagne » (par défaut : le premier participant qui monte dessus gagne) ou « un signal redstone termine le mini-jeu ».
+- **Redstone** (dans les deux modes) : un signal termine le mini-jeu, et sa puissance désigne les gagnants :
+  - des participants sont debout sur le Podium : ce sont eux, quelle que soit la puissance ;
+  - sinon, mini-jeu par équipes : **1** = équipe A, **2** = équipe B ;
+  - sinon, mini-jeu individuel : la puissance = le rang du joueur dans l'ordre de jeu (1 = le premier) ;
+  - sinon (puissance plus grande que le nombre de joueurs, ou autre puissance en jeu par équipes) : le participant le plus proche du Podium gagne, avec son équipe en jeu par équipes.
+- Les gagnants reçoivent le contenu de sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) (Clé ou cartouche + clic droit pour l'emplacement).
 - Hors partie, c'est une ligne d'arrivée : une impulsion à chaque arrivée, et le comparateur compte les joueurs dessus.
 
 ### Tirelire
