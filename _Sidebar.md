@@ -20,6 +20,7 @@
 
 **Décor et objets**
 - [[Plastique|Plastique]]
+- [[Tuyaux|Tuyaux]]
 - [[Panneaux et pochoirs|Panneaux-et-pochoirs]]
 - [[Blocs de construction|Blocs-de-construction]]
 - [[Objets divers|Objets-divers]]

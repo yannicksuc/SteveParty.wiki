@@ -4,6 +4,8 @@ Blocs de construction façon jouet, en 16 couleurs, qui **flottent** : ils remon
 
 <img src="media/plastique-hero.jpg" width="640" alt="Blocs de plastique colorés qui flottent à la surface d'une mare">
 
+Voir aussi : [[Tuyaux|Tuyaux]] (tuyaux de téléportation en plastique).
+
 ## Granulés de plastique
 
 - **Obtenir** : cuire de la **canne à sucre** au four (10 s, 0,1 XP) → 1 granulé.
