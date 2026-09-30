@@ -120,6 +120,18 @@ Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 
 L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait celle-ci et comment s'en servir.
 
+**Programmer une cartouche.** Chaque cartouche a son menu : clic droit dans le vide avec la cartouche en main, ou dans l'interface de sa tuile, à droite des emplacements (sur une Tuile avancée, clic droit sur une cartouche de la grille pour afficher le sien ; clic gauche la prend toujours). Le menu a la forme de la cartouche : son étiquette en haut, ses réglages numérotés dessous, reliés aux contacts dorés par des pistes où passe le courant. Le bouton éclair de l'étiquette coupe l'animation du courant.
+
+| Cartouche | Réglages du menu |
+|---|---|
+| Téléportation | réseau, arrivée, effet de la case suivante, choix parmi plusieurs cases |
+| Avancer / Reculer | sens et nombre de cases |
+| Boutique | achats par arrêt et marchand |
+| Inventaire | objets donnés ou pris (molette pour la quantité), coffre lié, mode |
+| Stop, Rejouer, Simple, Départ | description et couleur de la case |
+
+Accroupi + molette et les teintures sur la case marchent toujours.
+
 **Destinations (toutes les cartouches)**
 - **Utiliser** : cartouche en main droite, clic droit sur un bloc = ajoute la destination ; re-clic = la retire. Tout se passe dans une seule dimension.
 - L'info-bulle liste les destinations. Seules les destinations qui sont des cases servent au déplacement.
@@ -185,7 +197,7 @@ Transforme une case en arrêt boutique, façon Mario Party.
 - **Réseau de couleur** : chaque case Téléportation appartient à un réseau : **violet** (par défaut), **vert**, **orange** ou **bleu** ; le tuyau, l'icône de sa cartouche et ses étincelles prennent cette couleur.
 - **Utiliser** : un pion qui **termine son déplacement** sur une case Téléportation est envoyé sur une **autre case Téléportation de la même couleur** du même plateau (reliée par des chemins), au hasard ou à tour de rôle. Il tourne sur lui-même, rétrécit dans une spirale d'étincelles et réapparaît dans un « pop » ; tous lisent « 🌀 … est téléporté ! ». Passer sur la case ne fait rien. Un pion n'est jamais téléporté deux fois de suite.
 - Une case **seule de sa couleur** n'envoie personne ; le diagnostic du plateau le signale.
-- **Réglages** : clic droit sur la case main vide, ou clic droit dans le vide avec la cartouche en main :
+- **Réglages** (dans le [menu de la cartouche](#cartouches)) : clic droit sur la case main vide (son interface s'ouvre avec le menu), ou clic droit dans le vide avec la cartouche en main :
   - le réseau (4 boutons de couleur) ;
   - à l'arrivée : **rester** sur la case Téléportation, ou **avancer d'une case** (à un embranchement, le joueur choisit son chemin) ;
   - si la case suivante déclenche alors son effet ;
@@ -196,7 +208,7 @@ Transforme une case en arrêt boutique, façon Mario Party.
 
 - **Utiliser** :
   - Main gauche, clic droit sur un coffre (tout bloc à inventaire) : le lie ; re-clic = le délie.
-  - Main droite, clic droit dans le vide : configuration. 9 emplacements « fantômes » (copies, rien n'est consommé) ; la **molette** règle la quantité (1 à 1028) ; descendre sous 1 passe l'objet en **négatif**.
+  - Clic droit dans le vide (l'une ou l'autre main) : son [menu](#cartouches). 9 emplacements « fantômes » (copies, rien n'est consommé) ; la **molette** règle la quantité (1 à 1028) ; descendre sous 1 passe l'objet en **négatif**.
   - Mode de sélection : **au hasard** (défaut) · **tous** · **cycle** (un objet après l'autre, mémorisé par case).
 - **Effet** quand un pion **finit** son déplacement dessus, pour le propriétaire du pion :
   - objet positif : pris dans le coffre et donné au joueur (le trop-plein tombe à ses pieds) ;
