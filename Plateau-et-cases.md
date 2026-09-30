@@ -111,7 +111,7 @@ Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer
 | Cartouche Boutique | Cartouche + émeraude + pépite d'or (sans forme) | arrêt boutique chez le marchand le plus proche | jaune |
 | Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière | vert #2DB84C / rose-magenta #E23C9A |
 | Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt | cyan #1CC6D6 |
-| Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une de ses cases d'arrivée | violet |
+| Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une autre case Téléportation de son réseau | violet (réseau : violet, vert, orange ou bleu) |
 | Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets | bleu #1566E0 (bonus) / rouge #D42A2A (malus) / orange #FF9A1F (rien) |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
@@ -182,11 +182,15 @@ Transforme une case en arrêt boutique, façon Mario Party.
 <img src="media/plateau-recette-cartouche-teleportation.png" width="282" alt="Cartouche + perle de l'Ender : Cartouche Téléportation">
 
 - **Obtenir** : *Cartouche Téléportation* = Cartouche + perle de l'Ender (sans forme). La case Téléportation affiche un tuyau vu de profil, dans la couleur de sa cartouche (violet par défaut), avec un reflet clair le long du bord et du corps, sur le même biseau arrondi que les autres cases.
-- **Utiliser** : quand un pion **termine son déplacement** dessus, il tourne sur lui-même, rétrécit dans une spirale d'étincelles et réapparaît dans un « pop » sur l'une de ses **cases d'arrivée**. Tous lisent « 🌀 … est téléporté ! ». Passer sur la case sans s'y arrêter ne fait rien. Marche en partie comme en jeu libre.
-- Son déplacement s'arrête là, **sans déclencher la case d'arrivée** (pas de bonus, d'objet, de boutique).
-- **Réglages de la cartouche** : clic droit dans le vide = arrivée **au hasard** ou **chacune à son tour** ; accroupi + clic droit dans le vide = « La case d'arrivée déclenche son effet : oui / non » (jamais une autre téléportation).
-- **Relier les arrivées** : Clé en mode **Téléport** (voir [plus bas](#relier-les-cases)). Ces liens ne sont pas des chemins.
-- Sans arrivée, un pion qui s'y arrête y reste ; le diagnostic du plateau le signale.
+- **Réseau de couleur** : chaque case Téléportation appartient à un réseau : **violet** (par défaut), **vert**, **orange** ou **bleu** ; le tuyau, l'icône de sa cartouche et ses étincelles prennent cette couleur.
+- **Utiliser** : un pion qui **termine son déplacement** sur une case Téléportation est envoyé sur une **autre case Téléportation de la même couleur** du même plateau (reliée par des chemins), au hasard ou à tour de rôle. Il tourne sur lui-même, rétrécit dans une spirale d'étincelles et réapparaît dans un « pop » ; tous lisent « 🌀 … est téléporté ! ». Passer sur la case ne fait rien. Un pion n'est jamais téléporté deux fois de suite.
+- Une case **seule de sa couleur** n'envoie personne ; le diagnostic du plateau le signale.
+- **Réglages** : clic droit sur la case main vide, ou clic droit dans le vide avec la cartouche en main :
+  - le réseau (4 boutons de couleur) ;
+  - à l'arrivée : **rester** sur la case Téléportation, ou **avancer d'une case** (à un embranchement, le joueur choisit son chemin) ;
+  - si la case suivante déclenche alors son effet ;
+  - au hasard / à tour de rôle quand le réseau a plusieurs cases.
+- **Colorant** sur la case (non consommé) : violet ou magenta, vert ou vert clair, orange, bleu, bleu clair ou cyan change aussi son réseau.
 
 ### Cartouche d'inventaire
 
@@ -264,21 +268,20 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
 
 <img src="media/plateau-cle-trace.jpg" width="560" alt="Mode Tracé : chevrons verts « Lien 1 → 3 » vers la case visée, HUD au-dessus de la barre d'objets">
 
-La Clé a **4 modes**, affichés dans son nom et son info-bulle : Tracé → Éditer → Couper → Téléport. **R** (réglable) ou **accroupi + molette** : changer de mode.
+La Clé a **3 modes**, affichés dans son nom et son info-bulle : Tracé → Éditer → Couper. **R** (réglable) ou **accroupi + molette** : changer de mode.
 
-**HUD** au-dessus de la barre d'objets, dans le style de celui du Marteau à pochoirs : l'icône du mode (chevron = Tracé, clé = Éditer, cisailles = Couper, perle de l'Ender sur plaque violette = Téléport ; HUD « Téléportation (x, y, z) · N arrivées »), ce que fait le mode, et le résumé du plateau (vert si tout va bien, orange s'il y a des problèmes). Une case montre la cartouche que la Clé mettra dans la prochaine case (celle de la main secondaire, sinon une Cartouche simple de l'inventaire) et combien il en reste ; en survie, s'il n'y en a plus, elle passe au rouge « Plus de Cartouche ». Trop large, le HUD passe sur deux lignes.
+**HUD** au-dessus de la barre d'objets, dans le style de celui du Marteau à pochoirs : l'icône du mode (chevron = Tracé, clé = Éditer, cisailles = Couper), ce que fait le mode, et le résumé du plateau (vert si tout va bien, orange s'il y a des problèmes). Une case montre la cartouche que la Clé mettra dans la prochaine case (celle de la main secondaire, sinon une Cartouche simple de l'inventaire) et combien il en reste ; en survie, s'il n'y en a plus, elle passe au rouge « Plus de Cartouche ». Trop large, le HUD passe sur deux lignes.
 
 | Mode | Clic droit sur une case |
 |---|---|
 | **Tracé** | la relie à la précédente, qui devient l'origine suivante. Partir d'une case déjà reliée = embranchement ; finir sur une = jonction ; recliquer la première = **ferme la boucle**. |
 | **Éditer** | choisit l'origine, puis chaque clic ajoute / retire un lien depuis elle (bifurcations, Routeurs). |
 | **Couper** | retire tous les liens sortants de la case. |
-| **Téléport** | clic sur une case Téléportation (en créatif, une tuile vide reçoit une cartouche ; une Cartouche Téléportation en main secondaire est posée dans la tuile), puis sur chaque case d'arrivée (« Ajouter une arrivée ») ; un second clic la retire (« Retirer l'arrivée ») ; re-cliquer la case Téléportation termine. |
 
 - **Maintenir le clic droit en balayant** les cases : relie tout un chemin. Vise une case jusqu'à **32 blocs**.
 - **Accroupi + clic droit** : sur une case ou un Routeur, son interface ; ailleurs, termine la chaîne.
 - Des chevrons vers la case visée montrent ce que fera le clic, avec une étiquette (« Lien 7 → 8 », « Fermer la boucle »…) ; l'origine est encadrée, un son monte avec la chaîne. Chaque lien fait éclore une petite étoile ; fermer une boucle lance des confettis et un accord.
-- **Annuler** : clic gauche dans le vide (accroupi : **rétablir**), 32 dernières actions, arrivées de téléportation comprises. Ou `/steveparty board undo|redo`.
+- **Annuler** : clic gauche dans le vide (accroupi : **rétablir**), 32 dernières actions. Ou `/steveparty board undo|redo`.
 - **Cartouches fournies automatiquement** (prises dans l'inventaire, gratuites en créatif). **Cartouche en main secondaire** : type des nouvelles cases ; un clic sur une case change son type, liens conservés.
 - Les tuiles se tournent seules vers leur destination.
 - **Relier à la pose** : Clé (en Tracé) en main secondaire, chaque case posée est reliée à la précédente et orientée (jusqu'à 10 blocs de l'origine). **Accroupi + R** : activer / désactiver.
@@ -289,8 +292,8 @@ La Clé a **4 modes**, affichés dans son nom et son info-bulle : Tracé → Éd
 
 <img src="media/plateau-vue-du-plateau.jpg" width="560" alt="Vue du plateau : chemins de chevrons, numéros de pas, Départ, « ? » à la bifurcation, « ! » à l'impasse, HUD">
 
-- **Clé en main** (l'une ou l'autre main), à moins de **48 blocs** : chaque lien est un chemin de chevrons qui défilent vers la case suivante, une couleur par branche. Chaque case porte une plaque : son nombre de pas depuis le départ le plus proche, « Départ » en vert, « ? » doré aux bifurcations, « ! » rouge aux impasses, « ! » orange aux cases injoignables. Les arrivées de téléportation sont des arcs violets pointillés et scintillants (rouges si la cible n'est plus une case) ; une case Téléportation sans arrivée porte un « ! » violet. Le HUD résume le plateau. Vous seul la voyez.
-- **Diagnostic** : clic de Clé sur le [[Contrôleur de fête|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, cases boutique sans marchand, cases Téléportation sans arrivée, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
+- **Clé en main** (l'une ou l'autre main), à moins de **48 blocs** : chaque lien est un chemin de chevrons qui défilent vers la case suivante, une couleur par branche. Chaque case porte une plaque : son nombre de pas depuis le départ le plus proche, « Départ » en vert, « ? » doré aux bifurcations, « ! » rouge aux impasses, « ! » orange aux cases injoignables. Les cases Téléportation d'un même réseau sont reliées par des arcs pointillés de la couleur du réseau ; une case seule de son réseau porte un « ! » violet. Le HUD résume le plateau. Vous seul la voyez.
+- **Diagnostic** : clic de Clé sur le [[Contrôleur de fête|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, cases boutique sans marchand, cases Téléportation seules de leur réseau, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
 
 <img src="media/plateau-diagnostic.jpg" width="660" alt="Diagnostic du plateau dans le chat">
 
@@ -300,7 +303,7 @@ La Clé a **4 modes**, affichés dans son nom et son info-bulle : Tracé → Éd
 
 | Commande | Effet |
 |---|---|
-| `/steveparty board copy <de> <à>` | copie un morceau de plateau (liens et arrivées de téléportation compris), par rapport à votre position |
+| `/steveparty board copy <de> <à>` | copie un morceau de plateau (liens compris), par rapport à votre position |
 | `/steveparty board paste [0\|90\|180\|270] [keep_outside_links]` | le colle, tourné ; les liens internes suivent, ceux qui sortent sont coupés (ou gardés) ; annulable |
 | `/steveparty board template loop\|line <nombre> [espacement]` | pose devant vous des tuiles reliées et orientées, la première est un départ |
 | `/steveparty board translate <de> <à> <dx> <dy> <dz>` | après avoir déplacé des cases avec un autre outil (WorldEdit), déplace leurs liens et coffres |

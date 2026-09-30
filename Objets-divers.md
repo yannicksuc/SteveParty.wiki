@@ -157,7 +157,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 
 - **Utiliser** (détails sur [[Plateau et cases|Plateau-et-cases]])
   - Ouvre les blocs à cartouches : clic droit (Looting Box, interrupteur…), **accroupi** + clic droit pour une case ou un Routeur (le clic simple y sert à relier).
-  - Relie les cases en traçant le chemin (modes Tracé, Éditer, Couper, Téléport), annule / rétablit, montre le plateau et son diagnostic.
+  - Relie les cases en traçant le chemin (modes Tracé, Éditer, Couper), annule / rétablit, montre le plateau et son diagnostic.
   - Démonte tout bloc en plastique d'un coup ([[Plastique|Plastique]]).
 
 ## Boule de cristal en grenat
