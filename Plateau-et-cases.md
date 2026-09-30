@@ -89,20 +89,22 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 ## Cartouches
 
-<img src="media/plateau-cartouches.png" width="460">
+<img src="media/plateau-cartouches.png" width="700">
 
 *Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche Avancer / Reculer, Cartouche Rejouer, Cartouche Téléportation, Cartouche d'inventaire, Clé.*
 
-| Cartouche | Obtenir | Rôle donné à la case |
-|---|---|---|
-| Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations |
-| Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion |
-| Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe |
-| Cartouche Boutique | Cartouche + émeraude + pépite d'or (sans forme) | arrêt boutique chez le marchand le plus proche |
-| Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière |
-| Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt |
-| Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une de ses cases d'arrivée |
-| Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets |
+Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer d'un coup d'œil sur le plateau : Bonus en bleu, Malus en rouge, case Objet (rien à donner ni à prendre) en orange, Boutique et point de contrôle en jaune, Stop en anthracite, Avancer en vert, Reculer en rose-magenta, Rejouer en cyan et Téléportation en violet ; une case sans rôle reste blanche et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, sac, dé, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
+
+| Cartouche | Obtenir | Rôle donné à la case | Couleur |
+|---|---|---|---|
+| Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations | blanc |
+| Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion | couleur du joueur |
+| Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe | anthracite #454B5A |
+| Cartouche Boutique | Cartouche + émeraude + pépite d'or (sans forme) | arrêt boutique chez le marchand le plus proche | jaune |
+| Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière | vert #2DB84C / rose-magenta #E23C9A |
+| Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt | cyan #1CC6D6 |
+| Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une de ses cases d'arrivée | violet |
+| Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets | bleu #1566E0 (bonus) / rouge #D42A2A (malus) / orange #FF9A1F (rien) |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 
@@ -127,7 +129,7 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 - **Astuces** : le Contrôleur de fête ne prend **que** les pions liés à une case de départ (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
 
 ### Cartouche Stop
-- Sa tuile devient une **case Stop**, marquée d'un panneau STOP rouge octogonal (une main levée sur les petites tuiles), teinté par la couleur de la cartouche. Un tampon le remplace.
+- Sa tuile devient une **case Stop**, anthracite, marquée d'un disque barré « sens interdit » sur son biseau arrondi, à toutes les tailles. Une teinture change sa couleur ; un tampon le remplace.
 - **Utiliser** : un pion qui l'atteint y **termine son déplacement**, qu'il lui reste des pas ou non ; les pas restants sont perdus. C'est une arrivée forcée : l'arrivée Stop se joue (message « ✋ Stop ! … doit s'arrêter ici », niveau 10 du routeur) et le tour continue.
 - Marche aussi sur un Point de déclenchement : le déplacement s'y termine.
 
@@ -147,10 +149,10 @@ Transforme une case en arrêt boutique, façon Mario Party.
 
 ### Case Avancer / Reculer
 
-<img src="media/plateau-cases-avancer-reculer.jpg" width="400" alt="Faces vertes « 1 ⏩ », « 2 ⏩ »… et violet-rouge « ⏪ 1 », « ⏪ 2 »…"> <img src="media/plateau-recette-cartouche-avancer-reculer.png" width="282" alt="Cartouche + piston : Cartouche Avancer / Reculer">
+<img src="media/plateau-cases-avancer-reculer.jpg" width="400" alt="Faces vertes « 1 ⏩ », « 2 ⏩ »… et rose-magenta « ⏪ 1 », « ⏪ 2 »…"> <img src="media/plateau-recette-cartouche-avancer-reculer.png" width="282" alt="Cartouche + piston : Cartouche Avancer / Reculer">
 
 - **Obtenir** : Cartouche + piston (sans forme).
-- **Utiliser** : le pion qui **termine** son déplacement sur la tuile repart de **1 à 6** cases : en avant (face verte, « 3 ⏩ ») ou en arrière (face violet-rouge, « ⏪ 2 »). **Accroupi + molette**, cartouche en main principale : règle le nombre de cases et le sens. Ne fonctionne que pendant une partie.
+- **Utiliser** : le pion qui **termine** son déplacement sur la tuile repart de **1 à 6** cases : en avant (face verte, « 3 ⏩ ») ou en arrière (face rose-magenta, « ⏪ 2 »). **Accroupi + molette**, cartouche en main principale : règle le nombre de cases et le sens. Ne fonctionne que pendant une partie.
 - **En avant** : le pion suit les liens comme un déplacement normal : son propriétaire choisit aux embranchements, une case Stop termine le déplacement, une impasse aussi.
 - **En arrière** : il reprend le chemin par lequel il est venu (les 32 dernières cases), puis au-delà remonte les liens (vers la case départ quand plusieurs cases y mènent) ; il s'arrête sur une case départ ou quand plus rien n'y mène. Les points de déclenchement sont traversés sans s'y arrêter. En avant comme en arrière, une case Stop **termine** ce déplacement supplémentaire ; un point de déclenchement Boutique le met en pause le temps des achats.
 - Les cases traversées font leur petit « pop » ; la case d'arrivée fait son propre effet (bonus, objet, boutique…) et le tour s'y termine.
@@ -162,8 +164,8 @@ Transforme une case en arrêt boutique, façon Mario Party.
 <img src="media/plateau-recette-cartouche-rejouer.png" width="282" alt="Cartouche + répéteur : Cartouche Rejouer">
 
 - **Obtenir** : *Cartouche Rejouer* = Cartouche + répéteur (sans forme).
-- Sa tuile montre un dé dans une flèche circulaire, vert citron (teignable).
-- **Utiliser** : quand un pion **termine** son déplacement sur cette case pendant le tour de son joueur, ce joueur **rejoue aussitôt** : arpège joyeux, spirale verte autour du pion, « 🎲 … rejoue ! » pour tous les joueurs de la partie, et la barre des étapes affiche un tour « Rejoue ».
+- Sa tuile montre un dé dans une flèche circulaire, cyan (teignable).
+- **Utiliser** : quand un pion **termine** son déplacement sur cette case pendant le tour de son joueur, ce joueur **rejoue aussitôt** : arpège joyeux, spirale autour du pion, « 🎲 … rejoue ! » pour tous les joueurs de la partie, et la barre des étapes affiche un tour « Rejoue ».
 - Le dé dépensé revient dans l'inventaire (sauf en créatif ; un dé Infinité revient déjà tout seul) : on relance avec n'importe quel dé, forgé compris.
 - Ce tour en plus n'en donne pas d'autre : une case Rejouer atteinte pendant ce tour ne fait rien de plus (« … a déjà rejoué : pas de tour en plus »). Ensuite, l'ordre des tours reprend normalement.
 
@@ -187,10 +189,10 @@ Transforme une case en arrêt boutique, façon Mario Party.
 - **Effet** quand un pion **finit** son déplacement dessus, pour le propriétaire du pion :
   - objet positif : pris dans le coffre et donné au joueur (le trop-plein tombe à ses pieds) ;
   - objet négatif : pris au joueur et mis dans le coffre (ce qui ne rentre pas reste au joueur).
-- **Couleur automatique** (d'après le 1er emplacement) : positif = bleu, négatif = rouge, vide = violet.
+- **Couleur automatique** (d'après le 1er emplacement) : positif = bleu #1566E0 (bonus), négatif = rouge #D42A2A (malus), vide = orange #FF9A1F.
 
   <img src="media/plateau-couleurs-cases.jpg" width="480" alt="Raccourci de tuiles rouges (cartouches d'inventaire négatives) au milieu d'une boucle">
-- **Astuces** : bleu = case « bonne », rouge = « mauvaise », violet = neutre. Ces couleurs forment les équipes des mini-jeux (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
+- **Astuces** : bleu = case « bonne », rouge = « mauvaise », orange = neutre. Ces couleurs forment les équipes des mini-jeux (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
 
 ## Choisir la cartouche active (redstone)
 
@@ -308,7 +310,7 @@ La Clé a **4 modes**, affichés dans son nom et son info-bulle : Tracé → Éd
   |---|---|---|
   | bonus (objet donné) | arpège montant, étoiles dorées | « ✦ … tombe sur une case bonus ! » |
   | malus (objet pris) | « womp » descendant, bouffées rouges | « ✖ … tombe sur une case malus… » |
-  | objet (rien à donner ni prendre) | petit pas de bois, scintillements violets | « … tombe sur une case objet » |
+  | objet (rien à donner ni prendre) | petit pas de bois, scintillements orange | « … tombe sur une case objet » |
   | départ | petite fanfare, étincelles | « ★ … revient sur la case départ ! » |
   | Stop | arrêt net en deux tons | « ✋ Stop ! … doit s'arrêter ici » |
   | autre | confirmation en deux notes | « … s'arrête sur une case » |
