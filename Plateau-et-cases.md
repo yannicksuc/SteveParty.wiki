@@ -147,7 +147,7 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 
 Transforme une case en arrêt boutique, façon Mario Party.
 
-- **Dans un Point de déclenchement** (il devient jaune, une émeraude au-dessus) : tout pion qui passe s'arrête. Le point ne compte toujours pas comme une case.
+- **Dans un Point de déclenchement** (il devient un cristal jaune) : tout pion qui passe s'arrête. Le point ne compte toujours pas comme une case.
 - **Dans une Tuile** : la boutique ne s'ouvre que si un pion y **termine** son déplacement. La case Boutique montre le Marchand caché qui sort la tête de son carton ouvert (bandana, sourcil, yeux et nez au-dessus du bord, ruban adhésif sur le devant, rabats ouverts), dans le jaune de sa cartouche ; sur une petite case, une tête plus petite au-dessus du carton.
 - Le joueur du pion reçoit alors, où qu'il soit, l'écran d'échange du **marchand le plus proche** (un [[Marchand caché|Marchand-cache]] qui possède des étals, à moins de **32 blocs**), qui brille et scintille pour tout le monde. Pendant une partie, le tour attend la fin des achats ; les autres joueurs voient « … fait ses achats… ».
 - **Achats** : jusqu'à N objets (**1** par défaut ; accroupi + molette avec la cartouche en main, de **1 à 9** ; c'est la cartouche qui fixe ce nombre). Bouton « Ne rien acheter » (« J'ai fini » après un achat) ; fermer l'écran revient au même.
@@ -201,6 +201,15 @@ Transforme une case en arrêt boutique, façon Mario Party.
 
   <img src="media/plateau-couleurs-cases.jpg" width="480" alt="Raccourci de tuiles rouges (cartouches d'inventaire négatives) au milieu d'une boucle">
 - **Astuces** : bleu = case « bonne », rouge = « mauvaise », orange = neutre. Ces couleurs forment les équipes des mini-jeux (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
+
+## REI (Roughly Enough Items)
+
+Facultatif : le mod fonctionne sans. Si [REI](https://modrinth.com/mod/rei) est installé, Steve Party y ajoute toutes ses tuiles :
+
+- la Tuile et la Tuile avancée dans leurs trois tailles (standard, petite, grande) ;
+- une tuile par rôle (Simple, Stop, Départ, Inventaire, Boutique, Avancer +3, Reculer −3, Rejouer, Téléportation), qui montre sa face et sa cartouche.
+
+La catégorie **Application de cartouche** explique comment donner un rôle à une tuile : tuile + cartouche → la tuile qui la contient (clic droit sur la tuile avec la cartouche, ou pose-la dans son emplacement). La Tuile avancée en contient jusqu'à 16 : la puissance de redstone choisit l'active. Sur une cartouche, **R** ou **U** montre les tuiles où elle va ; sur une tuile, **U** montre les cartouches qu'on peut y mettre.
 
 ## Choisir la cartouche active (redstone)
 
