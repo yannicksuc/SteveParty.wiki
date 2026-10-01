@@ -26,6 +26,21 @@ Noms en jeu : « Terre cuite polie blanche », « Briques de béton poli rouge �
 - Chaque brique a sa propre nuance (±9 %). Chaque zone de 8×8 blocs tire au hasard une texture parmi 4, d'après sa position : un grand mur ne se répète jamais et les zones se raccordent sans couture.
 - Vaut pour les briques, leurs escaliers, dalles, murets et leurs objets en main. Aucun coût de rendu en plus (géométrie vanilla).
 
+## Carrelage
+
+**Carrelage en béton poli** et **Carrelage en terre cuite polie** : blocs décoratifs dont chaque face montre un damier de 2×2 petits carreaux polis en deux couleurs.
+
+<img src="media/construction-recettes-carrelage.png" width="816" alt="Bleu et blanc en damier : 4 carrelages ; damier inversé ; tailleur de pierre : carrelage d'une seule couleur">
+
+*Damier A/B → 4 carrelages · damier inversé → le damier décalé · tailleur de pierre → une seule couleur.*
+
+- **Obtenir** : dans une grille 2×2, deux blocs polis de couleurs différentes en damier (A en haut à gauche et en bas à droite, B en haut à droite et en bas à gauche) → **4 carrelages**.
+- La couleur placée en haut à gauche est celle du carreau en haut à gauche de chaque face : inverser A et B donne le damier décalé.
+- Toutes les paires de couleurs sont possibles (16 pour le béton ; 17 pour la terre cuite, avec la terre cuite naturelle), sans mélanger béton et terre cuite.
+- **Une seule couleur** : au tailleur de pierre, à partir du bloc poli (1 → 1).
+- Le damier se prolonge d'un bloc à l'autre, y compris dans les angles.
+- L'objet indique ses couleurs dans son nom (« Carrelage en béton poli (bleu et blanc) ») et les conserve quand on le pose, le mine (à la pioche) ou le sélectionne en créatif.
+
 ## Obtenir
 
 **Établi** (exemple en blanc, même schéma pour chaque couleur) :

@@ -56,7 +56,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | [Plastique](Plastique) | Blocs façon jouet en 16 couleurs, qui flottent ; plots, barrières, interrupteur. |
 | [Tuyaux](Tuyaux) | Tuyaux façon Mario en plastique ou en verre : on entre par une embouchure, on ressort par une autre. |
 | [Panneaux et pochoirs](Panneaux-et-pochoirs) | Découper un motif dans un pochoir, le peindre ou le graver sur panneaux, murs et sols. |
-| [Blocs de construction](Blocs-de-construction) | Terre cuite et béton polis, briques biseautées, escaliers, dalles, murets. |
+| [Blocs de construction](Blocs-de-construction) | Terre cuite et béton polis, briques biseautées, carrelages en damier, escaliers, dalles, murets. |
 | [Objets divers](Objets-divers) | Looting Box, bloc de villageois, chaussures de triple saut, ventouse, enchantement Maître du jeu… |
 
 **Pour les développeurs** : [[Développement|Developpement]] (compiler, tests, serveur de dev).
