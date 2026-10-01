@@ -47,7 +47,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 |---|---|
 | [Mula](Mula) | La petite créature d'étoile volante : nourriture, croissance, étoile filante, renaissance. |
 | [Mula et Forge](Mula-et-Forge) | La forge à dés devient la maison des Mulas proches, qui dansent autour. |
-| [Éphéméride](Ephemeride) | Une nuit d'étoiles filantes qui fait tomber des Mulas. |
+| [Éphéméride](Ephemeride) | Une nuit d'étoiles filantes qui fait tomber des Mulas ; le Télescope pour les retrouver. |
 
 **Décor et objets**
 

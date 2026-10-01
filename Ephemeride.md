@@ -38,6 +38,25 @@ Une nuit d'étoiles filantes : des vagues d'étoiles rasent le ciel, et un group
 - Notez la direction des étoiles de la première vague : c'est là qu'il faut marcher, entre 150 et 600 blocs.
 - Une forge au niveau max garantit l'événement chaque pleine lune (1 nuit sur 8).
 
+## Télescope
+
+Rejoue les nuits d'étoiles filantes passées, pour trouver où les Mulas sont descendus.
+
+- **Obtenir** : 1 télescope.
+
+  | | | |
+  |---|---|---|
+  | | longue-vue | |
+  | | lingot de cuivre | |
+  | bâton | bâton | bâton |
+- **Poser** : au sol ; il pointe là où l'on regarde.
+- **Utiliser** : la nuit, à ciel ouvert et par temps dégagé, clic droit pour regarder dedans (sinon : « Il faut un ciel nocturne dégagé »). S'accroupir quitte le télescope.
+  1. La **molette** remonte les nuits d'éphéméride dont vous n'avez pas encore trouvé les Mulas, dans un rayon de **1000 blocs** : « Nuit du jour N · il y a K nuits ».
+  2. Les étoiles filantes de cette nuit-là retraversent le ciel en boucle, aux couleurs des Mulas, et filent vers l'endroit où ils sont descendus.
+  3. Gardez le viseur sur l'une d'elles : la jauge se remplit (plus vite si l'étoile est bien centrée ; elle ne se vide que lentement si vous la perdez).
+  4. Jauge pleine, une **étoile guide** s'allume dans votre ciel au-dessus des Mulas : basse et petite quand ils sont loin, haute et brillante quand vous approchez. La regarder affiche sa direction et sa distance (« Étoile guide : nord-est, loin »). Elle s'éteint quand vous arrivez sur place.
+- Tout cela ne concerne que vous : les autres joueurs ne voient ni vos étoiles rejouées ni votre étoile guide, et chacun peut utiliser le même télescope en même temps.
+
 ## Commandes (op, niveau 2)
 
 | Commande | Effet |

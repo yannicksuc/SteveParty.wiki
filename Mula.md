@@ -9,7 +9,7 @@ Petite créature d'étoile volante (inspirée des Lumas). Elle mange la nourritu
 ## Obtenir
 
 - **Œuf d'apparition de Mula** (onglet créatif du mod ; icône dessinée dont les étoiles scintillent une à une) : couleur tirée au hasard, bleu / rouge / vert / jaune / violet à parts égales, **noir 1 chance sur 100**.
-- **Éphéméride** (nuit d'étoiles filantes) : des groupes de 3 à 5 Mulas tombent du ciel, voir [[Éphéméride|Ephemeride]].
+- **Éphéméride** (nuit d'étoiles filantes) : des groupes de 3 à 5 Mulas tombent du ciel, voir [[Éphéméride|Ephemeride]]. Le [Télescope](Ephemeride#télescope) aide à retrouver où ils sont descendus.
 - Pas d'apparition naturelle ailleurs. Pas de reproduction.
 
 ## Les 6 couleurs
