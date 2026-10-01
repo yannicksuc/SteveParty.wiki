@@ -27,7 +27,7 @@ Des tuyaux façon Mario : on entre par une embouchure et on ressort par une autr
 - **En sortant**, joueurs, créatures et objets sont projetés tout droit dans l'axe de l'embouchure (bien au-dessus d'une embouchure vers le haut) et retombent dessus sans être réaspirés ; l'embouchure se rouvre pour eux dès qu'ils ont posé le pied ailleurs (un joueur posé dessus peut aussi se ré-accroupir ou cliquer). Retomber sur l'embouchure d'un autre tuyau y fait entrer aussitôt.
 - **Bout bouché** : un tuyau qui rentre dans un bloc téléporte vers l'embouchure la plus proche **de la couleur de ce bout bouché** (le dernier bloc atteint, peu importe la couleur de l'embouchure par laquelle on est entré), à moins de **100 blocs**, dans la même dimension ; s'il n'y en a pas, on revient par où on est entré.
 - Le plastique opaque et à hublot d'une même couleur comptent comme une seule couleur ; le verre et chaque verre teinté comme la leur.
-- Les longs trajets n'existent que par les tuyaux des mini-jeux, pendant une partie.
+- Les longs trajets n'existent que par les tuyaux des mini-jeux : pendant une partie, ou par un [tuyau doré](#tuyaux-dorés-de-mini-jeu).
 
 ## Tuyaux de mini-jeu
 
