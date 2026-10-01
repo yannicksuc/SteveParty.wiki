@@ -18,7 +18,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 - Aussi dans l'onglet créatif du mod. Pas de recette.
 - Le bloc tombe comme du sable, se casse à la main en 1,5 s (il supplie) et se ramasse avec son villageois dedans ; un piston collant l'en fait ressortir. Il est vivant : ~70 réactions, voir [Bloc de villageois](Objets-divers#bloc-de-villageois).
 
-**Œuf d'apparition de Marchand caché**
+**Œuf d'apparition de Marchand caché** <img src="media/marchand-icone-oeuf.png" width="32" alt="Œuf d'apparition de Marchand caché">
 
 - Fait apparaître un marchand dans une boîte tirée au hasard : chaque **ligne** de la liste a la même chance, puis un bloc est tiré dans son groupe (liste : `data/steveparty/hiding_trader/box_blocks.json`).
 

@@ -21,18 +21,13 @@ Des tuyaux façon Mario : on entre par une embouchure et on ressort par une autr
 
 ## Voyager
 
-- **Entrer** par une embouchure : clic droit dessus, s'accroupir devant elle (ou dedans), ou y tomber ou voler assez vite, sans dégâts. Les mobs, les [[pions|Pions]] et les objets y entrent en tombant dedans.
-- Le voyageur rétrécit, file dans le tuyau (qui gonfle sur son passage) et **ressort**, à la même vitesse, par une autre extrémité du réseau choisie au hasard.
-- Dans un tuyau, le voyageur file tête la première (les animaux museau en avant) en suivant chaque virage en douceur, s'étire avec la vitesse, s'écrase dans les coudes et rebondit en sortant.
-- Une chute d'au moins **3 blocs** sur une embouchure y fait toujours entrer, sans dégâts. On ne retombe pas dans l'embouchure dont on vient de sortir : il faut d'abord s'en éloigner.
-- **Bout bouché** : il envoie à l'embouchure la plus proche d'un autre tuyau **de la même couleur** : gratuitement jusqu'à **100 blocs**. S'il n'y en a aucune dans ce rayon, un joueur est envoyé à la plus proche embouchure chargée de la même couleur, quelle que soit la distance, contre une perle de l'Ender (voir [Perle de l'Ender](#perle-de-lender)). Sans embouchure possible, ou sans perle, il refait le chemin en sens inverse.
+- **Entrer** par une embouchure : clic droit dessus, s'accroupir devant elle (ou dedans), ou y tomber ou voler assez vite, sans dégâts. Les mobs, les [[pions|Pions]] et les objets y entrent en tombant dedans. Une chute d'au moins **3 blocs** sur une embouchure y fait toujours entrer.
+- Le voyageur file dans le tuyau (qui gonfle sur son passage) et **ressort**, à la même vitesse, par une autre extrémité du réseau choisie au hasard.
+- **À l'intérieur**, le voyageur est dessiné aussi grand que le tube, nage dans les tuyaux horizontaux, se tient droit dans les verticaux et se plie dans les coudes ; la vue suit le tuyau en douceur, la souris reste libre. Il file tête la première (les animaux museau en avant), s'étire avec la vitesse, s'écrase dans les coudes et rebondit en sortant.
+- **En sortant**, joueurs, créatures et objets sont projetés tout droit dans l'axe de l'embouchure (bien au-dessus d'une embouchure vers le haut) et retombent dessus sans être réaspirés ; l'embouchure se rouvre pour eux dès qu'ils ont posé le pied ailleurs (un joueur posé dessus peut aussi se ré-accroupir ou cliquer). Retomber sur l'embouchure d'un autre tuyau y fait entrer aussitôt.
+- **Bout bouché** : un tuyau qui rentre dans un bloc téléporte vers l'embouchure la plus proche **de la couleur de ce bout bouché** (le dernier bloc atteint, peu importe la couleur de l'embouchure par laquelle on est entré), à moins de **100 blocs**, dans la même dimension ; s'il n'y en a pas, on revient par où on est entré.
 - Le plastique opaque et à hublot d'une même couleur comptent comme une seule couleur ; le verre et chaque verre teinté comme la leur.
-
-## Perle de l'Ender
-
-- Un voyage par tuyau est **gratuit** jusqu'à 100 blocs, dans la même dimension et vers un chunk chargé.
-- Au-delà, vers une autre dimension ou un chunk non chargé, il coûte **une perle de l'Ender** prise dans l'inventaire du joueur ; sans perle, le voyageur revient par où il est entré.
-- Gratuit en créatif et pour les joueurs d'un mini-jeu de partie. Les créatures et les objets ne font pas de voyage payant.
+- Les longs trajets n'existent que par les tuyaux des mini-jeux, pendant une partie.
 
 ## Tuyaux de mini-jeu
 

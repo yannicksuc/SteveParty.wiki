@@ -74,7 +74,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | jaune | Sortie |
 - Dans l'éditeur, l'onglet « Tuyaux » montre chaque tuyau lié comme une carte dans la colonne de son rôle : clic sur la carte pour passer au rôle suivant, glisser vers une autre colonne, clic droit pour délier. Sous les colonnes, la page indique ce qui manque pour chaque façon de jouer cochée.
 - Un mini-jeu n'est tiré que s'il a un tuyau pour chaque équipe de la façon de jouer (tuyaux Joueurs en chacun pour soi).
-- **Hors partie** : entrer dans un tuyau Entrée envoie vers les tuyaux Joueurs du mini-jeu, chacun à son tour ; cela coûte une perle de l'Ender en survie. Le tuyau Sortie ramène au tuyau Entrée, gratuitement.
+- **Hors partie** : entrer dans un tuyau Entrée envoie vers les tuyaux Joueurs du mini-jeu ; le tuyau Sortie ramène au tuyau Entrée.
 - **Éditeur** : clic droit dans le vide, page en main (onglets « Page » et « Tuyaux »).
 
   | Champ | Contenu |
