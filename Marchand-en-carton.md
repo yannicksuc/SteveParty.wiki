@@ -101,6 +101,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 - **Lui rendre une apparence** : clic droit sur lui avec un Costume de carton ou avec un **bloc plein** en main : il en fait sa nouvelle boîte, au lieu d'ouvrir sa boutique.
 - **Porter** : le costume se porte comme un plastron (clic droit) : la boîte monte jusqu'au menton, les bras sortent par les trous sur les côtés. Les Marchands en carton prennent celui qui le porte pour l'un des leurs et ne réagissent pas à sa présence.
 - **Se cacher** : accroupi, le joueur s'enfonce dans la boîte, qui tombe au sol et se referme : on ne voit plus qu'un bloc, sans nom au-dessus, et de l'intérieur on regarde par une fente rectangulaire.
+- Caché, on peut toujours marcher accroupi et sauter ; mais dès qu'on reste immobile plus de **deux secondes** au sol, la boîte glisse d'elle-même au centre de la case et devient un **vrai bloc** : les autres joueurs et les créatures peuvent marcher et sauter dessus, sans pouvoir la pousser. Dès qu'on bouge ou qu'on se relève, on redevient un joueur ordinaire.
 - Les monstres ne remarquent un joueur caché que de tout près, et abandonnent leur poursuite.
 
 ## Petites animations
