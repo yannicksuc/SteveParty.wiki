@@ -26,7 +26,8 @@ Une [[Forge à dés|Forge-a-des]] avec son noyau de gravité devient la maison d
 
 ## Les danses
 
-- Dansent : les Mulas de la maison à moins de **11 blocs** de la forge, ni assises ni effrayées. **8 danseuses max**, les autres attendent à côté.
+- Dansent : les Mulas de la maison à moins de **11 blocs** de la forge, ni assises ni effrayées.
+- Autour d'une Forge à dés, les Mulas dansent ensemble : chaque figure s'élargit avec le nombre de Mulas (jusqu'à **12** sur une même figure), puis les suivantes forment un deuxième et un troisième anneau qui tournent en sens inverse. Au-delà de **32** Mulas, elles dansent à tour de rôle à chaque nouvelle danse, et les autres regardent le spectacle depuis le bord, tournées vers la forge, en applaudissant sur le rythme.
 - Une danse dure **26 s** (520 ticks), puis la forge passe à la suivante (transition de 3 s). Deux forges voisines ne dansent pas en même temps (ordre décalé selon la position).
 - Les danseuses sautent par-dessus le noyau quand la figure passe au centre.
 
