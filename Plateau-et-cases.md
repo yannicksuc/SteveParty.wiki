@@ -193,8 +193,8 @@ Transforme une case en arrêt boutique, façon Mario Party.
 
 <img src="media/plateau-recette-cartouche-teleportation.png" width="282" alt="Cartouche + perle de l'Ender : Cartouche Téléportation">
 
-- **Obtenir** : *Cartouche Téléportation* = Cartouche + perle de l'Ender (sans forme). La case Téléportation affiche un tuyau vu de profil, dans la couleur de sa cartouche (violet par défaut), avec un reflet clair le long du bord et du corps, sur le même biseau arrondi que les autres cases.
-- **Réseau de couleur** : chaque case Téléportation appartient à un réseau : **violet** (par défaut), **vert**, **orange** ou **bleu** ; le tuyau, l'icône de sa cartouche et ses étincelles prennent cette couleur.
+- **Obtenir** : *Cartouche Téléportation* = Cartouche + perle de l'Ender (sans forme). La case Téléportation affiche un portail animé façon portail du Nether, dans la couleur de son réseau (violet par défaut, vert, orange ou bleu) ; l'icône de sa cartouche porte le même portail.
+- **Réseau de couleur** : chaque case Téléportation appartient à un réseau : **violet** (par défaut), **vert**, **orange** ou **bleu** ; le portail, l'icône de sa cartouche et ses étincelles prennent cette couleur.
 - **Utiliser** : un pion qui **termine son déplacement** sur une case Téléportation est envoyé sur une **autre case Téléportation de la même couleur** du même plateau (reliée par des chemins), au hasard ou à tour de rôle. Il tourne sur lui-même, rétrécit dans une spirale d'étincelles et réapparaît dans un « pop » ; tous lisent « 🌀 … est téléporté ! ». Passer sur la case ne fait rien. Un pion n'est jamais téléporté deux fois de suite.
 - Une case **seule de sa couleur** n'envoie personne ; le diagnostic du plateau le signale.
 - **Réglages** (dans le [menu de la cartouche](#cartouches)) : clic droit sur la case main vide (son interface s'ouvre avec le menu), ou clic droit dans le vide avec la cartouche en main :
