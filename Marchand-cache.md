@@ -83,9 +83,10 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 
 ## Costume de carton
 
-- **Obtenir** : aux **cisailles**, sur un Marchand caché ouvert qui a **déjà perdu son bandana** : sa boîte tombe sous forme de « Costume de carton » de la même matière que sa boîte (or, planches…).
-- Le marchand, choqué, s'enfuit s'il n'est pas attaché à une boutique. Sans boîte, il ne peut plus se cacher, mais il continue de vendre. **Une minute** plus tard, il se fabrique une nouvelle boîte avec le bloc sous ses pieds.
-- **Porter** : se porte comme un plastron (clic droit) : la boîte autour de la taille, les bras posés sur le bord.
+- **Obtenir** : aux **cisailles**, sur un Marchand caché ouvert qui a **déjà perdu son bandana** : on lui vole l'apparence de sa boîte, qui tombe sous forme de « Costume de carton » de la même matière (or, planches…).
+- Le marchand **garde sa boîte**, mais elle n'a plus de texture : elle s'affiche en damier violet et noir. Choqué, il se referme **20 s**, puis reprend ses habitudes (il se cache, il vend).
+- Le tondre à nouveau ne donne rien. Lui offrir un Costume de carton rend à sa boîte l'apparence de ce costume.
+- **Porter** : se porte comme un plastron (clic droit) : la boîte monte jusqu'en haut du torse, seuls la tête et le haut du buste dépassent, les bras sortent par les trous sur les côtés et de petites jambes dépassent dessous, comme le marchand.
 - **Se cacher** : accroupi, la boîte tombe au sol et se referme comme celle du marchand ; on ne voit plus que le bloc (pseudo compris), et on regarde le monde par le trou de la poignée.
 - Les monstres ne remarquent un joueur caché dans sa boîte que de tout près, et abandonnent leur poursuite.
 
@@ -127,7 +128,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 - **Clic droit** sur le marchand (ouvert ou fermé) : écran d'échange avec les offres de ses étals. Voir [[Boutiques|Boutiques]] pour l'installation, le stock et l'argent.
 - Un seul client à la fois (« Le marchand est occupé. »).
 - Sur le plateau, une [[Cartouche Boutique|Plateau-et-cases]] ouvre son écran au joueur dont le pion s'y arrête (marchand le plus proche, 32 blocs).
-- Clic droit avec une [[Clé du Marchand|Boutiques]], une laisse, des cisailles ou un bandana : action de l'objet à la place (cisailles : le bandana, puis la boîte, voir [Costume de carton](#costume-de-carton)).
+- Clic droit avec une [[Clé du Marchand|Boutiques]], une laisse, des cisailles ou un bandana : action de l'objet à la place (cisailles : le bandana d'abord, puis l'apparence de la boîte, voir [Costume de carton](#costume-de-carton) ; un Costume de carton lui rend une apparence).
 
 ## Astuces
 
