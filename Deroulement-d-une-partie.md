@@ -21,7 +21,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   - **Clic droit** : ouvre son tableau de bord à cinq onglets.
     - **État** : avant la partie, une liste de vérifications (plateau, pions sur les cases de départ, catalogue de mini-jeux, monnaies, tours) ; cliquer une ligne mène à l'onglet qui la règle, et « Lancer la partie » ne s'active que lorsque tout est prêt. Pendant la partie : le tour, l'étape, ce qui se passe et le joueur en tête ; à la fin, le podium et « Nouvelle partie ».
     - **Joueurs** : les pions dans l'ordre de jeu, leur joueur, leurs étoiles, leurs pièces et leur rang.
-    - **Mini-jeux** : l'emplacement du Catalogue de mini-jeux et ses pages (jouées, en cours, ou sans livre « Here we come ») ; « ! » rouge sur l'onglet s'il manque le catalogue.
+    - **Mini-jeux** : l'emplacement du Catalogue de mini-jeux et ses pages (jouées, en cours, ou « tuyaux manquants ») ; « ! » rouge sur l'onglet s'il manque le catalogue.
     - **Cartes** : les [cartes de partie](#boucle-de-partie-pilotée-par-redstone), lues de gauche à droite. Sans carte, la partie suit le nombre de tours des Réglages.
     - **Réglages** : l'objet compté comme **Étoile** (étoile du Nether par défaut) et comme **Pièce** (pépite d'or par défaut) : cliquer l'emplacement avec un objet pour le choisir (rien n'est pris), à main vide pour revenir au défaut ; et le nombre de tours (**1 à 50**), avant la partie.
     - Les étoiles et pièces d'un joueur sont ces objets dans son inventaire ; classement aux étoiles puis aux pièces, les égalités partagent le rang. Les [[boutiques|Boutiques]] peuvent vendre contre la Pièce.
@@ -60,8 +60,22 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 
 **Page de mini-jeu**
 - **Obtenir** (sans forme) : papier + teinture cyan.
-- **Plateformes** : clic droit sur une [[Plateforme de téléportation|Objets-divers]] = l'ajoute à la page (re-clic = retire).
-- **Éditeur** : clic droit, page en main.
+- **Tuyaux d'un mini-jeu** : page en main, clic sur l'embouchure d'un [[tuyau|Tuyaux]] pour le lier à la page (re-clic pour le délier). La couleur du tuyau donne son rôle :
+
+  | Couleur du tuyau | Rôle |
+  |---|---|
+  | vert | Joueurs |
+  | bleu | Équipe A |
+  | rouge | Équipe B |
+  | violet | Équipe C |
+  | orange | Équipe D |
+  | blanc ou verre | Spectateurs |
+  | noir | Entrée |
+  | jaune | Sortie |
+- Dans l'éditeur, l'onglet « Tuyaux » montre chaque tuyau lié comme une carte dans la colonne de son rôle : clic sur la carte pour passer au rôle suivant, glisser vers une autre colonne, clic droit pour délier. Sous les colonnes, la page indique ce qui manque pour chaque façon de jouer cochée.
+- Un mini-jeu n'est tiré que s'il a un tuyau pour chaque équipe de la façon de jouer (tuyaux Joueurs en chacun pour soi).
+- **Hors partie** : entrer dans un tuyau Entrée envoie vers les tuyaux Joueurs du mini-jeu, chacun à son tour ; cela coûte une perle de l'Ender en survie. Le tuyau Sortie ramène au tuyau Entrée, gratuitement.
+- **Éditeur** : clic droit dans le vide, page en main (onglets « Page » et « Tuyaux »).
 
   | Champ | Contenu |
   |---|---|
@@ -73,7 +87,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - Le contenu est gardé par le serveur. L'image apparaît dans l'infobulle de la page (inventaire, catalogue, Contrôleur de fête) et sur une grande carte à l'écran quand le mini-jeu est tiré, avec le compte à rebours, jusqu'au départ.
 - **Copies liées** : bouton « Copier » (contre une feuille de papier), ou page + papier à l'établi → une copie liée (« Copie liée » dans l'infobulle) ; modifier une copie les modifie toutes. « Délier » en fait une page à part, avec le même contenu.
 - Il faut pouvoir construire pour écrire sur une page (lecture seule en aventure et en spectateur). Les images sont enregistrées avec le nom de qui les a envoyées.
-- **Astuces** : la roulette ne tire que les pages qui acceptent les équipes du moment, et dont les plateformes ont assez de places.
+- **Astuces** : la roulette ne tire que les pages qui acceptent les équipes du moment et ont les tuyaux qu'il faut.
 
 ## Interface de partie
 
@@ -139,7 +153,7 @@ Quatre podiums : **classique**, **d'or**, **d'argent** et **de bronze**.
   - « un signal redstone termine le mini-jeu » : monter dessus ne fait rien.
 - **Redstone** : l'arrivée d'un joueur envoie une impulsion sur toutes les faces de chaque bloc de la colonne. Dans les deux modes, un signal reçu par n'importe quel bloc de la colonne termine le mini-jeu, et sa puissance désigne les gagnants :
   - des participants sont debout sur le podium : ce sont eux, quelle que soit la puissance ;
-  - sinon, mini-jeu par équipes : **1** = équipe A, **2** = équipe B ;
+  - sinon, mini-jeu par équipes : **1** = équipe A, **2** = équipe B, **3** = équipe C, **4** = équipe D ;
   - sinon, mini-jeu individuel : la puissance = le rang du joueur dans l'ordre de jeu (1 = le premier) ;
   - sinon (puissance plus grande que le nombre de joueurs, ou autre puissance en jeu par équipes) : le participant le plus proche du podium gagne, avec son équipe en jeu par équipes.
 - Un comparateur lit le nombre de joueurs présents sur le podium.
@@ -170,16 +184,17 @@ Quatre podiums : **classique**, **d'or**, **d'argent** et **de bronze**.
 | 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
 | 3 | Préparation | Crée la suite de la partie : les [cartes](#boucle-de-partie-pilotée-par-redstone) de l'onglet Cartes, ou sans carte les **manches** réglées (un tour par pion puis un mini-jeu), et la fin. « La fête peut commencer. » | 1 s après |
 | 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
-| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis téléportation des joueurs. | [Podium](#podiums) ou Contrôleur de pas |
+| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podium](#podiums) ou Contrôleur de pas |
 | 6 | Fin | « La partie est terminée ! » Les pions sont libérés. | un nouveau front redstone relance une partie |
 
 **Équipes du mini-jeu** (d'après la case où se trouve chaque pion)
-- case rouge = équipe A, case bleue = équipe B, toute autre case = neutre, placé dans l'une ou l'autre.
-- Seules les pages dont les plateformes accueillent ces équipes sont gardées ; une répartition est tirée au hasard (« Chacun pour soi » si pas d'équipe A).
+- **Équipe A** : les joueurs dont le pion est sur une case positive ; **Équipe B** : ceux sur une case négative, quel que soit leur nombre (1 contre 3 compris). Les joueurs sur une case neutre vont dans l'une ou l'autre.
+- À trois ou quatre joueurs, un mini-jeu à 3 ou 4 équipes se joue à un joueur par équipe.
+- Seules les pages dont les tuyaux accueillent ces équipes sont gardées ; une répartition est tirée au hasard (« Chacun pour soi » si pas d'équipe A).
 - Roulette de 12 à 19 titres de pages dans la barre d'action, puis le mini-jeu choisi en titre, avec la carte de sa page (image, compte à rebours).
 - Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
-- Après la roulette, un compte à rebours de **3 s** téléporte les joueurs sur les plateformes « Here we come » de leur équipe (« Partez ! ») ; à la fin du mini-jeu, ils reviennent là où ils étaient.
-- **Astuces** : le [[Livre « Here we go »|Objets-divers]] (mode « mini-jeu ») téléporte chaque joueur sur une plateforme « Here we come » de la page tirée, selon son équipe.
+- **Départ** : après la roulette et le compte à rebours de **3 s**, chaque joueur sort d'un tuyau de son rôle (« Partez ! ») ; s'il y en a plusieurs, les joueurs y passent l'un après l'autre, dans l'ordre des tours et dans l'ordre où les tuyaux ont été liés. Le public sort par les tuyaux Spectateurs.
+- **Retour** : à la fin, tout le monde revient là où il était. Entrer dans un tuyau Sortie pendant le mini-jeu ramène ce joueur tout de suite ; le mini-jeu continue pour les autres.
 
 **Pion absent** (non chargé, mort, ou propriétaire déconnecté)
 - Son tour l'attend **60 s** (rappel toutes les 5 s) ; s'il revient à temps, le tour se joue.

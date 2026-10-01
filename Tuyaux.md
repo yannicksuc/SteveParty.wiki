@@ -27,3 +27,13 @@ Des tuyaux façon Mario : on entre par une embouchure et on ressort par une autr
 - Une chute d'au moins **3 blocs** sur une embouchure y fait toujours entrer, sans dégâts. On ne retombe pas dans l'embouchure dont on vient de sortir : il faut d'abord s'en éloigner.
 - **Bout bouché** : il est envoyé à l'embouchure la plus proche d'un autre tuyau **de la même couleur**, à **100 blocs** au plus. Le plastique opaque et à hublot d'une même couleur comptent comme une seule couleur ; le verre et chaque verre teinté comme la leur.
 - S'il n'y en a aucune, ou si elle est bouchée par un bloc, il refait le chemin en sens inverse et ressort par où il est entré.
+
+## Perle de l'Ender
+
+- Un voyage par tuyau est **gratuit** jusqu'à 100 blocs, dans la même dimension et vers un chunk chargé.
+- Au-delà, vers une autre dimension ou un chunk non chargé, il coûte **une perle de l'Ender** prise dans l'inventaire du joueur ; sans perle, le voyageur revient par où il est entré.
+- Gratuit en créatif et pour les joueurs d'un mini-jeu de partie. Les créatures et les objets ne font pas de voyage payant.
+
+## Tuyaux de mini-jeu
+
+Liés à une Page de mini-jeu, les tuyaux font entrer et sortir les joueurs d'un mini-jeu ; leur couleur donne leur rôle (Joueurs, équipes, Spectateurs, Entrée, Sortie). Voir [[Déroulement d'une partie|Deroulement-d-une-partie]].
