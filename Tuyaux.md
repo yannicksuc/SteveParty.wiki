@@ -25,8 +25,8 @@ Des tuyaux façon Mario : on entre par une embouchure et on ressort par une autr
 - Le voyageur rétrécit, file dans le tuyau (qui gonfle sur son passage) et **ressort**, à la même vitesse, par une autre extrémité du réseau choisie au hasard.
 - Dans un tuyau, le voyageur file tête la première (les animaux museau en avant) en suivant chaque virage en douceur, s'étire avec la vitesse, s'écrase dans les coudes et rebondit en sortant.
 - Une chute d'au moins **3 blocs** sur une embouchure y fait toujours entrer, sans dégâts. On ne retombe pas dans l'embouchure dont on vient de sortir : il faut d'abord s'en éloigner.
-- **Bout bouché** : il est envoyé à l'embouchure la plus proche d'un autre tuyau **de la même couleur**, à **100 blocs** au plus. Le plastique opaque et à hublot d'une même couleur comptent comme une seule couleur ; le verre et chaque verre teinté comme la leur.
-- S'il n'y en a aucune, ou si elle est bouchée par un bloc, il refait le chemin en sens inverse et ressort par où il est entré.
+- **Bout bouché** : il envoie à l'embouchure la plus proche d'un autre tuyau **de la même couleur** : gratuitement jusqu'à **100 blocs**. S'il n'y en a aucune dans ce rayon, un joueur est envoyé à la plus proche embouchure chargée de la même couleur, quelle que soit la distance, contre une perle de l'Ender (voir [Perle de l'Ender](#perle-de-lender)). Sans embouchure possible, ou sans perle, il refait le chemin en sens inverse.
+- Le plastique opaque et à hublot d'une même couleur comptent comme une seule couleur ; le verre et chaque verre teinté comme la leur.
 
 ## Perle de l'Ender
 

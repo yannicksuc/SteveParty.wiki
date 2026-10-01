@@ -2,10 +2,6 @@
 
 Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois](#bloc-de-villageois), chaussures, ventouse, clé, boule de grenat, enchantement Maître du jeu, catalogue.
 
-<img src="media/divers-hero.jpg" width="660">
-
-*Looting Box, Bloc de villageois, chaussures de triple saut.*
-
 | Objet | En bref | Obtenir |
 |---|---|---|
 | Boîte à butin (Looting Box) | lâche des objets quand on la frappe en sautant | établi |
