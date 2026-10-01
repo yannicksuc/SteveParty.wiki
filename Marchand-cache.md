@@ -18,6 +18,19 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 - Aussi dans l'onglet créatif du mod. Pas de recette.
 - Le bloc tombe comme du sable, se casse à la main en 1,5 s (il supplie) et se ramasse avec son villageois dedans ; un piston collant l'en fait ressortir. Il est vivant : ~70 réactions, voir [Bloc de villageois](Objets-divers#bloc-de-villageois).
 
+**Œuf d'apparition de Marchand caché**
+
+- Fait apparaître un marchand dans une boîte tirée au hasard : chaque **ligne** de la liste a la même chance, puis un bloc est tiré dans son groupe (liste : `data/steveparty/hiding_trader/box_blocks.json`).
+
+  | Famille | Lignes de la liste (« · » sépare les lignes ; un groupe = une ligne) |
+  |---|---|
+  | Nature | bloc de champignon rouge · nylium carmin · bloc d'herbe · bloc de mousse · blocs de corail (groupe) · citrouille sculptée · nid d'abeilles · botte de foin · pastèque |
+  | Couleurs | laines (groupe) · terres cuites émaillées, 16 couleurs (groupe) |
+  | Bois | bûches de l'Overworld + tiges carmin et biscornue (groupe) · planches (groupe) |
+  | Pierre | pierres taillées · pierre · tuf ciselé · briques de prismarine · pilier de purpur · pierre de l'End |
+  | Minerais | blocs de fer, or, émeraude, redstone, diamant, lapis-lazuli, cuivre, netherite, charbon (groupe) · cuivre ciselé, 4 oxydations (groupe) |
+  | Ateliers | bibliothèque · métier à tisser · fourneau · haut fourneau · table de forgeron · table d'archerie · table de cartographie · bloc musical · établi · tonneau (debout) |
+
 **2. La chute**
 
 - Posez le Bloc de villageois **sur le bloc à imiter**, puis **tombez dessus** de assez haut : les deux blocs disparaissent et un Marchand caché apparaît, déguisé en ce bloc, tourné vers vous.
@@ -84,11 +97,11 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 ## Costume de carton
 
 - **Obtenir** : aux **cisailles**, sur un Marchand caché ouvert qui a **déjà perdu son bandana** : on lui vole l'apparence de sa boîte, qui tombe sous forme de « Costume de carton » de la même matière (or, planches…).
-- Le marchand **garde sa boîte**, mais elle n'a plus de texture : elle s'affiche en damier violet et noir. Choqué, il se referme **20 s**, puis reprend ses habitudes (il se cache, il vend).
-- Le tondre à nouveau ne donne rien. Lui offrir un Costume de carton rend à sa boîte l'apparence de ce costume.
-- **Porter** : le costume se porte comme un plastron (clic droit) : la boîte monte jusqu'au menton, seule la tête dépasse, les bras sortent par les trous sur les côtés et pendent le long de la boîte, et de petites jambes dépassent dessous, comme le marchand.
-- **Se cacher** : accroupi, la boîte tombe au sol et se referme comme celle du marchand ; on ne voit plus que le bloc (pseudo compris), et on regarde le monde par le trou de la poignée.
-- Les monstres ne remarquent un joueur caché dans sa boîte que de tout près, et abandonnent leur poursuite.
+- Le marchand **garde sa boîte**, mais elle s'affiche désormais en damier violet et noir. Choqué, il se referme **20 s**, puis reprend ses habitudes (il se cache, il vend). Le tondre à nouveau ne donne rien.
+- **Lui rendre une apparence** : clic droit sur lui avec un Costume de carton ou avec un **bloc plein** en main : il en fait sa nouvelle boîte, au lieu d'ouvrir sa boutique.
+- **Porter** : le costume se porte comme un plastron (clic droit) : la boîte monte jusqu'au menton, les bras sortent par les trous sur les côtés. Les Marchands cachés prennent celui qui le porte pour l'un des leurs et ne réagissent pas à sa présence.
+- **Se cacher** : accroupi, le joueur s'enfonce dans la boîte, qui tombe au sol et se referme : on ne voit plus qu'un bloc, sans nom au-dessus, et de l'intérieur on regarde par une fente rectangulaire.
+- Les monstres ne remarquent un joueur caché que de tout près, et abandonnent leur poursuite.
 
 ## Petites animations
 
@@ -128,7 +141,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 - **Clic droit** sur le marchand (ouvert ou fermé) : écran d'échange avec les offres de ses étals. Voir [[Boutiques|Boutiques]] pour l'installation, le stock et l'argent.
 - Un seul client à la fois (« Le marchand est occupé. »).
 - Sur le plateau, une [[Cartouche Boutique|Plateau-et-cases]] ouvre son écran au joueur dont le pion s'y arrête (marchand le plus proche, 32 blocs).
-- Clic droit avec une [[Clé du Marchand|Boutiques]], une laisse, des cisailles ou un bandana : action de l'objet à la place (cisailles : le bandana d'abord, puis l'apparence de la boîte, voir [Costume de carton](#costume-de-carton) ; un Costume de carton lui rend une apparence).
+- Clic droit avec une [[Clé du Marchand|Boutiques]], une laisse, des cisailles ou un bandana : action de l'objet à la place (cisailles : le bandana d'abord, puis l'apparence de la boîte, voir [Costume de carton](#costume-de-carton) ; sur un marchand à la boîte en damier, un Costume de carton ou un bloc plein lui rend une apparence).
 
 ## Astuces
 
