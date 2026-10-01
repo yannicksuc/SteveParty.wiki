@@ -23,5 +23,7 @@ Des tuyaux façon Mario : on entre par une embouchure et on ressort par une autr
 
 - **Entrer** par une embouchure : clic droit dessus, s'accroupir devant elle (ou dedans), ou y tomber ou voler assez vite, sans dégâts. Les mobs, les [[pions|Pions]] et les objets y entrent en tombant dedans.
 - Le voyageur rétrécit, file dans le tuyau (qui gonfle sur son passage) et **ressort**, à la même vitesse, par une autre extrémité du réseau choisie au hasard.
+- Dans un tuyau, le voyageur file tête la première (les animaux museau en avant) en suivant chaque virage en douceur, s'étire avec la vitesse, s'écrase dans les coudes et rebondit en sortant.
+- Une chute d'au moins **3 blocs** sur une embouchure y fait toujours entrer, sans dégâts. On ne retombe pas dans l'embouchure dont on vient de sortir : il faut d'abord s'en éloigner.
 - **Bout bouché** : il est envoyé à l'embouchure la plus proche d'un autre tuyau **de la même couleur**, à **100 blocs** au plus. Le plastique opaque et à hublot d'une même couleur comptent comme une seule couleur ; le verre et chaque verre teinté comme la leur.
 - S'il n'y en a aucune, ou si elle est bouchée par un bloc, il refait le chemin en sens inverse et ressort par où il est entré.
