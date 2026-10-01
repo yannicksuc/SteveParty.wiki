@@ -39,7 +39,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | Page | En bref |
 |---|---|
 | [Boutiques](Boutiques) | Étal, caisse enregistreuse et clé de commerçant : tenir une boutique. |
-| [Marchand caché](Marchand-cache) | Le villageois caché dans un carton qui vend les offres de votre boutique, et son bandana. |
+| [Marchand en carton](Marchand-en-carton) | Le villageois caché dans un carton qui vend les offres de votre boutique, et son bandana. |
 
 **Mula**
 

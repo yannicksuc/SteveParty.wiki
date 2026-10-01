@@ -59,8 +59,14 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - **Utiliser** : clic droit dans le vide → 91 emplacements, **pages de mini-jeu uniquement**. Puis l'insérer dans le Contrôleur de fête.
 
 **Page de mini-jeu**
-- **Obtenir** (sans forme) : papier + teinture cyan.
-- **Tuyaux d'un mini-jeu** : page en main, clic sur l'embouchure d'un [[tuyau|Tuyaux]] pour le lier à la page (re-clic pour le délier). La couleur du tuyau donne son rôle :
+- **Obtenir** : 4 pages. Une page neuve ne coche que « Chacun pour soi » ; les autres façons de jouer se cochent dans l'éditeur.
+
+  | | | |
+  |---|---|---|
+  | | papier | |
+  | papier | [Cartouche](Plateau-et-cases#cartouches) | papier |
+  | | papier | |
+- **Tuyaux d'un mini-jeu** : page en main, clic sur l'embouchure d'un [[tuyau|Tuyaux]] pour le lier ou le délier : même son et même message que pour une cartouche, et les tuyaux liés brillent tant que la page est en main. La couleur du tuyau donne son rôle :
 
   | Couleur du tuyau | Rôle |
   |---|---|
@@ -72,15 +78,22 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | blanc ou verre | Spectateurs |
   | noir | Entrée |
   | jaune | Sortie |
-- Dans l'éditeur, l'onglet « Tuyaux » montre chaque tuyau lié comme une carte dans la colonne de son rôle : clic sur la carte pour passer au rôle suivant, glisser vers une autre colonne, clic droit pour délier. Sous les colonnes, la page indique ce qui manque pour chaque façon de jouer cochée.
-- Un mini-jeu n'est tiré que s'il a un tuyau pour chaque équipe de la façon de jouer (tuyaux Joueurs en chacun pour soi).
-- **Hors partie** : entrer dans un tuyau Entrée envoie vers les tuyaux Joueurs du mini-jeu ; le tuyau Sortie ramène au tuyau Entrée.
+- **Onglet « Tuyaux »** de l'éditeur : chaque tuyau lié est une carte dans la colonne de son rôle, avec une marque à la couleur du tuyau (une fenêtre pour un tuyau à hublot, moitié damier pour le verre). Glisser une carte vers une autre colonne change son rôle ; clic droit la délie ; clic pour repérer le tuyau : il clignote dans le monde pendant **5 s**. Le petit bouton carré de chaque colonne choisit comment ses tuyaux sont utilisés : « L'un après l'autre » ou « Au hasard ».
+- Un « ! » apparaît sur une façon de jouer quand il lui manque des tuyaux, et le mini-jeu n'est alors pas tiré pour elle :
+
+  | Façon de jouer | Tuyaux demandés |
+  |---|---|
+  | Chacun pour soi | Joueurs (vert) |
+  | 2 équipes | Équipe A (bleu) + Équipe B (rouge) |
+  | 3 équipes | A, B + Équipe C (violet) |
+  | 4 équipes | A, B, C + Équipe D (orange) |
+- **Hors partie** : on entre dans le mini-jeu par un [Tuyau doré de mini-jeu](Tuyaux#tuyaux-dorés-de-mini-jeu) programmé avec la page.
 - **Éditeur** : clic droit dans le vide, page en main (onglets « Page » et « Tuyaux »).
 
   | Champ | Contenu |
   |---|---|
   | Titre | affiché par la roulette |
-  | Description | but, règles, astuces |
+  | Description | but, règles, astuces. Mise en forme simple : les boutons au-dessus du champ écrivent un code (`&l` gras, `&o` italique, `&c` `&6` `&a` `&b` couleurs, `&r` retour au texte normal) |
   | Image | bouton « Choisir une image… » ou fichier PNG / JPEG déposé sur la fenêtre ; réduite à 640 × 360 au plus |
   | Type de mini-jeu | « Chacun pour soi », « 2 équipes », « 3 équipes », « 4 équipes » (plusieurs cases possibles) |
   | Joueurs | nombre min / max |
@@ -194,6 +207,7 @@ Quatre podiums : **classique**, **d'or**, **d'argent** et **de bronze**.
 - Roulette de 12 à 19 titres de pages dans la barre d'action, puis le mini-jeu choisi en titre, avec la carte de sa page (image, compte à rebours).
 - Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
 - **Départ** : après la roulette et le compte à rebours de **3 s**, chaque joueur sort d'un tuyau de son rôle (« Partez ! ») ; s'il y en a plusieurs, les joueurs y passent l'un après l'autre, dans l'ordre des tours et dans l'ordre où les tuyaux ont été liés. Le public sort par les tuyaux Spectateurs.
+- **Début du mini-jeu** : le titre du mini-jeu s'affiche en grand à l'écran, et le tchat des joueurs et du public reçoit le titre et, s'il y en a une, la description.
 - **Retour** : à la fin, tout le monde revient là où il était. Entrer dans un tuyau Sortie pendant le mini-jeu ramène ce joueur tout de suite ; le mini-jeu continue pour les autres.
 
 **Pion absent** (non chargé, mort, ou propriétaire déconnecté)

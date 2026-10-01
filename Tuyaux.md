@@ -32,3 +32,25 @@ Des tuyaux façon Mario : on entre par une embouchure et on ressort par une autr
 ## Tuyaux de mini-jeu
 
 Liés à une Page de mini-jeu, les tuyaux font entrer et sortir les joueurs d'un mini-jeu ; leur couleur donne leur rôle (Joueurs, équipes, Spectateurs, Entrée, Sortie). Voir [[Déroulement d'une partie|Deroulement-d-une-partie]].
+
+## Tuyaux dorés de mini-jeu
+
+| Tuyau | Obtenir | Portée |
+|---|---|---|
+| **Tuyau doré de mini-jeu** | `O O` / `OPO` / `O O` : 6 lingots d'or, 1 papier au centre → 1 | 100 blocs |
+| **Super tuyau doré de mini-jeu** | Tuyau doré + 1 [Super étoile](Etoiles) (sans forme) | toute sa dimension |
+| **Méga tuyau doré de mini-jeu** | Super tuyau doré + 2 Super étoiles + 1 œil de l'Ender (sans forme) | toutes les dimensions |
+
+- Un tuyau doré est un tuyau comme les autres qu'on **programme avec une Page de mini-jeu** : clic dessus avec la page, elle se pose dans son encoche ; clic sur la page pour la reprendre. Sans page, il se comporte comme un tuyau ordinaire.
+- C'est **l'entrée du mini-jeu hors partie**. Reliez-lui des tuyaux de couleur : qui entre par une embouchure…
+
+  | Embouchure | Ressort par un tuyau |
+  |---|---|
+  | verte | Joueurs |
+  | bleue | Équipe A |
+  | rouge | Équipe B |
+  | violette | Équipe C |
+  | orange | Équipe D |
+  | blanche ou en verre | Spectateurs |
+- Qui entre directement dans le tuyau doré, ou par une couleur sans tuyau sur la page, arrive par les tuyaux Entrée (noirs), sinon Spectateurs, sinon Joueurs puis les équipes.
+- Le tuyau **Sortie** ramène à l'embouchure par laquelle on est entré.

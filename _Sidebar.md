@@ -11,7 +11,7 @@
 
 **Commerce**
 - [[Boutiques|Boutiques]]
-- [[Marchand caché|Marchand-cache]]
+- [[Marchand en carton|Marchand-en-carton]]
 
 **Mula**
 - [[Mula|Mula]]

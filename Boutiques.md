@@ -1,6 +1,6 @@
 # Boutiques
 
-Tenez une vraie boutique : un [[Marchand caché|Marchand-cache]] vend les offres de vos étals, puise dans vos coffres et range l'argent dans vos caisses.
+Tenez une vraie boutique : un [[Marchand en carton|Marchand-en-carton]] vend les offres de vos étals, puise dans vos coffres et range l'argent dans vos caisses.
 
 <p>
 <img src="media/boutiques-ensemble.jpg" width="640" alt="Une boutique complète : marchand, étal, coffre et caisse">
@@ -10,7 +10,7 @@ Tenez une vraie boutique : un [[Marchand caché|Marchand-cache]] vend les offres
 
 | Pièce | Rôle |
 |---|---|
-| [Marchand caché](Marchand-cache) | Le vendeur : clic droit dessus pour acheter. |
+| [Marchand en carton](Marchand-en-carton) | Le vendeur : clic droit dessus pour acheter. |
 | Étal du marchand | Les offres : prix et marchandise. |
 | Coffre, tonneau… (tout bloc à inventaire) | Le stock : c'est là que la marchandise est prise. |
 | Caisse enregistreuse | L'argent : les paiements y arrivent. |
@@ -98,4 +98,4 @@ Tenez une vraie boutique : un [[Marchand caché|Marchand-cache]] vend les offres
 
 - Le marchand n'ouvre son écran que s'il a **au moins un coffre de stock lié** et **au moins une offre** sur un étal lié.
 - Une boutique **sans propriétaire** n'est pas protégée : n'importe qui peut casser ses blocs (le contenu tombe au sol).
-- Voir aussi : [[Marchand caché|Marchand-cache]] pour obtenir un marchand et tout sur son carton.
+- Voir aussi : [[Marchand en carton|Marchand-en-carton]] pour obtenir un marchand et tout sur son carton.

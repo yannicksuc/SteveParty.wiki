@@ -160,8 +160,8 @@ Accroupi + molette et les teintures sur la case marchent toujours.
 Transforme une case en arrêt boutique, façon Mario Party.
 
 - **Dans un Point de déclenchement** (il devient un cristal jaune) : tout pion qui passe s'arrête. Le point ne compte toujours pas comme une case.
-- **Dans une Tuile** : la boutique ne s'ouvre que si un pion y **termine** son déplacement. La case Boutique montre le Marchand caché qui sort la tête de son carton ouvert (bandana, sourcil, yeux et nez au-dessus du bord, ruban adhésif sur le devant, rabats ouverts), dans le jaune de sa cartouche ; sur une petite case, une tête plus petite au-dessus du carton.
-- Le joueur du pion reçoit alors, où qu'il soit, l'écran d'échange du **marchand le plus proche** (un [[Marchand caché|Marchand-cache]] qui possède des étals, à moins de **32 blocs**), qui brille et scintille pour tout le monde. Pendant une partie, le tour attend la fin des achats ; les autres joueurs voient « … fait ses achats… ».
+- **Dans une Tuile** : la boutique ne s'ouvre que si un pion y **termine** son déplacement. La case Boutique montre le Marchand en carton qui sort la tête de son carton ouvert (bandana, sourcil, yeux et nez au-dessus du bord, ruban adhésif sur le devant, rabats ouverts), dans le jaune de sa cartouche ; sur une petite case, une tête plus petite au-dessus du carton.
+- Le joueur du pion reçoit alors, où qu'il soit, l'écran d'échange du **marchand le plus proche** (un [[Marchand en carton|Marchand-en-carton]] qui possède des étals, à moins de **32 blocs**), qui brille et scintille pour tout le monde. Pendant une partie, le tour attend la fin des achats ; les autres joueurs voient « … fait ses achats… ».
 - **Achats** : jusqu'à N objets (**1** par défaut ; accroupi + molette avec la cartouche en main, de **1 à 9** ; c'est la cartouche qui fixe ce nombre). Bouton « Ne rien acheter » (« J'ai fini » après un achat) ; fermer l'écran revient au même.
 - **Jamais bloqué** : sans choix, la boutique ferme au bout de **60 s** (règle de jeu `stevepartyShopStopSeconds`, 5 à 600) ; si le joueur se déconnecte, meurt ou change de monde, le pion repart.
 - **Imposer un marchand** : origine de la [Clé](#relier-les-cases) sur la case, puis clic sur le marchand, un de ses étals ou une de ses caisses (recliquer le même revient au plus proche).
@@ -346,4 +346,4 @@ La Clé a **3 modes**, affichés dans son nom et son info-bulle : Tracé → Éd
   | départ | petite fanfare, étincelles | « ★ … revient sur la case départ ! » |
   | Stop | arrêt net en deux tons | « ✋ Stop ! … doit s'arrêter ici » |
   | autre | confirmation en deux notes | « … s'arrête sur une case » |
-- **Hors partie** : un joueur ou un pion qui arrive sur une nouvelle case fait juste un « plop » discret.
+- **Hors partie** : un pion qui arrive sur une nouvelle case fait juste un « plop » discret. Un joueur qui marche sur une case ne fait aucun son.

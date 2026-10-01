@@ -1,4 +1,4 @@
-# Marchand caché
+# Marchand en carton
 
 Un villageois caché dans un carton déguisé en bloc : il sort la tête quand un joueur approche et vend les offres de votre [[boutique|Boutiques]].
 
@@ -18,9 +18,9 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 - Aussi dans l'onglet créatif du mod. Pas de recette.
 - Le bloc tombe comme du sable, se casse à la main en 1,5 s (il supplie) et se ramasse avec son villageois dedans ; un piston collant l'en fait ressortir. Il est vivant : ~70 réactions, voir [Bloc de villageois](Objets-divers#bloc-de-villageois).
 
-**Œuf d'apparition de Marchand caché** <img src="media/marchand-icone-oeuf.png" width="32" alt="Œuf d'apparition de Marchand caché">
+**Œuf d'apparition de Marchand en carton** <img src="media/marchand-icone-oeuf.png" width="32" alt="Œuf d'apparition de Marchand en carton">
 
-- Fait apparaître un marchand dans une boîte tirée au hasard : chaque **ligne** de la liste a la même chance, puis un bloc est tiré dans son groupe (liste : `data/steveparty/hiding_trader/box_blocks.json`).
+- Fait apparaître un marchand dans une boîte tirée au hasard : chaque **ligne** de la liste a la même chance, puis un bloc est tiré dans son groupe (liste : `data/steveparty/boxed_trader/box_blocks.json`).
 
   | Famille | Lignes de la liste (« · » sépare les lignes ; un groupe = une ligne) |
   |---|---|
@@ -33,8 +33,8 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 
 **2. La chute**
 
-- Posez le Bloc de villageois **sur le bloc à imiter**, puis **tombez dessus** de assez haut : les deux blocs disparaissent et un Marchand caché apparaît, déguisé en ce bloc, tourné vers vous.
-- C'est un marchand caché neutre, qui vend avec le système de [[boutique|Boutiques]] (étals, coffres de stock, Clé du Marchand). Le villageois écrasé, lui, disparaît avec le bloc : ses échanges et son métier ne passent pas au marchand.
+- Posez le Bloc de villageois **sur le bloc à imiter**, puis **tombez dessus** de assez haut : les deux blocs disparaissent et un Marchand en carton apparaît, déguisé en ce bloc, tourné vers vous.
+- C'est un marchand en carton neutre, qui vend avec le système de [[boutique|Boutiques]] (étals, coffres de stock, Clé du Marchand). Le villageois écrasé, lui, disparaît avec le bloc : ses échanges et son métier ne passent pas au marchand.
 - Hauteur de chute minimale = **10 + 2 × dureté** du bloc sous le Bloc de villageois :
 
   | Bloc à imiter | Chute minimale |
@@ -48,7 +48,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
   | Obsidienne (50) | 110 blocs |
 
 - Conditions : le bloc à imiter est un **cube plein** et cassable (pas de bedrock, barrière…), vous n'êtes **ni en aventure ni en spectateur**, et vous avez le droit de modifier cet endroit (protection du spawn, bordure du monde).
-- En commande : `/summon steveparty:hiding_trader ~ ~ ~ {blockState:'{"Name":"minecraft:hay_block"}'}` (sans `blockState`, il est déguisé en bloc d'or).
+- En commande : `/summon steveparty:boxed_trader ~ ~ ~ {blockState:'{"Name":"minecraft:hay_block"}'}` (sans `blockState`, il est déguisé en bloc d'or).
 
 ## Le carton
 
@@ -96,10 +96,10 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 
 ## Costume de carton
 
-- **Obtenir** : aux **cisailles**, sur un Marchand caché ouvert qui a **déjà perdu son bandana** : on lui vole l'apparence de sa boîte, qui tombe sous forme de « Costume de carton » de la même matière (or, planches…).
+- **Obtenir** : aux **cisailles**, sur un Marchand en carton ouvert qui a **déjà perdu son bandana** : on lui vole l'apparence de sa boîte, qui tombe sous forme de « Costume de carton » de la même matière (or, planches…). Un costume qui ne vient pas d'un marchand (onglet créatif) a l'apparence d'une **ruche**.
 - Le marchand **garde sa boîte**, mais elle s'affiche désormais en damier violet et noir. Choqué, il se referme **20 s**, puis reprend ses habitudes (il se cache, il vend). Le tondre à nouveau ne donne rien.
 - **Lui rendre une apparence** : clic droit sur lui avec un Costume de carton ou avec un **bloc plein** en main : il en fait sa nouvelle boîte, au lieu d'ouvrir sa boutique.
-- **Porter** : le costume se porte comme un plastron (clic droit) : la boîte monte jusqu'au menton, les bras sortent par les trous sur les côtés. Les Marchands cachés prennent celui qui le porte pour l'un des leurs et ne réagissent pas à sa présence.
+- **Porter** : le costume se porte comme un plastron (clic droit) : la boîte monte jusqu'au menton, les bras sortent par les trous sur les côtés. Les Marchands en carton prennent celui qui le porte pour l'un des leurs et ne réagissent pas à sa présence.
 - **Se cacher** : accroupi, le joueur s'enfonce dans la boîte, qui tombe au sol et se referme : on ne voit plus qu'un bloc, sans nom au-dessus, et de l'intérieur on regarde par une fente rectangulaire.
 - Les monstres ne remarquent un joueur caché que de tout près, et abandonnent leur poursuite.
 

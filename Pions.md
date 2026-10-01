@@ -43,7 +43,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
 - **Immobile et muet** : pas d'IA, aucun son, aucune animation au repos (pattes et tête au repos). Il ne se tourne que dans la direction où le plateau le déplace.
 - Ne se pousse pas, ne se tient pas en laisse, ne pond pas d'œufs et ne lâche pas d'écailles.
 - **Nourrir ou échanger ne fait rien** (pas de cœurs, pas d'écran d'échange d'un villageois). Tondre, brosser, traire marchent toujours.
-- Mula ou [[Marchand caché|Marchand-cache]] en pion : ni danse, ni voix, ni animation ; le marchand reste sorti de son carton et ne vend rien.
+- Mula ou [[Marchand en carton|Marchand-en-carton]] en pion : ni danse, ni voix, ni animation ; le marchand reste sorti de son carton et ne vend rien.
 - **Redevenir un mob** (op) : `/data merge entity <mob> {Tokenized:0b}` : il retrouve son IA et sa voix.
 
 ## Nom, couleur et socle

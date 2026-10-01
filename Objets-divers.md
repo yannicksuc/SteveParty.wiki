@@ -5,7 +5,7 @@ Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois
 | Objet | En bref | Obtenir |
 |---|---|---|
 | Boîte à butin (Looting Box) | lâche des objets quand on la frappe en sautant | établi |
-| Bloc de villageois | villageois écrasé, vivant, ~70 réactions ; donne un [Marchand caché](Marchand-cache) | piston |
+| Bloc de villageois | villageois écrasé, vivant, ~70 réactions ; donne un [Marchand en carton](Marchand-en-carton) | piston |
 | Chaussures de triple saut | 2e et 3e sauts plus hauts | établi |
 | Ventouse (Plunger) | rend un mob muet | établi |
 | Clé (Wrench) | relie les cases, montre le plateau, ouvre les blocs à cartouches | établi |
@@ -45,7 +45,7 @@ Un villageois écrasé en bloc, vivant : il garde le villageois dedans et réagi
 - **Casser** : sans outil, mais **1,5 s** à la main : il supplie, tremble, pleure, puis fait ses adieux et son petit fantôme s'envole. Il tombe en objet qui garde le villageois.
 - **Utiliser**
   - Tombe comme du sable. Parle au joueur le plus proche (10 blocs) : posé, sous l'eau, en feu, en hauteur, entouré d'herbe ou de pierre.
-  - Tomber dessus d'au moins **10 blocs** (+2 blocs par point de dureté du bloc plein en dessous : pierre 13, obsidienne 110) casse les deux blocs et révèle un [[Marchand caché|Marchand-cache]]. Pas en aventure ni en spectateur. C'est un marchand neutre (système de [[boutique|Boutiques]]) : le villageois écrasé ne passe pas au marchand. Ses données ne restent que dans le bloc (reposé, ou libéré par un piston collant).
+  - Tomber dessus d'au moins **10 blocs** (+2 blocs par point de dureté du bloc plein en dessous : pierre 13, obsidienne 110) casse les deux blocs et révèle un [[Marchand en carton|Marchand-en-carton]]. Pas en aventure ni en spectateur. C'est un marchand neutre (système de [[boutique|Boutiques]]) : le villageois écrasé ne passe pas au marchand. Ses données ne restent que dans le bloc (reposé, ou libéré par un piston collant).
 
 ### Réactions
 
