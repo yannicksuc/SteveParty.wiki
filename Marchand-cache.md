@@ -86,7 +86,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 - **Obtenir** : aux **cisailles**, sur un Marchand caché ouvert qui a **déjà perdu son bandana** : on lui vole l'apparence de sa boîte, qui tombe sous forme de « Costume de carton » de la même matière (or, planches…).
 - Le marchand **garde sa boîte**, mais elle n'a plus de texture : elle s'affiche en damier violet et noir. Choqué, il se referme **20 s**, puis reprend ses habitudes (il se cache, il vend).
 - Le tondre à nouveau ne donne rien. Lui offrir un Costume de carton rend à sa boîte l'apparence de ce costume.
-- **Porter** : se porte comme un plastron (clic droit) : la boîte monte jusqu'en haut du torse, seuls la tête et le haut du buste dépassent, les bras sortent par les trous sur les côtés et de petites jambes dépassent dessous, comme le marchand.
+- **Porter** : le costume se porte comme un plastron (clic droit) : la boîte monte jusqu'au menton, seule la tête dépasse, les bras sortent par les trous sur les côtés et pendent le long de la boîte, et de petites jambes dépassent dessous, comme le marchand.
 - **Se cacher** : accroupi, la boîte tombe au sol et se referme comme celle du marchand ; on ne voit plus que le bloc (pseudo compris), et on regarde le monde par le trou de la poignée.
 - Les monstres ne remarquent un joueur caché dans sa boîte que de tout près, et abandonnent leur poursuite.
 
