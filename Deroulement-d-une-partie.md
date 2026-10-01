@@ -60,8 +60,20 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 
 **Page de mini-jeu**
 - **Obtenir** (sans forme) : papier + teinture cyan.
-- **Utiliser** : clic droit sur une [[Plateforme de téléportation|Objets-divers]] = l'ajoute à la page (re-clic = retire). Renommez la page à l'enclume : son nom s'affiche pendant le tirage.
-- **Astuces** : la page n'est jouable que si ses plateformes ont assez de places pour les équipes du moment.
+- **Plateformes** : clic droit sur une [[Plateforme de téléportation|Objets-divers]] = l'ajoute à la page (re-clic = retire).
+- **Éditeur** : clic droit, page en main.
+
+  | Champ | Contenu |
+  |---|---|
+  | Titre | affiché par la roulette |
+  | Description | but, règles, astuces |
+  | Image | bouton « Choisir une image… » ou fichier PNG / JPEG déposé sur la fenêtre ; réduite à 640 × 360 au plus |
+  | Type de mini-jeu | « Chacun pour soi », « 2 équipes », « 3 équipes », « 4 équipes » (plusieurs cases possibles) |
+  | Joueurs | nombre min / max |
+- Le contenu est gardé par le serveur. L'image apparaît dans l'infobulle de la page (inventaire, catalogue, Contrôleur de fête) et sur une grande carte à l'écran quand le mini-jeu est tiré, avec le compte à rebours, jusqu'au départ.
+- **Copies liées** : bouton « Copier » (contre une feuille de papier), ou page + papier à l'établi → une copie liée (« Copie liée » dans l'infobulle) ; modifier une copie les modifie toutes. « Délier » en fait une page à part, avec le même contenu.
+- Il faut pouvoir construire pour écrire sur une page (lecture seule en aventure et en spectateur). Les images sont enregistrées avec le nom de qui les a envoyées.
+- **Astuces** : la roulette ne tire que les pages qui acceptent les équipes du moment, et dont les plateformes ont assez de places.
 
 ## Interface de partie
 
@@ -164,7 +176,7 @@ Quatre podiums : **classique**, **d'or**, **d'argent** et **de bronze**.
 **Équipes du mini-jeu** (d'après la case où se trouve chaque pion)
 - case rouge = équipe A, case bleue = équipe B, toute autre case = neutre, placé dans l'une ou l'autre.
 - Seules les pages dont les plateformes accueillent ces équipes sont gardées ; une répartition est tirée au hasard (« Chacun pour soi » si pas d'équipe A).
-- Roulette de 12 à 19 noms dans la barre d'action, puis le mini-jeu choisi en titre.
+- Roulette de 12 à 19 titres de pages dans la barre d'action, puis le mini-jeu choisi en titre, avec la carte de sa page (image, compte à rebours).
 - Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
 - Après la roulette, un compte à rebours de **3 s** téléporte les joueurs sur les plateformes « Here we come » de leur équipe (« Partez ! ») ; à la fin du mini-jeu, ils reviennent là où ils étaient.
 - **Astuces** : le [[Livre « Here we go »|Objets-divers]] (mode « mini-jeu ») téléporte chaque joueur sur une plateforme « Here we come » de la page tirée, selon son équipe.
@@ -181,6 +193,8 @@ Quatre podiums : **classique**, **d'or**, **d'argent** et **de bronze**.
 | `/steveparty skip_turn [pion] [position du contrôleur]` | passe le tour en cours **s'il attend un pion absent** | participant (suit la partie ou possède un pion) à 100 blocs du contrôleur ; opérateur partout |
 | `/steveparty exclude <pion> [position du contrôleur]` | retire le pion et tous ses tours suivants ; si c'était son tour, la partie continue | participant à 100 blocs : pour son propre pion, ou pour le pion absent dont c'est le tour ; baguette [Maître du jeu](Pions) en main à 100 blocs : n'importe quel pion ; opérateur : partout |
 | `/move_token <nom> <1-10>` | fait avancer de N pas le mob portant ce nom, à 5 blocs ou moins | tout joueur |
+| `/steveparty minigamepage list` | liste les pages de mini-jeu qui ont une image, avec qui l'a envoyée | opérateur |
+| `/steveparty minigamepage clearimage <uuid>` | retire l'image d'une page | opérateur |
 | `/partyhud` | ouvre l'écran de disposition de l'[interface de partie](#interface-de-partie) (comme la touche **M**) | tout joueur (commande client) |
 
 - `<pion>` = UUID du pion (proposé par l'autocomplétion). Sans position : la partie en cours la plus proche à 100 blocs.
