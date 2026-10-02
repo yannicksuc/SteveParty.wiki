@@ -41,7 +41,7 @@ Tenez une vraie boutique : un [[Marchand en carton|Marchand-en-carton]] vend les
   - **Prix 1 et Prix 2** : ce que paie le client. Si seul Prix 2 est rempli, il sert de Prix 1.
   - Le prix doit correspondre **exactement** : une épée enchantée n'est pas une épée simple, un objet renommé n'est pas l'objet d'origine.
   - L'objet de la ligne du haut n'est qu'un modèle : la vente prend le même objet (mêmes composants) **dans les coffres liés**. Sans stock, l'offre est grisée.
-  - **Emplacement Bloc du déguisement** (à droite) : mettez-y le bloc dont les marchands voisins sont déguisés. Les marchands ainsi déguisés, à 5 blocs ou moins, sont rattachés à l'étal (ils arrêtent de se promener). Ce rattachement n'est pas sauvegardé : pour vendre, liez quand même l'étal avec la clé.
+  - Le seul moyen de rattacher un marchand à un étal est la [Clé du Marchand](#clé-du-marchand-shopkeeper-key) ; un marchand lié reste près de sa boutique.
 - **Astuces** :
   - Se casse plus vite à la hache. Cassé, l'étal tombe avec ses couleurs et tout son contenu.
   - Sur le plateau, une [[Cartouche Boutique|Plateau-et-cases]] fait s'arrêter les pions chez le marchand le plus proche.

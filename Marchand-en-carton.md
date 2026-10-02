@@ -132,7 +132,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 
 [▶ Vidéo complète](media/marchand-errance.mp4)
 
-- Un marchand **sans boutique** (aucun propriétaire, aucun bloc lié, aucun étal rattaché) se promène à **16 blocs** maximum de son point d'apparition, en se dandinant.
+- Un marchand **sans boutique** (aucun propriétaire, aucun bloc lié) se promène à **16 blocs** maximum de son point d'apparition, en se dandinant.
 - Seulement quand il est ouvert (donc avec un joueur à 15 blocs) et libre : pas de client, pas d'animation en cours, pas de laisse.
 - Il évite l'eau, le feu et les chutes de plus d'un bloc.
 - Dès qu'une clé lui est liée, il reste en place.
