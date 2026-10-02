@@ -41,7 +41,7 @@ Empilables par 64. Onglet créatif **Fête de Steve**.
 
 - **Clic droit** : le dé part devant vous et vise le **mob le plus proche** dans un rayon de **20 blocs**. **Accroupi** : il vise le **joueur** le plus proche.
 - Il se place au-dessus de la tête de sa cible et la suit tant qu'il tourne. Le lanceur en est le **propriétaire**.
-- **Frapper** le dé : il s'arrête (ou repart s'il est arrêté). Un dé double ou triple s'arrête d'un bloc : frapper l'un arrête les autres.
+- **Frapper** le dé qui tourne : il s'arrête. Un dé double ou triple s'arrête d'un bloc : frapper l'un arrête les autres. Un dé **Lent** n'est arrêté que par son lanceur, sur la face affichée. Frapper un dé **déjà arrêté** le fait disparaître (un dé Infini revient à son lanceur) : il ne se relance pas.
 - À l'arrêt, les joueurs à **20 blocs** voient dans le chat : « 7 a été obtenu sur le dé de Steve ». Pour un dé double ou triple, un seul message avec la **somme**, quand tous sont arrêtés.
 - Le résultat fait avancer un pion du propriétaire (ou un pion sans propriétaire) à 25 blocs au plus, 1,5 s après : voir [[Pions|Pions]]. En partie, seul le pion dont c'est le tour bouge : voir [[Déroulement d'une partie|Deroulement-d-une-partie]].
 
@@ -98,8 +98,8 @@ Un module est une propriété du dé entier. Un dé peut en porter plusieurs ; i
 | **Lent** | le dé tourne lentement en montrant ses faces ; son lanceur le frappe pour l'arrêter sur la face affichée (il s'arrête seul après 10 s) | horloge |
 | **Au choix** | le lanceur choisit la face | boussole |
 | **Infini** | le dé revient à son lanceur après le lancer | éclat d'écho |
-| **Chanceux** (cumulable) | lancé une fois de plus par module ; le lanceur garde le résultat qu'il préfère | patte de lapin |
-| **Relance** (cumulable) | stop ou encore : après le résultat, le lanceur le garde ou relance, une fois par module | charge de vent |
+| **Chanceux** (cumulable, jusqu'à 5) | lancé une fois de plus par module ; le lanceur garde le résultat qu'il préfère | patte de lapin |
+| **Relance** (cumulable, jusqu'à 5) | stop ou encore : après le résultat, le lanceur le garde ou relance, une fois par module | charge de vent |
 | **Inversé** (négatif) | le pion recule du nombre obtenu, et les pièces gagnées sont perdues (et inversement) | œil d'araignée fermenté |
 | **Passe-partout** | pendant ce déplacement, le pion ignore les cases Stop et les haltes boutique | crochet |
 | **Tête chercheuse** | aux embranchements, le pion choisit tout seul, au hasard | œil de l'Ender |
