@@ -18,11 +18,12 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | pied de champignon | fabricateur | pied de champignon |
   | lingot de fer | redstone | lingot de fer |
 - **Utiliser** :
-  - **Clic droit** : ouvre son tableau de bord à cinq onglets.
+  - **Clic droit** : ouvre son tableau de bord à six onglets.
     - **État** : avant la partie, une liste de vérifications (plateau, pions sur les cases de départ, catalogue de mini-jeux, monnaies, tours) ; cliquer une ligne mène à l'onglet qui la règle, et « Lancer la partie » ne s'active que lorsque tout est prêt. Pendant la partie : le tour, l'étape, ce qui se passe et le joueur en tête ; à la fin, le podium et « Nouvelle partie ».
     - **Joueurs** : les pions dans l'ordre de jeu, leur joueur, leurs étoiles, leurs pièces et leur rang.
     - **Mini-jeux** : l'emplacement du Catalogue de mini-jeux et ses pages (jouées, en cours, ou « tuyaux manquants ») ; « ! » rouge sur l'onglet s'il manque le catalogue.
     - **Cartes** : les [cartes de partie](#boucle-de-partie-pilotée-par-redstone), lues de gauche à droite. Sans carte, la partie suit le nombre de tours des Réglages.
+    - **Gains** : ce que la partie paie après chaque mini-jeu, selon la place : Pièces et Étoiles pour la 1re à la 4e place et pour les participants, de **0 à 99** chacun (défaut : 10 / 5 / 3 / 1 Pièces, 0 pour les participants, 0 Étoile). À partir de la 5e place, on est participant. En équipe, chaque membre reçoit le gain de la place de son équipe ; les ex æquo reçoivent le même gain. Payé avec les objets Pièce et Étoile de la partie.
     - **Réglages** : l'objet compté comme **Étoile** (étoile du Nether par défaut) et comme **Pièce** (émeraude par défaut) : cliquer l'emplacement avec un objet pour le choisir (rien n'est pris), à main vide pour revenir au défaut ; et le nombre de tours (**1 à 50**), avant la partie.
     - Les étoiles et pièces d'un joueur sont ces objets dans son inventaire ; classement aux étoiles puis aux pièces, les égalités partagent le rang. Les [[boutiques|Boutiques]] peuvent vendre contre la Pièce.
     - Seul un joueur qui peut construire à cet endroit modifie les réglages ; pendant une partie, seuls un opérateur ou un [Maître du jeu](Pions). Tout le monde peut « Suivre » la partie pour afficher son [interface](#interface-de-partie).
@@ -155,24 +156,29 @@ Sans carte, la partie enchaîne le nombre de tours réglé, chacun suivi d'un mi
 
 ### Podiums
 
-Quatre podiums : **classique**, **d'or**, **d'argent** et **de bronze**.
+Les podiums retiennent **qui a gagné** un mini-jeu : plus la colonne est haute, meilleure est la place. Il en existe quatre : **classique**, **d'or**, **d'argent** et **de bronze** ; ce ne sont que des apparences.
 
 - **Obtenir** :
   - Podium : `GPG` / `QRQ` / `QQQ` (G = lingot d'or, P = plaque de pression lourde, Q = bloc de quartz, R = redstone) → 1.
   - Podium d'or / d'argent / de bronze (sans forme) : un podium + un lingot d'or / de fer / de cuivre.
-- **Poser** : un podium se pose comme une dalle ; en poser un second dessus en fait un bloc plein, et on peut en empiler davantage pour le rehausser. Les podiums empilés forment **une seule colonne** : les joueurs se tiennent sur le bloc du haut, le bloc du bas garde les réglages de toute la colonne (mode, cartouche, bannière). Un podium plein, une fois cassé, rend deux dalles.
-- **Utiliser** : il termine le mini-jeu en cours et désigne les gagnants. Mode au clic droit main vide :
-  - « le premier arrivé gagne » (par défaut) : le podium **d'or** donne la 1re place et termine le mini-jeu ; **d'argent** la 2e place, **de bronze** la 3e (sans terminer le mini-jeu) ; le podium **classique** termine le mini-jeu au premier arrivé. Message « … prend la place … ! ».
-  - « un signal redstone termine le mini-jeu » : monter dessus ne fait rien.
-- **Redstone** : l'arrivée d'un joueur envoie une impulsion sur toutes les faces de chaque bloc de la colonne. Dans les deux modes, un signal reçu par n'importe quel bloc de la colonne termine le mini-jeu, et sa puissance désigne les gagnants :
-  - des participants sont debout sur le podium : ce sont eux, quelle que soit la puissance ;
-  - sinon, mini-jeu par équipes : **1** = équipe A, **2** = équipe B, **3** = équipe C, **4** = équipe D ;
-  - sinon, mini-jeu individuel : la puissance = le rang du joueur dans l'ordre de jeu (1 = le premier) ;
-  - sinon (puissance plus grande que le nombre de joueurs, ou autre puissance en jeu par équipes) : le participant le plus proche du podium gagne, avec son équipe en jeu par équipes.
-- Un comparateur lit le nombre de joueurs présents sur le podium.
-- Les gagnants reçoivent le contenu de sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) (Clé ou cartouche + clic droit pour l'emplacement).
+- **Poser** : un podium se pose comme une dalle ; en poser un second dessus en fait un bloc plein, et on peut en empiler davantage. Les podiums empilés forment **une seule colonne**. Un podium plein, une fois cassé, rend deux dalles.
+- **Groupe** : les colonnes qui se touchent côte à côte forment un groupe. Les colonnes liées à la même [Page de mini-jeu](#catalogue-et-pages-de-mini-jeux) (page en main, clic sur le podium) rejoignent le groupe, même de loin (**64 colonnes** au plus).
+- **Places** : la colonne la plus haute = 1re place, la hauteur suivante = 2e, etc. ; même hauteur = même place.
+- **Prendre un podium** : s'accroupir dessus ou clic droit. Recommencer sur son propre podium = le quitter. Un podium occupé peut être pris. Un podium par joueur (par équipe en jeu par équipes). Une mini-figurine à la peau du joueur, avec une étiquette, s'affiche dessus. Pendant le mini-jeu d'une partie, seuls ses participants peuvent en prendre un.
+- **Redstone** : une impulsion dans n'importe quel bloc d'une colonne fait ce que la [Clé](Plateau-et-cases#clé) a réglé (clic droit sur le podium pour changer) :
+
+  | Réglage | Effet de l'impulsion |
+  |---|---|
+  | (défaut) | inscrit le joueur le plus proche sur ce podium |
+  | plus haute place libre | donne au joueur le plus proche (pas encore placé) la plus haute place libre |
+  | vider | vide ce podium |
+  | réinitialiser | réinitialise tout le groupe |
+- Comparateur : **15** tant que le podium est occupé.
+- **Compteur** : un [socle de Mât d'arrivée](Mat-d-arrivee) qui touche un podium, ou lié avec la page, est le compteur du groupe ; avec le réglage « But : par joueur » de son mât, chaque joueur qui atteint le but prend la plus haute place libre.
+- **Réinitialiser** (ne touche jamais aux monnaies) : automatique à chaque départ de mini-jeu ; accroupi + clic droit avec la Clé ; socle de mât en mode « Signal arrière : remise à zéro » ; `/steveparty podium reset` (groupe le plus proche à 48 blocs, opérateur) ; impulsion sur un podium réglé sur vider / réinitialiser.
 - **Bannière** : une colonne de podiums forme un seul bloc visuel : la plaque colorée n'apparaît qu'au sommet, le socle qu'au pied, et la banderole pend depuis le sommet sur un bloc de hauteur dès que la colonne fait au moins un bloc et demi (bloc plein + dalle) ; une dalle seule n'a qu'une étiquette. On la marque avec le [[Marteau à pochoirs|Panneaux-et-pochoirs]], ou avec un pochoir et une teinture (un dans chaque main) ; une éponge mouillée l'efface.
-- Hors partie, c'est une ligne d'arrivée : une impulsion à chaque arrivée, et le comparateur compte les joueurs dessus.
+
+**Exemple « 10 sauts »** : socle de mât avec la source « Un critère de scoreboard » `minecraft.custom:minecraft.jump`, mât réglé « au moins 10 » + « But : par joueur », et un escalier de podiums contre le socle : bloc plein + dalle (1er), bloc plein (2e), dalle (3e).
 
 ### Tirelire
 
@@ -199,7 +205,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 | 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
 | 3 | Préparation | Crée la suite de la partie : les [cartes](#boucle-de-partie-pilotée-par-redstone) de l'onglet Cartes, ou sans carte les **manches** réglées (un tour par pion puis un mini-jeu), et la fin. « La fête peut commencer. » | 1 s après |
 | 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
-| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podium](#podiums) ou Contrôleur de pas |
+| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podiums](#podiums) (voir « Fin du mini-jeu ») ou Contrôleur de pas |
 | 6 | Fin | « La partie est terminée ! » Les pions sont libérés. | un nouveau front redstone relance une partie |
 
 **Équipes du mini-jeu** (d'après la case où se trouve chaque pion)
@@ -210,7 +216,8 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 - Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
 - **Départ** : après la roulette et le compte à rebours de **3 s**, chaque joueur sort d'un tuyau de son rôle (« Partez ! ») ; s'il y en a plusieurs, les joueurs y passent l'un après l'autre, dans l'ordre des tours et dans l'ordre où les tuyaux ont été liés. Le public sort par les tuyaux Spectateurs.
 - **Début du mini-jeu** : le titre du mini-jeu s'affiche en grand à l'écran, et le tchat des joueurs et du public reçoit le titre et, s'il y en a une, la description.
-- **Retour** : à la fin, tout le monde revient là où il était. Entrer dans un tuyau Sortie pendant le mini-jeu ramène ce joueur tout de suite ; le mini-jeu continue pour les autres.
+- **Fin du mini-jeu** : quand tous les podiums sont pris, ou que chaque joueur (chaque équipe) a une place, ou **5 s** après la prise de la 1re place (HUD « Fin dans 5… », annulé si la 1re place est quittée), ou par le Contrôleur de pas. Les joueurs sans place sont « participants ». Une carte « Résultats » s'affiche pour tous, et les [gains](#contrôleur-de-fête-party-controller) sont payés.
+- **Retour** : 5 s plus tard, tout le monde revient là où il était. Entrer dans un tuyau Sortie pendant le mini-jeu ramène ce joueur tout de suite ; le mini-jeu continue pour les autres.
 
 **Pion absent** (non chargé, mort, ou propriétaire déconnecté)
 - Son tour l'attend **60 s** (rappel toutes les 5 s) ; s'il revient à temps, le tour se joue.

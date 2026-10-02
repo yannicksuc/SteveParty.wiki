@@ -72,6 +72,7 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 - Valeur : saisie, boutons **−/+**, molette ou flèches (Maj : ±10).
 - **Un seul but pour tout le mât** (défaut) : réglé depuis n'importe quel segment.
 - **Un but par segment (avancé)** : chaque segment a son propre but et son propre signal. Réglez chacun à la Clé. Une **encoche** sur chaque segment le signale : dorée, **verte** quand son but est atteint.
+- **Points de qui** : « But : le total de tous » (les points de tous les joueurs additionnés) ou « **But : par joueur** » : chaque joueur a son propre but ; quand ses points l'atteignent, le mât se déclenche une fois pour lui (une impulsion au comparateur) et il prend la plus haute place libre des [podiums](Deroulement-d-une-partie#podiums) liés au socle (qui le touchent, ou liés à la même Page de mini-jeu).
 - But atteint : double carillon, une fois par mât (au segment le plus haut qui l'atteint).
 
 ## Ce que montre le mât
@@ -102,6 +103,7 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 |---|---|---|
 | **Prise arrière** (entrée) | **Signal = pause** (défaut) | Signal présent : rien n'est compté, points et sorties restent. |
 | | **Ignorée** | Compte toujours. |
+| | **Remise à zéro** | Compte toujours ; une impulsion remet les points à 0 et vide les podiums liés au socle. |
 | **Tous les autres côtés** (entrée : avant, gauche, droite, dessus, dessous) | – | Front montant : tous les points à **0** (un signal continu ne remet à 0 qu'une fois). |
 | **Comparateur sur le socle** (sortie) | **Une impulsion par point** (défaut) | Signal 15 pendant 2 ticks à chaque point. |
 | | **Progression (0-15)** | Progression vers le but du segment posé sur le socle : 0 au départ, 15 atteint. Proportionnelle pour `≥`, `=` et `>` ; tout ou rien pour `<` et `≤`. |
