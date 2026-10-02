@@ -181,18 +181,21 @@ Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
 
 ## Boucle de partie pilotée par redstone
 
-<img src="media/partie-cartes.png" width="360" alt="Cartes de partie : Tour de jeu, Mini-jeu, Événement, Répéter">
+<img src="media/partie-cartes.png" width="460" alt="Cartes de partie : Tour de jeu, Mini-jeu, Événement, Répéter, Début de séquence">
 
-**Cartes de partie** (onglet « Programme » du Contrôleur de fête, lues de gauche à droite) :
+**Cartes de partie** (onglet « Programme » du Contrôleur de fête) : le programme d'une partie se lit de gauche à droite.
 
-| Carte | Obtenir (sans forme) → 4 | Effet |
+| Carte | Plot en plastique de la recette | Effet |
 |---|---|---|
-| Tour de jeu | 2 papier + plume | chaque pion joue une fois |
-| Mini-jeu | 2 papier + émeraude | un mini-jeu du catalogue |
-| Événement | 2 papier + cloche | fait sonner les Cloches « Événement » ; canal = taille de la pile |
-| Répéter | 2 papier + horloge | rejoue les cartes depuis la carte Répéter précédente, autant de fois que de cartes dans la pile |
+| Tour de jeu | bleu | chaque pion joue une fois |
+| Mini-jeu | vert clair | un mini-jeu du catalogue |
+| Événement | orange | fait sonner les Cloches « Événement » ; canal = taille de la pile |
+| Répéter | violet | rejoue, autant de fois qu'il y a de cartes dans sa pile, les cartes placées entre la carte Début de séquence la plus proche à sa gauche et elle-même ; sans Début de séquence, elle reprend depuis la carte Répéter précédente ou le début du programme |
+| Début de séquence | rose | la carte Répéter suivante reprend d'ici ; sans Répéter après elle, elle ne change rien |
 
-Sans carte, la partie enchaîne le nombre de tours réglé, chacun suivi d'un mini-jeu.
+- **Obtenir** (sans forme) : un [plot en plastique](Plastique) de la couleur de la carte + papier + redstone → **4 cartes**.
+- On peut enchaîner plusieurs boucles indépendantes, par exemple : Début de séquence, Tour de jeu, Répéter ×3, Début de séquence, Mini-jeu, Répéter ×2.
+- Sans carte, la partie enchaîne le nombre de tours réglé, chacun suivi d'un mini-jeu.
 
 ### Cloche de partie
 
