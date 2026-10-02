@@ -18,13 +18,12 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | pied de champignon | fabricateur | pied de champignon |
   | lingot de fer | redstone | lingot de fer |
 - **Utiliser** :
-  - **Clic droit** : ouvre son tableau de bord à six onglets.
-    - **État** : avant la partie, une liste de vérifications (plateau, pions sur les cases de départ, catalogue de mini-jeux, monnaies, tours) ; cliquer une ligne mène à l'onglet qui la règle, et « Lancer la partie » ne s'active que lorsque tout est prêt. Pendant la partie : le tour, l'étape, ce qui se passe et le joueur en tête ; à la fin, le podium et « Nouvelle partie ».
-    - **Joueurs** : les pions dans l'ordre de jeu, leur joueur, leurs étoiles, leurs pièces et leur rang.
-    - **Mini-jeux** : l'emplacement du Catalogue de mini-jeux et ses pages (jouées, en cours, ou « tuyaux manquants ») ; « ! » rouge sur l'onglet s'il manque le catalogue.
-    - **Cartes** : les [cartes de partie](#boucle-de-partie-pilotée-par-redstone), lues de gauche à droite. Sans carte, la partie suit le nombre de tours des Réglages.
-    - **Gains** : ce que la partie paie après chaque mini-jeu, selon la place : Pièces et Étoiles pour la 1re à la 4e place et pour les participants, de **0 à 99** chacun (défaut : 10 / 5 / 3 / 1 Pièces, 0 pour les participants, 0 Étoile). À partir de la 5e place, on est participant. En équipe, chaque membre reçoit le gain de la place de son équipe ; les ex æquo reçoivent le même gain. Payé avec les objets Pièce et Étoile de la partie.
-    - **Réglages** : l'objet compté comme **Étoile** (étoile du Nether par défaut) et comme **Pièce** (l'objet [Pièce](Objets-divers#pièce) par défaut) : cliquer l'emplacement avec un objet pour le choisir (rien n'est pris), à main vide pour revenir au défaut ; le nombre de tours (**1 à 50**) et la « Manche d'essai » (Activée / Désactivée), avant la partie.
+  - **Clic droit** : ouvre son tableau de bord à cinq onglets, qui tient en entier même avec une grande échelle d'interface. Chaque page a un « i » jaune en haut à droite : le survoler explique à quoi elle sert ; survoler un emplacement ou un bouton dit ce qu'il fait. Un « ! » sur un onglet signale ce qui manque (plateau, pions, catalogue) ; survoler l'onglet dit quoi.
+    - **État** : liste ce qu'il faut pour lancer une partie (cliquer une ligne mène à l'onglet qui la règle ; « Lancer la partie » ne s'active que lorsque tout est prêt), puis la suit : le tour, l'étape, ce qui se passe et le joueur en tête ; à la fin, le podium et « Nouvelle partie ».
+    - **Joueurs** : les pions dans l'ordre de jeu, leur joueur, leurs étoiles, leurs pièces et le classement.
+    - **Programme** : le Catalogue de mini-jeux, avec ses mini-jeux dans une grille, et les [cartes de partie](#boucle-de-partie-pilotée-par-redstone). Sans carte, la partie par défaut s'affiche en cartes translucides (Tour de jeu, Mini-jeu, Répéter autant de fois que de tours) ; poser une carte écrit votre propre programme.
+    - **Gains** : ce que la partie paie après chaque mini-jeu, selon la place : Pièces et Étoiles pour la 1re à la 4e place et pour les participants, de **0 à 99** chacun (défaut : 10 / 5 / 3 / 1 Pièces, 0 pour les participants, 0 Étoile). À partir de la 5e place, on est participant. En équipe, chaque membre reçoit le gain de la place de son équipe ; les ex æquo reçoivent le même gain. Payé avec les objets Pièce et Étoile de la partie. Au-dessus de chaque colonne, l'objet qui sert de **Pièce** (l'objet [Pièce](Objets-divers#pièce) par défaut) ou d'**Étoile** (étoile du Nether par défaut) : clic avec un objet pour le changer (rien n'est pris), à main vide pour revenir à celui par défaut.
+    - **Réglages** : deux lignes : le nombre de tours (**1 à 50**) et la « Manche d'essai » (Activée / Désactivée).
     - Les étoiles et pièces d'un joueur sont ces objets dans son inventaire ; classement aux étoiles puis aux pièces, les égalités partagent le rang. Les [[boutiques|Boutiques]] peuvent vendre contre la Pièce.
     - Seul un joueur qui peut construire à cet endroit modifie les réglages ; pendant une partie, seuls un opérateur ou un [Maître du jeu](Pions). Tout le monde peut « Suivre » la partie pour afficher son [interface](#interface-de-partie).
   - Clic droit avec un Catalogue de mini-jeux : l'insère (l'ancien vous revient).
@@ -158,7 +157,7 @@ Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
 
 <img src="media/partie-cartes.png" width="360" alt="Cartes de partie : Tour de jeu, Mini-jeu, Événement, Répéter">
 
-**Cartes de partie** (onglet « Cartes » du Contrôleur de fête, lues de gauche à droite) :
+**Cartes de partie** (onglet « Programme » du Contrôleur de fête, lues de gauche à droite) :
 
 | Carte | Obtenir (sans forme) → 4 | Effet |
 |---|---|---|
@@ -245,7 +244,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 |---|---|---|---|
 | 1 | Démarrage | Les pions **liés à une case de départ** entrent en jeu ; leurs propriétaires suivent la partie. Chat : « Le jeu a commencé ! » | automatique |
 | 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
-| 3 | Préparation | Crée la suite de la partie : les [cartes](#boucle-de-partie-pilotée-par-redstone) de l'onglet Cartes, ou sans carte les **manches** réglées (un tour par pion puis un mini-jeu), et la fin. « La fête peut commencer. » | 1 s après |
+| 3 | Préparation | Crée la suite de la partie : les [cartes](#boucle-de-partie-pilotée-par-redstone) de l'onglet Programme, ou sans carte les **manches** réglées (un tour par pion puis un mini-jeu), et la fin. « La fête peut commencer. » | 1 s après |
 | 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
 | 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podiums](#podiums) ou Contrôleur de pas (voir « Fin du mini-jeu et gains ») |
 | 6 | Fin | « La partie est terminée ! » Les pions sont libérés. | un nouveau front redstone relance une partie |

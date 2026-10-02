@@ -148,7 +148,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 ## Pièce
 
 - **Obtenir** : 1 pépite d'or → 1 Pièce (établi, sans forme ; pas de recette inverse).
-- **Utiliser** : c'est la **Pièce** par défaut d'une partie (l'Étoile par défaut est l'étoile du Nether) ; les deux se changent dans l'onglet Réglages du [Contrôleur de fête](Deroulement-d-une-partie). Sert aussi à fabriquer la [face Pièces +1](Des#faces-spéciales).
+- **Utiliser** : c'est la **Pièce** par défaut d'une partie (l'Étoile par défaut est l'étoile du Nether) ; les deux se changent dans l'onglet Gains du [Contrôleur de fête](Deroulement-d-une-partie). Sert aussi à fabriquer la [face Pièces +1](Des#faces-spéciales).
 
 ## Catalogue de mini-jeux
 
