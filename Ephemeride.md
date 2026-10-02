@@ -49,13 +49,14 @@ Rejoue les nuits d'étoiles filantes passées, pour trouver où les Mulas sont d
   | | longue-vue | |
   | | lingot de cuivre | |
   | bâton | bâton | bâton |
-- **Poser** : au sol ; il pointe là où l'on regarde.
+- **Poser** : au sol ; c'est une longue-vue montée sur un grand trépied (il lui faut un bloc libre au-dessus), qui pointe là où l'on regarde.
 - **Utiliser** : la nuit, à ciel ouvert et par temps dégagé, clic droit pour regarder dedans (sinon : « Il faut un ciel nocturne dégagé »). S'accroupir quitte le télescope.
   1. La **molette** remonte les nuits d'éphéméride dont vous n'avez pas encore trouvé les Mulas, dans un rayon de **1000 blocs** : « Nuit du jour N · il y a K nuits ».
   2. Les étoiles filantes de cette nuit-là retraversent le ciel en boucle, aux couleurs des Mulas, et filent vers l'endroit où ils sont descendus.
   3. Gardez le viseur sur l'une d'elles : la jauge se remplit (plus vite si l'étoile est bien centrée ; elle ne se vide que lentement si vous la perdez).
   4. Jauge pleine, une **étoile guide** s'allume dans votre ciel au-dessus des Mulas : basse et petite quand ils sont loin, haute et brillante quand vous approchez. La regarder affiche sa direction et sa distance (« Étoile guide : nord-est, loin »). Elle s'éteint quand vous arrivez sur place.
-- Tout cela ne concerne que vous : les autres joueurs ne voient ni vos étoiles rejouées ni votre étoile guide, et chacun peut utiliser le même télescope en même temps.
+- **Un seul joueur à la fois** peut y regarder : les autres le voient s'approcher de l'oculaire, se pencher dessus, une main sur le tube, qui suit son regard ; si quelqu'un clique pendant ce temps, il lit « Quelqu'un regarde déjà dans ce télescope ».
+- Ce que l'observateur voit dedans (étoiles rejouées, étoile guide) reste visible de lui seul.
 
 ## Commandes (op, niveau 2)
 
