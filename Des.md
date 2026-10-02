@@ -35,7 +35,7 @@ Empilables par 64. Onglet créatif **Fête de Steve**.
 | 2 Dés par défaut | 1 Dé double (sans forme) |
 | 3 Dés par défaut | 1 Dé triple (sans forme) |
 
-Un **dé forgé** ne peut pas servir à faire un dé double ou triple.
+**Double et Triple dé.** Fabriqués avec des dés portant des [modules](#modules-de-dé), ils les conservent tous (pour un module cumulable, la plus grande quantité). Des **dés forgés** ne se combinent que s'ils portent exactement les mêmes faces ; chaque dé du Double ou du Triple lance alors ces faces. Les nombres s'additionnent, les pièces aussi, et il n'y a qu'un seul échange.
 
 ## Lancer
 
@@ -45,21 +45,11 @@ Un **dé forgé** ne peut pas servir à faire un dé double ou triple.
 - À l'arrêt, les joueurs à **20 blocs** voient dans le chat : « 7 a été obtenu sur le dé de Steve ». Pour un dé double ou triple, un seul message avec la **somme**, quand tous sont arrêtés.
 - Le résultat fait avancer un pion du propriétaire (ou un pion sans propriétaire) à 25 blocs au plus, 1,5 s après : voir [[Pions|Pions]]. En partie, seul le pion dont c'est le tour bouge : voir [[Déroulement d'une partie|Deroulement-d-une-partie]].
 
-## Explosion et Infinité
+## Après le lancer
 
-| | Dé normal | Dé avec **Infinité** |
-|---|---|---|
-| Au lancer | consommé | consommé |
-| Après l'arrêt | disparaît **2 s** plus tard (petit feu d'artifice bleu et jaune) : **perdu** | reste en l'air, on peut le relancer en le frappant autant de fois qu'on veut |
-| Frappé en étant **accroupi** | disparaît, perdu | disparaît et **revient** : au propriétaire s'il est connecté, sinon à celui qui l'a frappé |
-| Relancé en le frappant après l'arrêt | disparaît (il fallait le relancer dans la seconde) | repart |
-
-- **Obtenir Infinité** : enclume + livre enchanté **Infinité** (pas de table d'enchantement).
-
-- **Astuces** :
-  - Un dé Infinité est réutilisable à vie : c'est le dé du maître du jeu.
-  - N'importe qui peut faire disparaître un dé en le frappant accroupi.
-  - `/kill` et le vide retirent aussi un dé (un dé Infinité revient à son propriétaire s'il est connecté).
+- Un dé lancé disparaît **2 s** après son résultat (petit feu d'artifice bleu et jaune). Un dé portant le module **Infini** revient à son lanceur.
+- N'importe qui peut faire disparaître un dé en le frappant accroupi.
+- `/kill` et le vide retirent aussi un dé (un dé Infini revient à son propriétaire s'il est connecté).
 
 ## Faces de dé
 
@@ -76,11 +66,48 @@ Les faces servent à graver des dés sur mesure dans la [[Forge à dés|Forge-a-
 
 - **Obtenir** :
   - 4 Faces vierges : 2 **lingots de fer** + 2 **quartz du Nether** en carré (`IQ` / `QI`).
-  - **Tailleur de pierre** : 1 Face vierge → 1 face au choix (toutes les faces ci-dessus), et toute face → 1 Face vierge.
+  - **Tailleur de pierre** : 1 Face vierge → 1 face au choix (toutes les faces ci-dessus, et la Face 0), et toute face → 1 Face vierge.
 - **Utiliser** : dans la Forge à dés uniquement.
 - Les faces premium et maudites donnent pour l'instant **la même valeur** qu'une face normale ; seul l'affichage change.
 
 <img src="media/des-recette-faces-vierges.png" width="282" alt="2 lingots de fer + 2 quartz : 4 faces vierges">
+
+## Faces spéciales
+
+<img src="media/des-faces-speciales.png" width="568" alt="Face 0, face Échange, faces Pièces +1 à +10, faces Dette −1 à −10">
+
+En plus des nombres, la Forge à dés accepte quatre sortes de faces.
+
+| Face | Effet | Obtenir |
+|---|---|---|
+| **Face 0** | laisse le pion sur place et fait rejouer l'effet de la case où il se trouve | tailleur de pierre, dans une face vierge (comme les autres nombres) |
+| **Pièces +1 à +10** | donnent au lanceur autant de Pièces de la partie (l'objet choisi dans le [Contrôleur de fête](Deroulement-d-une-partie) ; hors partie, des émeraudes) | +1 : face vierge + émeraude (sans forme) ; les autres valeurs au tailleur de pierre, à partir d'une face Pièces |
+| **Dette −1 à −10** | retirent autant de Pièces au lanceur, sans jamais prendre plus que ce qu'il possède | −1 : face vierge + œil d'araignée ; les autres valeurs au tailleur de pierre, à partir d'une face Dette |
+| **Échange** | le pion permute avec celui d'un autre joueur, choisi par le lanceur dans une petite fenêtre (au hasard s'il ne répond pas en **15 s**) ; chacun se retrouve sur la case de l'autre, sans en déclencher l'effet | face vierge + perle de l'Ender |
+
+- Avec les faces Pièces, Dette et Échange, le pion ne se déplace pas et le tour se termine.
+
+## Modules de dé
+
+<img src="media/des-modules.png" width="456" alt="Modules : Lent, Au choix, Infini, Chanceux, Relance, Inversé, Passe-partout, Tête chercheuse">
+
+Un module est une propriété du dé entier. Un dé peut en porter plusieurs ; ils sont listés dans son infobulle (une ligne par module, en rouge pour un module négatif) et rappelés par de petits pictogrammes sur son icône.
+
+| Module | Effet | Ingrédient (+ face vierge, sans forme) |
+|---|---|---|
+| **Lent** | le dé tourne lentement en montrant ses faces ; son lanceur le frappe pour l'arrêter sur la face affichée (il s'arrête seul après 10 s) | horloge |
+| **Au choix** | le lanceur choisit la face | boussole |
+| **Infini** | le dé revient à son lanceur après le lancer | éclat d'écho |
+| **Chanceux** (cumulable) | lancé une fois de plus par module ; le lanceur garde le résultat qu'il préfère | patte de lapin |
+| **Relance** (cumulable) | stop ou encore : après le résultat, le lanceur le garde ou relance, une fois par module | charge de vent |
+| **Inversé** (négatif) | le pion recule du nombre obtenu, et les pièces gagnées sont perdues (et inversement) | œil d'araignée fermenté |
+| **Passe-partout** | pendant ce déplacement, le pion ignore les cases Stop et les haltes boutique | crochet |
+| **Tête chercheuse** | aux embranchements, le pion choisit tout seul, au hasard | œil de l'Ender |
+
+- **Combiner** : Au choix l'emporte sur Lent, Chanceux et Relance. Lent s'applique à chaque lancer. Chanceux propose d'abord ses résultats, puis Relance permet de tout relancer. Inversé s'applique au résultat final.
+- **Poser un module** :
+  - dans la [[Forge à dés|Forge-a-des]] : quatre emplacements de module entourent le vortex ; chaque dé forgé porte les modules présents, qui ne sont pas consommés ; la quantité placée est celle que le dé reçoit ;
+  - à l'établi : un dé (simple, forgé, Double ou Triple) + un ou plusieurs objets module → le même dé avec ces modules en plus ; les objets module restent dans la grille.
 
 ## Dé forgé
 

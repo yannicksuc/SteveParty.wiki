@@ -23,7 +23,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
     - **Joueurs** : les pions dans l'ordre de jeu, leur joueur, leurs étoiles, leurs pièces et leur rang.
     - **Mini-jeux** : l'emplacement du Catalogue de mini-jeux et ses pages (jouées, en cours, ou « tuyaux manquants ») ; « ! » rouge sur l'onglet s'il manque le catalogue.
     - **Cartes** : les [cartes de partie](#boucle-de-partie-pilotée-par-redstone), lues de gauche à droite. Sans carte, la partie suit le nombre de tours des Réglages.
-    - **Réglages** : l'objet compté comme **Étoile** (étoile du Nether par défaut) et comme **Pièce** (pépite d'or par défaut) : cliquer l'emplacement avec un objet pour le choisir (rien n'est pris), à main vide pour revenir au défaut ; et le nombre de tours (**1 à 50**), avant la partie.
+    - **Réglages** : l'objet compté comme **Étoile** (étoile du Nether par défaut) et comme **Pièce** (émeraude par défaut) : cliquer l'emplacement avec un objet pour le choisir (rien n'est pris), à main vide pour revenir au défaut ; et le nombre de tours (**1 à 50**), avant la partie.
     - Les étoiles et pièces d'un joueur sont ces objets dans son inventaire ; classement aux étoiles puis aux pièces, les égalités partagent le rang. Les [[boutiques|Boutiques]] peuvent vendre contre la Pièce.
     - Seul un joueur qui peut construire à cet endroit modifie les réglages ; pendant une partie, seuls un opérateur ou un [Maître du jeu](Pions). Tout le monde peut « Suivre » la partie pour afficher son [interface](#interface-de-partie).
   - Clic droit avec un Catalogue de mini-jeux : l'insère (l'ancien vous revient).

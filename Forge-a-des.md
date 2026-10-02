@@ -28,9 +28,10 @@ Clic droit sur la forge : l'interface s'ouvre.
 
 | Emplacement | Nombre | Accepte | Consommé ? |
 |---|---|---|---|
-| Anneau de **faces** | 12 | [faces de dé](Des#faces-de-dé) (vierge comprise) | **non** : ce sont les faces du dé |
+| Anneau de **faces** | 12 | [faces de dé](Des#faces-de-dé) (vierge comprise) et [faces spéciales](Des#faces-spéciales) | **non** : ce sont les faces du dé |
 | [**Fragments d'étoile**](Etoiles) | 4, autour du noyau | fragments d'étoile | 1 par dé et par emplacement, **sauf le noir** |
 | **Faces vierges** | 1 | Face de dé vierge | 1 par emplacement de face utilisé |
+| [**Modules**](Des#modules-de-dé) | 4, autour du vortex | objets module de dé | **non** : chaque dé reçoit les modules présents (la quantité placée) |
 | **Sortie** | 1 | — (la forge seule) | — |
 | Centre | 1 | Noyau de gravité, puis bouton **FORGER** | — |
 
