@@ -87,7 +87,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | 2 équipes | Équipe A (bleu) + Équipe B (rouge) |
   | 3 équipes | A, B + Équipe C (violet) |
   | 4 équipes | A, B, C + Équipe D (orange) |
-- **Hors partie** : on entre dans le mini-jeu par un [Tuyau doré de mini-jeu](Tuyaux#tuyaux-dorés-de-mini-jeu) programmé avec la page.
+- **Hors partie** : on entre dans le mini-jeu par un [Tuyau de mini-jeu](Tuyaux#tuyaux-de-mini-jeu) (en cuivre, en fer ou en or) programmé avec la page.
 - **Éditeur** : clic droit dans le vide, page en main (onglets « Page » et « Tuyaux »).
 
   | Champ | Contenu |

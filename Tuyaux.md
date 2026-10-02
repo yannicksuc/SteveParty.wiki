@@ -23,26 +23,26 @@ Des tuyaux façon Mario : on entre par une embouchure et on ressort par une autr
 
 - **Entrer** par une embouchure : clic droit dessus, s'accroupir devant elle (ou dedans), ou y tomber ou voler assez vite, sans dégâts. Les mobs, les [[pions|Pions]] et les objets y entrent en tombant dedans. Une chute d'au moins **3 blocs** sur une embouchure y fait toujours entrer.
 - Le voyageur file dans le tuyau (qui gonfle sur son passage) et **ressort**, à la même vitesse, par une autre extrémité du réseau choisie au hasard.
-- **À l'intérieur**, le voyageur est dessiné aussi grand que le tube, nage dans les tuyaux horizontaux, se tient droit dans les verticaux et se plie dans les coudes ; la vue suit le tuyau en douceur, la souris reste libre. Il file tête la première (les animaux museau en avant), s'étire avec la vitesse, s'écrase dans les coudes et rebondit en sortant.
+- **À l'intérieur**, le voyageur est dessiné aussi grand que le tube, nage dans les tuyaux horizontaux, se tient droit dans les verticaux et se plie dans les coudes ; la vue suit le tuyau en douceur, la souris reste libre. À la troisième personne (F5), la caméra garde sa distance normale et on voit son personnage dans le tuyau. Il file tête la première (les animaux museau en avant), s'étire avec la vitesse, s'écrase dans les coudes et rebondit en sortant.
 - **En sortant**, joueurs, créatures et objets sont projetés tout droit dans l'axe de l'embouchure (bien au-dessus d'une embouchure vers le haut) et retombent dessus sans être réaspirés ; l'embouchure se rouvre pour eux dès qu'ils ont posé le pied ailleurs (un joueur posé dessus peut aussi se ré-accroupir ou cliquer). Retomber sur l'embouchure d'un autre tuyau y fait entrer aussitôt.
 - **Bout bouché** : un tuyau qui rentre dans un bloc téléporte vers l'embouchure la plus proche **de la couleur de ce bout bouché** (le dernier bloc atteint, peu importe la couleur de l'embouchure par laquelle on est entré), à moins de **100 blocs**, dans la même dimension ; s'il n'y en a pas, on revient par où on est entré.
 - Le plastique opaque et à hublot d'une même couleur comptent comme une seule couleur ; le verre et chaque verre teinté comme la leur.
-- Les longs trajets n'existent que par les tuyaux des mini-jeux : pendant une partie, ou par un [tuyau doré](#tuyaux-dorés-de-mini-jeu).
+- Les longs trajets n'existent que par les tuyaux des mini-jeux : pendant une partie, ou par un [Tuyau de mini-jeu](#tuyaux-de-mini-jeu).
 
 ## Tuyaux de mini-jeu
 
-Liés à une Page de mini-jeu, les tuyaux font entrer et sortir les joueurs d'un mini-jeu ; leur couleur donne leur rôle (Joueurs, équipes, Spectateurs, Entrée, Sortie). Voir [[Déroulement d'une partie|Deroulement-d-une-partie]].
+Liés à une Page de mini-jeu, les tuyaux de couleur font sortir et rentrer les joueurs d'un mini-jeu ; leur couleur donne leur rôle (Joueurs, équipes, Spectateurs, Entrée, Sortie). Voir [[Déroulement d'une partie|Deroulement-d-une-partie]].
 
-## Tuyaux dorés de mini-jeu
+Un **Tuyau de mini-jeu** est l'entrée du mini-jeu **hors partie**. Il en existe trois, selon leur portée :
 
-| Tuyau | Obtenir | Portée |
+| Tuyau | Obtenir (→ 1) | Portée |
 |---|---|---|
-| **Tuyau doré de mini-jeu** | `O O` / `OPO` / `O O` : 6 lingots d'or, 1 papier au centre → 1 | 100 blocs |
-| **Super tuyau doré de mini-jeu** | Tuyau doré + 1 [Super étoile](Etoiles) (sans forme) | toute sa dimension |
-| **Méga tuyau doré de mini-jeu** | Super tuyau doré + 2 Super étoiles + 1 œil de l'Ender (sans forme) | toutes les dimensions |
+| **Tuyau de mini-jeu en cuivre** | `C C` / `CPC` / `C C` : 6 lingots de cuivre autour d'une feuille de papier | 100 blocs |
+| **Tuyau de mini-jeu en fer** | `FSF` / `FTF` / `F F` : 6 lingots de fer, 1 [Super étoile](Etoiles) en haut, le tuyau en cuivre au centre | toute sa dimension |
+| **Tuyau de mini-jeu en or** | `OEO` / `STS` / `O O` : 4 lingots d'or, 1 œil de l'Ender en haut, 2 Super étoiles sur les côtés, le tuyau en fer au centre | toutes les dimensions |
 
-- Un tuyau doré est un tuyau comme les autres qu'on **programme avec une Page de mini-jeu** : clic dessus avec la page, elle se pose dans son encoche ; clic sur la page pour la reprendre. Sans page, il se comporte comme un tuyau ordinaire.
-- C'est **l'entrée du mini-jeu hors partie**. Reliez-lui des tuyaux de couleur : qui entre par une embouchure…
+- C'est un tuyau comme les autres qu'on **programme avec une Page de mini-jeu** : clic dessus avec la page, elle se pose dans son encoche ; clic sur la page pour la reprendre. Sans page, il se comporte comme un tuyau ordinaire.
+- Reliez-lui des tuyaux de couleur : qui entre par une embouchure…
 
   | Embouchure | Ressort par un tuyau |
   |---|---|
@@ -52,5 +52,6 @@ Liés à une Page de mini-jeu, les tuyaux font entrer et sortir les joueurs d'un
   | violette | Équipe C |
   | orange | Équipe D |
   | blanche ou en verre | Spectateurs |
-- Qui entre directement dans le tuyau doré, ou par une couleur sans tuyau sur la page, arrive par les tuyaux Entrée (noirs), sinon Spectateurs, sinon Joueurs puis les équipes.
+- Qui entre directement dans le tuyau de mini-jeu, ou par une couleur sans tuyau sur la page, arrive par les tuyaux Entrée (noirs), sinon Spectateurs, sinon Joueurs puis les équipes.
 - Le tuyau **Sortie** ramène à l'embouchure par laquelle on est entré.
+- Si le mini-jeu est hors de portée, un message indique quel tuyau il faut.
