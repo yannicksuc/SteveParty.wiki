@@ -48,9 +48,11 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | haut | étape suivante |
   | côté | recommencer l'étape en cours |
   | bas | étape précédente (peut rouvrir une partie terminée) |
-- **Redstone** : un front montant agit sur le Contrôleur de fête **le plus proche à 64 blocs**. Aucune partie : son d'échec.
-- **Terminer un mini-jeu** : en mode « étape suivante » (le mode par défaut), un front montant termine le mini-jeu en cours : les places des [podiums](#podiums) sont lues telles quelles, les gains payés et la carte « Résultats » affichée ; les joueurs sans podium sont participants. Une page sans podium ne se termine que de cette façon.
-- Les modes « recommencer » et « étape précédente » arrêtent le mini-jeu sans résultats ni gains.
+- **Redstone** : un front montant agit sur la partie. Un Contrôleur de pas **non lié** agit sur le Contrôleur de fête le plus proche à moins de **64 blocs** ; aucune partie : son d'échec.
+- **Lié à un mini-jeu** : Page de mini-jeu en main, un clic sur un Contrôleur de pas le lie à cette page (un second clic le délie). Il apparaît dans l'onglet « Podiums » de la page, et son étiquette « Lié : … » s'affiche quand on le regarde avec la Clé ou une page en main.
+  - Lié, une impulsion agit sur la partie qui joue ce mini-jeu, même très loin ou dans une autre dimension. Si aucune partie ne joue ce mini-jeu, l'impulsion ne fait rien.
+  - Mode « étape suivante » : le mini-jeu se termine avec les places telles qu'elles sont sur les [podiums](#podiums) (les joueurs sans podium sont participants), les gains sont payés et les joueurs reviennent.
+  - Modes « recommencer » et « étape précédente » : le mini-jeu s'arrête sans résultats.
 
 ## Catalogue et pages de mini-jeux
 
