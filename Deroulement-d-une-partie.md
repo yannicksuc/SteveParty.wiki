@@ -142,6 +142,19 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - Un côté fait **128 blocs** au plus ; au-delà la zone s'affiche en rouge et ne compte pas.
 - Placée dans le second emplacement d'un Contrôleur de mini-jeu, elle donne sa zone au mini-jeu ; la zone reste visible cartouche, page ou Clé en main.
 
+### Zone de mini-jeu
+
+Avec une Cartouche de zone dans le Contrôleur de mini-jeu, chaque manche du mini-jeu (hors partie, manche d'essai ou vraie manche) se joue **à part dans cette zone**.
+
+- **Inventaire de manche** : au départ, les joueurs envoyés dans l'arène laissent leur inventaire, leur coffre de l'Ender et leur expérience à l'entrée et jouent avec un inventaire de manche, vide.
+- **Fin de manche** : dès que les résultats sont lus sur les podiums, ou que la manche est arrêtée, chacun retrouve ce qui lui appartient et l'arène est remise telle qu'elle a été construite : blocs, conteneurs, créatures, objets au sol. Les gains d'une partie sont versés ensuite, dans le vrai inventaire.
+- Entre deux manches d'essai et avant la vraie manche, la zone est remise en état ; si cela prend un instant, un message l'indique.
+- **Pendant une manche** : rien ne traverse la limite de la zone (objets, créatures, eau, feu, explosions, pistons, entonnoirs ; les portails de la zone ne mènent nulle part), les autres joueurs n'y entrent pas, et les spectateurs ne peuvent rien ramasser, jeter ni utiliser, sauf le Contrôleur (vote « Prêt ») et les podiums.
+- **Zone refusée** (trop grande pour le serveur, occupée, trop de conteneurs ou d'entités) : hors partie, le mini-jeu ne démarre pas et le Contrôleur dit pourquoi ; en partie, la manche se joue sans protection et les joueurs en sont prévenus.
+- **Option « Mode aventure »** (écran du Contrôleur, désactivée par défaut) : les joueurs de la manche jouent en mode aventure dans la zone ; leur mode de jeu leur est rendu à la fin.
+- Pendant une manche, ni la page, ni la cartouche, ni cette option ne peuvent être changées.
+- Le serveur peut désactiver cette protection (`miniGameBubble` dans `config/steveparty.json`, qui contient aussi les limites).
+
 ## Interface de partie
 
 Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
@@ -203,7 +216,8 @@ Les podiums retiennent **qui a gagné** un mini-jeu : plus la colonne est haute,
   - Podium d'or / d'argent / de bronze (sans forme) : un podium + un lingot d'or / de fer / de cuivre.
 - **Poser** : un podium se pose comme une dalle ; en poser un second dessus en fait un bloc plein, et on peut en empiler davantage. Les podiums empilés forment **une seule colonne**. Un podium plein, une fois cassé, rend deux dalles.
 - **Groupe** : les colonnes qui se touchent côte à côte forment un groupe. Les colonnes liées à la même [Page de mini-jeu](#catalogue-et-pages-de-mini-jeux) (page en main, clic sur le podium) rejoignent le groupe, même de loin (**64 colonnes** au plus).
-- **Places** : la colonne la plus haute = 1re place, la hauteur suivante = 2e, etc. ; même hauteur = même place.
+- **Places** : la colonne la plus haute = 1re place, la hauteur suivante = 2e, etc.
+- **Même hauteur** : pendant un mini-jeu lié par une page, les podiums de même hauteur forment **une seule place**. En prendre un prend toute la place : un joueur seul y apparaît sur la colonne qu'il a prise, une équipe s'y répartit à raison d'un membre par colonne (les membres en trop sont nommés sur la dernière). Refaire le geste sur l'une de ses colonnes libère toute la place. Hors mini-jeu, chaque colonne reste indépendante.
 - **Prendre un podium** : s'accroupir dessus ou clic droit. Recommencer sur son propre podium = le quitter. Un podium occupé peut être pris. Un podium par joueur (par équipe en jeu par équipes). Une mini-figurine à la peau du joueur, avec une étiquette, s'affiche dessus. Pendant le mini-jeu d'une partie, seuls ses participants peuvent en prendre un.
 - **Redstone** : une impulsion dans n'importe quel bloc d'une colonne fait ce que la [Clé](Plateau-et-cases#clé) a réglé (clic droit sur le podium pour changer) :
 
