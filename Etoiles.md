@@ -6,7 +6,9 @@ Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a
 
 ## Fragments d'étoile
 
-<img src="media/etoiles-fragments-16.png" width="584" alt="Les 16 fragments d'étoile : bleu, violet, rouge, jaune, vert, noir, blanc, orange, cyan, bleu clair, vert clair, rose, magenta, gris, gris clair, marron">
+<img src="media/etoiles-16-couleurs.png" width="100%" alt="Les 16 fragments d'étoile et leurs blocs">
+
+*Les 16 fragments d'étoile et leurs blocs.*
 
 **16 couleurs.** Seul le fragment noir a la forme d'une étoile ; les autres sont des éclats. Les Mulas lâchent des fragments bleus, violets, rouges, jaunes, verts et (rarement) noirs. Les dix autres couleurs s'obtiennent en mélangeant des fragments dans la grille d'artisanat, comme des colorants : on récupère autant de fragments qu'on en a mis. Le fragment blanc naît des trois couleurs primaires : rouge + bleu + jaune → 3 blancs.
 
@@ -37,8 +39,6 @@ Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a
 - **Astuces** : un seul fragment noir remplace pour toujours un emplacement de la forge. 4 noirs = forge au niveau maximal.
 
 ## Blocs de fragments d'étoile
-
-<img src="media/etoiles-blocs-nuit.jpg" width="560" alt="Des blocs de fragments la nuit, un fragment devant chacun">
 
 - **Obtenir** : 9 fragments d'une même couleur en carré 3×3 → 1 bloc de cette couleur (les 16 couleurs). Se défait en 9 fragments.
 - **Utiliser** : bloc décoratif **lumineux** (niveau **15**), **translucide comme du verre** : un plasma calme et animé laisse passer la vue, les scintillements restent opaques. La couleur reste la sienne, avec seulement de légères nuances.
