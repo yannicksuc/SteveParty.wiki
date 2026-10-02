@@ -176,6 +176,8 @@ Quatre podiums : **classique**, **d'or**, **d'argent** et **de bronze**.
 
 ### Tirelire
 
+La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, avec une fente à pièces sur le dos ; elle regarde vers le joueur qui la pose et scintille quand elle donne ou prend avec succès.
+
 - **Obtenir** : 1 tirelire.
 
   | | | |
