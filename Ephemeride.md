@@ -31,8 +31,9 @@ Une nuit d'étoiles filantes : des vagues d'étoiles rasent le ciel, et un group
 
 - Au point de chute : un groupe de **3 à 5 Mulas**, presque toutes de la même couleur (bleu, rouge, vert, jaune ou violet). 1 chance sur 3 qu'une d'elles soit d'une autre couleur, et parmi celles-là 1 sur 40 qu'elle soit **noire**.
 - Elles apparaissent dès que le chunk est chargé (en y allant), 3 blocs au-dessus du sol. Rien n'est généré à l'avance.
-- 1 groupe max par joueur et par éphéméride ; **16 points** en attente max dans le monde.
-- Les points de chute restent enregistrés avec le monde, même après l'arrivée des Mulas.
+- 1 groupe max par joueur et par éphéméride.
+- Les lieux d'apparition restent enregistrés avec le monde, même après l'arrivée des Mulas : au plus **10 par dimension** (`mulaMaxSites` dans `config/steveparty.json`). Quand une nouvelle éphéméride en crée un de plus, le plus ancien disparaît, avec ses Mulas sauvages restées sur place.
+- Sont conservées les Mulas apprivoisées, nommées, tenues en laisse, montées ou transportées, installées près d'une [[Forge à dés|Mula-et-Forge]], ou emmenées à plus de **48 blocs** de leur lieu d'apparition : elles ne dépendent alors plus d'aucun lieu.
 
 **Astuces**
 - Notez la direction des étoiles de la première vague : c'est là qu'il faut marcher, entre 150 et 600 blocs.
@@ -55,6 +56,7 @@ Rejoue les nuits d'étoiles filantes passées, pour trouver où les Mulas sont d
   2. Les étoiles filantes de cette nuit-là retraversent le ciel en boucle, aux couleurs des Mulas, et filent vers l'endroit où ils sont descendus.
   3. Gardez le viseur sur l'une d'elles : la jauge se remplit (plus vite si l'étoile est bien centrée ; elle ne se vide que lentement si vous la perdez).
   4. Jauge pleine, une **étoile guide** s'allume dans votre ciel au-dessus des Mulas : basse et petite quand ils sont loin, haute et brillante quand vous approchez. La regarder affiche sa direction et sa distance (« Étoile guide : nord-est, loin »). Elle s'éteint quand vous arrivez sur place.
+- Quand un lieu d'apparition disparaît (voir plus haut), le Télescope ne propose plus cette nuit-là, et l'étoile guide qui y menait s'éteint avec un message.
 - **Un seul joueur à la fois** peut y regarder : les autres le voient s'approcher de l'oculaire, se pencher dessus, une main sur le tube, qui suit son regard ; si quelqu'un clique pendant ce temps, il lit « Quelqu'un regarde déjà dans ce télescope ».
 - Ce que l'observateur voit dedans (étoiles rejouées, étoile guide) reste visible de lui seul.
 
