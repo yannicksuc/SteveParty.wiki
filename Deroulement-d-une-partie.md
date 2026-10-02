@@ -24,7 +24,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
     - **Mini-jeux** : l'emplacement du Catalogue de mini-jeux et ses pages (jouées, en cours, ou « tuyaux manquants ») ; « ! » rouge sur l'onglet s'il manque le catalogue.
     - **Cartes** : les [cartes de partie](#boucle-de-partie-pilotée-par-redstone), lues de gauche à droite. Sans carte, la partie suit le nombre de tours des Réglages.
     - **Gains** : ce que la partie paie après chaque mini-jeu, selon la place : Pièces et Étoiles pour la 1re à la 4e place et pour les participants, de **0 à 99** chacun (défaut : 10 / 5 / 3 / 1 Pièces, 0 pour les participants, 0 Étoile). À partir de la 5e place, on est participant. En équipe, chaque membre reçoit le gain de la place de son équipe ; les ex æquo reçoivent le même gain. Payé avec les objets Pièce et Étoile de la partie.
-    - **Réglages** : l'objet compté comme **Étoile** (étoile du Nether par défaut) et comme **Pièce** (l'objet [Pièce](Objets-divers#pièce) par défaut) : cliquer l'emplacement avec un objet pour le choisir (rien n'est pris), à main vide pour revenir au défaut ; et le nombre de tours (**1 à 50**), avant la partie.
+    - **Réglages** : l'objet compté comme **Étoile** (étoile du Nether par défaut) et comme **Pièce** (l'objet [Pièce](Objets-divers#pièce) par défaut) : cliquer l'emplacement avec un objet pour le choisir (rien n'est pris), à main vide pour revenir au défaut ; le nombre de tours (**1 à 50**) et la « Manche d'essai » (Activée / Désactivée), avant la partie.
     - Les étoiles et pièces d'un joueur sont ces objets dans son inventaire ; classement aux étoiles puis aux pièces, les égalités partagent le rang. Les [[boutiques|Boutiques]] peuvent vendre contre la Pièce.
     - Seul un joueur qui peut construire à cet endroit modifie les réglages ; pendant une partie, seuls un opérateur ou un [Maître du jeu](Pions). Tout le monde peut « Suivre » la partie pour afficher son [interface](#interface-de-partie).
   - Clic droit avec un Catalogue de mini-jeux : l'insère (l'ancien vous revient).
@@ -93,13 +93,13 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | 3 équipes | A, B + Équipe C (violet) |
   | 4 équipes | A, B, C + Équipe D (orange) |
 - **Onglet « Podiums »** de l'éditeur : page en main, clic sur un [podium](#podiums) ou un socle de mât pour le lier ou le délier ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
-- **Tester un mini-jeu sans partie** : dans l'éditeur, le bouton « Tester » lance le mini-jeu tout de suite, sans Contrôleur de fête.
-  - Jouent tous les joueurs à **5 blocs** ou moins d'un tuyau lié à la page, avec le rôle du tuyau le plus proche : vert = joueur, bleu / rouge / violet / orange = équipes A à D, blanc ou verre = spectateur ; les tuyaux Entrée et Sortie ne recrutent personne. Celui qui lance le test loin des tuyaux ne fait qu'observer.
-  - Le test se joue dans la façon de jouer cochée qui convient au plus de joueurs.
-  - Tout se passe comme dans une partie : podiums vidés, compteurs à 0, carte du mini-jeu, sortie par les tuyaux, podiums réservés aux joueurs du test, fin quand toutes les places sont prises, quand tout le monde est placé ou par un Contrôleur de pas lié.
-  - La carte de résultats indique ce que vaudrait chaque place, avec « Test : aucun gain » : rien n'est payé, puis chacun revient où il était.
-  - Le même bouton devient « Arrêter le test » : il ramène tout le monde aussitôt, sans carte de résultats.
-  - Le bouton est grisé, avec la raison en infobulle (« Test impossible : … »), si la page n'a pas ses tuyaux, si personne n'est près d'un tuyau, s'il manque des joueurs ou si une partie joue déjà ce mini-jeu.
+- **Jouer hors partie** : dans l'éditeur, le bouton « Tester » (ou « Jouer » sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu)) lance le mini-jeu tout de suite, sans Contrôleur de fête.
+  - Jouent tous les joueurs à **5 blocs** ou moins d'un tuyau lié à la page, avec le rôle du tuyau le plus proche : vert = joueur, bleu / rouge / violet / orange = équipes A à D, blanc ou verre = spectateur ; les tuyaux Entrée et Sortie ne recrutent personne. Celui qui lance loin des tuyaux ne fait qu'observer.
+  - Le mini-jeu se joue dans la façon de jouer cochée qui convient au plus de joueurs.
+  - Tout se passe comme dans une partie : podiums vidés, compteurs à 0, carte du mini-jeu, sortie par les tuyaux, podiums réservés aux joueurs, fin quand toutes les places sont prises, quand tout le monde est placé ou par un Contrôleur de pas lié.
+  - La carte de résultats indique ce que vaudrait chaque place, avec « Hors partie : gains non versés » : rien n'est payé, puis chacun revient où il était.
+  - Le même bouton devient « Arrêter » : il ramène tout le monde aussitôt, sans carte de résultats.
+  - Le bouton est grisé, avec la raison en infobulle (« Impossible de jouer : … »), si la page n'a pas ses tuyaux, si personne n'est près d'un tuyau, s'il manque des joueurs ou si une partie joue déjà ce mini-jeu.
 - **Hors partie** : on entre dans le mini-jeu par un [Tuyau de mini-jeu](Tuyaux#tuyaux-de-mini-jeu) (en cuivre, en fer ou en or) programmé avec la page.
 - **Éditeur** : clic droit dans le vide, page en main (onglets « Page », « Tuyaux » et « Podiums »).
 
@@ -114,6 +114,34 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - **Copies liées** : bouton « Copier » (contre une feuille de papier), ou page + papier à l'établi → une copie liée (« Copie liée » dans l'infobulle) ; modifier une copie les modifie toutes. « Délier » en fait une page à part, avec le même contenu.
 - Il faut pouvoir construire pour écrire sur une page (lecture seule en aventure et en spectateur). Les images sont enregistrées avec le nom de qui les a envoyées.
 - **Astuces** : la roulette ne tire que les pages qui acceptent les équipes du moment et ont les tuyaux qu'il faut.
+
+## Contrôleur de mini-jeu
+
+- **Obtenir** : 1 contrôleur.
+
+  | | | |
+  |---|---|---|
+  | lingot de fer | verre | lingot de fer |
+  | pied de champignon | papier | pied de champignon |
+  | lingot de fer | redstone | lingot de fer |
+- **Utiliser** : posé dans l'arène, il reçoit la Page de son mini-jeu : clic avec la page pour l'installer, accroupi + clic à mains vides pour la reprendre. Une page n'a qu'un contrôleur.
+- Son écran montre la fiche du mini-jeu, s'il peut être joué maintenant et avec qui, et sa zone (second emplacement : [Cartouche de zone](#cartouche-de-zone)).
+- **Hors partie** : « Jouer » lance le mini-jeu avec les joueurs à 5 blocs ou moins de ses tuyaux, chacun dans le rôle du tuyau le plus proche. Les résultats s'affichent mais aucun gain n'est versé, et tout le monde revient à la fin. « Arrêter » ramène tout le monde immédiatement.
+
+### Manche d'essai
+
+- En partie, un mini-jeu dont la page est dans un Contrôleur de mini-jeu commence par une **manche d'essai** : même mini-jeu, mêmes équipes, résultats pour du beurre (« Manche d'essai : gains non versés »). Elle recommence après chaque fin tant que tout le monde n'est pas prêt.
+- **Prêt** : chaque joueur se dit prêt quand il veut, de n'importe où, avec la touche **Y** (« Mini-jeu : prêt (manche d'essai) », modifiable dans les commandes) ou le bouton « Prêt » du contrôleur. En haut de l'écran, « Essai — [Y] Prêt 2/4 » et la liste des joueurs montrent qui est prêt.
+- Dès que tous les joueurs connectés sont prêts, l'essai s'arrête, chacun ressort de son tuyau et la **vraie manche** commence : elle seule verse les gains.
+- Le réglage « Manche d'essai » du Contrôleur de fête (onglet Réglages : Activée / Désactivée) la désactive pour toute la partie.
+
+### Cartouche de zone
+
+- **Obtenir** (sans forme) : [Cartouche](Plateau-et-cases#cartouches) + verre + lapis-lazuli.
+- **Tracer** : clic droit sur un bloc puis sur un autre pour les deux coins : la zone apparaît en contour, avec sa taille au-dessus de la barre d'objets.
+- **Ajuster** : en regardant une face, de l'intérieur comme de l'extérieur, accroupi + molette la déplace d'un bloc (Ctrl : 4). Accroupi + clic droit dans le vide efface tout.
+- Un côté fait **128 blocs** au plus ; au-delà la zone s'affiche en rouge et ne compte pas.
+- Placée dans le second emplacement d'un Contrôleur de mini-jeu, elle donne sa zone au mini-jeu ; la zone reste visible cartouche, page ou Clé en main.
 
 ## Interface de partie
 
