@@ -49,7 +49,8 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | côté | recommencer l'étape en cours |
   | bas | étape précédente (peut rouvrir une partie terminée) |
 - **Redstone** : un front montant agit sur le Contrôleur de fête **le plus proche à 64 blocs**. Aucune partie : son d'échec.
-- **Astuces** : c'est lui qui fait sortir d'un mini-jeu (mode haut).
+- **Terminer un mini-jeu** : en mode « étape suivante » (le mode par défaut), un front montant termine le mini-jeu en cours : les places des [podiums](#podiums) sont lues telles quelles, les gains payés et la carte « Résultats » affichée ; les joueurs sans podium sont participants. Une page sans podium ne se termine que de cette façon.
+- Les modes « recommencer » et « étape précédente » arrêtent le mini-jeu sans résultats ni gains.
 
 ## Catalogue et pages de mini-jeux
 
@@ -206,7 +207,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 | 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
 | 3 | Préparation | Crée la suite de la partie : les [cartes](#boucle-de-partie-pilotée-par-redstone) de l'onglet Cartes, ou sans carte les **manches** réglées (un tour par pion puis un mini-jeu), et la fin. « La fête peut commencer. » | 1 s après |
 | 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
-| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podiums](#podiums) (voir « Fin du mini-jeu ») ou Contrôleur de pas |
+| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podiums](#podiums) ou Contrôleur de pas (voir « Fin du mini-jeu et gains ») |
 | 6 | Fin | « La partie est terminée ! » Les pions sont libérés. | un nouveau front redstone relance une partie |
 
 **Équipes du mini-jeu** (d'après la case où se trouve chaque pion)
@@ -217,7 +218,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 - Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
 - **Départ** : après la roulette et le compte à rebours de **3 s**, chaque joueur sort d'un tuyau de son rôle (« Partez ! ») ; s'il y en a plusieurs, les joueurs y passent l'un après l'autre, dans l'ordre des tours et dans l'ordre où les tuyaux ont été liés. Le public sort par les tuyaux Spectateurs.
 - **Début du mini-jeu** : le titre du mini-jeu s'affiche en grand à l'écran, et le tchat des joueurs et du public reçoit le titre et, s'il y en a une, la description.
-- **Fin du mini-jeu** : quand tous les podiums sont pris, ou que chaque joueur (chaque équipe) a une place, ou **5 s** après la prise de la 1re place (HUD « Fin dans 5… », annulé si la 1re place est quittée), ou par le Contrôleur de pas. Les joueurs sans place sont « participants ». Une carte « Résultats » s'affiche pour tous, et les [gains](#contrôleur-de-fête-party-controller) sont payés.
+- **Fin du mini-jeu et gains** : le mini-jeu se termine quand toutes les places sont prises, quand tous les joueurs (ou équipes) en ont une, ou par un [Contrôleur de pas](#contrôleur-de-pas-step-controller). Les joueurs sans place sont « participants ». Une carte « Résultats » s'affiche pour tous, et les [gains](#contrôleur-de-fête-party-controller) sont payés.
 - **Retour** : 5 s plus tard, tout le monde revient là où il était. Entrer dans un tuyau Sortie pendant le mini-jeu ramène ce joueur tout de suite ; le mini-jeu continue pour les autres.
 
 **Pion absent** (non chargé, mort, ou propriétaire déconnecté)
