@@ -88,8 +88,9 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | 2 équipes | Équipe A (bleu) + Équipe B (rouge) |
   | 3 équipes | A, B + Équipe C (violet) |
   | 4 équipes | A, B, C + Équipe D (orange) |
+- **Onglet « Podiums »** de l'éditeur : page en main, clic sur un [podium](#podiums) ou un socle de mât pour le lier ou le délier ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
 - **Hors partie** : on entre dans le mini-jeu par un [Tuyau de mini-jeu](Tuyaux#tuyaux-de-mini-jeu) (en cuivre, en fer ou en or) programmé avec la page.
-- **Éditeur** : clic droit dans le vide, page en main (onglets « Page » et « Tuyaux »).
+- **Éditeur** : clic droit dans le vide, page en main (onglets « Page », « Tuyaux » et « Podiums »).
 
   | Champ | Contenu |
   |---|---|
