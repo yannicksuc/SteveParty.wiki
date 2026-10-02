@@ -31,6 +31,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   - Accroupi + clic droit main vide : reprend le catalogue (refusé tant que le contrôleur est alimenté).
 - **Redstone** : un front montant **démarre** la partie aussi (si aucune n'est en cours). Un comparateur lit la **phase** : 0 repos, 1 préparation, 2 tour, 3 mini-jeu, 4 attente d'une cloche, 5 fin.
 - **Astuces** : touche **M** (« Configurer l'interface de partie ») pour disposer l'interface. Le contrôleur ne voit que les cases de départ à 100 blocs ou moins, dans les chunks chargés.
+- Tant que sa partie est sur une étape de mini-jeu, le Contrôleur de fête garde son propre chunk chargé : le mini-jeu peut se terminer, payer les gains et ramener les joueurs même si tout le monde est loin ou dans une autre dimension. L'endroit du mini-jeu, lui, n'est pas gardé chargé.
 
 ## Contrôleur de pas (Step Controller)
 
@@ -156,6 +157,7 @@ Sans carte, la partie enchaîne le nombre de tours réglé, chacun suivi d'un mi
   | Carte Événement | canal de la carte |
   | Fin de partie | nombre de pions |
 - **Mode attente** (avec la [Clé](Plateau-et-cases#clé)) : la partie se fige à ce moment jusqu'à ce que la cloche reçoive un signal redstone.
+- Elle écoute la partie du Contrôleur de fête le plus proche à moins de **64 blocs** : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
 - Hors partie, elle réagit aux dés et aux arrivées de pions proches.
 
 ### Podiums
@@ -198,6 +200,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 - **Utiliser** : à chaque impulsion redstone, applique sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) : donne les objets du coffre lié, prend au joueur les objets marqués négatifs. Cible au clic droit : le joueur du tour, les gagnants du dernier mini-jeu, tous les joueurs de la partie, ou le joueur le plus proche.
 - En mode « tous les objets », c'est tout ou rien : de quoi vendre une étoile contre des pièces.
 - Comparateur : **15** si la dernière impulsion a réussi.
+- Elle agit sur la partie du Contrôleur de fête le plus proche à moins de **64 blocs** (le joueur « le plus proche » : à 8 blocs) : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
 
 ## Les étapes
 

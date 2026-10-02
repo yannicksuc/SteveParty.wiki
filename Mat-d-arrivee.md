@@ -54,7 +54,7 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 
 | Joueurs suivis | Qui compte |
 |---|---|
-| **Les joueurs de la partie** | Les participants de la partie lancée par le **[Contrôleur de fête](Deroulement-d-une-partie)** le plus proche (**100 blocs** max). Rien ne compte tant qu'elle n'est pas lancée. |
+| **Les joueurs de la partie** | Socle **lié à une Page de mini-jeu** (cliqué avec la page, ou touché par un podium lié) : les joueurs du mini-jeu de cette page, où que soit la partie qui le joue, même dans une autre dimension ; si aucune partie ne joue ce mini-jeu, personne ne compte. **Sans page liée** : les participants de la partie du **[Contrôleur de fête](Deroulement-d-une-partie)** le plus proche (**100 blocs** max) ; rien ne compte tant qu'elle n'est pas lancée. |
 | **Tous les joueurs** | Tout le monde. |
 | **Joueurs à proximité** | À moins de N blocs du socle au moment où ils marquent (**1 à 256**, défaut **16**). |
 | **Avancé : un sélecteur** | Sélecteur ou nom de joueur, comme dans les commandes (`@a[team=red]`, `@p`, `Steve`). Vérifié pendant la frappe ; `@s` refusé. |
