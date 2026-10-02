@@ -13,6 +13,7 @@ Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois
 | Enchantement Maître du jeu | pouvoirs d'arbitre sur la baguette | butin |
 | Cloche de partie, Podiums, Tirelire, cartes de partie | piloter la partie à la redstone ([Déroulement d'une partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone)) | établi |
 | Télescope | rejoue les nuits d'étoiles filantes pour retrouver les Mulas ([Éphéméride](Ephemeride#télescope)) | établi |
+| Pièce | monnaie par défaut d'une partie | établi |
 | Catalogue de mini-jeux | range les pages de mini-jeux ([Déroulement d'une partie](Deroulement-d-une-partie)) | établi |
 
 ## Boîte à butin (Looting Box)
@@ -142,6 +143,11 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 - **Utiliser** : à l'enclume, sur la **baguette de pions** uniquement (niveau 1). La baguette permet alors :
   - de régler la taille du pion d'un autre joueur ;
   - `/steveparty exclude <pion>` sur n'importe quel pion d'une partie à moins de 100 blocs, sans y participer.
+
+## Pièce
+
+- **Obtenir** : 1 pépite d'or → 1 Pièce (établi, sans forme ; pas de recette inverse).
+- **Utiliser** : c'est la **Pièce** par défaut d'une partie (l'Étoile par défaut est l'étoile du Nether) ; les deux se changent dans l'onglet Réglages du [Contrôleur de fête](Deroulement-d-une-partie). Sert aussi à fabriquer la [face Pièces +1](Des#faces-spéciales).
 
 ## Catalogue de mini-jeux
 
