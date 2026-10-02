@@ -8,7 +8,7 @@ Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a
 
 <img src="media/etoiles-fragments-16.png" width="584" alt="Les 16 fragments d'étoile : bleu, violet, rouge, jaune, vert, noir, blanc, orange, cyan, bleu clair, vert clair, rose, magenta, gris, gris clair, marron">
 
-**16 couleurs.** Les Mulas lâchent des fragments bleus, violets, rouges, jaunes, verts et (rarement) noirs. Les dix autres couleurs s'obtiennent en mélangeant des fragments dans la grille d'artisanat, comme des colorants : on récupère autant de fragments qu'on en a mis. Le fragment blanc naît des trois couleurs primaires : rouge + bleu + jaune → 3 blancs.
+**16 couleurs.** Seul le fragment noir a la forme d'une étoile ; les autres sont des éclats. Les Mulas lâchent des fragments bleus, violets, rouges, jaunes, verts et (rarement) noirs. Les dix autres couleurs s'obtiennent en mélangeant des fragments dans la grille d'artisanat, comme des colorants : on récupère autant de fragments qu'on en a mis. Le fragment blanc naît des trois couleurs primaires : rouge + bleu + jaune → 3 blancs.
 
 | Couleur | Mélange |
 |---|---|
