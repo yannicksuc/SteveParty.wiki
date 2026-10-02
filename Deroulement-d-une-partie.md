@@ -124,6 +124,8 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | pied de champignon | papier | pied de champignon |
   | lingot de fer | redstone | lingot de fer |
 - **Utiliser** : posé dans l'arène, il reçoit la Page de son mini-jeu : clic avec la page pour l'installer, accroupi + clic à mains vides pour la reprendre. Une page n'a qu'un contrôleur.
+- Le bloc se tourne vers le joueur qui le pose et montre la page quand il en contient une (une petite feuille sur sa tête).
+- **Lampe** : elle indique où en est son mini-jeu : **rouge** quand personne n'y joue, **orange** pendant la manche d'essai d'une partie, **verte** quand il se joue pour de bon (vraie manche d'une partie, ou jeu hors partie).
 - Son écran montre la fiche du mini-jeu, s'il peut être joué maintenant et avec qui, et sa zone (second emplacement : [Cartouche de zone](#cartouche-de-zone)).
 - **Hors partie** : « Jouer » lance le mini-jeu avec les joueurs à 5 blocs ou moins de ses tuyaux, chacun dans le rôle du tuyau le plus proche. Les résultats s'affichent mais aucun gain n'est versé, et tout le monde revient à la fin. « Arrêter » ramène tout le monde immédiatement.
 
