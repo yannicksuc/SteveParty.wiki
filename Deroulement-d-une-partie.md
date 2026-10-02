@@ -157,6 +157,17 @@ Avec une Cartouche de zone dans le Contrôleur de mini-jeu, chaque manche du min
 - Pendant une manche, ni la page, ni la cartouche, ni cette option ne peuvent être changées.
 - Le serveur peut désactiver cette protection (`miniGameBubble` dans `config/steveparty.json`, qui contient aussi les limites).
 
+**Blocs, objets et entités interdits dans les zones (serveur).** Sur un serveur moddé, certains blocs font passer des objets ou des créatures à travers la limite d'une zone sans que la protection le voie (stockage à distance, téléporteurs, tuyaux d'objets).
+
+- **Les interdire**, de deux façons qui s'additionnent :
+  - le tag `steveparty:zone_forbidden` (un tag de blocs, un d'objets, un de types d'entités, modifiables par data pack) ;
+  - les listes `miniGameBubbleForbiddenBlocks`, `miniGameBubbleForbiddenItems` et `miniGameBubbleForbiddenEntities` de `config/steveparty.json`.
+- Chaque entrée est un identifiant (`modid:nom`), un tag (`#namespace:tag`) ou un mod entier (`modid:*`).
+- Le tag de blocs contient d'origine les blocs de stockage à distance et de téléportation de quelques mods courants (AE2, Refined Storage, Ender Storage, Mekanism, Pipez, Sophisticated Storage, Integrated Dynamics).
+- Une zone qui contient un bloc ou une entité interdit ne lance pas de manche protégée : hors partie, le mini-jeu ne démarre pas et le Contrôleur indique le bloc et sa position ; en partie, la manche se joue sans protection et les joueurs en sont prévenus.
+- Pendant une manche, aucun bloc interdit ne peut être posé dans la zone, aucune entité interdite ne peut y apparaître, et les joueurs de la manche ne peuvent ni ramasser, ni utiliser, ni sortir d'un conteneur un objet interdit.
+- Les listes du fichier de configuration sont lues au démarrage du serveur ; les tags suivent le rechargement des data packs.
+
 ## Interface de partie
 
 Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
