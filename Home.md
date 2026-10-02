@@ -31,7 +31,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | [Déroulement d'une partie](Deroulement-d-une-partie) | Contrôleur de fête, contrôleur de pas, tours, mini-jeux : lancer et mener une partie. |
 | [Dés](Des) | Dés simple, double et triple : lancer, résultats, recettes. |
 | [Forge à dés](Forge-a-des) | Graver ses propres faces de dé et forger des dés sur mesure. |
-| [Étoiles](Etoiles) | Fragments d'étoile, blocs de fragments et Power Star. |
+| [Étoiles](Etoiles) | Fragments d'étoile en 16 couleurs, blocs de fragments et Super étoile. |
 | [Mât d'arrivée](Mat-d-arrivee) | Le mât à drapeaux de l'arrivée : sauter au sommet, marquer, suivre les scores. |
 
 **Commerce**
