@@ -35,17 +35,17 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 
 - Posez le Bloc de villageois **sur le bloc à imiter**, puis **tombez dessus** de assez haut : les deux blocs disparaissent et un Marchand en carton apparaît, déguisé en ce bloc, tourné vers vous.
 - C'est un marchand en carton neutre, qui vend avec le système de [[boutique|Boutiques]] (étals, coffres de stock, Clé du Marchand). Le villageois écrasé, lui, disparaît avec le bloc : ses échanges et son métier ne passent pas au marchand.
-- Hauteur de chute minimale = **10 + 2 × dureté** du bloc sous le Bloc de villageois :
+- Hauteur de chute minimale = **10 + 4 × dureté** du bloc sous le Bloc de villageois :
 
   | Bloc à imiter | Chute minimale |
   |---|---|
-  | Terre, botte de foin (0,5) | 11 blocs |
-  | Pierre (1,5) | 13 blocs |
-  | Planches, roche (2) | 14 blocs |
-  | Établi (2,5) | 15 blocs |
-  | Bloc d'or, ardoise des abîmes (3) | 16 blocs |
-  | Bloc de fer (5) | 20 blocs |
-  | Obsidienne (50) | 110 blocs |
+  | Terre, botte de foin (0,5) | 12 blocs |
+  | Pierre (1,5) | 16 blocs |
+  | Planches, roche (2) | 18 blocs |
+  | Établi (2,5) | 20 blocs |
+  | Bloc d'or, ardoise des abîmes (3) | 22 blocs |
+  | Bloc de fer (5) | 30 blocs |
+  | Obsidienne (50) | 210 blocs |
 
 - Conditions : le bloc à imiter est un **cube plein** et cassable (pas de bedrock, barrière…), vous n'êtes **ni en aventure ni en spectateur**, et vous avez le droit de modifier cet endroit (protection du spawn, bordure du monde).
 - En commande : `/summon steveparty:boxed_trader ~ ~ ~ {blockState:'{"Name":"minecraft:hay_block"}'}` (sans `blockState`, il est déguisé en bloc d'or).
