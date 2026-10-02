@@ -93,6 +93,13 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | 3 équipes | A, B + Équipe C (violet) |
   | 4 équipes | A, B, C + Équipe D (orange) |
 - **Onglet « Podiums »** de l'éditeur : page en main, clic sur un [podium](#podiums) ou un socle de mât pour le lier ou le délier ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
+- **Tester un mini-jeu sans partie** : dans l'éditeur, le bouton « Tester » lance le mini-jeu tout de suite, sans Contrôleur de fête.
+  - Jouent tous les joueurs à **5 blocs** ou moins d'un tuyau lié à la page, avec le rôle du tuyau le plus proche : vert = joueur, bleu / rouge / violet / orange = équipes A à D, blanc ou verre = spectateur ; les tuyaux Entrée et Sortie ne recrutent personne. Celui qui lance le test loin des tuyaux ne fait qu'observer.
+  - Le test se joue dans la façon de jouer cochée qui convient au plus de joueurs.
+  - Tout se passe comme dans une partie : podiums vidés, compteurs à 0, carte du mini-jeu, sortie par les tuyaux, podiums réservés aux joueurs du test, fin quand toutes les places sont prises, quand tout le monde est placé ou par un Contrôleur de pas lié.
+  - La carte de résultats indique ce que vaudrait chaque place, avec « Test : aucun gain » : rien n'est payé, puis chacun revient où il était.
+  - Le même bouton devient « Arrêter le test » : il ramène tout le monde aussitôt, sans carte de résultats.
+  - Le bouton est grisé, avec la raison en infobulle (« Test impossible : … »), si la page n'a pas ses tuyaux, si personne n'est près d'un tuyau, s'il manque des joueurs ou si une partie joue déjà ce mini-jeu.
 - **Hors partie** : on entre dans le mini-jeu par un [Tuyau de mini-jeu](Tuyaux#tuyaux-de-mini-jeu) (en cuivre, en fer ou en or) programmé avec la page.
 - **Éditeur** : clic droit dans le vide, page en main (onglets « Page », « Tuyaux » et « Podiums »).
 
