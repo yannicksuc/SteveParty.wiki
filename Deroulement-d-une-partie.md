@@ -171,7 +171,7 @@ Quatre podiums : **classique**, **d'or**, **d'argent** et **de bronze**.
   - sinon (puissance plus grande que le nombre de joueurs, ou autre puissance en jeu par équipes) : le participant le plus proche du podium gagne, avec son équipe en jeu par équipes.
 - Un comparateur lit le nombre de joueurs présents sur le podium.
 - Les gagnants reçoivent le contenu de sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) (Clé ou cartouche + clic droit pour l'emplacement).
-- **Bannière** : elle pend sur la face avant (une étiquette bordée sur une dalle). On la marque avec le [[Marteau à pochoirs|Panneaux-et-pochoirs]], ou avec un pochoir et une teinture (un dans chaque main) ; une éponge mouillée l'efface.
+- **Bannière** : une colonne de podiums forme un seul bloc visuel : la plaque colorée n'apparaît qu'au sommet, le socle qu'au pied, et la banderole pend depuis le sommet sur un bloc de hauteur dès que la colonne fait au moins un bloc et demi (bloc plein + dalle) ; une dalle seule n'a qu'une étiquette. On la marque avec le [[Marteau à pochoirs|Panneaux-et-pochoirs]], ou avec un pochoir et une teinture (un dans chaque main) ; une éponge mouillée l'efface.
 - Hors partie, c'est une ligne d'arrivée : une impulsion à chaque arrivée, et le comparateur compte les joueurs dessus.
 
 ### Tirelire
