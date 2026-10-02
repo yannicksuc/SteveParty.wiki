@@ -58,7 +58,7 @@ Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a
 - **Obtenir** (sans forme) :
   - 1 fragment de chaque couleur : **bleu, vert, jaune, rouge, violet** → 1 Super étoile ;
   - ou **5 fragments noirs** → 1 Super étoile.
-- **Utiliser** : objet **rare**, toujours brillant (enchanté). Ingrédient de la [[Forge à dés|Forge-a-des]] (en haut au centre).
+- **Utiliser** : objet **rare**, toujours brillant (enchanté). Ingrédient de la [[Forge à dés|Forge-a-des]] (en haut au centre). C'est aussi l'**Étoile** par défaut d'une partie (onglet Gains du [Contrôleur de fête](Deroulement-d-une-partie)).
 
 <p>
 <img src="media/etoiles-recette-super-etoile.png" width="336" alt="5 fragments de couleur : Super étoile">
