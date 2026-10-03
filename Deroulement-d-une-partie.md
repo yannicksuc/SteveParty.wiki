@@ -113,7 +113,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | Champ | Contenu |
   |---|---|
   | Titre | affiché par la roulette |
-  | Description | but, règles, astuces. Mise en forme simple : les boutons au-dessus du champ écrivent un code (`&l` gras, `&o` italique, `&c` `&6` `&a` `&b` couleurs, `&r` retour au texte normal) |
+  | Description | but, règles, astuces. Elle s'écrit comme dans un traitement de texte : sélectionne du texte puis clique sur G, I ou une couleur de la palette (ou Ctrl+B / Ctrl+I) ; ce que tu tapes ensuite prend le même style, et le compteur indique les caractères affichés, **400** au maximum. |
   | Image | bouton « Choisir une image… » ou fichier PNG / JPEG déposé sur la fenêtre ; réduite à 640 × 360 au plus |
   | Type de mini-jeu | « Chacun pour soi », « 2 équipes », « 3 équipes », « 4 équipes » (plusieurs cases possibles) |
   | Joueurs | nombre min / max |
