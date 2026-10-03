@@ -66,7 +66,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - **Utiliser** : clic droit dans le vide → 91 emplacements, **pages de mini-jeu uniquement**. Puis l'insérer dans le Contrôleur de fête.
 
 **Page de mini-jeu**
-- **Obtenir** : 4 pages. Une page neuve ne coche que « Chacun pour soi » ; les autres façons de jouer se cochent dans l'éditeur.
+- **Obtenir** : 4 pages.
 
   | | | |
   |---|---|---|
@@ -86,36 +86,37 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | noir | Entrée |
   | jaune | Sortie |
 - **Onglet « Tuyaux »** de l'éditeur : chaque tuyau lié est une carte dans la colonne de son rôle, avec une marque à la couleur du tuyau (une fenêtre pour un tuyau à hublot, moitié damier pour le verre). Glisser une carte vers une autre colonne change son rôle ; clic droit la délie ; clic pour repérer le tuyau : il clignote dans le monde pendant **5 s**. Le petit bouton carré de chaque colonne choisit comment ses tuyaux sont utilisés : « L'un après l'autre » ou « Au hasard ».
-- Un « ! » apparaît sur une façon de jouer quand il lui manque des tuyaux, et le mini-jeu n'est alors pas tiré pour elle :
-
-  | Façon de jouer | Tuyaux demandés |
-  |---|---|
-  | Chacun pour soi | Joueurs (vert) |
-  | 2 équipes | Équipe A (bleu) + Équipe B (rouge) |
-  | 3 équipes | A, B + Équipe C (violet) |
-  | 4 équipes | A, B, C + Équipe D (orange) |
+- **Formats** (onglet « Formats » de l'éditeur) : une page liste ses formats.
+  - **Équipes** : 2 à 4 camps ordonnés, chacun « de N à M » joueurs ou plus, tailles égales en option ; **Chacun pour soi** ; **Tous ensemble**.
+  - Le nom et le pictogramme se composent tout seuls (« 2 contre 2 », « 1 contre tous »…).
+  - « + » ouvre une galerie de formats tout faits ; un clic sur une pastille ouvre son éditeur.
+  - Le camp 1 sort par les tuyaux bleus (A), le 2 par les rouges (B), puis violets (C) et orange (D).
+  - En partie, seule une page dont un format convient aux équipes du plateau peut être tirée ; le plus précis est joué, en gardant l'ordre du plateau si possible. Pendant la manche, le nom de chaque joueur prend la couleur de son camp.
+- **Zone du mini-jeu** : la zone appartient à la page. Dans l'éditeur, « Tracer la zone » ferme l'éditeur et met la page en main en mode tracé :
+  - clic droit sur un bloc puis sur un autre pour les deux coins (**128 blocs** par côté au plus) ;
+  - accroupi + molette en regardant une face pour la déplacer (Ctrl : ×4) ;
+  - accroupi + clic droit dans le vide ou Échap pour finir.
+  - La taille s'affiche dans l'éditeur (le × l'efface) et sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu). Toutes les copies liées partagent la zone. Voir [Zone de mini-jeu](#zone-de-mini-jeu).
 - **Onglet « Résultats »** de l'éditeur : il liste ce qui termine le mini-jeu et donne les places : les [podiums](#podiums), les compteurs (socles de mât) et les [Contrôleurs de pas](#contrôleur-de-pas-step-controller) ; on les lie en cliquant dessus page en main (re-clic pour délier), et le « i » de l'onglet rappelle comment ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
 - **Jouer hors partie** : dans l'éditeur, le bouton « Tester » (ou « Jouer » sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu)) lance le mini-jeu tout de suite, sans Contrôleur de fête.
   - Jouent tous les joueurs à **5 blocs** ou moins d'un tuyau lié à la page, avec le rôle du tuyau le plus proche : vert = joueur, bleu / rouge / violet / orange = équipes A à D, blanc ou verre = spectateur ; les tuyaux Entrée et Sortie ne recrutent personne. Celui qui lance loin des tuyaux ne fait qu'observer.
-  - Le mini-jeu se joue dans la façon de jouer cochée qui convient au plus de joueurs.
+  - Le mini-jeu se joue dans le format qui convient au plus de joueurs.
   - Tout se passe comme dans une partie : podiums vidés, compteurs à 0, carte du mini-jeu, sortie par les tuyaux, podiums réservés aux joueurs, fin quand toutes les places sont prises, quand tout le monde est placé ou par un Contrôleur de pas lié.
   - La carte de résultats indique ce que vaudrait chaque place, avec « Hors partie : gains non versés » : rien n'est payé, puis chacun revient où il était.
   - Le même bouton devient « Arrêter » : il ramène tout le monde aussitôt, sans carte de résultats.
   - Le bouton est grisé, avec la raison en infobulle (« Impossible de jouer : … »), si la page n'a pas ses tuyaux, si personne n'est près d'un tuyau, s'il manque des joueurs ou si une partie joue déjà ce mini-jeu.
 - **Hors partie** : on entre dans le mini-jeu par un [Tuyau de mini-jeu](Tuyaux#tuyaux-de-mini-jeu) (en cuivre, en fer ou en or) programmé avec la page.
-- **Éditeur** : clic droit dans le vide, page en main (onglets en intercalaires sur le bord droit, avec une icône ; leur nom, « Page », « Tuyaux » ou « Résultats », s'affiche au survol).
+- **Éditeur** : clic droit dans le vide, page en main (onglets en intercalaires sur le bord droit, avec une icône ; leur nom, « Page », « Formats », « Tuyaux » ou « Résultats », s'affiche au survol).
 
   | Champ | Contenu |
   |---|---|
   | Titre | affiché par la roulette |
   | Description | but, règles, astuces. Elle s'écrit comme dans un traitement de texte : sélectionne du texte puis clique sur G, I ou une couleur de la palette (ou Ctrl+B / Ctrl+I) ; ce que tu tapes ensuite prend le même style, et le compteur indique les caractères affichés, **400** au maximum. |
   | Image | bouton « Choisir une image… » ou fichier PNG / JPEG déposé sur la fenêtre ; réduite à 640 × 360 au plus |
-  | Type de mini-jeu | « Chacun pour soi », « 2 équipes », « 3 équipes », « 4 équipes » (plusieurs cases possibles) |
-  | Joueurs | nombre min / max |
 - Le contenu est gardé par le serveur. L'image apparaît dans l'infobulle de la page (inventaire, catalogue, Contrôleur de fête) et sur une grande carte à l'écran quand le mini-jeu est tiré, avec le compte à rebours, jusqu'au départ.
 - **Copies liées** : bouton « Copier » (contre une feuille de papier), ou page + papier à l'établi → une copie liée (« Copie liée » dans l'infobulle) ; modifier une copie les modifie toutes. « Délier » en fait une page à part, avec le même contenu.
 - Il faut pouvoir construire pour écrire sur une page (lecture seule en aventure et en spectateur). Les images sont enregistrées avec le nom de qui les a envoyées.
-- **Astuces** : la roulette ne tire que les pages qui acceptent les équipes du moment et ont les tuyaux qu'il faut.
+- **Astuces** : la roulette ne tire que les pages dont un format convient aux équipes du moment et qui ont les tuyaux qu'il faut.
 
 ## Contrôleur de mini-jeu
 
@@ -129,7 +130,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - **Utiliser** : posé dans l'arène, il reçoit la Page de son mini-jeu : clic avec la page pour l'installer, accroupi + clic à mains vides pour la reprendre. Une page n'a qu'un contrôleur.
 - Le bloc se tourne vers le joueur qui le pose et montre la page quand il en contient une (une petite feuille sur sa tête).
 - **Lampe** : elle indique où en est son mini-jeu : **rouge** quand personne n'y joue, **orange** pendant la manche d'essai d'une partie, **verte** quand il se joue pour de bon (vraie manche d'une partie, ou jeu hors partie).
-- Son écran montre la fiche du mini-jeu, s'il peut être joué maintenant et avec qui, et sa zone (second emplacement : [Cartouche de zone](#cartouche-de-zone)).
+- Son écran montre la fiche du mini-jeu, s'il peut être joué maintenant et avec qui,, et la taille de sa zone (tracée depuis la page).
 - **Hors partie** : « Jouer » lance le mini-jeu avec les joueurs à 5 blocs ou moins de ses tuyaux, chacun dans le rôle du tuyau le plus proche. Les résultats s'affichent mais aucun gain n'est versé, et tout le monde revient à la fin. « Arrêter » ramène tout le monde immédiatement.
 
 ### Manche d'essai
@@ -139,17 +140,9 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - Dès que tous les joueurs connectés sont prêts, l'essai s'arrête, chacun ressort de son tuyau et la **vraie manche** commence : elle seule verse les gains.
 - Le réglage « Manche d'essai » du Contrôleur de fête (onglet Réglages : Activée / Désactivée) la désactive pour toute la partie.
 
-### Cartouche de zone
-
-- **Obtenir** (sans forme) : [Cartouche](Plateau-et-cases#cartouches) + verre + lapis-lazuli.
-- **Tracer** : clic droit sur un bloc puis sur un autre pour les deux coins : la zone apparaît en contour, avec sa taille au-dessus de la barre d'objets.
-- **Ajuster** : en regardant une face, de l'intérieur comme de l'extérieur, accroupi + molette la déplace d'un bloc (Ctrl : 4). Accroupi + clic droit dans le vide efface tout.
-- Un côté fait **128 blocs** au plus ; au-delà la zone s'affiche en rouge et ne compte pas.
-- Placée dans le second emplacement d'un Contrôleur de mini-jeu, elle donne sa zone au mini-jeu ; la zone reste visible cartouche, page ou Clé en main.
-
 ### Zone de mini-jeu
 
-Avec une Cartouche de zone dans le Contrôleur de mini-jeu, chaque manche du mini-jeu (hors partie, manche d'essai ou vraie manche) se joue **à part dans cette zone**.
+Quand la page a une zone, chaque manche du mini-jeu (hors partie, manche d'essai ou vraie manche) se joue **à part dans cette zone**, et l'arène est remise en état après : qu'elle soit lancée depuis le contrôleur, depuis l'éditeur, en partie, ou en entrant par un tuyau de mini-jeu.
 
 - **Inventaire de manche** : au départ, les joueurs envoyés dans l'arène laissent leur inventaire, leur coffre de l'Ender et leur expérience à l'entrée et jouent avec un inventaire de manche, vide.
 - **Fin de manche** : dès que les résultats sont lus sur les podiums, ou que la manche est arrêtée, chacun retrouve ce qui lui appartient et l'arène est remise telle qu'elle a été construite : blocs, conteneurs, créatures, objets au sol. Les gains d'une partie sont versés ensuite, dans le vrai inventaire.
@@ -157,7 +150,7 @@ Avec une Cartouche de zone dans le Contrôleur de mini-jeu, chaque manche du min
 - **Pendant une manche** : rien ne traverse la limite de la zone (objets, créatures, eau, feu, explosions, pistons, entonnoirs ; les portails de la zone ne mènent nulle part), les autres joueurs n'y entrent pas, et les spectateurs ne peuvent rien ramasser, jeter ni utiliser, sauf le Contrôleur (vote « Prêt ») et les podiums.
 - **Zone refusée** (trop grande pour le serveur, occupée, trop de conteneurs ou d'entités) : hors partie, le mini-jeu ne démarre pas et le Contrôleur dit pourquoi ; en partie, la manche se joue sans protection et les joueurs en sont prévenus.
 - **Option « Mode aventure »** (écran du Contrôleur, désactivée par défaut) : les joueurs de la manche jouent en mode aventure dans la zone ; leur mode de jeu leur est rendu à la fin.
-- Pendant une manche, ni la page, ni la cartouche, ni cette option ne peuvent être changées.
+- Pendant une manche, ni la page ni cette option ne peuvent être changées.
 - Le serveur peut désactiver cette protection (`miniGameBubble` dans `config/steveparty.json`, qui contient aussi les limites).
 
 **Sécurité de la zone.**
@@ -296,13 +289,13 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 **Équipes du mini-jeu** (d'après la case où se trouve chaque pion)
 - **Équipe A** : les joueurs dont le pion est sur une case positive ; **Équipe B** : ceux sur une case négative, quel que soit leur nombre (1 contre 3 compris). Les joueurs sur une case neutre vont dans l'une ou l'autre.
 - À trois ou quatre joueurs, un mini-jeu à 3 ou 4 équipes se joue à un joueur par équipe.
-- Seules les pages dont les tuyaux accueillent ces équipes sont gardées ; une répartition est tirée au hasard (« Chacun pour soi » si pas d'équipe A).
+- Seules les pages dont un format convient à ces équipes (et dont les tuyaux les accueillent) sont gardées ; le format le plus précis est joué, en gardant l'ordre du plateau si possible.
 - Roulette de 12 à 19 titres de pages dans la barre d'action, puis le mini-jeu choisi en titre, avec la carte de sa page (image, compte à rebours).
 - Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
 - **Départ** : après la roulette et le compte à rebours de **3 s**, chaque joueur sort d'un tuyau de son rôle (« Partez ! ») ; s'il y en a plusieurs, les joueurs y passent l'un après l'autre, dans l'ordre des tours et dans l'ordre où les tuyaux ont été liés. Le public sort par les tuyaux Spectateurs.
 - **Début du mini-jeu** : le titre du mini-jeu s'affiche en grand à l'écran, et le tchat des joueurs et du public reçoit le titre et, s'il y en a une, la description.
 - **Fin du mini-jeu et gains** : le mini-jeu se termine quand toutes les places sont prises, quand tous les joueurs (ou équipes) en ont une, ou par un [Contrôleur de pas](#contrôleur-de-pas-step-controller). Les joueurs sans place sont « participants ». Une carte « Résultats » s'affiche pour tous, et les [gains](#contrôleur-de-fête-party-controller) sont payés.
-- **Retour** : 5 s plus tard, tout le monde revient là où il était. Entrer dans un tuyau Sortie pendant le mini-jeu ramène ce joueur tout de suite ; le mini-jeu continue pour les autres.
+- **Retour** : 5 s plus tard, tout le monde revient là où il était. Pendant le mini-jeu, tout tuyau relié à la page ramène dehors le joueur qui y entre (par l'entrée qu'il a prise, sinon par le tuyau de mini-jeu de la page le plus proche, sinon là où il était) ; le mini-jeu continue pour les autres.
 - **Déconnexion** : si tu quittes le serveur pendant un mini-jeu, tu es ramené là où tu étais avant le mini-jeu dès ta reconnexion, même après un redémarrage du serveur, avec ton inventaire. Si tu te reconnectes mort, tu es ramené après ta réapparition.
 
 **Pion absent** (non chargé, mort, ou propriétaire déconnecté)

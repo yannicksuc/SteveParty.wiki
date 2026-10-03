@@ -53,5 +53,5 @@ Un **Tuyau de mini-jeu** est l'entrée du mini-jeu **hors partie**. Il en existe
   | orange | Équipe D |
   | blanche ou en verre | Spectateurs |
 - Qui entre directement dans le tuyau de mini-jeu, ou par une couleur sans tuyau sur la page, arrive par les tuyaux Entrée (noirs), sinon Spectateurs, sinon Joueurs puis les équipes.
-- Le tuyau **Sortie** ramène à l'embouchure par laquelle on est entré.
+- Pendant le mini-jeu, tout tuyau relié à la page ramène dehors : par l'entrée qu'on a prise, sinon par le Tuyau de mini-jeu de la page le plus proche, sinon là où l'on était.
 - Si le mini-jeu est hors de portée, un message indique quel tuyau il faut.
