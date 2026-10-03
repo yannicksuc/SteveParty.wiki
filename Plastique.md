@@ -128,4 +128,4 @@ L'Interrupteur sauteur (Hop Switch) fait **disparaître / apparaître** des bloc
 
 - Par défaut : tout le plastique (blocs, plots, barrières, dalles, escaliers, murets). Le panneau routier ne l'est **pas** (il a une entité de bloc).
 - Un bloc éteint est invisible, sans collision, avec une toute petite zone de sélection au centre. Il garde son état exact. Le miner prend le même temps que l'original et donne les mêmes objets (rien sans le bon outil). Les pistons et les explosions ne le touchent pas, et l'eau ne le remplit pas.
-- **Ajouter des blocs** : tag de datapack `steveparty:switchable`, ou fichier serveur `config/steveparty/server.json`, clé `"switchable_blocks"` (ids `"minecraft:stone"` ou tags `"#minecraft:wool"`). Le fichier est relu au démarrage et à `/reload`. Les blocs avec une entité de bloc (coffres…) sont toujours ignorés.
+- **Ajouter des blocs** : tag de datapack `steveparty:switchable`, ou fichier serveur `config/steveparty.json`, clé `"switchableBlocks"` (ids `"minecraft:stone"` ou tags `"#minecraft:wool"`). Le fichier est relu au démarrage et à `/reload`. Les blocs avec une entité de bloc (coffres…) sont toujours ignorés.

@@ -50,3 +50,19 @@ python scripts/test-world/build_test_world.py
 ```
 
 Zone à part (x 1936..2095, z 1952..2079, sol y 99) avec chaque fonction du mod : un plateau de 30 cases orientées avec diagonales, une zone de départ à 4 cases de départ (un pion chacune) et un raccourci dangereux (5 émeraudes par case, un piège « Stop » piloté par routeur + levier) ; à l'est, un terrain de 20×20 par thème (dés, boutiques, mât d'arrivée, plastique, panneaux, blocs, divers, coffres de chaque objet, enclos des Mulas autour d'une Forge à dés active). `welcome` (joueur connecté) donne le kit, met le jour et téléporte au plateau.
+
+## Configuration du serveur
+
+Un seul fichier : `config/steveparty.json`.
+
+| Clé | Défaut | Rôle |
+|---|---|---|
+| `miniGameBubble` | `true` | protège les [zones de mini-jeu](Deroulement-d-une-partie#zone-de-mini-jeu) |
+| `miniGameBubbleMaxSize` | 128 | côté maximal d'une zone, en blocs |
+| `miniGameBubbleMaxJournal` | 262144 | changements retenus pendant une manche |
+| `miniGameBubbleMaxBlockEntities` | 1024 | conteneurs (entités de bloc) au plus dans une zone |
+| `miniGameBubbleMaxEntities` | 1024 | entités au plus dans une zone |
+| `miniGameBubbleRestorePerTick` | 2048 | blocs remis en état par tick |
+| `miniGameBubbleForbiddenBlocks` / `Items` / `Entities` | vides | blocs, objets et entités interdits dans les zones (ids, `#tags`, `modid:*`) |
+| `mulaMaxSites` | 10 | lieux d'apparition de Mulas par dimension ([Éphéméride](Ephemeride)) |
+| `switchableBlocks` | vide | blocs que l'[interrupteur sauteur](Plastique) peut faire disparaître (ids ou `#tags`), relu à `/reload` |

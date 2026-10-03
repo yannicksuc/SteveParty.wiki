@@ -91,7 +91,8 @@ Tenez une vraie boutique : un [[Marchand en carton|Marchand-en-carton]] vend les
 - **Un client à la fois** : si un autre joueur est en train d'acheter, message « Le marchand est occupé. ». L'écran d'échange se ferme si le client meurt, change de dimension ou s'éloigne (portée normale + 4 blocs).
 - **Contre la triche** : le stock est revérifié au moment de prendre l'objet ; une offre sans stock ou verrouillée est grisée en direct (vérifiée toutes les 0,5 s).
 - **Marchand mort** : son propriétaire et tous ses liens sont oubliés ; les blocs peuvent être repris par un autre marchand.
-- **Boutique protégée** (marchand avec propriétaire) : ses étals, caisses et coffres de stock liés ne peuvent être **cassés** que par le propriétaire (ou un opérateur en créatif) ; ses coffres de stock ne s'ouvrent que pour le propriétaire, un joueur en créatif ou un opérateur. Les explosions les épargnent, les entonnoirs (et wagonnets à entonnoir) n'y prennent rien. Refus : « Ce bloc appartient à la boutique d'un autre joueur. »
+- **Aucune automatisation** ne touche aux blocs d'un marchand : entonnoirs, wagonnets à entonnoir et droppers ne prennent rien dans ses étals, ses caisses et ses coffres de stock, et n'y déposent rien, qu'il ait un propriétaire ou non.
+- **Boutique protégée** (marchand avec propriétaire) : ses étals, caisses et coffres de stock liés ne peuvent être **cassés** que par le propriétaire (ou un opérateur en créatif) ; ses coffres de stock ne s'ouvrent que pour le propriétaire, un joueur en créatif ou un opérateur. Les explosions les épargnent. Refus : « Ce bloc appartient à la boutique d'un autre joueur. »
 - **Bloc cassé** : ses liens sont supprimés ; un bloc reposé au même endroit repart non lié.
 
 ## Astuces
