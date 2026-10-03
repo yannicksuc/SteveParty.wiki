@@ -57,7 +57,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | côté | recommencer l'étape en cours |
   | bas | étape précédente (peut rouvrir une partie terminée) |
 - **Redstone** : un front montant agit sur la partie. Un Contrôleur de pas **non lié** agit sur le Contrôleur de fête le plus proche à moins de **64 blocs** ; aucune partie : son d'échec.
-- **Lié à un mini-jeu** : Page de mini-jeu en main, un clic sur un Contrôleur de pas le lie à cette page (un second clic le délie). Il apparaît dans l'onglet « Podiums » de la page, et son étiquette « Lié : … » s'affiche quand on le regarde avec la Clé ou une page en main.
+- **Lié à un mini-jeu** : Page de mini-jeu en main, un clic sur un Contrôleur de pas le lie à cette page (un second clic le délie). Il apparaît dans l'onglet « Résultats » de la page, et son étiquette « Lié : … » s'affiche quand on le regarde avec la Clé ou une page en main.
   - Lié, une impulsion agit sur la partie qui joue ce mini-jeu, même très loin ou dans une autre dimension. Si aucune partie ne joue ce mini-jeu, l'impulsion ne fait rien.
   - Mode « étape suivante » : le mini-jeu se termine avec les places telles qu'elles sont sur les [podiums](#podiums) (les joueurs sans podium sont participants), les gains sont payés et les joueurs reviennent.
   - Modes « recommencer » et « étape précédente » : le mini-jeu s'arrête sans résultats.
@@ -99,7 +99,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | 2 équipes | Équipe A (bleu) + Équipe B (rouge) |
   | 3 équipes | A, B + Équipe C (violet) |
   | 4 équipes | A, B, C + Équipe D (orange) |
-- **Onglet « Podiums »** de l'éditeur : page en main, clic sur un [podium](#podiums) ou un socle de mât pour le lier ou le délier ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
+- **Onglet « Résultats »** de l'éditeur : il liste ce qui termine le mini-jeu et donne les places : les [podiums](#podiums), les compteurs (socles de mât) et les [Contrôleurs de pas](#contrôleur-de-pas-step-controller) ; on les lie en cliquant dessus page en main (re-clic pour délier), et le « i » de l'onglet rappelle comment ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
 - **Jouer hors partie** : dans l'éditeur, le bouton « Tester » (ou « Jouer » sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu)) lance le mini-jeu tout de suite, sans Contrôleur de fête.
   - Jouent tous les joueurs à **5 blocs** ou moins d'un tuyau lié à la page, avec le rôle du tuyau le plus proche : vert = joueur, bleu / rouge / violet / orange = équipes A à D, blanc ou verre = spectateur ; les tuyaux Entrée et Sortie ne recrutent personne. Celui qui lance loin des tuyaux ne fait qu'observer.
   - Le mini-jeu se joue dans la façon de jouer cochée qui convient au plus de joueurs.
@@ -108,7 +108,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   - Le même bouton devient « Arrêter » : il ramène tout le monde aussitôt, sans carte de résultats.
   - Le bouton est grisé, avec la raison en infobulle (« Impossible de jouer : … »), si la page n'a pas ses tuyaux, si personne n'est près d'un tuyau, s'il manque des joueurs ou si une partie joue déjà ce mini-jeu.
 - **Hors partie** : on entre dans le mini-jeu par un [Tuyau de mini-jeu](Tuyaux#tuyaux-de-mini-jeu) (en cuivre, en fer ou en or) programmé avec la page.
-- **Éditeur** : clic droit dans le vide, page en main (onglets « Page », « Tuyaux » et « Podiums »).
+- **Éditeur** : clic droit dans le vide, page en main (onglets « Page », « Tuyaux » et « Résultats »).
 
   | Champ | Contenu |
   |---|---|
