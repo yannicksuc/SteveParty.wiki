@@ -207,12 +207,13 @@ Transforme une case en arrêt boutique, façon Mario Party.
 ### Cartouche d'inventaire
 
 - **Utiliser** :
-  - Dans une main ou l'autre, clic droit sur un coffre (tout bloc à inventaire) : elle le retient, sans l'ouvrir ; re-clic = l'oublie.
-  - Clic droit dans le vide (l'une ou l'autre main) : son [menu](#cartouches). 9 emplacements « fantômes » (copies, rien n'est consommé) ; la **molette** règle la quantité (1 à 1028) ; descendre sous 1 passe l'objet en **négatif**.
+  - **Coffres** : elle retient jusqu'à **8 coffres**, dans l'ordre. Clic droit sur un coffre (tout bloc à inventaire, une main ou l'autre) pour l'ajouter ou le retirer, sans l'ouvrir. Accroupi + clic sur une case pour en faire une destination ; un clic simple sur une case ouvre toujours son interface.
+  - Les cases prennent les objets dans le premier coffre qui les a et rangent dans le premier qui a de la place ; la banque du [Contrôleur de fête](Deroulement-d-une-partie) paie dans cet ordre. Un coffre absent ou dans un chunk non chargé est sauté.
+  - Clic droit dans le vide (l'une ou l'autre main) : son [menu](#cartouches). Il liste les coffres avec leur numéro, un bouton pour avancer un coffre dans l'ordre et une croix pour le retirer. 9 emplacements « fantômes » (copies, rien n'est consommé) ; la **molette** règle la quantité (1 à 1028) ; descendre sous 1 passe l'objet en **négatif**.
   - Mode de sélection : **au hasard** (défaut) · **tous** · **cycle** (un objet après l'autre, mémorisé par case).
 - **Effet** quand un pion **finit** son déplacement dessus, pour le propriétaire du pion :
-  - objet positif : pris dans le coffre et donné au joueur (le trop-plein tombe à ses pieds) ;
-  - objet négatif : pris au joueur et mis dans le coffre (ce qui ne rentre pas reste au joueur).
+  - objet positif : pris dans les coffres et donné au joueur (le trop-plein tombe à ses pieds) ;
+  - objet négatif : pris au joueur et rangé dans les coffres (ce qui ne rentre pas reste au joueur).
 - **Couleur automatique** (d'après le 1er emplacement) : positif = bleu #1566E0 (bonus), négatif = rouge #D42A2A (malus), vide = orange #FF9A1F.
 
   <img src="media/plateau-couleurs-cases.jpg" width="480" alt="Raccourci de tuiles rouges (cartouches d'inventaire négatives) au milieu d'une boucle">
