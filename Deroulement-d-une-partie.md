@@ -165,6 +165,17 @@ Avec une Cartouche de zone dans le Contrôleur de mini-jeu, chaque manche du min
 - Pendant une manche, ni la page, ni la cartouche, ni cette option ne peuvent être changées.
 - Le serveur peut désactiver cette protection (`miniGameBubble` dans `config/steveparty.json`, qui contient aussi les limites).
 
+**Sécurité de la zone.**
+
+- Si une manche se termine pendant que vous êtes sur l'écran de mort, vous récupérez inventaire et expérience en réapparaissant, même si vous vous déconnectez entre-temps.
+- Rien ne traverse la bordure : ni dégâts, ni explosions, ni flèches, ni potions, ni effets.
+- Les objets restés dans une fenêtre ouverte (établi, enclume…) quand on vous rend votre inventaire disparaissent avec la manche.
+- Mort hors de la zone, vous ne lâchez aucune expérience de la manche.
+- Spectateur ou sorti de la zone, vous pouvez encore utiliser le Contrôleur de mini-jeu et les podiums, mais l'objet en main ne fait rien.
+- Les pions et le Contrôleur de fête d'une partie en cours dans la zone sont intouchables pendant la manche.
+- Le coffre des gains ou le stock d'un marchand ne sont jamais atteints à travers la bordure d'une zone en manche ou en remise en état.
+- Un objet interdit l'est aussi caché dans une boîte de Shulker, un sac ou un catalogue.
+
 **Blocs, objets et entités interdits dans les zones (serveur).** Sur un serveur moddé, certains blocs font passer des objets ou des créatures à travers la limite d'une zone sans que la protection le voie (stockage à distance, téléporteurs, tuyaux d'objets).
 
 - **Les interdire**, de deux façons qui s'additionnent :
