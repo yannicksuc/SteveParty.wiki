@@ -178,14 +178,12 @@ Avec une Cartouche de zone dans le Contrôleur de mini-jeu, chaque manche du min
 
 ## Interface de partie
 
-Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
+Pendant une partie, trois éléments s'affichent pour les joueurs qui la suivent.
 
-- **Barre de tours** (en haut) : de gauche à droite, l'étape en cours puis les suivantes sur des flèches qui s'emboîtent : chaque tour de pion avec la tête du joueur, son rang, ses étoiles et ses pièces ; les mini-jeux, évènements et la fin en couleur ; « T4 » au début de chaque tour. Elle en montre autant que sa largeur le permet (les suivantes en petit, puis « +N »), et la flèche suivante glisse à la première place quand l'étape change.
-  - Elle occupe la largeur libre à côté du classement quand il y a la place ; sinon le classement passe dessous.
-  - Deuxième ligne : le tour (« Tour 3/10 »), puis ce qui se passe : « À toi de lancer le dé ! », le résultat du dé, « Déplacement » avec les pas restants qui diminuent pendant que le pion avance, « Rejoue ! » après une case Rejouer, la boutique, ou le compte à rebours d'un joueur absent.
-- **Classement** (à gauche), façon Mario Party : le rang de chaque joueur (1er, 2e…), ses **étoiles** et ses **pièces** (icônes des objets réglés dans le contrôleur ; classement aux étoiles puis aux pièces) et ses bonus en main : dés double, triple et dés forgés.
-- Les changements sont animés : « +N » s'envole quand des points sont gagnés, les lignes du classement échangent leur place.
-- **Disposer** : touche **M** (« Configurer l'interface de partie ») ou commande **/partyhud**. On fait glisser les panneaux, on les agrandit par leur coin ou à la molette, ils s'aimantent aux bords et au centre ; on peut les masquer, et un bouton les réinitialise.
+- **Barre de tours** (en haut de l'écran) : l'étape en cours en grand, puis les suivantes : les tours des pions en chevrons, les mini-jeux et évènements en médaillons, le prochain mini-jeu toujours visible, « +N » pour les manches restantes. Sous la bande, des bulles « toi » / « à toi ! » / « toi dans N ».
+- **Tableau des scores** (à gauche) : classe les pions par étoiles puis pièces, avec les objets Étoile et Pièce de la partie en tête de colonne et le nom de chaque pion. Au-delà de 8 pions : les 3 premiers, ta ligne avec tes voisins, et le dernier.
+- **Annonce** (juste au-dessus de la barre d'objets) : ce qui se passe, à qui de jouer, compteur.
+- **Disposer** : les trois se déplacent, se redimensionnent et se masquent avec la touche **M** (« Configurer l'interface de partie ») ou la commande **/partyhud**. On fait glisser les panneaux, on les agrandit par leur coin ou à la molette, ils s'aimantent aux bords et au centre ; on peut les masquer, et un bouton les réinitialise.
 - Ils s'écartent des barres de boss et des effets, disparaissent avec **F1**, et la disposition est gardée dans `config/steveparty-hud.json`.
 
 ## Boucle de partie pilotée par redstone
