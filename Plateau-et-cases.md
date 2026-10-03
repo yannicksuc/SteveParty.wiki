@@ -207,7 +207,7 @@ Transforme une case en arrêt boutique, façon Mario Party.
 ### Cartouche d'inventaire
 
 - **Utiliser** :
-  - Main gauche, clic droit sur un coffre (tout bloc à inventaire) : le lie ; re-clic = le délie.
+  - Dans une main ou l'autre, clic droit sur un coffre (tout bloc à inventaire) : elle le retient, sans l'ouvrir ; re-clic = l'oublie.
   - Clic droit dans le vide (l'une ou l'autre main) : son [menu](#cartouches). 9 emplacements « fantômes » (copies, rien n'est consommé) ; la **molette** règle la quantité (1 à 1028) ; descendre sous 1 passe l'objet en **négatif**.
   - Mode de sélection : **au hasard** (défaut) · **tous** · **cycle** (un objet après l'autre, mémorisé par case).
 - **Effet** quand un pion **finit** son déplacement dessus, pour le propriétaire du pion :

@@ -23,7 +23,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
     - **Joueurs** : les pions dans l'ordre de jeu, leur joueur, leurs étoiles, leurs pièces et le classement.
     - **Programme** : l'emplacement du Catalogue de mini-jeux (ses mini-jeux sont listés dans son infobulle) et les **24 emplacements** de [cartes de partie](#boucle-de-partie-pilotée-par-redstone). Sans carte, la partie par défaut s'affiche en cartes translucides (Tour de jeu, Mini-jeu, Répéter autant de fois que de tours) ; poser une carte écrit votre propre programme. Avant de lancer, l'onglet montre la même frise pour le programme posé, boucles Répéter et Début de séquence déroulées.
     - **Gains** : ce que la partie paie après chaque mini-jeu, selon la place : Pièces et Étoiles pour la 1re à la 4e place et pour les participants, de **0 à 99** chacun (défaut : 10 / 5 / 3 / 1 Pièces, 0 pour les participants, 0 Étoile). À partir de la 5e place, on est participant. En équipe, chaque membre reçoit le gain de la place de son équipe ; les ex æquo reçoivent le même gain. Au-dessus de chaque colonne, l'objet qui sert de **Pièce** (l'objet [Pièce](Objets-divers#pièce) par défaut) ou d'**Étoile** (la [Super étoile](Etoiles#super-étoile-power-star) par défaut) : clic avec un objet pour le changer (rien n'est pris), à main vide pour revenir à celui par défaut.
-      - **Coffre des gains** : les gains sont pris dans un coffre ; le Contrôleur de fête ne crée aucune Pièce ni Étoile. Réglez une [Cartouche de coffre](#cartouche-de-coffre) sur un coffre, puis mettez-la dans l'emplacement en haut à gauche de l'onglet Gains.
+      - **Coffre des gains** : les gains sont pris dans un coffre ; le Contrôleur de fête ne crée aucune Pièce ni Étoile. La banque du Contrôleur de fête est une [Cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) : clic droit sur un coffre avec la cartouche dans une main ou l'autre pour le choisir (de nouveau pour l'oublier), puis placez-la dans la case banque de l'onglet Gains ; les gains des mini-jeux sont pris dans ce coffre.
       - Après chaque mini-jeu, le contrôleur y prend les Pièces et Étoiles de la partie (exactement les mêmes objets), en payant la 1re place d'abord, puis les suivantes, les participants en dernier. Si le coffre ne suffit pas, un joueur reçoit ce qui reste et les suivants rien, et le chat le signale. Sans coffre, ou si son chunk n'est pas chargé, rien n'est versé.
       - L'onglet Gains et la ligne « Coffre des gains » de l'onglet État indiquent ce que contient le coffre et s'il suffit pour un mini-jeu complet. La partie peut toujours être lancée sans coffre.
     - **Réglages** : deux lignes : le nombre de tours (**1 à 50**) et la « Manche d'essai » (Activée / Désactivée).
@@ -34,11 +34,6 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - **Redstone** : un front montant **démarre** la partie aussi (si aucune n'est en cours). Un comparateur lit la **phase** : 0 repos, 1 préparation, 2 tour, 3 mini-jeu, 4 attente d'une cloche, 5 fin.
 - **Astuces** : touche **M** (« Configurer l'interface de partie ») pour disposer l'interface. Le contrôleur ne voit que les cases de départ à 100 blocs ou moins, dans les chunks chargés.
 - Tant que sa partie est sur une étape de mini-jeu, le Contrôleur de fête garde son propre chunk chargé : le mini-jeu peut se terminer, payer les gains et ramener les joueurs même si tout le monde est loin ou dans une autre dimension. L'endroit du mini-jeu, lui, n'est pas gardé chargé.
-
-### Cartouche de coffre
-
-- **Obtenir** (sans forme) : [Cartouche](Plateau-et-cases#cartouches) + coffre + lingot d'or.
-- **Utiliser** : clic droit sur un coffre, un tonneau ou une boîte de Shulker pour la régler (un double coffre compte entier) ; accroupi + clic droit dans le vide l'efface. Dans l'onglet Gains du Contrôleur de fête, elle désigne le coffre des gains.
 
 ## Contrôleur de pas (Step Controller)
 
