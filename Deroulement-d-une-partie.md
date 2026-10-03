@@ -172,10 +172,11 @@ Avec une Cartouche de zone dans le Contrôleur de mini-jeu, chaque manche du min
 
 Pendant une partie, deux panneaux s'affichent pour les joueurs qui la suivent.
 
-- **Barre de tours** (en haut) : le tour en cours (« Tour 3/10 ») et l'ordre de jeu. Chaque pion y apparaît avec la tête de son joueur, encadrée de la couleur du pion. Le joueur dont c'est le tour a une plaque dorée à son nom ; ceux qui ont déjà joué ce tour sont grisés.
-  - En dessous, une ligne dit ce qui se passe : « À toi de lancer le dé ! », le résultat du dé, « Déplacement » avec les pas restants qui diminuent pendant que le pion avance, « Rejoue ! » après une case Rejouer, la boutique, ou le compte à rebours d'un joueur absent.
+- **Barre de tours** (en haut) : de gauche à droite, l'étape en cours puis les suivantes sur des flèches qui s'emboîtent : chaque tour de pion avec la tête du joueur, son rang, ses étoiles et ses pièces ; les mini-jeux, évènements et la fin en couleur ; « T4 » au début de chaque tour. Elle en montre autant que sa largeur le permet (les suivantes en petit, puis « +N »), et la flèche suivante glisse à la première place quand l'étape change.
+  - Elle occupe la largeur libre à côté du classement quand il y a la place ; sinon le classement passe dessous.
+  - Deuxième ligne : le tour (« Tour 3/10 »), puis ce qui se passe : « À toi de lancer le dé ! », le résultat du dé, « Déplacement » avec les pas restants qui diminuent pendant que le pion avance, « Rejoue ! » après une case Rejouer, la boutique, ou le compte à rebours d'un joueur absent.
 - **Classement** (à gauche), façon Mario Party : le rang de chaque joueur (1er, 2e…), ses **étoiles** et ses **pièces** (icônes des objets réglés dans le contrôleur ; classement aux étoiles puis aux pièces) et ses bonus en main : dés double, triple et dés forgés.
-- Les changements sont animés : la plaque dorée glisse au joueur suivant, « +N » s'envole quand des points sont gagnés, les lignes du classement échangent leur place.
+- Les changements sont animés : « +N » s'envole quand des points sont gagnés, les lignes du classement échangent leur place.
 - **Disposer** : touche **M** (« Configurer l'interface de partie ») ou commande **/partyhud**. On fait glisser les panneaux, on les agrandit par leur coin ou à la molette, ils s'aimantent aux bords et au centre ; on peut les masquer, et un bouton les réinitialise.
 - Ils s'écartent des barres de boss et des effets, disparaissent avec **F1**, et la disposition est gardée dans `config/steveparty-hud.json`.
 
