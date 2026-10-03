@@ -182,6 +182,7 @@ Pendant une partie, trois éléments s'affichent pour les joueurs qui la suivent
 
 - **Barre de tours** (en haut de l'écran) : l'étape en cours en grand, puis les suivantes : les tours des pions en chevrons, les mini-jeux et évènements en médaillons, le prochain mini-jeu toujours visible, « +N » pour les manches restantes. Sous la bande, des bulles « toi » / « à toi ! » / « toi dans N ».
 - **Tableau des scores** (à gauche) : classe les pions par étoiles puis pièces, avec les objets Étoile et Pièce de la partie en tête de colonne et le nom de chaque pion. Au-delà de 8 pions : les 3 premiers, ta ligne avec tes voisins, et le dernier.
+  - Quand le classement change, les lignes glissent jusqu'à leur nouvelle place, et un nombre qui change fait un petit saut.
 - **Annonce** (juste au-dessus de la barre d'objets) : ce qui se passe, à qui de jouer, compteur.
 - **Disposer** : les trois se déplacent, se redimensionnent et se masquent avec la touche **M** (« Configurer l'interface de partie ») ou la commande **/partyhud**. On fait glisser les panneaux, on les agrandit par leur coin ou à la molette, ils s'aimantent aux bords et au centre ; on peut les masquer, et un bouton les réinitialise.
 - Ils s'écartent des barres de boss et des effets, disparaissent avec **F1**, et la disposition est gardée dans `config/steveparty-hud.json`.
