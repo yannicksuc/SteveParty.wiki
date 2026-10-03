@@ -88,15 +88,15 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - **Onglet « Tuyaux »** de l'éditeur : chaque tuyau lié est une carte dans la colonne de son rôle, avec une marque à la couleur du tuyau (une fenêtre pour un tuyau à hublot, moitié damier pour le verre). Glisser une carte vers une autre colonne change son rôle ; clic droit la délie ; clic pour repérer le tuyau : il clignote dans le monde pendant **5 s**. Le petit bouton carré de chaque colonne choisit comment ses tuyaux sont utilisés : « L'un après l'autre » ou « Au hasard ».
 - **Formats** (onglet « Formats » de l'éditeur) : une page liste ses formats.
   - **Équipes** : 2 à 4 camps ordonnés, chacun « de N à M » joueurs ou plus, tailles égales en option ; **Chacun pour soi** ; **Tous ensemble**.
-  - Le nom et le pictogramme se composent tout seuls (« 2 contre 2 », « 1 contre tous »…).
-  - « + » ouvre une galerie de formats tout faits ; un clic sur une pastille ouvre son éditeur.
+  - Le nom et le pictogramme se composent tout seuls (« Duel », « 2 contre 2 », « 1 contre tous », « Équipes égales »…).
+  - « + » (« Ajouter un format ») ouvre une galerie de formats tout faits, ou un « Format vide » ; chaque puce est un format : clic pour le modifier (genre, joueurs « de … à … », « même taille », « + équipe »), × pour le retirer. Une puce signale le tuyau qui lui manque.
   - Le camp 1 sort par les tuyaux bleus (A), le 2 par les rouges (B), puis violets (C) et orange (D).
   - En partie, seule une page dont un format convient aux équipes du plateau peut être tirée ; le plus précis est joué, en gardant l'ordre du plateau si possible. Pendant la manche, le nom de chaque joueur prend la couleur de son camp.
 - **Zone du mini-jeu** : la zone appartient à la page. Dans l'éditeur, « Tracer la zone » ferme l'éditeur et met la page en main en mode tracé :
   - clic droit sur un bloc puis sur un autre pour les deux coins (**128 blocs** par côté au plus) ;
   - accroupi + molette en regardant une face pour la déplacer (Ctrl : ×4) ;
   - accroupi + clic droit dans le vide ou Échap pour finir.
-  - La taille s'affiche dans l'éditeur (le × l'efface) et sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu). Toutes les copies liées partagent la zone. Voir [Zone de mini-jeu](#zone-de-mini-jeu).
+  - La taille s'affiche dans l'éditeur (« Zone : … », bouton « Effacer la zone ») et sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu). Toutes les copies liées partagent la zone. Voir [Zone de mini-jeu](#zone-de-mini-jeu).
 - **Onglet « Résultats »** de l'éditeur : il liste ce qui termine le mini-jeu et donne les places : les [podiums](#podiums), les compteurs (socles de mât) et les [Contrôleurs de pas](#contrôleur-de-pas-step-controller) ; on les lie en cliquant dessus page en main (re-clic pour délier), et le « i » de l'onglet rappelle comment ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
 - **Jouer hors partie** : dans l'éditeur, le bouton « Tester » (ou « Jouer » sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu)) lance le mini-jeu tout de suite, sans Contrôleur de fête.
   - Jouent tous les joueurs à **5 blocs** ou moins d'un tuyau lié à la page, avec le rôle du tuyau le plus proche : vert = joueur, bleu / rouge / violet / orange = équipes A à D, blanc ou verre = spectateur ; les tuyaux Entrée et Sortie ne recrutent personne. Celui qui lance loin des tuyaux ne fait qu'observer.
@@ -222,7 +222,7 @@ Pendant une partie, l'interface s'affiche pour les joueurs qui la suivent. Elle 
   | Début de tour | rang du pion |
   | Dé lancé | valeur du dé |
   | Fin de tour | rang du pion |
-  | Mini-jeu tiré | 1 chacun pour soi, 2 équipes |
+  | Mini-jeu tiré | 1 chacun pour soi, sinon le nombre d'équipes |
   | Fin de mini-jeu | nombre de gagnants |
   | Carte Événement | canal de la carte |
   | Fin de partie | nombre de pions |
