@@ -178,13 +178,13 @@ Avec une Cartouche de zone dans le Contrôleur de mini-jeu, chaque manche du min
 
 ## Interface de partie
 
-Pendant une partie, trois éléments s'affichent pour les joueurs qui la suivent.
+Pendant une partie, l'interface s'affiche pour les joueurs qui la suivent. Elle a trois éléments : la **bande des tours** (en haut au centre), l'**annonce** (juste dessous, elle suit la bande) et le **tableau des scores** (au milieu à droite).
 
-- **Barre de tours** (en haut de l'écran) : l'étape en cours en grand, puis les suivantes : les tours des pions en chevrons, les mini-jeux et évènements en médaillons, le prochain mini-jeu toujours visible, « +N » pour les manches restantes. Sous la bande, des bulles « toi » / « à toi ! » / « toi dans N ».
-- **Tableau des scores** (à gauche) : classe les pions par étoiles puis pièces, avec les objets Étoile et Pièce de la partie en tête de colonne et le nom de chaque pion. Au-delà de 8 pions : les 3 premiers, ta ligne avec tes voisins, et le dernier.
+- **Bande des tours** : l'étape en cours en grand, puis les suivantes : les tours des pions en chevrons, les mini-jeux et évènements en médaillons, le prochain mini-jeu toujours visible, « +N » pour les manches restantes. Sous la bande, des bulles « toi » / « à toi ! » / « toi dans N ».
+- **Tableau des scores** : classe les pions par étoiles puis pièces, avec les objets Étoile et Pièce de la partie en tête de colonne et le nom de chaque pion. Au-delà de 8 pions : les 3 premiers, ta ligne avec tes voisins, et le dernier.
   - Quand le classement change, les lignes glissent jusqu'à leur nouvelle place, et un nombre qui change fait un petit saut.
-- **Annonce** (juste au-dessus de la barre d'objets) : ce qui se passe, à qui de jouer, compteur.
-- **Disposer** : les trois se déplacent, se redimensionnent et se masquent avec la touche **M** (« Configurer l'interface de partie ») ou la commande **/partyhud**. On fait glisser les panneaux, on les agrandit par leur coin ou à la molette, ils s'aimantent aux bords et au centre ; on peut les masquer, et un bouton les réinitialise.
+- **Annonce** : ce qui se passe, à qui de jouer, compteur.
+- **Disposer** : on place chaque élément où l'on veut avec la touche **M** (« Configurer l'interface de partie ») ou la commande **/partyhud** : chacun s'ancre à l'un des neuf points de l'écran (coins, milieux des bords, centre) et grandit depuis ce point. La touche **H** masque ou affiche toute l'interface.
 - Ils s'écartent des barres de boss et des effets, disparaissent avec **F1**, et la disposition est gardée dans `config/steveparty-hud.json`.
 
 ## Boucle de partie pilotée par redstone
