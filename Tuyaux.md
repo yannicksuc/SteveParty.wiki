@@ -53,5 +53,5 @@ Un **Tuyau de mini-jeu** est l'entrée du mini-jeu **hors partie**. Il en existe
   | orange | Équipe D |
   | blanche ou en verre | Spectateurs |
 - Qui entre directement dans le tuyau de mini-jeu, ou par une couleur sans tuyau sur la page, arrive par les tuyaux Entrée (noirs), sinon Spectateurs, sinon Joueurs puis les équipes.
-- Pendant le mini-jeu, tout tuyau relié à la page ramène dehors : par l'entrée qu'on a prise, sinon par le Tuyau de mini-jeu de la page le plus proche, sinon là où l'on était.
+- Pendant une manche, les tuyaux liés à la page sont fermés à ses joueurs et spectateurs : la fin de la manche les ramène où ils étaient. Hors manche, un tuyau lié ramène par le dernier Tuyau de mini-jeu emprunté s'il est programmé avec cette page et à portée (cuivre 100 blocs, fer la dimension, or partout), sinon par le plus proche à portée, en sortant par l'embouchure de la même couleur ; sans Tuyau de mini-jeu à portée, c'est un tuyau ordinaire. Un joueur mort ou déconnecté pendant la manche est remis en état et ramené à sa place à son retour.
 - Si le mini-jeu est hors de portée, un message indique quel tuyau il faut.
