@@ -62,7 +62,7 @@ Un seul fichier : `config/steveparty.json`.
 | `miniGameBubbleMaxJournal` | 262144 | changements retenus pendant une manche |
 | `miniGameBubbleMaxBlockEntities` | 1024 | conteneurs (entités de bloc) au plus dans une zone |
 | `miniGameBubbleMaxEntities` | 1024 | entités au plus dans une zone |
-| `miniGameBubbleRestorePerTick` | 2048 | blocs remis en état par tick |
+| `miniGameBubbleRestorePerTick` | 2048 | blocs remis en état par tick, budget partagé entre toutes les zones en remise en état (chacune une part égale, au moins 16 blocs) |
 | `miniGameBubbleForbiddenBlocks` / `Items` / `Entities` | vides | blocs, objets et entités interdits dans les zones (ids, `#tags`, `modid:*`) |
 | `mulaMaxSites` | 10 | lieux d'apparition de Mulas par dimension ([Éphéméride](Ephemeride)) |
 | `switchableBlocks` | vide | blocs que l'[interrupteur sauteur](Plastique) peut faire disparaître (ids ou `#tags`), relu à `/reload` |

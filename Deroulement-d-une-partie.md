@@ -96,6 +96,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   - clic droit sur un bloc puis sur un autre pour les deux coins (**128 blocs** par côté au plus) ;
   - accroupi + molette en regardant une face pour la déplacer (Ctrl : ×4) ;
   - accroupi + clic droit dans le vide ou Échap pour finir.
+  - **Options de la page** (désactivées par défaut) : « **Restaurer** » (une page avec une zone : remettre l'arène en état, voir [Zone de mini-jeu](#zone-de-mini-jeu)) et « **Aventure** » (les joueurs ne peuvent ni casser ni poser de blocs pendant la manche ; leur mode de jeu leur est rendu à la fin). Le Contrôleur de mini-jeu affiche l'option Aventure (« Mode aventure : oui / non »).
   - La taille s'affiche dans l'éditeur (« Zone : … », bouton « Effacer la zone ») et sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu). Toutes les copies liées partagent la zone. Voir [Zone de mini-jeu](#zone-de-mini-jeu).
 - **Onglet « Résultats »** de l'éditeur : il liste ce qui termine le mini-jeu et donne les places : les [podiums](#podiums), les compteurs (socles de mât) et les [Contrôleurs de pas](#contrôleur-de-pas-step-controller) ; on les lie en cliquant dessus page en main (re-clic pour délier), et le « i » de l'onglet rappelle comment ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
 - **Jouer hors partie** : dans l'éditeur, le bouton « Tester » (ou « Jouer » sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu)) lance le mini-jeu tout de suite, sans Contrôleur de fête.
@@ -142,19 +143,23 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 
 ### Zone de mini-jeu
 
-Quand la page a une zone, chaque manche du mini-jeu (hors partie, manche d'essai ou vraie manche) se joue **à part dans cette zone**, et l'arène est remise en état après : qu'elle soit lancée depuis le contrôleur, depuis l'éditeur, en partie, ou en entrant par un tuyau de mini-jeu.
+Quand la page a une zone et l'option **« Restaurer »** cochée, chaque manche du mini-jeu (hors partie, manche d'essai ou vraie manche) se joue **à part dans cette zone**, et l'arène est remise comme avant, sans Contrôleur de mini-jeu, si le serveur l'autorise (`miniGameBubble`).
+
+- La remise en état ne s'active que pour une **manche lancée** (en partie, ou « Jouer » / « Tester » hors partie) : entrer dans une arène hors manche, à pied ou par un tuyau de mini-jeu, ne crée aucune bulle ; on y garde son inventaire et rien n'est remis en état.
 
 - **Inventaire de manche** : au départ, les joueurs envoyés dans l'arène laissent leur inventaire, leur coffre de l'Ender et leur expérience à l'entrée et jouent avec un inventaire de manche, vide.
 - **Fin de manche** : dès que les résultats sont lus sur les podiums, ou que la manche est arrêtée, chacun retrouve ce qui lui appartient et l'arène est remise telle qu'elle a été construite : blocs, conteneurs, créatures, objets au sol. Les gains d'une partie sont versés ensuite, dans le vrai inventaire.
 - Entre deux manches d'essai et avant la vraie manche, la zone est remise en état ; si cela prend un instant, un message l'indique.
 - **Pendant une manche** : rien ne traverse la limite de la zone (objets, créatures, eau, feu, explosions, pistons, entonnoirs ; les portails de la zone ne mènent nulle part), les autres joueurs n'y entrent pas, et les spectateurs ne peuvent rien ramasser, jeter ni utiliser, sauf le Contrôleur (vote « Prêt ») et les podiums.
 - **Zone refusée** (trop grande pour le serveur, occupée, trop de conteneurs ou d'entités) : hors partie, le mini-jeu ne démarre pas et le Contrôleur dit pourquoi ; en partie, la manche se joue sans protection et les joueurs en sont prévenus.
-- **Option « Mode aventure »** (écran du Contrôleur, désactivée par défaut) : les joueurs de la manche jouent en mode aventure dans la zone ; leur mode de jeu leur est rendu à la fin.
-- Pendant une manche, ni la page ni cette option ne peuvent être changées.
+- Pendant une manche, ni la page ni ses options ne peuvent être changées.
 - Le serveur peut désactiver cette protection (`miniGameBubble` dans `config/steveparty.json`, qui contient aussi les limites).
 
 **Sécurité de la zone.**
 
+- À la fin d'une manche, les joueurs sont déposés juste hors de la zone pendant sa remise en état, puis ramenés à leur place. Une sortie ne ramène jamais dans la zone qu'on quitte.
+- Un joueur qui, au moment de la paie, joue ailleurs avec un inventaire de manche n'est pas payé : la banque garde ses gains.
+- Pendant une manche, vos effets de potion sont mis en pause et votre point d'apparition est conservé : vous les retrouvez à la sortie, et ni les effets obtenus pendant la manche ni un lit utilisé dans l'arène ne vous suivent.
 - Si une manche se termine pendant que vous êtes sur l'écran de mort, vous récupérez inventaire et expérience en réapparaissant, même si vous vous déconnectez entre-temps.
 - Rien ne traverse la bordure : ni dégâts, ni explosions, ni flèches, ni potions, ni effets.
 - Les objets restés dans une fenêtre ouverte (établi, enclume…) quand on vous rend votre inventaire disparaissent avec la manche.
