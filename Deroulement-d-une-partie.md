@@ -133,6 +133,16 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - **Lampe** : elle indique où en est son mini-jeu : **rouge** quand personne n'y joue, **orange** pendant la manche d'essai d'une partie, **verte** quand il se joue pour de bon (vraie manche d'une partie, ou jeu hors partie).
 - Son écran montre la fiche du mini-jeu, s'il peut être joué maintenant et avec qui,, et la taille de sa zone (tracée depuis la page).
 - **Hors partie** : « Jouer » lance le mini-jeu avec les joueurs à 5 blocs ou moins de ses tuyaux, chacun dans le rôle du tuyau le plus proche. Les résultats s'affichent mais aucun gain n'est versé, et tout le monde revient à la fin. « Arrêter » ramène tout le monde immédiatement.
+- **Redstone (hors partie)** : une impulsion (le contrôleur passe de non alimenté à alimenté) fait comme « Jouer », la suivante comme « Arrêter ». Garder le signal ou le couper ne fait rien. Sans page, ou si le mini-jeu ne peut pas être joué, rien ne se passe. Pendant qu'une partie joue son mini-jeu, la redstone est ignorée : seul le vote « Prêt » lance la vraie manche.
+- **Comparateur** : il lit où en est son mini-jeu.
+
+  | Signal | État |
+  |---|---|
+  | 0 | Personne n'y joue (ou pas de page) |
+  | 1 | Manche d'essai d'une partie |
+  | 2 | Vraie manche d'une partie |
+  | 3 | Joué hors partie (décompte et manche) |
+  | 4 | Hors partie : résultats affichés, avant le retour des joueurs |
 
 ### Manche d'essai
 
