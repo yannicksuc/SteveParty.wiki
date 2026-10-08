@@ -122,7 +122,7 @@ Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 
 L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait celle-ci et comment s'en servir.
 
-**Programmer une cartouche.** Chaque cartouche a son menu : clic droit dans le vide avec la cartouche en main, ou dans l'interface de sa tuile, à droite des emplacements (sur une Tuile avancée, clic droit sur une cartouche de la grille pour afficher le sien ; clic gauche la prend toujours). Le menu a la forme de la cartouche : son étiquette en haut, ses réglages numérotés dessous, reliés aux contacts dorés par des pistes où passe le courant. Le bouton éclair de l'étiquette coupe l'animation du courant.
+**Programmer une cartouche.** Chaque cartouche a son menu : clic droit dans le vide (accroupi ou non) avec la cartouche en main, ou dans l'interface de sa tuile, à droite des emplacements (sur une Tuile avancée, clic droit sur une cartouche de la grille pour afficher le sien ; clic gauche la prend toujours). Le menu a la forme de la cartouche : son étiquette en haut, ses réglages numérotés dessous, reliés aux contacts dorés par des pistes où passe le courant. Le bouton éclair de l'étiquette coupe l'animation du courant.
 
 | Cartouche | Réglages du menu |
 |---|---|
@@ -135,7 +135,7 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 Accroupi + molette et les teintures sur la case marchent toujours.
 
 **Destinations (toutes les cartouches)**
-- **Utiliser** : cartouche en main droite, clic droit sur un bloc = ajoute la destination ; re-clic = la retire. Tout se passe dans une seule dimension.
+- **Utiliser** : cartouche en main droite, clic droit sur n'importe quel bloc, le sol compris = ajoute la destination ; re-clic = la retire. Sur une case, accroupi (un clic simple l'ouvre). Un clic = une seule bascule, même bouton maintenu. Clic droit dans le vide (accroupi ou non) : son menu. Tout se passe dans une seule dimension.
 - L'info-bulle liste les destinations. Seules les destinations qui sont des cases servent au déplacement.
 - **Astuces** : une destination = chemin tout tracé ; plusieurs = bifurcation (le joueur choisit) ; aucune = cul-de-sac, le pion s'arrête.
 
@@ -209,7 +209,7 @@ Transforme une case en arrêt boutique.
 ### Cartouche d'inventaire
 
 - **Utiliser** :
-  - **Coffres** : elle retient jusqu'à **8 coffres**, dans l'ordre. Clic droit sur un coffre (tout bloc à inventaire, une main ou l'autre) pour l'ajouter ou le retirer, sans l'ouvrir. Accroupi + clic sur une case pour en faire une destination ; un clic simple sur une case ouvre toujours son interface.
+  - **Coffres** : elle retient jusqu'à **8 coffres**, dans l'ordre. Clic droit sur un coffre (tout bloc à inventaire, une main ou l'autre) pour l'ajouter ou le retirer, sans l'ouvrir. Clic sur tout autre bloc, ou accroupi + clic sur une case, pour en faire une destination ; un clic simple sur une case ouvre toujours son interface.
   - Les cases prennent les objets dans le premier coffre qui les a et rangent dans le premier qui a de la place ; la banque du [Contrôleur de fête](Deroulement-d-une-partie) paie dans cet ordre. Un coffre absent ou dans un chunk non chargé est sauté.
   - Clic droit dans le vide (l'une ou l'autre main) : son [menu](#cartouches). Il liste les coffres avec leur numéro, un bouton pour avancer un coffre dans l'ordre et une croix pour le retirer. 9 emplacements « fantômes » (copies, rien n'est consommé) ; la **molette** règle la quantité (1 à 1028) ; descendre sous 1 passe l'objet en **négatif**.
   - Mode de sélection : **au hasard** (défaut) · **tous** · **cycle** (un objet après l'autre, mémorisé par case).
