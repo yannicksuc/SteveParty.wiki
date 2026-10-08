@@ -18,6 +18,9 @@
 - [[Mula et Forge|Mula-et-Forge]]
 - [[Éphéméride|Ephemeride]]
 
+**Créatures**
+- [[Frousseux|Frousseux]]
+
 **Décor et objets**
 - [[Plastique|Plastique]]
 - [[Tuyaux|Tuyaux]]

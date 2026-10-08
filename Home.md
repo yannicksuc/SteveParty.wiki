@@ -9,14 +9,14 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 
 | | Version |
 |---|---|
-| Minecraft | **1.21.3** (Java 21) |
+| Minecraft | **1.21.1** (Java 21) |
 | [Fabric Loader](https://fabricmc.net/use/) | 0.16.9 ou plus |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.110.0+1.21.3 |
-| [GeckoLib](https://modrinth.com/mod/geckolib) | 4.7.1 ou plus (Fabric 1.21.3) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.116.17+1.21.1 |
+| [GeckoLib](https://modrinth.com/mod/geckolib) | 4.7.3 ou plus (Fabric 1.21.1) |
 | Recommandé : [REI](https://modrinth.com/mod/rei) | pour lire les recettes en jeu, et voir chaque tuile et sa cartouche ([[Plateau et cases|Plateau-et-cases]]) |
 | Recommandé : [Sodium](https://modrinth.com/mod/sodium) + [Iris](https://modrinth.com/mod/iris) | performances et shaders |
 
-1. Installer Fabric Loader pour Minecraft 1.21.3.
+1. Installer Fabric Loader pour Minecraft 1.21.1.
 2. Déposer dans `mods/` : Fabric API, GeckoLib et le `.jar` de SteveParty (`./gradlew build` → `build/libs/steveparty-0.1-SNAPSHOT.jar`, voir [[Développement|Developpement]]).
 3. Lancer le profil Fabric. Tous les objets sont dans l'onglet créatif **Fête de Steve**.
 
@@ -26,7 +26,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 
 | Page | En bref |
 |---|---|
-| [Plateau et cases](Plateau-et-cases) | Tuiles (poses, tailles, tampons), points de passage, cartouches, clé et routeur redstone : construire le parcours. |
+| [Plateau et cases](Plateau-et-cases) | Tuiles (poses, tailles, tampons), points de passage, cartouches, pinceau lieur, clé et routeur redstone : construire le parcours. |
 | [Pions](Pions) | N'importe quel mob devient un pion avec la baguette de pions ; le ranger et le poser avec un jeton. |
 | [Déroulement d'une partie](Deroulement-d-une-partie) | Contrôleur de fête, contrôleur de pas, tours, mini-jeux : lancer et mener une partie. |
 | [Dés](Des) | Dés simple, double et triple : lancer, résultats, recettes. |
@@ -49,13 +49,19 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | [Mula et Forge](Mula-et-Forge) | La forge à dés devient la maison des Mulas proches, qui dansent autour. |
 | [Éphéméride](Ephemeride) | Une nuit d'étoiles filantes qui fait tomber des Mulas ; le Télescope pour les retrouver. |
 
+**Créatures**
+
+| Page | En bref |
+|---|---|
+| [Frousseux](Frousseux) | Le petit fantôme-bougie des grottes : 17 couleurs, il éclaire pour de vrai, traverse les murs fins et se cache les yeux. |
+
 **Décor et objets**
 
 | Page | En bref |
 |---|---|
 | [Plastique](Plastique) | Blocs façon jouet en 16 couleurs, qui flottent ; plots, barrières, interrupteur. |
 | [Tuyaux](Tuyaux) | Tuyaux de voyage en plastique ou en verre : on entre par une embouchure, on ressort par une autre. |
-| [Panneaux et pochoirs](Panneaux-et-pochoirs) | Découper un motif dans un pochoir, le peindre ou le graver sur panneaux, murs et sols. |
+| [Panneaux et pochoirs](Panneaux-et-pochoirs) | Découper un motif dans un pochoir, le peindre ou le graver sur panneaux, murs et sols ; trouver les motifs dans les coffres ; le marteau à pochoirs. |
 | [Blocs de construction](Blocs-de-construction) | Terre cuite et béton polis, briques biseautées, carrelages en damier, escaliers, dalles, murets. |
 | [Objets divers](Objets-divers) | Looting Box, bloc de villageois, chaussures de triple saut, ventouse, enchantement Maître du jeu… |
 

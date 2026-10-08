@@ -27,22 +27,23 @@ Découpe un motif 16x16 dans un pochoir, puis peins-le ou grave-le sur des panne
      N
     ```
   - **Copie** : 1 pochoir découpé + 1 à 8 pochoirs vierges, n'importe où dans la grille → autant de copies **+ 1** (l'original revient).
-  - **Coffres de structures** : 1 ou 2 pochoirs avec un motif tiré au hasard parmi les 50 de la bibliothèque (tableau ci-dessous).
+  - **Coffres de structures** : 1 ou 2 pochoirs à motif, dans presque tous les coffres de structures (tableau ci-dessous). Toujours un motif à débloquer ; une fois sur deux, un motif que celui qui ouvre le coffre n'a pas encore.
 - **Utiliser** : pochoir dans une main, colorant dans l'autre, clic droit sur un panneau ou une face de bloc (voir [Peindre](#peindre)). Le pochoir n'est **jamais consommé**.
 - **Astuces**
   - L'icône du pochoir montre son motif ; l'info-bulle donne son nom (ou « Motif personnalisé »).
   - Un pochoir vierge ne peint ni ne grave rien.
 
-<details><summary>Chance de trouver des pochoirs, par coffre (26 coffres)</summary>
+<details><summary>Chance de trouver des pochoirs, par coffre</summary>
 
 | Coffre | Chance |
 |---|---|
-| Cartographe de village | 50 % |
-| Bibliothèque de fort, igloo | 40 % |
+| Cartographe de village, trésor de bastion, trésor de cité de l'End | 50 % |
+| Igloo, bibliothèque de fort, récompense sinistre des chambres des épreuves | 40 % |
 | Tailleur de pierre, pyramide du désert, temple de la jungle, épave (cartes) | 35 % |
-| Donjon, puits de mine, manoir, avant-poste, trésor enfoui, grande ruine sous-marine, cité antique | 30 % |
-| Maisons de village (plaines, désert, savane, neige, taïga), épave (provisions), chambres des épreuves (provisions, couloir) | 25 % |
-| Couloir de fort, petite ruine sous-marine, portail en ruine, bastion (autres coffres) | 20 % |
+| Berger, temple de village, donjon, puits de mine, avant-poste, manoir, cité antique, trésor enfoui, grande ruine sous-marine, récompense des chambres des épreuves, forteresse du Nether | 30 % |
+| Maisons de village (plaines, désert, savane, neige, taïga), tanneur, épave (provisions, trésor), chambres des épreuves (provisions, couloir, intersection), pont et écurie de bastion | 25 % |
+| Forgerons, armurier, boucher, archer, pêcheur, couloir et croisement de fort, portail en ruine, petite ruine sous-marine, entrée et tonneau d'intersection des chambres des épreuves, autres coffres de bastion | 20 % |
+| Glacière de cité antique | 15 % |
 
 Coffres générés seulement ; une table remplacée par un datapack n'est pas modifiée.
 </details>
@@ -51,7 +52,7 @@ Coffres générés seulement ; une table remplacée par un datapack n'est pas mo
 
 ## Fabrique de pochoirs
 
-<img src="media/panneaux-editeur.jpg" width="560" alt="L'éditeur de la Fabrique de pochoirs">
+<img src="media/panneaux-editeur.jpg" width="560" alt="L'éditeur de la Fabrique de pochoirs en survie : bibliothèque avec les motifs offerts et des cases à cadenas, grille, outils en icônes">
 
 - **Obtenir** (se mine à la pioche) :
   ```
@@ -64,21 +65,22 @@ Coffres générés seulement ; une table remplacée par un datapack n'est pas mo
   - Clic droit → ouvre l'éditeur. Accroupi + clic droit → reprend le pochoir.
   - Casser la fabrique fait tomber le pochoir.
 - **Éditeur**
-  - Grille 16x16 : **clic gauche = découper** un pixel, **clic droit = boucher**, glisser trace une ligne.
-  - Outils : Tout boucher, Tout découper, Inverser, Retourner, Renverser, Pivoter, Annuler / Rétablir (Ctrl+Z, Ctrl+Y ou Ctrl+Maj+Z, 64 étapes), Enregistrer / Oublier, Retirer.
-  - Le motif est enregistré sur le pochoir avec « Sauver » et à la fermeture.
+  - Grille 16x16 : **clic gauche = découper** un pixel, **clic droit = boucher**, glisser trace une ligne. Derrière le pochoir, le dessus clair de la fabrique : les pixels découpés ressortent sur le métal.
+  - Outils en icônes (leur nom dans l'info-bulle) : Tout boucher, Tout découper, Inverser, Retourner, Renverser, Pivoter ; Annuler / Rétablir (Ctrl+Z, Ctrl+Y ou Ctrl+Maj+Z, 64 étapes, grisés quand il n'y a rien à annuler) ; Enregistrer / Oublier (corbeille), **favori** (étoile : ajoute le motif en cours aux favoris de la bibliothèque, ou l'en retire), Retirer.
+  - Le motif est enregistré sur le pochoir avec « Sauver » (le bouton vert) et à la fermeture.
 - **Bibliothèque** (à gauche de l'éditeur)
   - Personnelle, gardée à la mort, **128 motifs** max.
   - Se remplit toute seule : chaque pochoir à motif porté dans l'inventaire est appris (vérifié toutes les 2 s). « Enregistrer » ajoute le motif de la grille, « Oublier » le retire.
   - Clic gauche sur un motif → le copie dans la grille (gratuit). Clic droit → **favori** (cadre doré, listé en premier).
-  - En créatif : les 50 motifs intégrés sont aussi listés.
+  - Puis les **50 motifs intégrés**. En survie, seuls les **flèches haut, droite, bas, gauche, la croix et la coche** sont offerts dès le départ ; les autres apparaissent en **cases à cadenas** (« Verrouillé : trouve ce pochoir dans les coffres du monde ») jusqu'à ce qu'un pochoir découpé à ce motif passe dans ton inventaire (trouvé dans un coffre, donné par un ami…). Un motif débloqué le reste, même oublié de la bibliothèque. En créatif, tous sont listés.
+  - Tout débloquer accorde le défi **« Collectionneur de pochoirs »**.
 - **Astuces**
   - Un motif trouvé une fois se recopie à volonté sur n'importe quel pochoir vierge, sans craft de copie.
   - Molette pour faire défiler une longue bibliothèque.
 
-<img src="media/panneaux-motifs-bibliotheque.png" width="640">
+<img src="media/panneaux-motifs-bibliotheque.png" width="640" alt="Les 50 motifs intégrés par catégorie, les 6 offerts encadrés d'or">
 
-*Les 50 motifs intégrés (blanc = découpé).*
+*Les 50 motifs intégrés (blanc = découpé) ; cadre doré : offert dès le départ en survie.*
 
 ---
 
@@ -118,7 +120,7 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
 
 <img src="media/panneaux-icone-marteau-a-pochoirs.png" width="96" alt="Marteau à pochoirs"> <img src="media/panneaux-recette-marteau.png" width="336" alt="Recette : cuir, planches, cuir / pochoir / bâton">
 
-- **Apparence** : un marteau-tambour en bois (fût en bois cerclé de deux bandes de métal, deux bouchons de remplissage gris sur le dessus, peaux de tambour jaune pastel). Ses peaux montrent le pochoir choisi dans la couleur choisie (empreinte sombre et translucide si « Graver », rien s'il est vide).
+- **Apparence** : un marteau-tambour en bois, fût cerclé de deux bandes de métal, avec une **fenêtre de niveau de peinture** sur le côté. Cette jauge prend la couleur du colorant choisi ; sans colorant (ou en « Graver »), c'est du verre vide. Ses peaux de tambour jaune pastel montrent le pochoir choisi dans la couleur choisie (empreinte sombre et translucide si « Graver », rien s'il est vide).
 - **Obtenir** (ne s'empile pas), recette débloquée avec du cuir ou un pochoir :
   ```
   LPL      L = cuir, P = planches (toute essence)
@@ -126,13 +128,16 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
    K       K = bâton
   ```
 - **Utiliser**
-  - **Accroupi + clic droit** : ouvre le chargeur. 1re ligne = 9 pochoirs, 2e ligne = 9 piles de colorants.
-  - **Accroupi + molette** (marteau en main principale) : change de pochoir ou de couleur. **G** (touche réglable « Marteau à pochoirs : pochoir / couleur ») choisit ce que la molette change.
-  - Petit HUD juste au-dessus de la barre d'objets (au-dessus des cœurs en survie) : pochoir et couleur choisis (sans le nom du pochoir), celui que la molette change est encadré en jaune.
-  - La liste des couleurs se termine par **Graver** (pas de peinture) : sur un panneau, le motif est gravé.
-  - **Clic droit : frapper pour tamponner.** Le marteau s'élance puis frappe la surface visée : bruit sourd de tambour en bois, éclaboussure de peinture de la couleur choisie, le motif s'imprime en partant du point d'impact (« Graver » projette des miettes). Mêmes cibles que pochoir + colorant (panneau ou face de bloc), 1 colorant de la pile choisie par coup, un coup toutes les **0,45 s**.
+  - **Clic droit : frapper pour tamponner** (accroupi ou non). Le marteau s'élance puis frappe la surface visée : bruit sourd de tambour en bois, éclaboussure de peinture de la couleur choisie, le motif s'imprime en partant du point d'impact (« Graver » projette des miettes). Mêmes cibles que pochoir + colorant (panneau ou face de bloc), 1 colorant de la pile choisie par coup, un coup toutes les **0,45 s**. Sur un Panneau en bois découpé, « Graver » le découpe selon le pochoir.
+  - **Clic gauche : sa roue.** D'un côté les colorants chargés (avec leur nombre), de l'autre les pochoirs (leur nom au survol), en haut **Ajouter des munitions** : son inventaire, 1re ligne = 9 pochoirs, 2e ligne = 9 piles de colorants. Un choix s'applique aussitôt ; recliquer la couleur déjà choisie passe en **Graver** (pas de peinture : sur un panneau, le motif est gravé).
+
+  <img src="media/panneaux-roue-marteau.jpg" width="420" alt="Roue du marteau : colorants à gauche, pochoirs à droite, Ajouter des munitions en haut">
+  - **HUD** juste au-dessus de la barre d'objets (au-dessus des cœurs en survie), à la place du nom de l'objet, caché pendant ce temps : le pochoir dans sa couleur et la peinture (une pioche en netherite pour « Graver », une hache devant un panneau découpé), sous le rappel des commandes en transparence. Même disposition que celui du [[Pinceau lieur de tuiles|Plateau-et-cases]].
+
+  <img src="media/panneaux-hud-marteau.jpg" width="440" alt="HUD du marteau : pochoir étoile, colorant jaune ×32, rappel des commandes">
 - **Astuces**
   - L'info-bulle dit combien de colorants restent.
+  - Vide, il le dit : clic gauche, puis Ajouter des munitions en haut de la roue.
   - Marteau brûlé dans la lave ou détruit au sol : son contenu tombe, comme un sac.
   - « Graver » ne marche pas sur un mur (il faut une couleur).
 

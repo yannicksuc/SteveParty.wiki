@@ -10,7 +10,8 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 | Tuile avancée (Advanced Tile), bord doré | case dont la redstone choisit le rôle, compte comme un pas | 16 cartouches |
 | Point de déclenchement (Check Point) | point de passage, **ne compte pas** comme un pas | 16 cartouches |
 | Routeur redstone de cases | pilote la redstone d'autres cases | 1 cartouche |
-| Clé (Wrench) | relie les cases en traçant le chemin, montre le plateau | — |
+| Pinceau lieur de tuiles (Tile Linker Brush) | relie les cases en peignant le chemin, montre le plateau | — |
+| Clé (Wrench) | ouvre les cases et les routeurs, diagnostique le plateau | — |
 
 ## Cases
 
@@ -46,7 +47,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 - **Utiliser** : petit cube de verre flottant, lumière 7, sans collision. Un pion le traverse **sans dépenser de pas** : sert à faire des virages, des bifurcations ou des détours gratuits. Son rôle n'est jamais déclenché à l'arrivée (sauf « Stop » et « Boutique », voir plus bas).
 
 **Commun à toutes les cases**
-- Ouvrir l'interface : **accroupi** + clic droit avec la Clé, ou clic droit avec une cartouche en main.
+- Ouvrir l'interface : clic droit avec la Clé, ou clic droit avec une cartouche en main.
 - Clic droit avec une teinture : colore la cartouche active (sans cartouche : rien).
 - Casser la case rend ses cartouches (avec Toucher de soie, la tuile les garde : voir [plus bas](#récupérer-une-tuile-avec-ses-cartouches)).
 - **Redstone** : sortie comparateur = remplissage de l'inventaire de cartouches.
@@ -164,7 +165,7 @@ Transforme une case en arrêt boutique.
 - Le joueur du pion reçoit alors, où qu'il soit, l'écran d'échange du **marchand le plus proche** (un [[Marchand en carton|Marchand-en-carton]] qui possède des étals, à moins de **32 blocs**), qui brille et scintille pour tout le monde. Pendant une partie, le tour attend la fin des achats ; les autres joueurs voient « … fait ses achats… ».
 - **Achats** : jusqu'à N objets (**1** par défaut ; accroupi + molette avec la cartouche en main, de **1 à 9** ; c'est la cartouche qui fixe ce nombre). Bouton « Ne rien acheter » (« J'ai fini » après un achat) ; fermer l'écran revient au même.
 - **Jamais bloqué** : sans choix, la boutique ferme au bout de **60 s** (règle de jeu `stevepartyShopStopSeconds`, 5 à 600) ; si le joueur se déconnecte, meurt ou change de monde, le pion repart.
-- **Imposer un marchand** : origine de la [Clé](#relier-les-cases) sur la case, puis clic sur le marchand, un de ses étals ou une de ses caisses (recliquer le même revient au plus proche).
+- **Imposer un marchand** : peindre la case au [Pinceau lieur](#relier-les-cases) (elle devient son ancre), puis clic droit sur le marchand, un de ses étals ou une de ses caisses (recliquer le même revient au plus proche).
 - Sans marchand autour, ou pour un pion sans propriétaire connecté, le pion passe simplement. Le [diagnostic du plateau](#vue-du-plateau-et-diagnostic) signale les cases boutique sans marchand.
 
 ### Case Avancer / Reculer
@@ -243,7 +244,7 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
   | lingot d'or | torche de redstone | lingot d'or |
   | lingot d'or | coffre | lingot d'or |
   | lingot d'or | éclat d'améthyste | lingot d'or |
-- **Utiliser** : mettre une cartouche dont les destinations sont les cases à piloter (clic droit avec une cartouche, ou accroupi + clic droit avec la Clé, pour ouvrir).
+- **Utiliser** : mettre une cartouche dont les destinations sont les cases à piloter (clic droit avec une cartouche, ou avec la Clé, pour ouvrir).
 - **Redstone (entrée)** : la puissance reçue par le routeur remplace celle des cases listées : elle choisit leur cartouche active. Retirer le routeur : les cases reprennent leur propre redstone.
 - **Redstone (sortie)** : un comparateur sur le routeur **capte les événements** de ses cases, en partie ou hors partie. Un pion qui s'arrête sur une case reliée : impulsion de **10 ticks** au niveau de son rôle ; un pion qui passe dessus : niveau **1** pendant **4 ticks**.
 
@@ -266,6 +267,61 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
   L'info-bulle et l'écran du routeur rappellent ce tableau. La sortie du comparateur n'alimente pas le routeur : menez-la ailleurs.
 - **Astuces** : un seul levier change tout un plateau à distance ; un comparateur + des lampes ou un piston réagissent à ce qui se passe sur le plateau.
 
+## Pinceau lieur de tuiles
+
+<img src="media/plateau-icone-pinceau.png" width="64" alt="Pinceau lieur de tuiles">
+
+- **Obtenir** (recette débloquée avec de la redstone) :
+
+  | | | |
+  |---|---|---|
+  | | | plume |
+  | | redstone | |
+  | bâton | | |
+
+### Relier les cases
+
+- **Maintenir le clic droit en balayant** les tuiles, dans l'ordre où les pions les parcourront : chacune est reliée à la suivante. Vise jusqu'à **32 blocs**, les tuiles telles que tu les vois (un balayage rapide n'en saute aucune). Relâcher termine le trait.
+- Le trait se peint comme de la peinture fraîche, qui sèche puis disparaît en 3 s. Un frottement doux de pinceau accompagne le geste.
+- **Repasser sur un lien dans le même sens** : il est effacé. Dans l'autre sens : le retour est ajouté, les deux sens sont gardés.
+- **Liens qui pendent** (vers une case sans tuile) : ils apparaissent en fantômes ; les peindre depuis leur tuile les efface.
+- **Un pâté** : s'attarder sur un endroit sans tuile y relie la dernière tuile du trait ; la case est prévue pour une tuile et reste un fantôme jusqu'à ce qu'on en pose une.
+- Un lien relie seulement des cases : sinon, rien n'est fait.
+- **Ancre** : la dernière tuile peinte. Clic droit sur un **coffre** : l'ajoute à cette case d'inventaire ou l'en retire. Clic droit sur un **Marchand en carton**, un **étal** ou une **caisse** : devient la boutique de cette case Boutique.
+- **En main secondaire** : chaque tuile posée est reliée à l'ancre et orientée, jusqu'à **10 blocs** ; plus loin, elle n'est pas reliée (il faut la peindre).
+- Les tuiles gardent l'orientation de leur pose : un lien ne les tourne pas.
+- **Erreurs** (pas de cartouche à mettre, tuile trop loin…) : en **rouge dans le chat**, la même pas plus d'une fois toutes les 3 s.
+
+### HUD et roue
+
+<img src="media/plateau-pinceau-hud.jpg" width="660" alt="HUD du pinceau au-dessus de la barre d'objets : rappel des commandes, plaque « Liaison par défaut »">
+
+Pinceau en main, son **HUD** se place juste au-dessus de la barre d'objets, à la place du nom de l'objet (caché pendant ce temps) ; le Marteau à pochoirs utilise la même disposition. De bas en haut :
+
+- la **cartouche** que recevra la prochaine tuile reliée et combien il en reste, quand il en faut une (case rouge grisée et « Aucune Cartouche de réserve pour cette tuile » quand il n'y en a plus, en survie) ;
+- une plaque verte avec le **niveau** de liaison ;
+- le rappel des commandes, en transparence.
+
+<img src="media/plateau-pinceau-roue.jpg" width="480" alt="Roue du pinceau, secteur « Mode de liaison » survolé avec son explication">
+
+**Clic gauche** : la roue du pinceau. Maintenir et relâcher sur un secteur, ou cliquer puis cliquer un secteur. **Survoler un secteur** affiche ce qu'il fait.
+
+| Secteur | Effet |
+|---|---|
+| Liaison par défaut | lie la cartouche active de chaque tuile |
+| Liaison par courant | ouvre les niveaux 0 à 15 : lie la cartouche d'un emplacement précis des **Tuiles avancées** et points de déclenchement (une tuile simple ignore le niveau) |
+| Mode de liaison | « Garder leur cartouche » : les tuiles gardent la leur, une tuile vide reçoit une Cartouche de l'inventaire. Ou une **sorte de cartouche** (avec son nombre) : chaque tuile peinte reçoit celle-ci à la place de la sienne, rendue, liens gardés |
+| Annuler / Rétablir | le dernier lien ; l'ancre suit. Aussi `/steveparty board undo` et `redo` |
+
+### Vue du plateau et diagnostic
+
+<img src="media/plateau-vue-du-plateau.jpg" width="560" alt="Vue du plateau : chemins de chevrons, numéros de pas, Départ, « ? » à la bifurcation, « ! » à l'impasse, HUD">
+
+- **Pinceau en main** (l'une ou l'autre main), ou **Casque d'explorateur** porté lampe allumée, à moins de **48 blocs** : chaque lien est un chemin de chevrons qui défilent vers la case suivante, une couleur par branche. Chaque case porte une plaque : son nombre de pas depuis le départ le plus proche, « Départ » en vert, « ? » doré aux bifurcations, « ! » rouge aux impasses, « ! » orange aux cases injoignables. Les cases Téléportation d'un même réseau sont reliées par des arcs pointillés de la couleur du réseau ; une case seule de son réseau porte un « ! » violet. Vous seul la voyez.
+- **Diagnostic** : clic de Clé sur le [[Contrôleur de fête|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, cases boutique sans marchand, cases Téléportation seules de leur réseau, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
+
+<img src="media/plateau-diagnostic.jpg" width="660" alt="Diagnostic du plateau dans le chat">
+
 ## Clé
 
 - **Obtenir** :
@@ -275,40 +331,11 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
   | redstone | lingot de fer |
   | redstone | redstone |
   | redstone | |
+- **Clic droit sur une case ou un routeur** : ouvre ses cartouches, sans s'accroupir.
+- **Une autre cartouche en main secondaire**, clic droit sur une case : échange sa cartouche, liens gardés.
+- Clic sur le Contrôleur de fête : diagnostic du plateau. Règle aussi podiums et [[mâts d'arrivée|Mat-d-arrivee]].
 - Casse en un coup tout bloc en [[plastique|Plastique]].
-
-### Relier les cases
-
-<img src="media/plateau-cle-trace.jpg" width="560" alt="Mode Tracé : chevrons verts « Lien 1 → 3 » vers la case visée, HUD au-dessus de la barre d'objets">
-
-La Clé a **3 modes**, affichés dans son nom et son info-bulle : Tracé → Éditer → Couper. **R** (réglable) ou **accroupi + molette** : changer de mode.
-
-**HUD** au-dessus de la barre d'objets, dans le style de celui du Marteau à pochoirs : l'icône du mode (chevron = Tracé, clé = Éditer, cisailles = Couper), ce que fait le mode, et le résumé du plateau (vert si tout va bien, orange s'il y a des problèmes). Une case montre la cartouche que la Clé mettra dans la prochaine case (celle de la main secondaire, sinon une Cartouche simple de l'inventaire) et combien il en reste ; en survie, s'il n'y en a plus, elle passe au rouge « Plus de Cartouche ». Trop large, le HUD passe sur deux lignes.
-
-| Mode | Clic droit sur une case |
-|---|---|
-| **Tracé** | la relie à la précédente, qui devient l'origine suivante. Partir d'une case déjà reliée = embranchement ; finir sur une = jonction ; recliquer la première = **ferme la boucle**. |
-| **Éditer** | choisit l'origine, puis chaque clic ajoute / retire un lien depuis elle (bifurcations, Routeurs). |
-| **Couper** | retire tous les liens sortants de la case. |
-
-- **Maintenir le clic droit en balayant** les cases : relie tout un chemin. Vise une case jusqu'à **32 blocs**.
-- **Accroupi + clic droit** : sur une case ou un Routeur, son interface ; ailleurs, termine la chaîne.
-- Des chevrons vers la case visée montrent ce que fera le clic, avec une étiquette (« Lien 7 → 8 », « Fermer la boucle »…) ; l'origine est encadrée, un son monte avec la chaîne. Chaque lien fait éclore une petite étoile ; fermer une boucle lance des confettis et un accord.
-- **Annuler** : clic gauche dans le vide (accroupi : **rétablir**), 32 dernières actions. Ou `/steveparty board undo|redo`.
-- **Cartouches fournies automatiquement** (prises dans l'inventaire, gratuites en créatif). **Cartouche en main secondaire** : type des nouvelles cases ; un clic sur une case change son type, liens conservés.
-- Les tuiles se tournent seules vers leur destination.
-- **Relier à la pose** : Clé (en Tracé) en main secondaire, chaque case posée est reliée à la précédente et orientée (jusqu'à 10 blocs de l'origine). **Accroupi + R** : activer / désactiver.
-- **Tuile avancée** (ou point de déclenchement) comme origine : la Clé agit sur l'emplacement **alimenté** par la redstone (puissance n = emplacement n) et suit ses changements. **Accroupi + molette** en choisit un autre (« Emplacement 7 (choisi) » au lieu de « Emplacement 5 (alimenté) ») ; changer d'origine revient à l'emplacement alimenté.
-- **Coffres** : une cartouche d'inventaire posée par la Clé prend le coffre le plus proche (8 blocs) ; origine sur une case d'inventaire + clic sur un coffre = son coffre.
-
-### Vue du plateau et diagnostic
-
-<img src="media/plateau-vue-du-plateau.jpg" width="560" alt="Vue du plateau : chemins de chevrons, numéros de pas, Départ, « ? » à la bifurcation, « ! » à l'impasse, HUD">
-
-- **Clé en main** (l'une ou l'autre main), à moins de **48 blocs** : chaque lien est un chemin de chevrons qui défilent vers la case suivante, une couleur par branche. Chaque case porte une plaque : son nombre de pas depuis le départ le plus proche, « Départ » en vert, « ? » doré aux bifurcations, « ! » rouge aux impasses, « ! » orange aux cases injoignables. Les cases Téléportation d'un même réseau sont reliées par des arcs pointillés de la couleur du réseau ; une case seule de son réseau porte un « ! » violet. Le HUD résume le plateau. Vous seul la voyez.
-- **Diagnostic** : clic de Clé sur le [[Contrôleur de fête|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, cases boutique sans marchand, cases Téléportation seules de leur réseau, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
-
-<img src="media/plateau-diagnostic.jpg" width="660" alt="Diagnostic du plateau dans le chat">
+- Les liens ne se font pas à la Clé : ils se peignent au [Pinceau lieur de tuiles](#pinceau-lieur-de-tuiles).
 
 ### Commandes de plateau (opérateurs)
 

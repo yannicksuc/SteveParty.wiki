@@ -13,7 +13,8 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
   | [Boule de cristal en lapis](Objets-divers) |
   | bloc d'or |
   | bâton de Blaze |
-- **Apparence** : baguette dorée à orbe de lapis (manche, collerette, pavillon et joyau bleu lapis, vitreux et lumineux). En main, un carré, deux ronds et un triangle de couleur tournent autour du joyau.
+- **Apparence** : baguette dorée à orbe de lapis (manche, collerette, pavillon et joyau bleu lapis, vitreux et lumineux). En main, un carré, deux ronds et un triangle de couleur tournent autour du joyau, en dégradé jusqu'au lapis du joyau.
+- **Couleurs du sort** : toute la magie de la baguette suit un même dégradé, du **fuchsia au bleu lapis** en passant par le violet, avec des reflets lilas et des ombres indigo. Les formes magiques (rond, triangle, carré, étincelle) sont de petites gemmes éclairées en haut à gauche ; le cercle magique, le cercle guide et le trait tracé passent du fuchsia au lapis et reviennent, sans couture ; étincelles et éclairs sont lilas.
 - **Utiliser** : clic droit sur un mob → le **sort de pion** « Pionificus ! » s'ouvre, sans mettre le jeu en pause.
   - Baguette en main, le clic droit sur un mob est **toujours** pour la baguette : pas d'échange avec un villageois, pas de monture, pas de nourriture (même si le sort est refusé).
   - **Clic droit dans le vide** (maintenu) : une flammèche magique part tout droit de la baguette, là où vous visez, sur **32 blocs** (~1 s). Elle s'arrête au premier mob ou bloc touché ; si ce mob peut devenir un pion, le sort s'ouvre sur lui. Relâché avant, ou rien de valable touché : elle fait pschitt.

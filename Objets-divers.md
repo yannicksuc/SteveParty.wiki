@@ -8,7 +8,7 @@ Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois
 | Bloc de villageois | villageois écrasé, vivant, ~70 réactions ; donne un [Marchand en carton](Marchand-en-carton) | piston |
 | Chaussures de triple saut | 2e et 3e sauts plus hauts | établi |
 | Ventouse (Plunger) | rend un mob muet | établi |
-| Clé (Wrench) | relie les cases, montre le plateau, ouvre les blocs à cartouches | établi |
+| Clé (Wrench) | ouvre les cases et les blocs à cartouches, diagnostique le plateau | établi |
 | Boule de cristal en lapis | ingrédient de la [baguette de pions](Pions) | établi |
 | Enchantement Maître du jeu | pouvoirs d'arbitre sur la baguette | butin |
 | Cloche de partie, Podiums, Tirelire, cartes de partie | piloter la partie à la redstone ([Déroulement d'une partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone)) | établi |
@@ -111,8 +111,9 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   | redstone | | |
 
 - **Utiliser** (détails sur [[Plateau et cases|Plateau-et-cases]])
-  - Ouvre les blocs à cartouches : clic droit (Looting Box, interrupteur…), **accroupi** + clic droit pour une case ou un Routeur (le clic simple y sert à relier).
-  - Relie les cases en traçant le chemin (modes Tracé, Éditer, Couper), annule / rétablit, montre le plateau et son diagnostic.
+  - Ouvre les blocs à cartouches : clic droit (Looting Box, interrupteur, case, Routeur…).
+  - Diagnostique le plateau sur le Contrôleur de fête ; règle podiums et mâts d'arrivée.
+  - Les liens entre cases se peignent au [Pinceau lieur de tuiles](Plateau-et-cases#pinceau-lieur-de-tuiles), qui montre aussi le plateau.
   - Démonte tout bloc en plastique d'un coup ([[Plastique|Plastique]]).
 
 ## Boule de cristal en lapis
