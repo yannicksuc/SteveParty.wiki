@@ -41,19 +41,17 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | [Boutiques](Boutiques) | Étal, caisse enregistreuse et clé de commerçant : tenir une boutique. |
 | [Marchand en carton](Marchand-en-carton) | Le villageois caché dans un carton qui vend les offres de votre boutique, et son bandana. |
 
-**Mula**
-
-| Page | En bref |
-|---|---|
-| [Mula](Mula) | La petite créature d'étoile volante : nourriture, croissance, étoile filante, renaissance. |
-| [Mula et Forge](Mula-et-Forge) | La forge à dés devient la maison des Mulas proches, qui dansent autour. |
-| [Éphéméride](Ephemeride) | Une nuit d'étoiles filantes qui fait tomber des Mulas ; le Télescope pour les retrouver. |
-
 **Créatures**
 
 | Page | En bref |
 |---|---|
-| [Frousseux](Frousseux) | Le petit fantôme-bougie des grottes : 17 couleurs, il éclaire pour de vrai, traverse les murs fins et se cache les yeux. |
+| [Frousseux](Frousseux) | Le fantôme-bougie des grottes : 17 couleurs, vraie lumière, voleur d'objets brillants, lampe de compagnie une fois apprivoisé, bougeoir. |
+| [Glandouille](Glandouille) | Le gland grognon des forêts : il charge et bouscule sans blesser, s'empile en tours, se fait écraser (« pouic »). |
+| [Pétaroule](Petaroule) | Le wagonnet vivant des mines, chargé de TNT ou de fusées : rails, et patate chaude au briquet. |
+| [Mula](Mula) | La petite créature d'étoile volante : nourriture, croissance, étoile filante, renaissance. |
+| [Mula et Forge](Mula-et-Forge) | La forge à dés devient la maison des Mulas proches, qui dansent autour. |
+| [Éphéméride](Ephemeride) | Une nuit d'étoiles filantes qui fait tomber des Mulas ; le Télescope pour les retrouver. |
+| [Marchand en carton](Marchand-en-carton) | Le villageois caché dans un carton (voir Commerce). |
 
 **Décor et objets**
 

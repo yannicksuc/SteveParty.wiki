@@ -13,13 +13,14 @@
 - [[Boutiques|Boutiques]]
 - [[Marchand en carton|Marchand-en-carton]]
 
-**Mula**
-- [[Mula|Mula]]
-- [[Mula et Forge|Mula-et-Forge]]
-- [[Éphéméride|Ephemeride]]
-
 **Créatures**
 - [[Frousseux|Frousseux]]
+- [[Glandouille|Glandouille]]
+- [[Pétaroule|Petaroule]]
+- [[Mula|Mula]]
+  - [[Mula et Forge|Mula-et-Forge]]
+  - [[Éphéméride|Ephemeride]]
+- [[Marchand en carton|Marchand-en-carton]]
 
 **Décor et objets**
 - [[Plastique|Plastique]]

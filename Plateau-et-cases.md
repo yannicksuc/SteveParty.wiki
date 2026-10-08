@@ -102,18 +102,19 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 *Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche Avancer / Reculer, Cartouche Rejouer, Cartouche Téléportation, Cartouche d'inventaire, Clé.*
 
-Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer d'un coup d'œil sur le plateau : Bonus en bleu, Malus en rouge, case Objet (rien à donner ni à prendre) en orange, Boutique et point de contrôle en jaune, Stop en anthracite, Avancer en vert, Reculer en rose-magenta, Rejouer en cyan et Téléportation en violet ; une case sans rôle reste blanche et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
+Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer d'un coup d'œil sur le plateau : Bonus en bleu, Malus en rouge, case Objet (rien à donner ni à prendre) en orange, Boutique en vert clair, Stop en anthracite, Avancer en vert, Reculer en rose-magenta, Rejouer en cyan et Téléportation en violet, Glandouille en brun ; une case sans rôle reste blanche et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
 
 | Cartouche | Obtenir | Rôle donné à la case | Couleur |
 |---|---|---|---|
 | Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations | blanc |
 | Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion | couleur du joueur |
 | Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe | anthracite #454B5A |
-| Cartouche Boutique | Cartouche + émeraude + pépite d'or (sans forme) | arrêt boutique chez le marchand le plus proche | jaune |
+| Cartouche Boutique | Cartouche + émeraude + pépite d'or (sans forme) | arrêt boutique chez le marchand le plus proche | vert clair #A6E22E |
 | Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière | vert #2DB84C / rose-magenta #E23C9A |
 | Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt | cyan #1CC6D6 |
 | Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une autre case Téléportation de son réseau | violet (réseau : violet, vert, orange ou bleu) |
 | Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets | bleu #1566E0 (bonus) / rouge #D42A2A (malus) / orange #FF9A1F (rien) |
+| Cartouche Glandouille | Cartouche + [gland](Glandouille#glands) (sans forme) | une tour de Glandouilles pousse le pion de quelques cases (voir [[Glandouille|Glandouille#sur-le-plateau]]) | brun #9A5A2A |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 
