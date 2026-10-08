@@ -38,7 +38,7 @@ Sous terre dans l'Overworld, au moins 8 blocs sous le niveau de la mer, sans lum
 | Charge | Effet |
 |---|---|
 | TNT | une vraie explosion, comme celle d'un creeper : elle casse les blocs si la règle `mobGriefing` le permet, et blesse |
-| Fusée | une gerbe d'étincelles colorées (celles de sa fusée si elle en a, sinon une grosse boule de couleurs) et une poussée sans danger ; aucun bloc cassé |
+| Fusée | un feu d'artifice groupé au-dessus de lui : toutes les étoiles de sa fusée (forme, couleurs, fondu, traînée, scintillement) ; une fusée sans étoile donne une grosse boule de couleurs et une étoile. Une poussée sans danger ; aucun bloc cassé, personne n'est blessé |
 
 <img src="media/petaroule-feu-artifice.jpg" width="640" alt="Un Pétaroule chargé de fusées éclate en confettis de couleurs">
 
