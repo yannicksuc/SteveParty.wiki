@@ -75,7 +75,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
   - en partie : seulement le pion dont c'est le tour.
   - S'il y en a plusieurs, le plus proche du dé. Départ 1,5 s après le lancer.
 - Taper un pion :
-  - au repos, hors partie : rappel « Pour me déplacer, range-moi dans l'item Pion » ;
+  - au repos, hors partie : rappel « Pour me déplacer, range-moi dans l'item de Pion » ;
   - en mouvement : affiche les pas restants et relance un déplacement bloqué.
 - Un pion ne subit aucun dégât (seuls `/kill`, le vide… l'éliminent).
 - Parcours, bifurcations, cases Stop : [[Plateau et cases|Plateau-et-cases]].
