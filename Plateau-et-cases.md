@@ -114,7 +114,7 @@ Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer
 | Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt | cyan #1CC6D6 |
 | Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une autre case Téléportation de son réseau | violet (réseau : violet, vert, orange ou bleu) |
 | Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets | bleu #1566E0 (bonus) / rouge #D42A2A (malus) / orange #FF9A1F (rien) |
-| Cartouche Glandouille | Cartouche + [gland](Glandouille#glands) (sans forme) | une tour de Glandouilles pousse le pion de quelques cases (voir [[Glandouille|Glandouille#sur-le-plateau]]) | brun #9A5A2A |
+| Cartouche Glandouille | Cartouche + [gland](Glandouille#glands) (sans forme) | une tour de Glandouilles pousse le pion en avant ou en arrière (−5 par défaut), une Glandouille tombe par pion rencontré (voir [[Glandouille|Glandouille#sur-le-plateau]]) | brun #9A5A2A |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 

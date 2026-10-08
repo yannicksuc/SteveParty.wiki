@@ -62,7 +62,13 @@ Tous mesurent 60 % de leur modèle : des petites choses.
 
 <img src="media/glandouille-icone-cartouche.png" width="48" alt="Cartouche Glandouille">
 
-**Cartouche Glandouille** (Cartouche + gland, sans forme) : un pion qui s'arrête sur la case est **poussé de quelques cases** par une tour de Glandouilles, avec tous les pions que la tour croise. Son menu règle la destination (0 : pas de destination, rien ne se passe) et qui pousse : **une tour**, ou **un seul** Glandouille qui essaie, échoue et boude. Les Glandouilles du plateau sont des acteurs : invulnérables, ils ne restent pas.
+**Cartouche Glandouille** (Cartouche + gland, sans forme) : un pion qui s'arrête sur la case est **poussé** par une tour de Glandouilles, avec tous les pions que la tour croise sur son chemin. Son menu règle :
+
+- **Destination** (de −50 à 50 cases, **−5** par défaut) : positive, la tour avance sur le chemin ; **négative, elle le remonte à l'envers** et repousse les pions en arrière ; 0 : rien ne se passe.
+- **Hauteur de la tour** (de 1 à 25, **5** par défaut) : le pion visé est poussé gratuitement ; chaque autre pion rencontré fait **tomber une Glandouille** du haut de la tour. Quand il n'en reste plus, la tour **s'arrête** sur place, avant la destination, et les pions poussés restent là.
+- **Qui pousse** : une tour, ou **un seul** Glandouille qui essaie, échoue et boude.
+
+Les Glandouilles du plateau sont des acteurs : invulnérables, ils disparaissent à la fin de la séquence.
 
 ## Sons
 
