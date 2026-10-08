@@ -1,6 +1,6 @@
 # Pions
 
-N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le range et le pose avec un Jeton.
+N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le range et le pose avec un Pion (l'objet).
 
 <img src="media/pions-sur-les-cases.jpg" width="660">
 
@@ -54,7 +54,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
 - **Socle** : chaque pion repose sur un socle octogonal de 3 px, teinté de la couleur du nom (gris clair si le nom n'est pas coloré). Son rayon suit la largeur du pion.
 - **Utiliser** : clic droit avec une teinture sur le pion → recolore le nom, donc le socle (et la case de départ s'il y est lié).
 
-## Jeton (Token)
+## Pion (l'objet, Token)
 
 - **Obtenir** (non empilable) — recette telle qu'écrite dans le fichier :
 
@@ -64,8 +64,8 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
   | Granulés de plastique | | |
   | Granulés de plastique | boîte de Shulker | Granulés de plastique |
 - **Utiliser** :
-  - Jeton vide, clic droit sur un pion : il est rangé dedans (le Jeton s'appelle « Jeton de … » et son icône prend la couleur du nom). Seulement **votre** pion (ou en créatif / opérateur). Marche même sur un mob qui a sa propre action (le coffre d'un lama, une monture).
-  - Jeton plein, clic droit sur un bloc : le pion réapparaît dessus, taille, propriétaire et couleur conservés.
+  - Pion vide, clic droit sur un pion : il est rangé dedans (l'objet s'appelle « Pion de … » et son icône prend la couleur du nom). Seulement **votre** pion (ou en créatif / opérateur). Marche même sur un mob qui a sa propre action (le coffre d'un lama, une monture).
+  - Pion plein, clic droit sur un bloc : le pion réapparaît dessus, taille, propriétaire et couleur conservés.
 - **Astuces** : c'est **la** façon de déplacer un pion à la main. Posez-le sur une [[case de départ|Plateau-et-cases]] pour l'inscrire à la partie.
 
 ## Déplacer un pion
@@ -75,7 +75,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
   - en partie : seulement le pion dont c'est le tour.
   - S'il y en a plusieurs, le plus proche du dé. Départ 1,5 s après le lancer.
 - Taper un pion :
-  - au repos, hors partie : rappel « Pour me déplacer, stocke-moi dans un Jeton » ;
+  - au repos, hors partie : rappel « Pour me déplacer, range-moi dans un Pion » ;
   - en mouvement : affiche les pas restants et relance un déplacement bloqué.
 - Un pion ne subit aucun dégât (seuls `/kill`, le vide… l'éliminent).
 - Parcours, bifurcations, cases Stop : [[Plateau et cases|Plateau-et-cases]].

@@ -9,7 +9,7 @@ Voir aussi : [[Tuyaux|Tuyaux]] (tuyaux de téléportation en plastique ou en ver
 ## Granulés de plastique
 
 - **Obtenir** : cuire de la **canne à sucre** au four (10 s, 0,1 XP) → 1 granulé.
-- **Utiliser** : base de tous les blocs de plastique et du panneau routier ; aussi dans la [[Cartouche|Plateau-et-cases]] (2) et le [[Jeton|Pions]] (4).
+- **Utiliser** : base de tous les blocs de plastique et du panneau routier ; aussi dans la [[Cartouche|Plateau-et-cases]] (2) et le [[Pion|Pions]] (4).
 
 <img src="media/plastique-recette-bloc.png" width="560" alt="Canne à sucre au four puis 4 granulés, 1 colorant et 1 éclat d'améthyste donnent 4 blocs">
 
