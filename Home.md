@@ -31,7 +31,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | [Déroulement d'une partie](Deroulement-d-une-partie) | Contrôleur de fête, contrôleur de pas, tours, mini-jeux : lancer et mener une partie. |
 | [Dés](Des) | Dés simple, double et triple : lancer, résultats, recettes. |
 | [Forge à dés](Forge-a-des) | Graver ses propres faces de dé et forger des dés sur mesure. |
-| [Étoiles](Etoiles) | Fragments d'étoile en 16 couleurs, blocs de fragments et Super étoile. |
+| [Étoiles](Etoiles) | Fragments d'étoile en 16 couleurs, blocs de fragments et Étoile de fête. |
 | [Mât d'arrivée](Mat-d-arrivee) | Le mât à drapeaux de l'arrivée : sauter au sommet, marquer, suivre les scores. |
 
 **Commerce**
@@ -54,7 +54,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | Page | En bref |
 |---|---|
 | [Plastique](Plastique) | Blocs façon jouet en 16 couleurs, qui flottent ; plots, barrières, interrupteur. |
-| [Tuyaux](Tuyaux) | Tuyaux façon Mario en plastique ou en verre : on entre par une embouchure, on ressort par une autre. |
+| [Tuyaux](Tuyaux) | Tuyaux de voyage en plastique ou en verre : on entre par une embouchure, on ressort par une autre. |
 | [Panneaux et pochoirs](Panneaux-et-pochoirs) | Découper un motif dans un pochoir, le peindre ou le graver sur panneaux, murs et sols. |
 | [Blocs de construction](Blocs-de-construction) | Terre cuite et béton polis, briques biseautées, carrelages en damier, escaliers, dalles, murets. |
 | [Objets divers](Objets-divers) | Looting Box, bloc de villageois, chaussures de triple saut, ventouse, enchantement Maître du jeu… |

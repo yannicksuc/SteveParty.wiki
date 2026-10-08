@@ -10,7 +10,7 @@ La Forge à dés (Dice Forge) grave des dés sur mesure : vous choisissez les fa
 
   | | | |
   |---|---|---|
-  | | [Super étoile](Etoiles#super-étoile-power-star) | |
+  | | [Étoile de fête](Etoiles#étoile-de-fête) | |
   | obsidienne | haut fourneau | obsidienne |
   | obsidienne | lingot de netherite | obsidienne |
 - **Noyau de gravité** : obsidiennes pleureuses, 4 fragments d'étoile noirs et un noyau lourd, voir [[Étoiles|Etoiles]].

@@ -118,7 +118,7 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
 
 <img src="media/panneaux-icone-marteau-a-pochoirs.png" width="96" alt="Marteau à pochoirs"> <img src="media/panneaux-recette-marteau.png" width="336" alt="Recette : cuir, planches, cuir / pochoir / bâton">
 
-- **Apparence** : un marteau-tambour en bois (fût en bois, peaux de tambour jaune pastel), façon Paint Hammer. Ses peaux montrent le pochoir choisi dans la couleur choisie (empreinte sombre et translucide si « Graver », rien s'il est vide).
+- **Apparence** : un marteau-tambour en bois (fût en bois cerclé de deux bandes de métal, deux bouchons de remplissage gris sur le dessus, peaux de tambour jaune pastel). Ses peaux montrent le pochoir choisi dans la couleur choisie (empreinte sombre et translucide si « Graver », rien s'il est vide).
 - **Obtenir** (ne s'empile pas), recette débloquée avec du cuir ou un pochoir :
   ```
   LPL      L = cuir, P = planches (toute essence)

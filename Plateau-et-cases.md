@@ -157,7 +157,7 @@ Accroupi + molette et les teintures sur la case marchent toujours.
 
 <img src="media/plateau-recette-cartouche-boutique.png" width="336" alt="Cartouche + émeraude + pépite d'or : Cartouche Boutique">
 
-Transforme une case en arrêt boutique, façon Mario Party.
+Transforme une case en arrêt boutique.
 
 - **Dans un Point de déclenchement** (il devient un cristal jaune) : tout pion qui passe s'arrête. Le point ne compte toujours pas comme une case.
 - **Dans une Tuile** : la boutique ne s'ouvre que si un pion y **termine** son déplacement. La case Boutique montre le Marchand en carton qui sort la tête de son carton ouvert (bandana, sourcil, yeux et nez au-dessus du bord, ruban adhésif sur le devant, rabats ouverts), dans le jaune de sa cartouche ; sur une petite case, une tête plus petite au-dessus du carton.

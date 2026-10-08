@@ -28,7 +28,7 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 ## Atterrir au sommet
 
 - **Utiliser** : atterrissez sur le haut d'un segment.
-  - **« 1up »** : texte vert au-dessus du joueur, **1 cœur doré** (Absorption, 2 points) pendant **10 s**. L'absorption déjà présente est gardée.
+  - **« +1 ♥ »**, une vie bonus : texte vert au-dessus du joueur, **1 cœur doré** (Absorption, 2 points) pendant **10 s**. L'absorption déjà présente est gardée.
   - **Aucun dégât de chute** sur le mât.
   - Le personnage se retourne **tête en bas**, bras levé, et la caméra à la 1re personne se retourne aussi, tant qu'il est au sommet (bloc sous les pieds ou celui d'en dessous). Pas pendant l'escalade.
   - Son d'arrivée, et **+1** au score `steveparty:landed_on_pole` (tous les mâts confondus).

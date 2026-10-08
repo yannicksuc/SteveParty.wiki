@@ -1,6 +1,6 @@
 # Tuyaux
 
-Des tuyaux façon Mario : on entre par une embouchure et on ressort par une autre.
+Des tuyaux de voyage : on entre par une embouchure et on ressort par une autre.
 
 ## Obtenir
 
@@ -38,8 +38,8 @@ Un **Tuyau de mini-jeu** est l'entrée du mini-jeu **hors partie**. Il en existe
 | Tuyau | Obtenir (→ 1) | Portée |
 |---|---|---|
 | **Tuyau de mini-jeu en cuivre** | `C C` / `CPC` / `C C` : 6 lingots de cuivre autour d'une feuille de papier | 100 blocs |
-| **Tuyau de mini-jeu en fer** | `FSF` / `FTF` / `F F` : 6 lingots de fer, 1 [Super étoile](Etoiles) en haut, le tuyau en cuivre au centre | toute sa dimension |
-| **Tuyau de mini-jeu en or** | `OEO` / `STS` / `O O` : 4 lingots d'or, 1 œil de l'Ender en haut, 2 Super étoiles sur les côtés, le tuyau en fer au centre | toutes les dimensions |
+| **Tuyau de mini-jeu en fer** | `FSF` / `FTF` / `F F` : 6 lingots de fer, 1 [Étoile de fête](Etoiles) en haut, le tuyau en cuivre au centre | toute sa dimension |
+| **Tuyau de mini-jeu en or** | `OEO` / `STS` / `O O` : 4 lingots d'or, 1 œil de l'Ender en haut, 2 Étoiles de fête sur les côtés, le tuyau en fer au centre | toutes les dimensions |
 
 - C'est un tuyau comme les autres qu'on **programme avec une Page de mini-jeu** : clic dessus avec la page, elle se pose dans son encoche ; clic sur la page pour la reprendre. Sans page, il se comporte comme un tuyau ordinaire.
 - Reliez-lui des tuyaux de couleur : qui entre par une embouchure…

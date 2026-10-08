@@ -10,17 +10,17 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
 
   | |
   |---|
-  | [Boule de cristal en grenat](Objets-divers) |
+  | [Boule de cristal en lapis](Objets-divers) |
   | bloc d'or |
   | bâton de Blaze |
-- **Apparence** : baguette dorée inspirée de celle de Kamek (manche, collerette, pavillon et joyau rouge vitreux et lumineux). En main, un carré, deux ronds et un triangle de couleur tournent autour du joyau.
+- **Apparence** : baguette dorée à orbe de lapis (manche, collerette, pavillon et joyau bleu lapis, vitreux et lumineux). En main, un carré, deux ronds et un triangle de couleur tournent autour du joyau.
 - **Utiliser** : clic droit sur un mob → le **sort de pion** « Pionificus ! » s'ouvre, sans mettre le jeu en pause.
   - Baguette en main, le clic droit sur un mob est **toujours** pour la baguette : pas d'échange avec un villageois, pas de monture, pas de nourriture (même si le sort est refusé).
   - **Clic droit dans le vide** (maintenu) : une flammèche magique part tout droit de la baguette, là où vous visez, sur **32 blocs** (~1 s). Elle s'arrête au premier mob ou bloc touché ; si ce mob peut devenir un pion, le sort s'ouvre sur lui. Relâché avant, ou rien de valable touché : elle fait pschitt.
 
 ### Le sort « Pionificus ! »
 
-1. **Charge** (0,4 s) : des formes de Kamek convergent vers la baguette et le mob ; un **cercle guide** pointillé apparaît autour du mob et le curseur se place sur son bord, du côté de la main qui tient la baguette.
+1. **Charge** (0,4 s) : des formes magiques convergent vers la baguette et le mob ; un **cercle guide** pointillé apparaît autour du mob et le curseur se place sur son bord, du côté de la main qui tient la baguette.
 2. **Tracer** : maintenez le clic gauche ou droit et dessinez un cercle à main levée, n'importe où sur l'écran (le clic qui a ouvert le sort peut continuer à dessiner). Un gribouillis qui ne fait pas le tour : « Ce n'est pas un cercle : recommence ».
 3. **Relâcher = lancer** : le trait devient un cercle net, centré sur le mob, puis le sort part.
 

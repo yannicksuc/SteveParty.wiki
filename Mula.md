@@ -1,6 +1,6 @@
 # Mula
 
-Petite créature d'étoile volante (inspirée des Lumas). Elle mange la nourriture de sa couleur, grossit, éclate en étoile filante et renaît plus loin. Apprivoisée, elle vous suit comme un ballon.
+Petite créature d'étoile volante. Elle mange la nourriture de sa couleur, grossit, éclate en étoile filante et renaît plus loin. Apprivoisée, elle vous suit comme un ballon.
 
 <img src="media/mula-hero.jpg" width="720" alt="Six Mulas des six couleurs flottant dans une prairie">
 
@@ -126,7 +126,7 @@ La nuit, des Mulas tenues **en laisse** par un joueur peuvent l'emporter dans le
 
 ## Sons
 
-Voix d'Allay, légèrement différente pour chaque Mula. Au quotidien, comme un Luma, elle scintille toutes les **2,5 à 7 s** (**8 à 16 s** au repos) : carillons, petits arpèges, pépiements, bulles. Repas : son d'Allay qui prend un objet puis carillon d'améthyste. Refus : petit son grave. Éclatement : cri aigu + scintillement de feu d'artifice. Apprivoisement / renaissance : son d'Allay joyeux + carillon.
+Voix d'Allay, légèrement différente pour chaque Mula. Au quotidien, elle scintille toutes les **2,5 à 7 s** (**8 à 16 s** au repos) : carillons, petits arpèges, pépiements, bulles. Repas : son d'Allay qui prend un objet puis carillon d'améthyste. Refus : petit son grave. Éclatement : cri aigu + scintillement de feu d'artifice. Apprivoisement / renaissance : son d'Allay joyeux + carillon.
 
 ## Commandes (op, niveau 2)
 

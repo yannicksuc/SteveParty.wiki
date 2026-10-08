@@ -1,6 +1,6 @@
 # Objets divers
 
-Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois](#bloc-de-villageois), chaussures, ventouse, clé, boule de grenat, enchantement Maître du jeu, catalogue.
+Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois](#bloc-de-villageois), chaussures, ventouse, clé, boule de lapis, enchantement Maître du jeu, catalogue.
 
 | Objet | En bref | Obtenir |
 |---|---|---|
@@ -9,7 +9,7 @@ Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois
 | Chaussures de triple saut | 2e et 3e sauts plus hauts | établi |
 | Ventouse (Plunger) | rend un mob muet | établi |
 | Clé (Wrench) | relie les cases, montre le plateau, ouvre les blocs à cartouches | établi |
-| Boule de cristal en grenat | ingrédient de la [baguette de pions](Pions) | établi |
+| Boule de cristal en lapis | ingrédient de la [baguette de pions](Pions) | établi |
 | Enchantement Maître du jeu | pouvoirs d'arbitre sur la baguette | butin |
 | Cloche de partie, Podiums, Tirelire, cartes de partie | piloter la partie à la redstone ([Déroulement d'une partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone)) | établi |
 | Télescope | rejoue les nuits d'étoiles filantes pour retrouver les Mulas ([Éphéméride](Ephemeride#télescope)) | établi |
@@ -115,17 +115,17 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   - Relie les cases en traçant le chemin (modes Tracé, Éditer, Couper), annule / rétablit, montre le plateau et son diagnostic.
   - Démonte tout bloc en plastique d'un coup ([[Plastique|Plastique]]).
 
-## Boule de cristal en grenat
+## Boule de cristal en lapis
 
-<img src="media/divers-icone-boule-grenat.png" width="48">
+<img src="media/divers-icone-boule-lapis.png" width="48">
 
 - **Obtenir** : 1 boule.
 
   | | | |
   |---|---|---|
-  | | bloc de redstone | |
-  | bloc de redstone | étoile du Nether | bloc de redstone |
-  | | bloc de redstone | |
+  | | bloc de lapis-lazuli | |
+  | bloc de lapis-lazuli | Étoile de fête | bloc de lapis-lazuli |
+  | | bloc de lapis-lazuli | |
 
 - **Utiliser** : seul usage, la baguette de pions (boule / bloc d'or / bâton de blaze, en colonne). Voir [[Pions|Pions]].
 
@@ -148,7 +148,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 ## Pièce
 
 - **Obtenir** : 1 pépite d'or → 1 Pièce (établi, sans forme ; pas de recette inverse).
-- **Utiliser** : c'est la **Pièce** par défaut d'une partie (l'Étoile par défaut est la [Super étoile](Etoiles#super-étoile-power-star)) ; les deux se changent dans l'onglet Gains du [Contrôleur de fête](Deroulement-d-une-partie). Sert aussi à fabriquer la [face Pièces +1](Des#faces-spéciales).
+- **Utiliser** : c'est la **Pièce** par défaut d'une partie (l'Étoile par défaut est l'[Étoile de fête](Etoiles#étoile-de-fête)) ; les deux se changent dans l'onglet Gains du [Contrôleur de fête](Deroulement-d-une-partie). Sert aussi à fabriquer la [face Pièces +1](Des#faces-spéciales).
 
 ## Catalogue de mini-jeux
 
