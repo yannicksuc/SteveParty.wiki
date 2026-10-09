@@ -1,6 +1,6 @@
 # Mât d'arrivée (Goal Pole)
 
-Un socle qui compte les points, des segments de mât empilés dessus, un drapeau par segment : sautez au sommet, marquez, et le mât affiche où en est la partie.
+Un socle qui compte les points, des segments de mât empilés dessus, un drapeau au sommet : sautez au sommet, marquez, et le drapeau affiche où en est la partie.
 
 <p>
 <img src="media/mat-hero-mat-complet.jpg" width="220" alt="Mât d'arrivée de cinq segments à drapeaux teints dans une prairie">
@@ -22,7 +22,8 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 | **Drapeau** | `W..` / `WW.` : W = n'importe quelle laine (voir [Drapeaux](#les-drapeaux)) | 1 |
 
 - **Utiliser** : posez le socle, puis empilez autant de segments que vous voulez dessus. Toute la colonne appartient au socle du dessous. Un segment ajouté reprend les réglages de la colonne.
-- Le segment du haut porte la boule dorée. Un mât sans socle ne compte rien.
+- Le segment du haut porte la boule dorée et le **drapeau** : un mât neuf arrive avec son drapeau rouge, en haut, tourné vers vous. Les segments ajoutés dessus le font monter (un seul drapeau par mât).
+- Un mât sans socle ne compte rien.
 - Le socle se règle à la **[[Clé|Objets-divers]]** (clic droit). Sans clé, un message le rappelle.
 
 ## Atterrir au sommet
@@ -130,11 +131,13 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 
 | Action (main principale) | Effet |
 |---|---|
-| Drapeau sur un segment sans drapeau | Pose le drapeau sur la face cliquée (dessus ou dessous : face tournée vers vous). |
-| Drapeau sur un segment qui en a un | Tourne le drapeau vers la face cliquée, sans consommer. |
-| Teinture sur un drapeau posé | Le reteint (1 teinture, seulement si la couleur change). |
-| Cisailles | Retire le drapeau, qui garde sa couleur. |
-| Casser le segment | Le drapeau tombe avec sa couleur. |
+| Main vide sur une face du mât | Tourne le drapeau vers cette face. |
+| Teinture sur le mât | Reteint son drapeau (1 teinture, seulement si la couleur change). |
+| Cisailles | Retirent le drapeau, qui tombe avec sa couleur. Sans drapeau, le mât n'affiche pas son objectif. |
+| Drapeau sur un mât sans drapeau | L'accroche en haut, tourné vers la face cliquée. Sur un mât qui en a un : le tourne, sans consommer. |
+| Casser le segment du drapeau | Le drapeau tombe avec sa couleur ; le segment revient **sans drapeau** (« Sans drapeau » dans l'infobulle) et n'en apporte plus une fois reposé. |
+
+- Tout segment du mât marche : le drapeau est toujours celui du haut.
 
 - **Vent** : ondulation permanente, et des rafales (environ une toutes les 11 s, 1,3 à 2,4 s chacune) qui balaient les drapeaux d'une même zone de 16×16 blocs l'un après l'autre. Identique pour tous les joueurs. Drapeaux dessinés jusqu'à 128 blocs.
 - Compatible avec les shaders Iris.
@@ -147,7 +150,7 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 </p>
 
 - **But atteint** : le drapeau glisse jusqu'en bas du mât, rebondit un peu et s'empile sur les drapeaux en dessous. Il remonte, plus lentement, si le but n'est plus atteint (remise à 0).
-- Un **anneau** reste sur son segment, relié au drapeau par une **corde** : on voit à quel segment il appartient. Cisailles et teinture s'utilisent sur ce segment.
+- Un **anneau** reste en haut, relié au drapeau par une **corde**.
 - Son de moulinet à la descente et à la montée (à 24 blocs).
 
 ### Option « un cran par point »
