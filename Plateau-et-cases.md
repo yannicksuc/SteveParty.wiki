@@ -242,7 +242,7 @@ Transforme une case en arrêt boutique.
 
 ### Pot commun
 
-<img src="media/plateau-pot-commun-infos.png" width="480" alt="Une case Pot commun visée : sa cagnotte et sa mise, les objets volés qui tournent autour">
+<img src="media/plateau-pot-commun-infos.png" width="480" alt="Une case Pot commun visée : « Cagnotte 14 », « −1 au passage », les objets volés qui tournent autour">
 
 - **Obtenir** : *Cartouche Pot commun* = Cartouche + [Nid de pie](Pie) (sans forme). Sa case est couleur paille et montre un nid plein de pièces ; le [panneau de la case](#voir-les-infos-du-plateau) dit ce que contient le pot et la mise, ses objets volés tournent autour.
 - **Utiliser** : chaque pion qui **passe** sur la case met une **mise** dans le pot (1 pièce par défaut) ; si son joueur en a moins, il donne tout ce qu'il a, sans dette. Le pion qui **s'arrête** sur la case **remporte tout le pot** (pièces et objets volés), avec une petite fanfare ; le pot repart de son pot de départ.
@@ -397,11 +397,11 @@ Trois couches, chacune à sa place ; une couche ne répète pas celle du dessous
 
 | Couche | Quand | Ce qui s'affiche |
 |---|---|---|
-| **Jeu** (tout le monde, rien en main) | vous **visez une case** (jusqu'à 16 blocs ; viser un pion, c'est viser sa case) ; la case où **votre pion va s'arrêter** pendant son déplacement, et à un embranchement le bout de chaque chemin (plaque dorée) | le **panneau de la case** : son rôle et l'essentiel (ce qu'elle donne ou prend et ce qu'il en reste au coffre, la cagnotte et la mise du pot, la condition du seuil, portail ouvert ou fermé, le piège posé et par qui, les sentences de Mistigri, le prix de l'étoile…), au-dessus du plus haut pion ; ses **objets tournent en anneau** autour de la case (+ donné, − pris). Visée de 16 à 32 blocs : le même panneau sous le viseur |
-| **Construction** (pinceau, clé, cartouche en main) | tant que l'outil est en main | ce que l'outil construit : vue du plateau (pinceau), destinations encadrées, coffres numérotés (cartouche d'inventaire), HUD de l'outil. Le panneau de jeu se pose au-dessus des plaques |
-| **Explorateur** (casque d'explorateur porté, lampe allumée, touche G) | toujours | la vue du plateau, les détails de construction des cases proches, **et le panneau de toutes les cases à moins de 8 blocs** (titre et première ligne ; la case visée en entier) |
+| **Jeu** (tout le monde, rien en main) | vous **visez une case** (jusqu'à 16 blocs ; viser un pion, c'est viser sa case) ; la case où **votre pion va s'arrêter** pendant son déplacement, et à un embranchement le bout de chaque chemin (plaque dorée) | le **panneau de la case** : son rôle en titre, puis ce qui vous arrive là, une ligne par effet (« +3 » objet gagné, « −4 » objet pris, « Cagnotte 14 », « −1 au passage », « ≥ 7 pour passer », portail Ouvert / Fermé, le piège et qui l'a posé…), avec la pièce et l'étoile de la partie. Une règle n'apparaît que si elle change quelque chose. Plus de 4 objets : ils tournent en anneau autour de la case. Visée de 16 à 32 blocs : le même panneau sous le viseur |
+| **Construction** (pinceau, clé, cartouche en main) | tant que l'outil est en main | en plus, sous un second trait, les réglages de la case (plafond du pot, sorties bloquées du portail, réseau de téléportation…) ; l'outil garde ses vues : vue du plateau (pinceau), destinations encadrées, coffres numérotés (cartouche d'inventaire) |
+| **Explorateur** (casque d'explorateur porté, lampe allumée, touche G) | toujours | la vue du plateau, les détails de construction des cases proches, les chiffres exacts de la case visée (stock des coffres, sentences rares de Mistigri) **et le panneau réduit de toutes les cases à moins de 8 blocs** (titre et valeur clé) |
 
-<img src="media/plateau-infos-pinceau.png" width="280" alt="Pinceau en main : le panneau au-dessus des plaques de la vue du plateau"> <img src="media/plateau-infos-casque.png" width="280" alt="Casque porté : détails de construction, panneau de la case visée et des cases proches"> <img src="media/plateau-infos-loin.png" width="280" alt="Case visée de loin : le panneau sous le viseur">
+<img src="media/plateau-infos-pinceau.png" width="280" alt="Clé en main : le panneau du portail et ses réglages sous un second trait"> <img src="media/plateau-infos-casque.png" width="280" alt="Casque porté : détails de construction, panneau de la case visée et des cases proches"> <img src="media/plateau-infos-loin.png" width="280" alt="Case visée de loin : le panneau sous le viseur">
 
 Sans casque, on ne voit jamais toutes les cases à la fois. Les mâchoires et l'icône d'un piège, les portails, l'étoile disent *qu'il y a* quelque chose ; le panneau dit *quoi*.
 
