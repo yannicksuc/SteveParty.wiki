@@ -37,7 +37,7 @@ python scripts/demo-board/build_demo_board.py
 .\scripts\dev.ps1 cmd "function steveparty_demo:board"
 ```
 
-Construit une boucle de 20 cases (2 départs, 2 cases bleues et 2 rouges reliées à un coffre d'émeraudes), un contrôleur de fête, un contrôleur de pas avec leviers, 2 pions et un kit (dés, baguette, pion, clé, cartouches) pour `LordFinn`.
+Construit une boucle de 20 cases (2 départs, 2 cases bleues et 2 rouges reliées à un coffre d'émeraudes), un Party Controller, un contrôleur de pas avec leviers, 2 pions et un kit (dés, baguette, pion, clé, cartouches) pour `LordFinn`.
 
 ## Monde de test
 

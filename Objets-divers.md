@@ -112,7 +112,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 
 - **Utiliser** (détails sur [[Plateau et cases|Plateau-et-cases]])
   - Ouvre les blocs à cartouches : clic droit (Looting Box, interrupteur, case, Routeur…).
-  - Diagnostique le plateau sur le Contrôleur de fête ; règle podiums et mâts d'arrivée.
+  - Diagnostique le plateau sur le Party Controller ; règle podiums et mâts d'arrivée.
   - Les liens entre cases se peignent au [Pinceau lieur de tuiles](Plateau-et-cases#pinceau-lieur-de-tuiles), qui montre aussi le plateau.
   - Démonte tout bloc en plastique d'un coup ([[Plastique|Plastique]]).
 
@@ -125,7 +125,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   | | | |
   |---|---|---|
   | | bloc de lapis-lazuli | |
-  | bloc de lapis-lazuli | Étoile de fête | bloc de lapis-lazuli |
+  | bloc de lapis-lazuli | Party Star | bloc de lapis-lazuli |
   | | bloc de lapis-lazuli | |
 
 - **Utiliser** : seul usage, la baguette de pions (boule / bloc d'or / bâton de blaze, en colonne). Voir [[Pions|Pions]].
@@ -149,11 +149,11 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 ## Pièce
 
 - **Obtenir** : 1 pépite d'or → 1 Pièce (établi, sans forme ; pas de recette inverse).
-- **Utiliser** : c'est la **Pièce** par défaut d'une partie (l'Étoile par défaut est l'[Étoile de fête](Etoiles#étoile-de-fête)) ; les deux se changent dans l'onglet Gains du [Contrôleur de fête](Deroulement-d-une-partie). Sert aussi à fabriquer la [face Pièces +1](Des#faces-spéciales).
+- **Utiliser** : c'est la **Pièce** par défaut d'une partie (l'Étoile par défaut est la [Party Star](Etoiles#party-star)) ; les deux se changent dans l'onglet Gains du [Party Controller](Deroulement-d-une-partie). Sert aussi à fabriquer la [face Pièces +1](Des#faces-spéciales).
 
 ## Catalogue de mini-jeux
 
 <img src="media/divers-icone-catalogue.png" width="48"> <img src="media/divers-icone-page-mini-jeu.png" width="48">
 
 - **Obtenir** : sans forme, livre et plume + carte + horloge + disque « otherside ».
-- **Utiliser** : clic droit dans le vide : 91 emplacements pour les pages de mini-jeux. À poser dans le contrôleur de fête : voir [[Déroulement d'une partie|Deroulement-d-une-partie]].
+- **Utiliser** : clic droit dans le vide : 91 emplacements pour les pages de mini-jeux. À poser dans le Party Controller : voir [[Déroulement d'une partie|Deroulement-d-une-partie]].

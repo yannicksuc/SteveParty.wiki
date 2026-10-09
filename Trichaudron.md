@@ -10,7 +10,7 @@ Une énorme tortue du Nether, lente, à **trois têtes** au bout de longs cous, 
 | Où | Terres du Nether, deltas de basalte, vallées de sable des âmes : au bord de la lave ou dans la lave elle-même ; rare et seul |
 | Feu, lave | insensible ; il nage dans la lave |
 | Butin | 0 à 2 crèmes de magma (une de plus avec Butin), sa selle, et sa lave qui se répand |
-| Œuf d'apparition | <img src="media/trichaudron-icone-oeuf.png" width="32"> onglet créatif **Fête de Steve : créatures** |
+| Œuf d'apparition | <img src="media/trichaudron-icone-oeuf.png" width="32"> onglet créatif **Steve Party : créatures** |
 
 ## Où le trouver
 

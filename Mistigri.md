@@ -9,7 +9,7 @@ Un gros matou tout noir, le chat des cabanes de sorcière, gavé de malchance à
 | Vie | 30 (15 cœurs) |
 | Où | nulle part tout seul : il naît d'un chat noir (voir ci-dessous) |
 | Butin | le **Dé du Mistigri**, et 0 à 2 ficelles (une de plus avec Butin) |
-| Œuf d'apparition | <img src="media/mistigri-icone-oeuf.png" width="32"> onglet créatif **Fête de Steve : créatures** |
+| Œuf d'apparition | <img src="media/mistigri-icone-oeuf.png" width="32"> onglet créatif **Steve Party : créatures** |
 
 ## Apparence
 

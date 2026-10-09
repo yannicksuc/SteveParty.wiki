@@ -12,7 +12,7 @@ La gardienne du [Pot commun](Plateau-et-cases#pot-commun) : une pie noir et blan
 
 ## Le nid
 
-- **Obtenir** : *Nid de pie* = 3 bâtons + 1 plume (sans forme). Bloc décoratif de brindilles tressées, onglet **Fête de Steve : créatures**.
+- **Obtenir** : *Nid de pie* = 3 bâtons + 1 plume (sans forme). Bloc décoratif de brindilles tressées, onglet **Steve Party : créatures**.
 - Seul, ce n'est qu'un nid. Posé à **6 blocs au plus** d'une case [Pot commun](Plateau-et-cases#pot-commun), il devient le nid de ce pot : les pièces du pot s'y voient (vide, quelques pièces dès 1, un tas dès 5, un gros tas dès 15).
 - Plusieurs pots ont chacun leur nid (le plus proche qui n'est pas déjà celui d'une autre pie).
 

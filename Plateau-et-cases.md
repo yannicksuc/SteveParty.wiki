@@ -154,7 +154,7 @@ Accroupi + molette et les teintures sur la case marchent toujours.
   - Clic droit main vide : vous devenez propriétaire de la case et du pion lié ; re-clic = plus de propriétaire.
   - Taper le pion lié (ou le pousser) le détache ; il ne se relie pas pendant 3 s.
   - Teinture sur la case : recolore le pion lié (et la case).
-- **Astuces** : le Contrôleur de fête ne prend **que** les pions liés à une case de départ (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
+- **Astuces** : le Party Controller ne prend **que** les pions liés à une case de départ (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
 
 ### Cartouche Stop
 - Sa tuile devient une **case Stop**, anthracite, marquée d'un disque barré « sens interdit » sur son biseau arrondi, à toutes les tailles. Une teinture change sa couleur ; un tampon le remplace.
@@ -216,7 +216,7 @@ Transforme une case en arrêt boutique.
 
 - **Utiliser** :
   - **Coffres** : elle retient jusqu'à **8 coffres**, dans l'ordre. Clic droit sur un coffre (tout bloc à inventaire, une main ou l'autre) pour l'ajouter ou le retirer, sans l'ouvrir. Clic sur tout autre bloc, ou accroupi + clic sur une case, pour en faire une destination ; un clic simple sur une case ouvre toujours son interface.
-  - Les cases prennent les objets dans le premier coffre qui les a et rangent dans le premier qui a de la place ; la banque du [Contrôleur de fête](Deroulement-d-une-partie) paie dans cet ordre. Un coffre absent ou dans un chunk non chargé est sauté.
+  - Les cases prennent les objets dans le premier coffre qui les a et rangent dans le premier qui a de la place ; la banque du [Party Controller](Deroulement-d-une-partie) paie dans cet ordre. Un coffre absent ou dans un chunk non chargé est sauté.
   - Clic droit dans le vide (l'une ou l'autre main) : son [menu](#cartouches). Il liste les coffres avec leur numéro, un bouton pour avancer un coffre dans l'ordre et une croix pour le retirer. 9 emplacements « fantômes » (copies, rien n'est consommé) ; la **molette** règle la quantité (1 à 1028) ; descendre sous 1 passe l'objet en **négatif**.
   - Mode de sélection : **au hasard** (défaut) · **tous** · **cycle** (un objet après l'autre, mémorisé par case).
 - **Effet** quand un pion **finit** son déplacement dessus, pour le propriétaire du pion :
@@ -385,7 +385,7 @@ Pinceau en main, son **HUD** se place juste au-dessus de la barre d'objets, à l
 <img src="media/plateau-vue-du-plateau.jpg" width="560" alt="Vue du plateau : chemins de chevrons, numéros de pas, Départ, « ? » à la bifurcation, « ! » à l'impasse, HUD">
 
 - **Pinceau en main** (l'une ou l'autre main), ou **Casque d'explorateur** porté lampe allumée, à moins de **48 blocs** : chaque lien est un chemin de chevrons qui défilent vers la case suivante, une couleur par branche. Chaque case porte une plaque : son nombre de pas depuis le départ le plus proche, « Départ » en vert, « ? » doré aux bifurcations, « ! » rouge aux impasses, « ! » orange aux cases injoignables. Les cases Téléportation d'un même réseau sont reliées par des arcs pointillés de la couleur du réseau ; une case seule de son réseau porte un « ! » violet. Vous seul la voyez.
-- **Diagnostic** : clic de Clé sur le [[Contrôleur de fête|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, cases boutique sans marchand, cases Téléportation seules de leur réseau, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
+- **Diagnostic** : clic de Clé sur le [[Party Controller|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, cases boutique sans marchand, cases Téléportation seules de leur réseau, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
 
 <img src="media/plateau-diagnostic.jpg" width="660" alt="Diagnostic du plateau dans le chat">
 
@@ -416,7 +416,7 @@ Sans casque, on ne voit jamais toutes les cases à la fois. Les mâchoires et l'
   | redstone | |
 - **Clic droit sur une case ou un routeur** : ouvre ses cartouches, sans s'accroupir.
 - **Une autre cartouche en main secondaire**, clic droit sur une case : échange sa cartouche, liens gardés.
-- Clic sur le Contrôleur de fête : diagnostic du plateau. Règle aussi podiums et [[mâts d'arrivée|Mat-d-arrivee]].
+- Clic sur le Party Controller : diagnostic du plateau. Règle aussi podiums et [[mâts d'arrivée|Mat-d-arrivee]].
 - Casse en un coup tout bloc en [[plastique|Plastique]].
 - Les liens ne se font pas à la Clé : ils se peignent au [Pinceau lieur de tuiles](#pinceau-lieur-de-tuiles).
 

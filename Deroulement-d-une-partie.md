@@ -1,12 +1,12 @@
 # Déroulement d'une partie
 
-Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; un Contrôleur de pas avance, rejoue ou recule d'une étape.
+Un Party Controller lance la partie, enchaîne les tours et les mini-jeux ; un Contrôleur de pas avance, rejoue ou recule d'une étape.
 
 <img src="media/partie-poste-de-commande.jpg" width="660">
 
-**En bref** : [[pions|Pions]] liés aux [[cases de départ|Plateau-et-cases]] → « Lancer la partie » (ou levier) sur le Contrôleur de fête → chacun lance un dé pour l'ordre → les manches réglées (un tour par pion + un mini-jeu) → fin.
+**En bref** : [[pions|Pions]] liés aux [[cases de départ|Plateau-et-cases]] → « Lancer la partie » (ou levier) sur le Party Controller → chacun lance un dé pour l'ordre → les manches réglées (un tour par pion + un mini-jeu) → fin.
 
-## Contrôleur de fête (Party Controller)
+## Party Controller
 
 <img src="media/partie-controleur-de-fete.jpg" width="320">
 
@@ -22,8 +22,8 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
     - **État** : liste ce qu'il faut pour lancer une partie (cliquer une ligne mène à l'onglet qui la règle ; « Lancer la partie » ne s'active que lorsque tout est prêt), puis la suit : le tour, l'étape, ce qui se passe et le joueur en tête, avec une **frise des étapes** : l'étape en cours en doré, les suivantes dans l'ordre (la tête du joueur dont ce sera le tour, les mini-jeux, les évènements), avec le numéro de chaque tour ; la molette la fait défiler. À la fin, le podium et « Nouvelle partie ».
     - **Joueurs** : les pions dans l'ordre de jeu, leur joueur, leurs étoiles, leurs pièces et le classement.
     - **Programme** : l'emplacement du Catalogue de mini-jeux (ses mini-jeux sont listés dans son infobulle) et les **24 emplacements** de [cartes de partie](#boucle-de-partie-pilotée-par-redstone). Sans carte, la partie par défaut s'affiche en cartes translucides (Tour de jeu, Mini-jeu, Répéter autant de fois que de tours) ; poser une carte écrit votre propre programme. Avant de lancer, l'onglet montre la même frise pour le programme posé, boucles Répéter et Début de séquence déroulées.
-    - **Gains** : ce que la partie paie après chaque mini-jeu, selon la place : Pièces et Étoiles pour la 1re à la 4e place et pour les participants, de **0 à 99** chacun (défaut : 10 / 5 / 3 / 1 Pièces, 0 pour les participants, 0 Étoile). À partir de la 5e place, on est participant. En équipe, chaque membre reçoit le gain de la place de son équipe ; les ex æquo reçoivent le même gain. Au-dessus de chaque colonne, l'objet qui sert de **Pièce** (l'objet [Pièce](Objets-divers#pièce) par défaut) ou d'**Étoile** (l'[Étoile de fête](Etoiles#étoile-de-fête) par défaut) : clic avec un objet pour le changer (rien n'est pris), à main vide pour revenir à celui par défaut.
-      - **Coffre des gains** : les gains sont pris dans un coffre ; le Contrôleur de fête ne crée aucune Pièce ni Étoile. La banque du Contrôleur de fête est une [Cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) : elle retient un ou plusieurs coffres (clic droit sur un coffre, une main ou l'autre ; de nouveau pour l'oublier) ; placez-la dans la case banque de l'onglet Gains : les gains des mini-jeux sont pris dans ces coffres, dans leur ordre, et l'onglet Gains affiche leur total.
+    - **Gains** : ce que la partie paie après chaque mini-jeu, selon la place : Pièces et Étoiles pour la 1re à la 4e place et pour les participants, de **0 à 99** chacun (défaut : 10 / 5 / 3 / 1 Pièces, 0 pour les participants, 0 Étoile). À partir de la 5e place, on est participant. En équipe, chaque membre reçoit le gain de la place de son équipe ; les ex æquo reçoivent le même gain. Au-dessus de chaque colonne, l'objet qui sert de **Pièce** (l'objet [Pièce](Objets-divers#pièce) par défaut) ou d'**Étoile** (la [Party Star](Etoiles#party-star) par défaut) : clic avec un objet pour le changer (rien n'est pris), à main vide pour revenir à celui par défaut.
+      - **Coffre des gains** : les gains sont pris dans un coffre ; le Party Controller ne crée aucune Pièce ni Étoile. La banque du Party Controller est une [Cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) : elle retient un ou plusieurs coffres (clic droit sur un coffre, une main ou l'autre ; de nouveau pour l'oublier) ; placez-la dans la case banque de l'onglet Gains : les gains des mini-jeux sont pris dans ces coffres, dans leur ordre, et l'onglet Gains affiche leur total.
       - Après chaque mini-jeu, le contrôleur y prend les Pièces et Étoiles de la partie (exactement les mêmes objets), en payant la 1re place d'abord, puis les suivantes, les participants en dernier. Si le coffre ne suffit pas, un joueur reçoit ce qui reste et les suivants rien, et le chat le signale. Sans coffre, ou si son chunk n'est pas chargé, rien n'est versé.
       - L'onglet Gains et la ligne « Coffre des gains » de l'onglet État indiquent ce que contient le coffre et s'il suffit pour un mini-jeu complet. La partie peut toujours être lancée sans coffre.
     - **Réglages** : deux lignes : le nombre de tours (**1 à 50**) et la « Manche d'essai » (Activée / Désactivée).
@@ -33,7 +33,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   - Accroupi + clic droit main vide : reprend le catalogue (refusé tant que le contrôleur est alimenté).
 - **Redstone** : un front montant **démarre** la partie aussi (si aucune n'est en cours). Un comparateur lit la **phase** : 0 repos, 1 préparation, 2 tour, 3 mini-jeu, 4 attente d'une cloche, 5 fin.
 - **Astuces** : touche **M** (« Configurer l'interface de partie ») pour disposer l'interface. Le contrôleur ne voit que les cases de départ à 100 blocs ou moins, dans les chunks chargés.
-- Tant que sa partie est sur une étape de mini-jeu, le Contrôleur de fête garde son propre chunk chargé : le mini-jeu peut se terminer, payer les gains et ramener les joueurs même si tout le monde est loin ou dans une autre dimension. L'endroit du mini-jeu, lui, n'est pas gardé chargé.
+- Tant que sa partie est sur une étape de mini-jeu, le Party Controller garde son propre chunk chargé : le mini-jeu peut se terminer, payer les gains et ramener les joueurs même si tout le monde est loin ou dans une autre dimension. L'endroit du mini-jeu, lui, n'est pas gardé chargé.
 
 ## Contrôleur de pas (Step Controller)
 
@@ -51,7 +51,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | haut | étape suivante |
   | côté | recommencer l'étape en cours |
   | bas | étape précédente (peut rouvrir une partie terminée) |
-- **Redstone** : un front montant agit sur la partie. Un Contrôleur de pas **non lié** agit sur le Contrôleur de fête le plus proche à moins de **64 blocs** ; aucune partie : son d'échec.
+- **Redstone** : un front montant agit sur la partie. Un Contrôleur de pas **non lié** agit sur le Party Controller le plus proche à moins de **64 blocs** ; aucune partie : son d'échec.
 - **Lié à un mini-jeu** : Page de mini-jeu en main, un clic sur un Contrôleur de pas le lie à cette page (un second clic le délie). Il apparaît dans l'onglet « Résultats » de la page, et son étiquette « Lié : … » s'affiche quand on le regarde avec la Clé ou une page en main.
   - Lié, une impulsion agit sur la partie qui joue ce mini-jeu, même très loin ou dans une autre dimension. Si aucune partie ne joue ce mini-jeu, l'impulsion ne fait rien.
   - Mode « étape suivante » : le mini-jeu se termine avec les places telles qu'elles sont sur les [podiums](#podiums) (les joueurs sans podium sont participants), les gains sont payés et les joueurs reviennent.
@@ -63,7 +63,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 
 **Catalogue de mini-jeux**
 - **Obtenir** (sans forme) : livre et plume + carte + horloge + disque « otherside ».
-- **Utiliser** : clic droit dans le vide → 91 emplacements, **pages de mini-jeu uniquement**. Puis l'insérer dans le Contrôleur de fête.
+- **Utiliser** : clic droit dans le vide → 91 emplacements, **pages de mini-jeu uniquement**. Puis l'insérer dans le Party Controller.
 
 **Page de mini-jeu**
 - **Obtenir** : 4 pages.
@@ -99,7 +99,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   - **Options de la page** (désactivées par défaut) : « **Restaurer** » (une page avec une zone : remettre l'arène en état, voir [Zone de mini-jeu](#zone-de-mini-jeu)) et « **Aventure** » (les joueurs ne peuvent ni casser ni poser de blocs pendant la manche ; leur mode de jeu leur est rendu à la fin). Le Contrôleur de mini-jeu affiche l'option Aventure (« Mode aventure : oui / non »).
   - La taille s'affiche dans l'éditeur (« Zone : … », bouton « Effacer la zone ») et sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu). Toutes les copies liées partagent la zone. Voir [Zone de mini-jeu](#zone-de-mini-jeu).
 - **Onglet « Résultats »** de l'éditeur : il liste ce qui termine le mini-jeu et donne les places : les [podiums](#podiums), les compteurs (socles de mât) et les [Contrôleurs de pas](#contrôleur-de-pas-step-controller) ; on les lie en cliquant dessus page en main (re-clic pour délier), et le « i » de l'onglet rappelle comment ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
-- **Jouer hors partie** : dans l'éditeur, le bouton « Tester » (ou « Jouer » sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu)) lance le mini-jeu tout de suite, sans Contrôleur de fête.
+- **Jouer hors partie** : dans l'éditeur, le bouton « Tester » (ou « Jouer » sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu)) lance le mini-jeu tout de suite, sans Party Controller.
   - Jouent tous les joueurs à **5 blocs** ou moins d'un tuyau lié à la page, avec le rôle du tuyau le plus proche : vert = joueur, bleu / rouge / violet / orange = équipes A à D, blanc ou verre = spectateur ; les tuyaux Entrée et Sortie ne recrutent personne. Celui qui lance loin des tuyaux ne fait qu'observer.
   - Le mini-jeu se joue dans le format qui convient au plus de joueurs.
   - Tout se passe comme dans une partie : podiums vidés, compteurs à 0, carte du mini-jeu, sortie par les tuyaux, podiums réservés aux joueurs, fin quand toutes les places sont prises, quand tout le monde est placé ou par un Contrôleur de pas lié.
@@ -114,7 +114,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | Titre | affiché par la roulette |
   | Description | but, règles, astuces. Elle s'écrit comme dans un traitement de texte : sélectionne du texte puis clique sur G, I ou une couleur de la palette (ou Ctrl+B / Ctrl+I) ; ce que tu tapes ensuite prend le même style, et le compteur indique les caractères affichés, **400** au maximum. |
   | Image | bouton « Choisir une image… » ou fichier PNG / JPEG déposé sur la fenêtre ; réduite à 640 × 360 au plus |
-- Le contenu est gardé par le serveur. L'image apparaît dans l'infobulle de la page (inventaire, catalogue, Contrôleur de fête) et sur une grande carte à l'écran quand le mini-jeu est tiré, avec le compte à rebours, jusqu'au départ.
+- Le contenu est gardé par le serveur. L'image apparaît dans l'infobulle de la page (inventaire, catalogue, Party Controller) et sur une grande carte à l'écran quand le mini-jeu est tiré, avec le compte à rebours, jusqu'au départ.
 - **Copies liées** : bouton « Copier » (contre une feuille de papier), ou page + papier à l'établi → une copie liée (étiquette « [Copie liée] » dans l'infobulle) ; modifier une copie les modifie toutes. « Délier » en fait une page à part, avec le même contenu.
 - Il faut pouvoir construire pour écrire sur une page (lecture seule en aventure et en spectateur). Les images sont enregistrées avec le nom de qui les a envoyées.
 - **Astuces** : la roulette ne tire que les pages dont un format convient aux équipes du moment et qui ont les tuyaux qu'il faut.
@@ -149,7 +149,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
 - En partie, un mini-jeu dont la page est dans un Contrôleur de mini-jeu commence par une **manche d'essai** : même mini-jeu, mêmes équipes, résultats pour du beurre (« Manche d'essai : gains non versés »). Elle recommence après chaque fin tant que tout le monde n'est pas prêt.
 - **Prêt** : chaque joueur se dit prêt quand il veut, de n'importe où, avec la touche **Y** (« Mini-jeu : prêt (manche d'essai) », modifiable dans les commandes) ou le bouton « Prêt » du contrôleur. En haut de l'écran, « Essai — [Y] Prêt 2/4 » et la liste des joueurs montrent qui est prêt.
 - Dès que tous les joueurs connectés sont prêts, l'essai s'arrête, chacun ressort de son tuyau et la **vraie manche** commence : elle seule verse les gains.
-- Le réglage « Manche d'essai » du Contrôleur de fête (onglet Réglages : Activée / Désactivée) la désactive pour toute la partie.
+- Le réglage « Manche d'essai » du Party Controller (onglet Réglages : Activée / Désactivée) la désactive pour toute la partie.
 
 ### Zone de mini-jeu
 
@@ -175,7 +175,7 @@ Quand la page a une zone et l'option **« Restaurer »** cochée, chaque manche 
 - Les objets restés dans une fenêtre ouverte (établi, enclume…) quand on vous rend votre inventaire disparaissent avec la manche.
 - Mort hors de la zone, vous ne lâchez aucune expérience de la manche.
 - Spectateur ou sorti de la zone, vous pouvez encore utiliser le Contrôleur de mini-jeu et les podiums, mais l'objet en main ne fait rien.
-- Les pions et le Contrôleur de fête d'une partie en cours dans la zone sont intouchables pendant la manche.
+- Les pions et le Party Controller d'une partie en cours dans la zone sont intouchables pendant la manche.
 - Le coffre des gains ou le stock d'un marchand ne sont jamais atteints à travers la bordure d'une zone en manche ou en remise en état.
 - Un objet interdit l'est aussi caché dans une boîte de Shulker, un sac ou un catalogue.
 
@@ -205,7 +205,7 @@ Pendant une partie, l'interface s'affiche pour les joueurs qui la suivent. Elle 
 
 <img src="media/partie-cartes.png" width="460" alt="Cartes de partie : Tour de jeu, Mini-jeu, Événement, Répéter, Début de séquence">
 
-**Cartes de partie** (onglet « Programme » du Contrôleur de fête) : le programme d'une partie se lit de gauche à droite.
+**Cartes de partie** (onglet « Programme » du Party Controller) : le programme d'une partie se lit de gauche à droite.
 
 | Carte | Plot en plastique de la recette | Effet |
 |---|---|---|
@@ -242,7 +242,7 @@ Pendant une partie, l'interface s'affiche pour les joueurs qui la suivent. Elle 
   | Carte Événement | canal de la carte |
   | Fin de partie | nombre de pions |
 - **Mode attente** (avec la [Clé](Plateau-et-cases#clé)) : la partie se fige à ce moment jusqu'à ce que la cloche reçoive un signal redstone.
-- Elle écoute la partie du Contrôleur de fête le plus proche à moins de **64 blocs** : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
+- Elle écoute la partie du Party Controller le plus proche à moins de **64 blocs** : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
 - Hors partie, elle réagit aux dés et aux arrivées de pions proches.
 
 ### Podiums
@@ -286,7 +286,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 - **Utiliser** : à chaque impulsion redstone, applique sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) : donne les objets du coffre lié, prend au joueur les objets marqués négatifs. Cible au clic droit : le joueur du tour, les gagnants du dernier mini-jeu, tous les joueurs de la partie, ou le joueur le plus proche.
 - En mode « tous les objets », c'est tout ou rien : de quoi vendre une étoile contre des pièces.
 - Comparateur : **15** si la dernière impulsion a réussi.
-- Elle agit sur la partie du Contrôleur de fête le plus proche à moins de **64 blocs** (le joueur « le plus proche » : à 8 blocs) : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
+- Elle agit sur la partie du Party Controller le plus proche à moins de **64 blocs** (le joueur « le plus proche » : à 8 blocs) : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
 
 ## Les étapes
 
@@ -309,7 +309,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 - Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
 - **Départ** : après la roulette et le compte à rebours de **3 s**, chaque joueur sort d'un tuyau de son rôle (« Partez ! ») ; s'il y en a plusieurs, les joueurs y passent l'un après l'autre, dans l'ordre des tours et dans l'ordre où les tuyaux ont été liés. Le public sort par les tuyaux Spectateurs.
 - **Début du mini-jeu** : le titre du mini-jeu s'affiche en grand à l'écran, et le tchat des joueurs et du public reçoit le titre et, s'il y en a une, la description.
-- **Fin du mini-jeu et gains** : le mini-jeu se termine quand toutes les places sont prises, quand tous les joueurs (ou équipes) en ont une, ou par un [Contrôleur de pas](#contrôleur-de-pas-step-controller). Les joueurs sans place sont « participants ». Une carte « Résultats » s'affiche pour tous, et les [gains](#contrôleur-de-fête-party-controller) sont payés.
+- **Fin du mini-jeu et gains** : le mini-jeu se termine quand toutes les places sont prises, quand tous les joueurs (ou équipes) en ont une, ou par un [Contrôleur de pas](#contrôleur-de-pas-step-controller). Les joueurs sans place sont « participants ». Une carte « Résultats » s'affiche pour tous, et les [gains](#party-controller) sont payés.
 - **Retour** : 5 s plus tard, tout le monde revient là où il était. Pendant une manche, les tuyaux liés à la page sont fermés à ses joueurs et spectateurs : la fin de la manche les ramène où ils étaient. Hors manche, un tuyau lié ramène par le dernier Tuyau de mini-jeu emprunté s'il est programmé avec cette page et à portée (cuivre 100 blocs, fer la dimension, or partout), sinon par le plus proche à portée, en sortant par l'embouchure de la même couleur ; sans Tuyau de mini-jeu à portée, c'est un tuyau ordinaire. Un joueur mort ou déconnecté pendant la manche est remis en état et ramené à sa place à son retour.
 - **Déconnexion** : si tu quittes le serveur pendant un mini-jeu, tu es ramené là où tu étais avant le mini-jeu dès ta reconnexion, même après un redémarrage du serveur, avec ton inventaire. Si tu te reconnectes mort, tu es ramené après ta réapparition.
 

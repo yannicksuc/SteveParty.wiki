@@ -10,7 +10,7 @@ Un petit fantôme-bougie des grottes, en cire fondue, une flamme sur la tête. V
 | Où | grottes de l'Overworld, seul ou à deux, rarement |
 | Lumière | 15, 12, 9 ou 6 selon sa flamme |
 | Butin | sa bougie, parfois (toujours avec Butin), et ce qu'il a volé |
-| Œuf d'apparition | <img src="media/frousseux-icone-oeuf.png" width="32"> onglet créatif **Fête de Steve : créatures** |
+| Œuf d'apparition | <img src="media/frousseux-icone-oeuf.png" width="32"> onglet créatif **Steve Party : créatures** |
 
 ## Apparence
 

@@ -1,6 +1,6 @@
 # Étoiles
 
-Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a-des]], se compactent en blocs lumineux et s'assemblent en Étoile de fête.
+Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a-des]], se compactent en blocs lumineux et s'assemblent en Party Star.
 
 <img src="media/etoiles-fragments-scintillement.gif" width="480" alt="Des fragments d'étoile qui scintillent de temps en temps">
 
@@ -34,7 +34,7 @@ Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a
 - **Utiliser** :
   - [[Forge à dés|Forge-a-des]] : 4 fragments de couleurs différentes par dé, 1 de chaque consommé ; le **noir** n'est jamais consommé et peut être répété. Ils font aussi monter le noyau (noir = 64).
   - apprivoiser une [[Mula|Mula]] : seulement avec le fragment de **sa propre couleur**, clic droit ;
-  - Étoile de fête, blocs, potion de chance, noyau de gravité (4 noirs) (ci-dessous) ;
+  - Party Star, blocs, potion de chance, noyau de gravité (4 noirs) (ci-dessous) ;
   - [[Clé du Marchand|Boutiques]] : 1 fragment de n'importe quelle couleur.
 - **Astuces** : un seul fragment noir remplace pour toujours un emplacement de la forge. 4 noirs = forge au niveau maximal.
 
@@ -51,18 +51,18 @@ Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a
 
 <img src="media/etoiles-recette-bloc.png" width="336" alt="9 fragments bleus : 1 bloc de fragments bleus">
 
-## Étoile de fête
+## Party Star
 
-<img src="media/etoiles-icone-etoile-de-fete.png" width="96" alt="L'Étoile de fête">
+<img src="media/etoiles-icone-etoile-de-fete.png" width="96" alt="L'Party Star">
 
 - **Obtenir** (sans forme) :
-  - 1 fragment de chaque couleur : **bleu, vert, jaune, rouge, violet** → 1 Étoile de fête ;
-  - ou **5 fragments noirs** → 1 Étoile de fête.
-- **Utiliser** : objet **rare**, toujours brillant (enchanté). Ingrédient de la [[Forge à dés|Forge-a-des]] (en haut au centre). C'est aussi l'**Étoile** par défaut d'une partie (onglet Gains du [Contrôleur de fête](Deroulement-d-une-partie)).
+  - 1 fragment de chaque couleur : **bleu, vert, jaune, rouge, violet** → 1 Party Star ;
+  - ou **5 fragments noirs** → 1 Party Star.
+- **Utiliser** : objet **rare**, toujours brillant (enchanté). Ingrédient de la [[Forge à dés|Forge-a-des]] (en haut au centre). C'est aussi l'**Étoile** par défaut d'une partie (onglet Gains du [Party Controller](Deroulement-d-une-partie)).
 
 <p>
-<img src="media/etoiles-recette-etoile-de-fete.png" width="336" alt="5 fragments de couleur : Étoile de fête">
-<img src="media/etoiles-recette-etoile-de-fete-noire.png" width="336" alt="5 fragments noirs : Étoile de fête">
+<img src="media/etoiles-recette-etoile-de-fete.png" width="336" alt="5 fragments de couleur : Party Star">
+<img src="media/etoiles-recette-etoile-de-fete-noire.png" width="336" alt="5 fragments noirs : Party Star">
 </p>
 
 ## Noyau de gravité (Gravity Core)

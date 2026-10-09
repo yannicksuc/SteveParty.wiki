@@ -54,12 +54,12 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 
 | Joueurs suivis | Qui compte |
 |---|---|
-| **Les joueurs de la partie** | Socle **lié à une Page de mini-jeu** (cliqué avec la page, ou touché par un podium lié) : les joueurs du mini-jeu de cette page, où que soit la partie qui le joue, même dans une autre dimension ; si aucune partie ne joue ce mini-jeu, personne ne compte. **Sans page liée** : les participants de la partie du **[Contrôleur de fête](Deroulement-d-une-partie)** le plus proche (**100 blocs** max) ; rien ne compte tant qu'elle n'est pas lancée. |
+| **Les joueurs de la partie** | Socle **lié à une Page de mini-jeu** (cliqué avec la page, ou touché par un podium lié) : les joueurs du mini-jeu de cette page, où que soit la partie qui le joue, même dans une autre dimension ; si aucune partie ne joue ce mini-jeu, personne ne compte. **Sans page liée** : les participants de la partie du **[Party Controller](Deroulement-d-une-partie)** le plus proche (**100 blocs** max) ; rien ne compte tant qu'elle n'est pas lancée. |
 | **Tous les joueurs** | Tout le monde. |
 | **Joueurs à proximité** | À moins de N blocs du socle au moment où ils marquent (**1 à 256**, défaut **16**). |
 | **Avancé : un sélecteur** | Sélecteur ou nom de joueur, comme dans les commandes (`@a[team=red]`, `@p`, `Steve`). Vérifié pendant la frappe ; `@s` refusé. |
 
-- **Lien avec la partie** : un socle posé à moins de 100 blocs d'un Contrôleur de fête suit d'office « les joueurs de la partie », sinon « tous les joueurs ». En mode partie, les points reviennent à **0 quand la partie démarre**.
+- **Lien avec la partie** : un socle posé à moins de 100 blocs d'un Party Controller suit d'office « les joueurs de la partie », sinon « tous les joueurs ». En mode partie, les points reviennent à **0 quand la partie démarre**.
 - Chaque point gagné fait apparaître un **+N** rouge au-dessus du socle.
 - Commandes : les points sont copiés dans l'objectif `steveparty_X_Y_Z` (coordonnées du socle ; nom de la dimension ajouté hors Overworld). `/scoreboard players set` dessus change les points. Casser le socle supprime ses objectifs.
 - Bas de l'écran : total actuel et état (**● compte** / **⏸ en pause**). Entrée valide, Échap annule.

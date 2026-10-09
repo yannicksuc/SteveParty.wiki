@@ -17,7 +17,7 @@ On lance un dé sur un mob ou un joueur : il flotte au-dessus de sa tête, tourn
 | **Dé triple** | 3, liés | somme des 3 (3 à 30) |
 | **Dé forgé** | 1 | ses propres faces, voir [Forge à dés](Forge-a-des) |
 
-Empilables par 64. Onglet créatif **Fête de Steve : plateau**.
+Empilables par 64. Onglet créatif **Steve Party : plateau**.
 
 Dans la main, l'inventaire, un cadre ou au sol, les dés roulent sur eux-mêmes : toutes les secondes environ, chaque dé fait un quart de tour et montre d'autres faces, prises parmi **ses** faces (1 à 10 pour un dé par défaut, les faces gravées pour un dé forgé, avec leurs couleurs : maudites violettes, Pièces, Dette, Échange...). Le Double et le Triple montrent leurs 2 ou 3 dés, légèrement décalés.
 
@@ -83,7 +83,7 @@ En plus des nombres, la Forge à dés accepte quatre sortes de faces.
 | Face | Effet | Obtenir |
 |---|---|---|
 | **Face 0** | laisse le pion sur place et fait rejouer l'effet de la case où il se trouve | tailleur de pierre, dans une face vierge (comme les autres nombres) |
-| **Pièces +1 à +10** | donnent au lanceur autant de Pièces de la partie (l'objet choisi dans le [Contrôleur de fête](Deroulement-d-une-partie) ; hors partie, des [Pièces](Objets-divers#pièce)) | +1 : face vierge + Pièce (sans forme) ; les autres valeurs au tailleur de pierre, à partir d'une face Pièces |
+| **Pièces +1 à +10** | donnent au lanceur autant de Pièces de la partie (l'objet choisi dans le [Party Controller](Deroulement-d-une-partie) ; hors partie, des [Pièces](Objets-divers#pièce)) | +1 : face vierge + Pièce (sans forme) ; les autres valeurs au tailleur de pierre, à partir d'une face Pièces |
 | **Dette −1 à −10** | retirent autant de Pièces au lanceur, sans jamais prendre plus que ce qu'il possède | −1 : face vierge + œil d'araignée ; les autres valeurs au tailleur de pierre, à partir d'une face Dette |
 | **Échange** | le pion permute avec celui d'un autre joueur, choisi par le lanceur dans une petite fenêtre (au hasard s'il ne répond pas en **15 s**) ; chacun se retrouve sur la case de l'autre, sans en déclencher l'effet | face vierge + perle de l'Ender |
 

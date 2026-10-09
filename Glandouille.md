@@ -9,7 +9,7 @@ Un petit gland grognon qui vit sous les arbres. Il ne blesse jamais personne : i
 | Vie | 6 (3 cœurs), mais les coups ne le blessent pas : seul l'écrasement en vient à bout |
 | Où | sous les arbres, en groupes de 2 à 4 |
 | Butin | 1 à 2 **glands** (+1 avec Butin) |
-| Œufs d'apparition | <img src="media/glandouille-icone-oeuf.png" width="32"> un par variante, onglet créatif **Fête de Steve : créatures** |
+| Œufs d'apparition | <img src="media/glandouille-icone-oeuf.png" width="32"> un par variante, onglet créatif **Steve Party : créatures** |
 
 ## Les quatre Glandouilles
 
