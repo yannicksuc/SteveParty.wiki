@@ -1,0 +1,171 @@
+# Trichaudron
+
+Une énorme tortue du Nether, lente, à **trois têtes** au bout de longs cous, qui porte sur le dos une cuve de lave en roche comme un chaudron. Le Trichaudron boit la lave des lacs et s'en sert comme d'une tourelle : de très loin, ses têtes crachent des jets de vapeur brûlante. Nom anglais : **Tricauldron**.
+
+<img src="media/trichaudron-souffle.jpg" width="560" alt="Une tête du Trichaudron crache un jet de vapeur brûlante">
+
+| | |
+|---|---|
+| Vie | 80 (40 cœurs), armure 10, aucun recul |
+| Où | Terres du Nether, deltas de basalte, vallées de sable des âmes : au bord de la lave ou dans la lave elle-même ; rare et seul |
+| Feu, lave | insensible ; il nage dans la lave |
+| Butin | 0 à 2 crèmes de magma (une de plus avec Butin), sa selle, et sa lave qui se répand |
+| Œuf d'apparition | <img src="media/trichaudron-icone-oeuf.png" width="32"> onglet créatif **Fête de Steve : créatures** |
+
+## Où le trouver
+
+- Dans les **Terres du Nether**, les **deltas de basalte** et les **vallées de sable des âmes**.
+- Sur un sol solide **au bord de la lave** (une source à 6 blocs ou moins), ou **dans les lacs et rivières de lave** eux-mêmes.
+- Rare, toujours seul. Près d'un bastion, il peut porter des piglins (voir plus bas).
+
+## Sa cuve
+
+- Elle contient **0 à 27 seaux** de lave. Un Trichaudron sauvage naît avec une cuve **au moins à moitié pleine** (14 à 20 seaux).
+- **Un seau vide** sur lui (clic droit) prend 1 seau de lave ; **un seau de lave** en remet 1. Seule la lave entre : un seau d'eau ne fait rien.
+- Plus la cuve est pleine, plus ses veines brillent.
+
+### Il pompe
+
+- Quand sa cuve n'est pas pleine, il marche (ou nage) jusqu'à la lave, plonge la buse de sa tête du centre et boit : **1 seau par gorgée**.
+- **La lave reste** : il boit sans prendre la source, les lacs ne se vident jamais.
+- Au plus une gorgée toutes les 3 s, et 6 par minute.
+
+## Son caractère
+
+- **Neutre** : il laisse les joueurs tranquilles, même tout près, tant qu'on ne le **provoque** pas : le frapper (projectiles compris), lui **prendre de la lave** au seau quand il est sauvage, ou **lui monter dessus** quand il est sauvage. Il se fâche alors **contre ce joueur seulement**, pour 30 s, et se calme une fois ce temps passé si on s'est éloigné (16 blocs de sa carapace). Les monstres qui le frappent, il les combat aussi. Son maître et les joueurs à qui ses trois têtes font confiance ne le fâchent jamais.
+- **Lent** et lourd : il marche lentement, se retourne lentement (il pivote sur place avant de repartir), ses têtes bougent posément ; seuls ses cous qui visent sont vifs.
+
+### Chasseur du Nether et monture des piglins
+
+- **Chasse** : sauvage et sans piglins sur le dos, il s'en prend de temps en temps à un monstre du Nether proche (20 blocs) : hoglin, zoglin, cube de magma, arpenteur, ghast (tag `steveparty:trichaudron_prey`). Jamais aux joueurs sans provocation.
+- **Monté par des piglins** : près d'un bastion (48 blocs), 40 % des Trichaudrons naissent avec des piglins assis sur le rebord de leur cuve : un (50 %), deux (35 %) ou trois (15 %), parfois une brute (1 sur 10).
+- Monté par des piglins, il est **hostile d'office** aux joueurs que ses piglins détestent : un piglin épargne qui porte de l'or, une brute personne. Les piglins le mènent vers sa cible.
+- **Plus il porte de piglins, plus il est dangereux** :
+
+| Piglins | Marche | Repère les joueurs à | Repos entre deux jets |
+|---|---|---|---|
+| 0 | normale | (neutre) | 4 à 6 s |
+| 1 | +30 % | 16 blocs | 3 à 4,5 s |
+| 2 | +60 % | 24 blocs | 2,4 à 3,6 s |
+| 3 | +90 % | 32 blocs | 2 à 3 s |
+
+- Il ne tire jamais sur ses propres cavaliers. Ses piglins tués ou descendus, il redevient neutre (sauf si on l'a provoqué).
+
+### Le souffle thermique
+
+Chaque tête est une tourelle : elle vise une cible qu'elle voit jusqu'à **30 blocs**, si son cou peut se tourner vers elle ; sinon le Trichaudron pivote d'abord, lentement, pour lui faire face.
+
+1. Sauvage, la tête tourne lentement son cou vers sa cible (1 s) et **se verrouille** sur elle : elle la suit.
+2. **1,8 s de charge** : l'évent rougeoie, la fumée s'épaissit, des flammes paraissent, le sifflement monte, le cou se ramasse.
+3. **Un peu moins d'une demi-seconde avant le tir, la visée se fige** là où était la cible : un pas de côté à ce moment-là, et le jet vous rate.
+4. Le cou se détend et le jet de vapeur part en ligne droite vers ce point figé (il ne vous suit pas), épais (1,5 bloc de rayon), et s'arrête au premier bloc plein.
+
+- **Sauvage, une seule tête tire à la fois**, chacune son tour. Les têtes se partagent les ennemis présents (sa cible, celui qui l'a frappé, les joueurs qui l'ont provoqué), ou visent toutes le même. Elles se reposent ensemble 4 à 6 s entre deux jets : trois têtes ne tirent pas plus souvent qu'une.
+- **Chaque jet coûte 1 seau.** Cuve vide, une tête ne fait plus qu'une **bouffée** faible : 6 blocs, 1 cœur, sans feu, une petite poussée. Il part alors pomper si de la lave est proche.
+
+**Les dégâts**
+
+| | |
+|---|---|
+| Feu | 4 (2 cœurs), sauf à qui est insensible au feu ou sous **Résistance au feu** ; enflamme 4 s |
+| Physique | 2 (1 cœur) |
+| Recul | très fort, en arrière et un peu vers le haut, quelle que soit l'armure |
+
+- **Armure lourde enchantée** : un joueur qui porte 20 points d'armure et au moins 12 niveaux de **Protection** au total (diamant Protection III complet, netherite Protection IV) ne prend **aucun dégât physique**. Il garde le feu (sauf Résistance au feu) et le recul. La Protection adoucit encore le feu.
+- **Bouclier** : un joueur, monté ou non, qui lève son bouclier **vers le jet** est entièrement protégé : ni dégât, ni feu, ni recul. Le jet s'arrête sur le bouclier, et ceux qui sont derrière sont épargnés.
+- Le jet épargne toujours les Trichaudrons, ses cavaliers, et les joueurs à qui cette tête fait confiance.
+
+## L'apprivoiser
+
+<img src="media/trichaudron-apprivoise.jpg" width="560" alt="Les trois têtes du Trichaudron apprivoisé, entourées de cœurs">
+
+1. **Videz sa cuve** avec des seaux vides. Chaque seau pris le fâche contre vous : attendez-vous à ses jets (une crème de magma par tête d'abord les calme). À 0 seau, il devient **apprivoisable** : il soupire et ses têtes boudent un instant.
+2. **Donnez une crème de magma à chacune de ses trois têtes** : clic droit en **visant la tête**. Les têtes sont loin de la coque : on les atteint jusqu'à 12 blocs.
+3. Les trois têtes nourries par **le même joueur** : il est apprivoisé, ce joueur est son maître (cœurs, les trois têtes se trémoussent).
+
+- **Une tête nourrie fait confiance** à ce joueur : elle ne le vise plus jamais, même si les autres têtes l'attaquent encore. Cela marche aussi avant de vider la cuve, pour calmer les têtes une par une.
+- Apprivoisé, prendre sa lave ou le monter ne le fâche plus ; il ne vise jamais son maître et ne disparaît plus. Une crème de magma le **soigne** (5 cœurs).
+
+## Monter dessus
+
+### Sauvage : le rodéo
+
+Comme un cheval, un Trichaudron sauvage **laisse monter** (clic droit main vide). Après quelques secondes, ses têtes s'agitent et se tournent vers vous, de petites bouffées s'échappent, puis **une tête se retourne et vous asperge** : vous êtes éjecté haut et en arrière, avec 2 s de feu (sauf Résistance au feu). Un bouclier levé vers la tête évite l'éjection et le feu, mais vous descendez quand même. Cela ne l'apprivoise pas, et le fâche contre vous.
+
+### Apprivoisé : la selle
+
+- Son maître ouvre **son écran** (comme celui d'un cheval) en **s'accroupissant** et en cliquant dessus, ou d'un clic main vide tant qu'il n'a pas de selle : un emplacement de **selle**, et la jauge de lave de sa cuve.
+- On peut aussi lui poser la selle d'un clic droit, la selle en main.
+
+### Trois cavaliers
+
+<img src="media/trichaudron-renes.jpg" width="480" alt="Vue du cavalier : les rênes partent de ses mains vers le cou de la tête qu'il tient">
+
+- Sellé, il porte **jusqu'à trois joueurs**, assis côte à côte sur le **rebord avant** de la cuve (pas dedans). Une selle est dessinée sur chaque place.
+- Chaque cavalier tient **une tête** : le premier la tête du centre, le deuxième celle de gauche, le troisième celle de droite. Il la tient par des **rênes** qui vont de ses mains au haut du cou, les bras tendus en avant.
+- **Viser et tirer** : la tête suit le regard de son cavalier. **Clic gauche ou clic droit** : elle crache (1 seau, puis 1,5 s de repos ; cuve vide, la bouffée).
+
+### Piloter ensemble
+
+**Les touches de tous les cavaliers s'additionnent.**
+
+| | |
+|---|---|
+| Touches opposées | elles s'annulent : gauche + droite, pas de virage ; avant + arrière, pas d'avance |
+| Un cavalier | vitesse 0,25 (près de trois fois sa marche sauvage) |
+| Deux cavaliers d'accord | 0,40 |
+| Trois cavaliers d'accord | 0,55 |
+| Marche arrière | moitié moins vite |
+| Virage | 2,5° par tick par cavalier qui tourne : seul, il vire lourdement ; à trois, bien plus vite |
+
+### Le saut propulsé
+
+- **Maintenez saut** (n'importe quel cavalier) pour charger, jusqu'à 2 s : ses têtes se tournent vers le bas et fument.
+- **Relâchez** : les trois têtes crachent leur vapeur vers le bas comme des propulseurs, et il bondit très haut (jusqu'à une quinzaine de blocs), avec un élan vers l'avant.
+- Coût : **1 seau** de lave, **2** pour une charge presque pleine. Il lui faut le sol ou la lave sous les pattes.
+- Ses têtes et sa vapeur amortissent les chutes : il ne se blesse qu'à partir de 12 blocs de plus que la normale.
+
+### S'agripper aux murs
+
+- **En l'air après un saut**, un clic fait chercher un mur à ses têtes pendant 1,5 s.
+- Le mur doit être à 4 blocs ou moins devant la coque. Son sommet doit dépasser d'au moins 2 blocs le point de départ du saut, et d'au plus 10 blocs la tortue. Il faut aussi de la place dessus.
+- Il s'y accroche avec ses têtes et **se hisse sur le rebord**, cavaliers compris. Pour grimper les falaises du Nether.
+
+## Dans la lave
+
+<img src="media/trichaudron-lave.jpg" width="560" alt="Le Trichaudron nage dans un lac de lave, la cuve hors de la lave">
+
+- Dans une lave assez profonde, il **flotte** à 2 blocs de profondeur, la cuve hors de la lave, et **nage**. Debout dans une lave peu profonde, il s'y enfonce d'un demi-bloc. Sauvage, il y passe sans détour ; monté, on le pilote aussi en nageant, un peu moins vite.
+- En sortant d'un lac, il **s'ébroue** : la carapace tremble et la lave dégoutte.
+
+## Ses petites manies
+
+- **Désœuvré** (ni ennemi, ni cavalier, ni pompage) : chaque tête regarde autour d'elle pour son compte ; une tête bâille une bouffée de vapeur. Tout se fait lentement.
+- **Monté** : une tête se retourne pour renifler son cavalier.
+- **Nourrie** de crème de magma : la tête se trémousse, entourée de cœurs.
+- **Refusée** ou après avoir éjecté quelqu'un : la tête boude, baissée et détournée.
+- **Cuve bien pleine** : elle ballotte, gargouille et rote une colonne de fumée.
+
+## À sa mort
+
+- Sa lave se répand : jets de lave et grosse fumée. Avec la règle **mobGriefing** active, il pose une source de lave par tranche de 9 seaux, au plus 3, là où il meurt (seulement dans l'air ou des blocs remplaçables).
+- Il lâche sa selle et 0 à 2 crèmes de magma.
+
+## Pour vos mini-jeux
+
+Pas de mini-jeu tout fait : ses mécaniques sont des briques. Joutes de souffle et de boucliers dans une arène de lave, courses à trois cavaliers par tortue (il faut s'accorder pour aller vite), escalade de falaises au saut propulsé, défense d'une tourelle à trois têtes…
+
+Les commandes peuvent le régler (`steveparty:trichaudron`) :
+
+| Donnée | Effet | Exemple |
+|---|---|---|
+| `Tank` | seaux dans la cuve (0 à 27) | `/data merge entity @e[type=steveparty:trichaudron,limit=1] {Tank:27}` |
+| `Tamable` | apprivoisable (cuve déjà vidée) | `{Tamable:1b}` |
+| `Tamed` | apprivoisé (avec `Owner`, l'UUID du maître) | `{Tamed:1b}` |
+| `Saddle` | sa selle | `{Saddle:{id:"minecraft:saddle",count:1}}` |
+| `NoAI` | immobile, sans comportement (pour un décor) | `{NoAI:1b}` |
+| `Passengers` | des piglins sur son dos | `/summon steveparty:trichaudron ~ ~ ~ {Passengers:[{id:"minecraft:piglin"},{id:"minecraft:piglin"},{id:"minecraft:piglin"}]}` |
+
+## Sons
+
+Des sons vanilla, plus graves : grondement de la tortue et crépitement de la cuve, pas lourds, gorgées de lave, gargouillis, sifflement de l'évent, souffle, bouffée, lave qui se répand. Sous-titres en français et en anglais.

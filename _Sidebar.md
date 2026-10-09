@@ -15,7 +15,7 @@
 
 **Créatures**
 - [[Frousseux|Frousseux]]
-- [[Fumerolle|Fumerolle]]
+- [[Trichaudron|Trichaudron]]
 - [[Glandouille|Glandouille]]
 - [[Mistigri|Mistigri]]
 - [[Pie|Pie]]

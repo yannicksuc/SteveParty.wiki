@@ -48,7 +48,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | Page | En bref |
 |---|---|
 | [Frousseux](Frousseux) | Le fantôme-bougie des grottes : 17 couleurs, vraie lumière, voleur d'objets brillants, lampe de compagnie une fois apprivoisé, bougeoir. |
-| [Fumerolle](Fumerolle) | La tortue du Nether à trois têtes et citerne de lave : elle pompe la lave, crache de la vapeur brûlante, s'apprivoise à la crème de magma et se monte à trois. |
+| [Trichaudron](Trichaudron) | La tortue du Nether à trois têtes et cuve de lave : il pompe la lave, crache de la vapeur brûlante, s'apprivoise à la crème de magma et se monte à trois. |
 | [Glandouille](Glandouille) | Le gland grognon des forêts : il charge et bouscule sans blesser, s'empile en tours, se fait écraser (« pouic »). |
 | [Mistigri](Mistigri) | Le gros chat noir de la malchance : né d'un chat noir et d'un dé tombé sur 1, il porte malheur à qui croise son chemin, fait tomber les objets, dort sur les coffres ; sa case rend des sentences. |
 | [Pie](Pie) | La gardienne du Pot commun : elle vit sur son nid près de la case, va chercher les mises et apporte le pot au gagnant. |
