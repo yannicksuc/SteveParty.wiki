@@ -16,6 +16,7 @@
 **Créatures**
 - [[Frousseux|Frousseux]]
 - [[Glandouille|Glandouille]]
+- [[Mistigri|Mistigri]]
 - [[Pétaroule|Petaroule]]
 - [[Mula|Mula]]
   - [[Mula et Forge|Mula-et-Forge]]

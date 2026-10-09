@@ -47,6 +47,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 |---|---|
 | [Frousseux](Frousseux) | Le fantôme-bougie des grottes : 17 couleurs, vraie lumière, voleur d'objets brillants, lampe de compagnie une fois apprivoisé, bougeoir. |
 | [Glandouille](Glandouille) | Le gland grognon des forêts : il charge et bouscule sans blesser, s'empile en tours, se fait écraser (« pouic »). |
+| [Mistigri](Mistigri) | Le gros chat noir de la malchance : né d'un chat noir et d'un dé tombé sur 1, il porte malheur à qui croise son chemin, fait tomber les objets, dort sur les coffres ; sa case rend des sentences. |
 | [Pétaroule](Petaroule) | Le wagonnet vivant des mines, chargé de TNT ou de fusées : rails, et patate chaude au briquet. |
 | [Mula](Mula) | La petite créature d'étoile volante : nourriture, croissance, étoile filante, renaissance. |
 | [Mula et Forge](Mula-et-Forge) | La forge à dés devient la maison des Mulas proches, qui dansent autour. |
