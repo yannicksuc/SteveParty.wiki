@@ -39,8 +39,10 @@ Une tortue énorme et lente du Nether, à **trois têtes** au bout de longs cous
 
 Chaque tête est une tourelle : elle vise une cible jusqu'à **30 blocs** qu'elle voit.
 
-1. Une seconde d'avertissement : l'évent de la tête rougeoie et siffle, le cou se ramasse.
-2. Le jet de vapeur part en ligne droite, épais (1,5 bloc de rayon), et s'arrête au premier bloc plein.
+1. Sauvage, la tête tourne lentement son cou vers sa cible (1 s) et **se verrouille** sur elle : elle la suit.
+2. **1,8 s de charge** : l'évent rougeoie, la fumée s'épaissit, des flammes paraissent, le sifflement monte, le cou se ramasse.
+3. **Un peu moins d'une demi-seconde avant le tir, la visée se fige** là où était la cible : un pas de côté à ce moment-là, et le jet vous rate.
+4. Le cou se détend et le jet de vapeur part en ligne droite vers ce point figé (il ne vous suit pas), épais (1,5 bloc de rayon), et s'arrête au premier bloc plein.
 
 - **Sauvage, une seule tête tire à la fois**, chacune son tour. Les têtes se partagent les ennemis présents (sa cible, celui qui l'a frappée, les joueurs de son territoire), ou visent toutes le même. Elles se reposent ensemble 4 à 6 s entre deux jets : trois têtes ne tirent pas plus souvent qu'une.
 - **Chaque jet coûte 1 seau.** Citerne vide, une tête ne fait plus qu'une **bouffée** faible : 6 blocs, 1 cœur, sans feu, une petite poussée. Elle part alors pomper si de la lave est proche.
