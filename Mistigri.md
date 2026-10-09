@@ -8,7 +8,7 @@ Un gros matou tout noir, le chat des cabanes de sorcière, gavé de malchance à
 |---|---|
 | Vie | 30 (15 cœurs) |
 | Où | nulle part tout seul : il naît d'un chat noir (voir ci-dessous) |
-| Butin | le **Dé pipé**, et 0 à 2 ficelles (une de plus avec Butin) |
+| Butin | le **Dé du Mistigri**, et 0 à 2 ficelles (une de plus avec Butin) |
 | Œuf d'apparition | <img src="media/mistigri-icone-oeuf.png" width="32"> onglet créatif **Fête de Steve** |
 
 ## Apparence
@@ -63,15 +63,15 @@ Frappé, ou un **loup** à moins de 6 blocs : il fait le gros dos, se dresse sur
 - **Chance** : à 16 blocs au plus de son maître, il lui donne l'effet **Chance**.
 - **Porte malheur aux monstres** : un monstre à 10 blocs au plus d'un Mistigri apprivoisé rate un coup sur trois (le coup ne fait rien, un éclat d'étincelles de sorcière).
 
-## Le Dé pipé
+## Le Dé du Mistigri
 
-Le butin du Mistigri (empilable par 16). **Clic droit sur un joueur, ou sur le pion d'un joueur** : son **prochain lancer est maudit**. Quel que soit le dé qu'il lance ensuite, chaque dé ne donne que **1, 2 ou 3** (les faces maudites, autant de chances chacune) ; un dé Lent ne fait défiler que ces trois faces, un dé Choix ne propose qu'elles. Un seul lancer, puis la malédiction s'en va. Un joueur déjà maudit ne l'est pas deux fois (le dé n'est pas dépensé).
+Le butin du Mistigri : un **dé classique** dont les six faces sont les **1, 2 et 3 maudits** (violets), deux fois chacune. Il se lance comme n'importe quel dé et ne donne donc que 1 à 3.
 
 C'est aussi l'ingrédient de la **Cartouche Mistigri**.
 
 ## La case du plateau : Cartouche Mistigri
 
-**Recette** : une cartouche simple + un Dé pipé (sans forme). La case est **prune** (une teinture la change).
+**Recette** : une cartouche simple + un Dé du Mistigri (sans forme). La case est **prune** (une teinture la change).
 
 Un pion qui s'arrête sur la case, dans une partie en cours : le Mistigri bondit sur la case à côté du pion, envoie d'un coup de patte son **dé pipé géant** en l'air, et le dé rend une **sentence** contre le joueur du pion. Il crache (ou bâille, pour la sentence clémente), puis repart d'un bond dans un nuage de fumée.
 
@@ -105,7 +105,7 @@ L'infobulle de la cartouche liste les sentences possibles et leur chance.
 
 ## Pour vos mini-jeux
 
-Pas de mini-jeu tout fait : ses mécaniques sont des briques. Malchance en passant devant lui, poursuite, objets qui tombent des cadres, coffres bloqués, dé pipé, Chance et coups ratés des monstres…
+Pas de mini-jeu tout fait : ses mécaniques sont des briques. Malchance en passant devant lui, poursuite, objets qui tombent des cadres, coffres bloqués, dé du Mistigri, Chance et coups ratés des monstres…
 
 Les commandes peuvent le piloter (`steveparty:mistigri`) :
 
