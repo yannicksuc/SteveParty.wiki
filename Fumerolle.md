@@ -35,6 +35,22 @@ Une tortue énorme et lente du Nether, à **trois têtes** au bout de longs cous
 - **Neutre** : elle laisse les joueurs tranquilles, même tout près, tant qu'on ne la **provoque** pas : la frapper (projectiles compris), lui **prendre de la lave** au seau quand elle est sauvage, ou **lui monter dessus** quand elle est sauvage. Elle se fâche alors **contre ce joueur seulement**, pour 30 s, et se calme une fois ce temps passé si on s'est éloigné (16 blocs de sa carapace). Les monstres qui la frappent, elle les combat aussi. Son maître et les joueurs à qui ses trois têtes font confiance ne la fâchent jamais.
 - **Lente** et lourde : elle marche lentement, se retourne lentement (elle pivote sur place avant de repartir), ses têtes bougent posément ; seuls ses cous qui visent sont vifs.
 
+### Chasseuse du Nether et monture des piglins
+
+- **Chasse** : sauvage et sans piglins sur le dos, elle s'en prend de temps en temps à un monstre du Nether proche (20 blocs) : hoglin, zoglin, cube de magma, arpenteur, ghast (tag `steveparty:fumarole_prey`). Jamais aux joueurs sans provocation.
+- **Montée par des piglins** : près d'un bastion (48 blocs), 40 % des Fumerolles naissent avec des piglins assis sur le rebord de leur citerne : un (50 %), deux (35 %) ou trois (15 %), parfois une brute (1 sur 10).
+- Montée par des piglins, elle est **hostile d'office** aux joueurs que ses piglins détestent : un piglin épargne qui porte de l'or, une brute personne. Les piglins la mènent vers sa cible.
+- **Plus elle porte de piglins, plus elle est dangereuse** :
+
+| Piglins | Marche | Repère les joueurs à | Repos entre deux jets |
+|---|---|---|---|
+| 0 | normale | (neutre) | 4 à 6 s |
+| 1 | +30 % | 16 blocs | 3 à 4,5 s |
+| 2 | +60 % | 24 blocs | 2,4 à 3,6 s |
+| 3 | +90 % | 32 blocs | 2 à 3 s |
+
+- Elle ne tire jamais sur ses propres cavaliers. Ses piglins tués ou descendus, elle redevient neutre (sauf si on l'a provoquée).
+
 ### Le souffle thermique
 
 Chaque tête est une tourelle : elle vise une cible jusqu'à **30 blocs** qu'elle voit.
