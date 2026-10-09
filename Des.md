@@ -8,11 +8,11 @@ On lance un dé sur un mob ou un joueur : il flotte au-dessus de sa tête, tourn
 
 ## Les dés
 
-<img src="media/des-icones.png" width="336" alt="Dé par défaut, dé double, dé triple">
+<img src="media/des-icones.png" width="336" alt="Dé simple, dé double, dé triple">
 
 | Dé | Nombre de dés lancés | Valeurs |
 |---|---|---|
-| **Dé par défaut** | 1 | 1 à 10, uniforme |
+| **Dé simple** | 1 | 1 à 10, uniforme |
 | **Dé double** | 2, liés | somme des 2 (2 à 20) |
 | **Dé triple** | 3, liés | somme des 3 (3 à 30) |
 | **Dé forgé** | 1 | ses propres faces, voir [Forge à dés](Forge-a-des) |
@@ -31,11 +31,11 @@ Dans la main, l'inventaire, un cadre ou au sol, les dés roulent sur eux-mêmes 
 
 | Résultat | Recette |
 |---|---|
-| 1 Dé par défaut | 8 **lingots de fer** autour d'une **charge de vent** |
-| 1 Dé double | 2 Dés par défaut (sans forme) |
-| 1 Dé triple | 3 Dés par défaut, ou 1 Dé double + 1 Dé par défaut (sans forme) |
-| 2 Dés par défaut | 1 Dé double (sans forme) |
-| 3 Dés par défaut | 1 Dé triple (sans forme) |
+| 1 Dé simple | 8 **lingots de fer** autour d'une **charge de vent** |
+| 1 Dé double | 2 Dés simples (sans forme) |
+| 1 Dé triple | 3 Dés simples, ou 1 Dé double + 1 Dé simple (sans forme) |
+| 2 Dés simples | 1 Dé double (sans forme) |
+| 3 Dés simples | 1 Dé triple (sans forme) |
 
 **Double et Triple dé.** Fabriqués avec des dés portant des [modules](#modules-de-dé), ils les conservent tous (pour un module cumulable, la plus grande quantité). Des **dés forgés** ne se combinent que s'ils portent exactement les mêmes faces ; chaque dé du Double ou du Triple lance alors ces faces. Les nombres s'additionnent, les pièces aussi, et il n'y a qu'un seul échange.
 
@@ -114,7 +114,7 @@ Un module est une propriété du dé entier. Un dé peut en porter plusieurs ; i
 ## Dé forgé
 
 - **Obtenir** : [[Forge à dés|Forge-a-des]].
-- **Utiliser** : se lance comme un Dé par défaut, mais tire une de **ses** faces (1 à 12 faces). Chaque face a un **poids** : une face gravée 10 fois sort 10 fois plus souvent qu'une face gravée une fois.
+- **Utiliser** : se lance comme un Dé simple, mais tire une de **ses** faces (1 à 12 faces). Chaque face a un **poids** : une face gravée 10 fois sort 10 fois plus souvent qu'une face gravée une fois.
 - L'infobulle liste les faces et leurs poids : `Faces : 1, 3 ×10, 5★, 2☠, –`.
 - Deux dés forgés avec les mêmes faces et les mêmes poids s'empilent.
 - **Astuces** : une seule face = un dé truqué qui sort toujours la même valeur ; une face vierge = un « 0 » possible.
