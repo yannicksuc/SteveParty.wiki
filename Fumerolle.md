@@ -32,8 +32,8 @@ Une tortue énorme et lente du Nether, à **trois têtes** au bout de longs cous
 
 ## Son caractère
 
-- **Neutre et territoriale** : elle se défend contre qui la frappe (joueur ou monstre), et un joueur qui s'approche à **8 blocs** ou moins la fâche pour 30 s. Elle se calme quand on s'éloigne.
-- **Lente** à pied, mais ses cous visent vite.
+- **Neutre et territoriale** : elle se défend contre qui la frappe (joueur ou monstre), et un joueur qui s'approche à **12 blocs** ou moins de sa carapace (du bord de son corps, pas de son centre) la fâche pour 30 s. Elle se calme quand on s'éloigne.
+- **Lente** et lourde : elle marche lentement, se retourne lentement (elle pivote sur place avant de repartir), ses têtes bougent posément ; seuls ses cous qui visent sont vifs.
 
 ### Le souffle thermique
 
@@ -94,11 +94,11 @@ Comme un cheval, une Fumerolle sauvage **laisse monter** (clic droit main vide).
 | | |
 |---|---|
 | Touches opposées | elles s'annulent : gauche + droite, pas de virage ; avant + arrière, pas d'avance |
-| Un cavalier | vitesse 0,25 (deux fois sa marche sauvage) |
+| Un cavalier | vitesse 0,25 (près de trois fois sa marche sauvage) |
 | Deux cavaliers d'accord | 0,40 |
 | Trois cavaliers d'accord | 0,55 |
 | Marche arrière | moitié moins vite |
-| Virage | 4° par tick par cavalier qui tourne : à trois, elle pivote très vite |
+| Virage | 2,5° par tick par cavalier qui tourne : seule, elle vire lourdement ; à trois, bien plus vite |
 
 ### Le saut propulsé
 
@@ -122,7 +122,7 @@ Comme un cheval, une Fumerolle sauvage **laisse monter** (clic droit main vide).
 
 ## Ses petites manies
 
-- **Désœuvrée** (ni ennemi, ni cavalier, ni pompage) : chaque tête regarde autour d'elle pour son compte ; une tête bâille une bouffée de vapeur ; deux têtes se chamaillent et se mordillent.
+- **Désœuvrée** (ni ennemi, ni cavalier, ni pompage) : chaque tête regarde autour d'elle pour son compte ; une tête bâille une bouffée de vapeur. Tout se fait lentement.
 - **Montée** : une tête se retourne pour renifler son cavalier.
 - **Nourrie** de crème de magma : la tête se trémousse, entourée de cœurs.
 - **Refusée** ou après avoir éjecté quelqu'un : la tête boude, baissée et détournée.
