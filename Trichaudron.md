@@ -32,7 +32,7 @@ Une énorme tortue du Nether, lente, à **trois têtes** au bout de longs cous, 
 
 ## Son caractère
 
-- **Neutre** : il laisse les joueurs tranquilles, même tout près, tant qu'on ne le **provoque** pas : le frapper (projectiles compris), lui **prendre de la lave** au seau quand il est sauvage, ou **lui monter dessus** quand il est sauvage. Il se fâche alors **contre ce joueur seulement**, pour 30 s, et se calme une fois ce temps passé si on s'est éloigné (16 blocs de sa carapace). Les monstres qui le frappent, il les combat aussi. Son maître et les joueurs à qui ses trois têtes font confiance ne le fâchent jamais.
+- **Neutre** : il laisse les joueurs tranquilles, même tout près, tant qu'on ne le **provoque** pas : le frapper (projectiles compris), ou **lui monter dessus** quand il est sauvage sans l'avoir jamais vidé. Il se fâche alors **contre ce joueur seulement**, pour 30 s, et se calme une fois ce temps passé si on s'est éloigné (16 blocs de sa carapace). Les monstres qui le frappent, il les combat aussi. Lui prendre de la lave ne le fâche pas. Son maître ne le fâche jamais.
 - **Lent** et lourd : il marche lentement, se retourne lentement (il pivote sur place avant de repartir), ses têtes bougent posément ; seuls ses cous qui visent sont vifs.
 
 ### Chasseur du Nether et monture des piglins
@@ -73,36 +73,43 @@ Chaque tête est une tourelle : elle vise une cible qu'elle voit jusqu'à **30 b
 
 - **Armure lourde enchantée** : un joueur qui porte 20 points d'armure et au moins 12 niveaux de **Protection** au total (diamant Protection III complet, netherite Protection IV) ne prend **aucun dégât physique**. Il garde le feu (sauf Résistance au feu) et le recul. La Protection adoucit encore le feu.
 - **Bouclier** : un joueur, monté ou non, qui lève son bouclier **vers le jet** est entièrement protégé : ni dégât, ni feu, ni recul. Le jet s'arrête sur le bouclier, et ceux qui sont derrière sont épargnés.
-- Le jet épargne toujours les Trichaudrons, ses cavaliers, et les joueurs à qui cette tête fait confiance.
+- Le jet épargne toujours les Trichaudrons, ses cavaliers et son maître.
 
 ## L'apprivoiser
 
 <img src="media/trichaudron-apprivoise.jpg" width="560" alt="Les trois têtes du Trichaudron apprivoisé, entourées de cœurs">
 
-1. **Videz sa cuve** avec des seaux vides. Chaque seau pris le fâche contre vous : attendez-vous à ses jets (une crème de magma par tête d'abord les calme). À 0 seau, il devient **apprivoisable** : il soupire et ses têtes boudent un instant.
-2. **Donnez une crème de magma à chacune de ses trois têtes** : clic droit en **visant la tête**. Les têtes sont loin de la coque : on les atteint jusqu'à 12 blocs.
-3. Les trois têtes nourries par **le même joueur** : il est apprivoisé, ce joueur est son maître (cœurs, les trois têtes se trémoussent).
+Comme un cheval, mais seul celui qui **l'a vidé** peut l'apprivoiser.
 
-- **Une tête nourrie fait confiance** à ce joueur : elle ne le vise plus jamais, même si les autres têtes l'attaquent encore. Cela marche aussi avant de vider la cuve, pour calmer les têtes une par une.
-- Apprivoisé, prendre sa lave ou le monter ne le fâche plus ; il ne vise jamais son maître et ne disparaît plus. Une crème de magma le **soigne** (5 cœurs).
+1. **Videz sa cuve** avec des seaux vides (clic droit). Ça ne le fâche pas, et il retient qui l'a vidé (les 4 derniers joueurs). Vide, il soupire et ses têtes boudent un instant.
+2. **Montez dessus** (clic droit main vide). Après quelques secondes, ses têtes s'agitent et se tournent vers vous, de petites bouffées s'échappent, puis il **cède** ou vous **éjecte**.
+3. Il cède : il est apprivoisé, vous êtes son maître (cœurs, les trois têtes se trémoussent).
+
+| Cuve | Chance de céder à la 1re tentative |
+|---|---|
+| vide | 70 % |
+| à moitié | environ 35 % |
+| pleine | 0 % |
+
+- **Chaque tentative ratée** ajoute 10 % aux suivantes, comme le tempérament d'un cheval.
+- Quelqu'un qui ne l'a **jamais vidé** est toujours éjecté, et le provoque.
+- L'éjection : vous êtes projeté haut et en arrière, avec 2 s de feu (sauf Résistance au feu). Un bouclier levé vers la tête évite l'éjection et le feu, mais vous descendez quand même.
+- Apprivoisé, il ne vise jamais son maître et ne disparaît plus.
 
 ## Monter dessus
 
-### Sauvage : le rodéo
-
-Comme un cheval, un Trichaudron sauvage **laisse monter** (clic droit main vide). Après quelques secondes, ses têtes s'agitent et se tournent vers vous, de petites bouffées s'échappent, puis **une tête se retourne et vous asperge** : vous êtes éjecté haut et en arrière, avec 2 s de feu (sauf Résistance au feu). Un bouclier levé vers la tête évite l'éjection et le feu, mais vous descendez quand même. Cela ne l'apprivoise pas, et le fâche contre vous.
-
 ### Apprivoisé : la selle
 
-- Son maître ouvre **son écran** (comme celui d'un cheval) en **s'accroupissant** et en cliquant dessus, ou d'un clic main vide tant qu'il n'a pas de selle : un emplacement de **selle**, et la jauge de lave de sa cuve.
-- On peut aussi lui poser la selle d'un clic droit, la selle en main.
+- **Son écran**, comme celui d'un cheval : monté, appuyez sur la touche d'**inventaire** (E) ; sinon, **accroupi**, cliquez dessus. On y voit le Trichaudron, un emplacement de **selle** et la jauge de lave de sa cuve.
+- Son maître peut aussi lui poser la selle d'un clic droit, la selle en main.
 
 ### Trois cavaliers
 
 <img src="media/trichaudron-renes.jpg" width="480" alt="Vue du cavalier : les rênes partent de ses mains vers le cou de la tête qu'il tient">
 
-- Sellé, il porte **jusqu'à trois joueurs**, assis côte à côte sur le **rebord avant** de la cuve (pas dedans). Une selle est dessinée sur chaque place.
-- Chaque cavalier tient **une tête** : le premier la tête du centre, le deuxième celle de gauche, le troisième celle de droite. Il la tient par des **rênes** qui vont de ses mains au haut du cou, les bras tendus en avant.
+- Sellé, il porte **jusqu'à trois joueurs**, assis côte à côte sur le **rebord avant** de la cuve (pas dedans).
+- Chaque cavalier tient **une tête** : le premier la tête du centre, le deuxième celle de gauche, le troisième celle de droite. Il la tient par des **rênes** qui vont de ses mains au haut du cou et suivent le cou quand il bouge, les bras tendus en avant.
+- **Sa lave est son carburant** : un clic avec un **seau de lave** en main, monté, la verse dans sa cuve (au lieu de tirer). Plus la cuve est pleine, plus il va vite et tourne vite ; **vide, il ne bouge plus**. Le niveau s'affiche à droite de la barre d'objets.
 - **Viser et tirer** : la tête suit le regard de son cavalier. **Clic gauche ou clic droit** : elle crache (1 seau, puis 1,5 s de repos ; cuve vide, la bouffée).
 
 ### Piloter ensemble
@@ -112,7 +119,7 @@ Comme un cheval, un Trichaudron sauvage **laisse monter** (clic droit main vide)
 | | |
 |---|---|
 | Touches opposées | elles s'annulent : gauche + droite, pas de virage ; avant + arrière, pas d'avance |
-| Un cavalier | vitesse 0,25 (près de trois fois sa marche sauvage) |
+| Un cavalier | vitesse 0,25 cuve pleine (près de trois fois sa marche sauvage), moins à mesure qu'elle se vide |
 | Deux cavaliers d'accord | 0,40 |
 | Trois cavaliers d'accord | 0,55 |
 | Marche arrière | moitié moins vite |
@@ -120,9 +127,10 @@ Comme un cheval, un Trichaudron sauvage **laisse monter** (clic droit main vide)
 
 ### Le saut propulsé
 
-- **Maintenez saut** (n'importe quel cavalier) pour charger, jusqu'à 2 s : ses têtes se tournent vers le bas et fument.
+- **Maintenez saut** (n'importe quel cavalier) pour charger, jusqu'à 2 s : ses têtes se tournent vers le bas et fument. La charge se lit dans une **barre de saut**, comme sur un cheval, à la place de la barre d'expérience.
 - **Relâchez** : les trois têtes crachent leur vapeur vers le bas comme des propulseurs, et il bondit très haut (jusqu'à une quinzaine de blocs), avec un élan vers l'avant.
 - Coût : **1 seau** de lave, **2** pour une charge presque pleine. Il lui faut le sol ou la lave sous les pattes.
+- **Depuis la lave**, le bond part plus haut et plus loin : de quoi sortir d'un lac sur la berge.
 - Ses têtes et sa vapeur amortissent les chutes : il ne se blesse qu'à partir de 12 blocs de plus que la normale.
 
 ### S'agripper aux murs
@@ -142,8 +150,8 @@ Comme un cheval, un Trichaudron sauvage **laisse monter** (clic droit main vide)
 
 - **Désœuvré** (ni ennemi, ni cavalier, ni pompage) : chaque tête regarde autour d'elle pour son compte ; une tête bâille une bouffée de vapeur. Tout se fait lentement.
 - **Monté** : une tête se retourne pour renifler son cavalier.
-- **Nourrie** de crème de magma : la tête se trémousse, entourée de cœurs.
-- **Refusée** ou après avoir éjecté quelqu'un : la tête boude, baissée et détournée.
+- **Apprivoisé** : les trois têtes se trémoussent, entourées de cœurs.
+- **Vidé**, ou après avoir éjecté quelqu'un : les têtes boudent, baissées et détournées.
 - **Cuve bien pleine** : elle ballotte, gargouille et rote une colonne de fumée.
 
 ## À sa mort
@@ -160,7 +168,7 @@ Les commandes peuvent le régler (`steveparty:trichaudron`) :
 | Donnée | Effet | Exemple |
 |---|---|---|
 | `Tank` | seaux dans la cuve (0 à 27) | `/data merge entity @e[type=steveparty:trichaudron,limit=1] {Tank:27}` |
-| `Tamable` | apprivoisable (cuve déjà vidée) | `{Tamable:1b}` |
+| `Temper` | tempérament : chance ajoutée à l'apprivoisement (0 à 100) | `{Temper:30}` |
 | `Tamed` | apprivoisé (avec `Owner`, l'UUID du maître) | `{Tamed:1b}` |
 | `Saddle` | sa selle | `{Saddle:{id:"minecraft:saddle",count:1}}` |
 | `NoAI` | immobile, sans comportement (pour un décor) | `{NoAI:1b}` |
