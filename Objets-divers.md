@@ -6,11 +6,12 @@ Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois
 |---|---|---|
 | Boîte à butin (Looting Box) | lâche des objets quand on la frappe en sautant | établi |
 | Bloc de villageois | villageois écrasé, vivant, ~70 réactions ; donne un [Marchand en carton](Marchand-en-carton) | piston |
-| Chaussures de triple saut | 2e et 3e sauts plus hauts | établi |
+| Chaussures de triple saut | triple saut, glissade et saut mural ; double saut avec l'enchantement | établi |
 | Ventouse (Plunger) | rend un mob muet | établi |
 | Clé (Wrench) | ouvre les cases et les blocs à cartouches, diagnostique le plateau | établi |
 | Boule de cristal en lapis | ingrédient de la [baguette de pions](Pions) | établi |
 | Enchantement Maître du jeu | pouvoirs d'arbitre sur la baguette | butin |
+| Enchantement Double saut | un saut de plus en l'air, sur les chaussures de triple saut | table d'enchantement |
 | Cloche de partie, Podiums, Tirelire, cartes de partie | piloter la partie à la redstone ([Déroulement d'une partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone)) | établi |
 | Télescope | rejoue les nuits d'étoiles filantes pour retrouver les Mulas ([Éphéméride](Ephemeride#télescope)) | établi |
 | Pièce | monnaie par défaut d'une partie | établi |
@@ -82,7 +83,17 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 ## Chaussures de triple saut (Triple Jump Shoes)
 
 - **Obtenir** (sans forme) : bottes en cuir + patte de lapin + 2 boules de slime.
-- **Utiliser** : bottes (armure 3, robustesse 1, réparables au cuir). Sauts enchaînés à moins de 1,5 s d'écart : 2e saut ×1,5 en hauteur, 3e saut ×2, puis le cycle recommence.
+- **Utiliser** : bottes (armure 3, robustesse 1, réparables au cuir).
+  - **Triple saut** : ressauter en courant dans les 0,3 s après l'atterrissage (garder [Saut] enfoncé suffit). 1er saut normal (1,25 bloc), 2e ×1,5 (~2,6 blocs, petit nuage de poussière), 3e ×2 (~4,3 blocs, gerbe et anneau de fumée au sol), puis le cycle recommence. Un saut en retard ou sur place, un coup reçu, l'eau ou la lave, s'accroupir : retour au 1er saut.
+  - **Glissade** : en l'air, sauter contre un mur colle au mur en redescendant : la chute est freinée (~2 blocs/s).
+  - **Saut mural** : [Saut] pendant la glissade (ou juste après) repousse du mur vers où l'on regarde, toujours en s'éloignant du mur (regarder le mur : saut droit en arrière). Enchaînable entre deux murs ; pas deux fois de suite sur la même face de mur sans toucher le sol ou un autre mur. Pas sur les échelles, lianes, échafaudages, ni accroupi.
+  - **Double saut** (enchantement *Double saut*) : [Saut] en l'air donne un saut de plus (~1,7 bloc, anneau de fumée), rendu à l'atterrissage ou au contact d'un mur.
+  - Pas de dégâts de chute injustes : la chute compte depuis l'endroit où le saut boosté, le double saut, la glissade ou le saut mural a commencé.
+
+### Enchantement Double saut
+
+- **Obtenir** : table d'enchantement (sur les chaussures de triple saut ou un livre), enclume. Niveau max I.
+- **Effet** : sur les chaussures de triple saut seulement, un double saut (voir ci-dessus).
 
 ## Ventouse (Plunger)
 
