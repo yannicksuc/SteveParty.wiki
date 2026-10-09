@@ -15,9 +15,13 @@ Une pie noir et blanc, ailes et longue queue aux reflets bleu-vert. Nom anglais 
 
 ## Le nid
 
-- **Obtenir** : *Nid de pie* = 3 bâtons + 1 plume (sans forme). Bloc décoratif de brindilles tressées, onglet **Steve Party : créatures**.
-- Seul, ce n'est qu'un nid. Posé à **6 blocs au plus** d'une case [Pot commun](Plateau-et-cases#pot-commun), il devient le nid de ce pot : les pièces du pot s'y voient (vide, quelques pièces dès 1, un tas dès 5, un gros tas dès 15).
+- **Obtenir** : *Nid de pie* = 3 bâtons + 1 plume (sans forme), onglet **Steve Party : créatures** ; ou dans les arbres des forêts (plus bas). Bloc de brindilles tressées, **tourné vers celui qui le pose**. Il se casse vite à la **hache** ou à la **houe**, plus lentement à la main, et se récupère toujours (avec ce qu'il contient).
+- **Il garde des objets** : clic droit avec des **pièces** ou un **objet brillant** (lingots et pépites d'or, de fer, de cuivre, minerais bruts, diamant, émeraude, lapis, redstone, éclat d'améthyste, pièces : le tag `steveparty:shiny`, le même que le Frousseux) pour les y mettre, la pile entière (accroupi : un seul). Main vide : on reprend le dernier objet, puis les pièces. Un entonnoir le remplit aussi ; rien n'en sort par en dessous. Un comparateur lit sa pile.
+- **La pile** : chaque objet du nid, pièce ou non, ajoute une pièce à la pile qui monte du nid, aussi haut qu'il faut (64 pièces dessinées au plus). Elle ne gêne rien : on peut poser un bloc au-dessus, la pile passe au travers.
+- Posé à **6 blocs au plus** d'une case [Pot commun](Plateau-et-cases#pot-commun), il devient le nid de ce pot : **tout ce qu'il contient est le pot**. Les mises y arrivent, ce qu'on y met va au pot (les pièces jusqu'au plafond), et le gagnant emporte tout, nid vidé. Ce que le nid contenait avant rejoint le pot. Personne ne reprend rien dans le nid d'un pot (« La pie garde le pot »).
 - Plusieurs pots ont chacun leur nid (le plus proche qui n'est pas déjà celui d'une autre pie).
+
+<img src="media/pie-nid-pile.png" width="560" alt="Des nids de pie avec 0, 3, 10, 30 et 64 pièces ; un bloc posé au-dessus d'une haute pile">
 
 ## La pie
 
@@ -42,7 +46,12 @@ Une pie noir et blanc, ailes et longue queue aux reflets bleu-vert. Nom anglais 
 - Elle se pose **sur ce qu'on voit** du bloc : sur le poteau d'une barrière ou d'un muret (en haut du bloc, et non à 1,5 bloc comme leur collision), au centre d'une chaîne, sur le dessus d'une dalle, sur la marche haute d'un escalier.
 - Perchée, elle regarde autour d'elle, se lisse les plumes, sautille sur place, agite la queue et lance de temps en temps son cri : **« piou piou piou »**. La nuit, elle dort sur son perchoir, la tête dans les plumes.
 - Elle **s'envole** quand un joueur s'approche à moins de 6 blocs (2,5 en s'accroupissant ; 3 si elle dort) ou quand on la frappe.
-- Loin de tout joueur (plus de 64 blocs), elle peut disparaître comme un monstre ; une pie **nommée** reste.
+- **La nuit, elle dort dans un nid** à 24 blocs au plus, s'il y en a un de libre (le sien d'abord ; une pie par nid, jamais le nid d'un Pot commun) : au milieu du nid, tournée comme lui, ou, si des pièces s'y empilent, sur le **coin libre du bord**, en diagonale. Elle en repart au matin.
+- **Elle ramasse ce qui brille** : le jour, un objet brillant posé **au sol** à 12 blocs au plus (jamais dans l'inventaire d'un joueur), un à la fois, dans son bec, qu'elle rapporte à **son nid** (le plus proche, à 32 blocs au plus, qu'elle adopte). Sans nid, elle finit par le lâcher.
+- **Nids dans les arbres** : dans ses forêts, de temps en temps, un nid se trouve sur la cime d'un arbre, souvent vide, parfois avec quelques pépites ou pièces ; 1 à 3 pies naissent avec lui et en font leur nid. Il ne pourrit pas avec les feuilles et se casse comme un autre nid.
+- Loin de tout joueur (plus de 64 blocs), elle peut disparaître comme un monstre ; une pie **nommée**, qui a **son nid** ou quelque chose au bec reste.
+
+<img src="media/pie-nid-nuit.png" width="560" alt="La nuit, deux pies sauvages endormies : au milieu d'un nid vide, sur le coin d'un nid à pièces">
 
 ### Les couleurs
 

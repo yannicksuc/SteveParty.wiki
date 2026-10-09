@@ -246,10 +246,10 @@ Transforme une case en arrêt boutique.
 
 - **Obtenir** : *Cartouche Pot commun* = Cartouche + [Nid de pie](Pie) (sans forme). Sa case est couleur paille et montre un nid plein de pièces ; le [panneau de la case](#voir-les-infos-du-plateau) dit ce que contient le pot et la mise, ses objets volés tournent autour.
 - **Utiliser** : chaque pion qui **passe** sur la case met une **mise** dans le pot (1 pièce par défaut) ; si son joueur en a moins, il donne tout ce qu'il a, sans dette. Le pion qui **s'arrête** sur la case **remporte tout le pot** (pièces et objets volés), avec une petite fanfare ; le pot repart de son pot de départ.
-- Seulement des **pièces** (la pièce de la partie ; hors partie, la pièce du mod). Les pièces volées par un Piège ne passent jamais par un pot.
+- Les mises sont des **pièces** (la pièce de la partie ; hors partie, la pièce du mod) ; les objets du pot (volés par la Pie voleuse ou mis dans son nid) reviennent aussi au gagnant. Les pièces volées par un Piège ne passent jamais par un pot.
 - **Réglages** (un bouton choisit le nombre réglé) : **Mise** (0 à 100), **Base** = pot de départ et après chaque gain (0 par défaut), **Max** = plafond (0 : aucun ; le pot ne prend pas plus), **Vol** = la *Pie voleuse* : chance en % qu'elle vole aussi un **objet** (jamais des pièces ni des étoiles) au joueur d'un pion qui passe, pour le pot ; et « Le gagnant mise aussi » (non par défaut).
 - Le pot est gardé dans la cartouche, donc dans la tuile : il survit au rechargement du monde, et plusieurs pots sur le plateau sont indépendants. Sur un Point de déclenchement, personne ne s'arrête : le pot grandit sans jamais être gagné (mettez-le sur une tuile).
-- **La pie** : posez un [Nid de pie](Pie) à 6 blocs au plus de la case. La pie vient y vivre, va chercher les mises (une pièce au bec) et apporte le pot au gagnant ; les pièces se voient dans le nid, plus ou moins nombreuses. Sans nid, le pot marche pareil, sans sa gardienne.
+- **La pie** : posez un [Nid de pie](Pie) à 6 blocs au plus de la case. La pie vient y vivre, va chercher les mises (une pièce au bec) et apporte le pot au gagnant. **Le nid est le pot** : chaque pièce ou objet du pot y fait une pièce de plus sur la pile ; des pièces ou objets brillants mis dans le nid (à la main, par un entonnoir) vont au pot, et le gagnant vide le nid. Sans nid, le pot marche pareil, sans sa gardienne.
 
 ### Portail à clé
 
