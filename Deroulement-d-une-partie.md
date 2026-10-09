@@ -126,8 +126,8 @@ Un Party Controller lance la partie, enchaîne les tours et les mini-jeux ; un C
   | | | |
   |---|---|---|
   | lingot de fer | verre | lingot de fer |
-  | pied de champignon | papier | pied de champignon |
-  | lingot de fer | redstone | lingot de fer |
+  | lingot d'or | papier | lingot d'or |
+  | lingot de fer | lingot de fer | lingot de fer |
 - **Utiliser** : posé dans l'arène, il reçoit la Page de son mini-jeu : clic avec la page pour l'installer, accroupi + clic à mains vides pour la reprendre. Une page n'a qu'un contrôleur.
 - Le bloc se tourne vers le joueur qui le pose et montre la page quand il en contient une (une petite feuille sur sa tête).
 - **Lampe** : elle indique où en est son mini-jeu : **rouge** quand personne n'y joue, **orange** pendant la manche d'essai d'une partie, **verte** quand il se joue pour de bon (vraie manche d'une partie, ou jeu hors partie).
