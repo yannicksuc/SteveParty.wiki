@@ -161,7 +161,7 @@ Comme un cheval, mais seul celui qui **l'a vidé** peut l'apprivoiser.
 
 ## Sur le plateau
 
-La [Cartouche Trichaudron](Plateau-et-cases#case-trichaudron) (Cartouche d'inventaire + seau de lave) en fait une case à lots : quand un pion s'y arrête, il surgit du sol dans la vapeur, ses trois têtes plongent dans sa cuve et ressortent chacune avec un lot caché, un dé lent sous ses têtes choisit celle qui donne son lot au joueur, puis il s'enfonce de nouveau dans la vapeur. Celui-là est un acteur de case : invulnérable, immobile, ni monture ni seau, jamais sauvegardé.
+La [Cartouche Trichaudron](Plateau-et-cases#case-trichaudron) (Cartouche d'inventaire + seau de lave) en fait une case à lots, pris dans les coffres liés à la cartouche : quand un pion s'y arrête, il surgit du sol dans la vapeur, ses trois têtes plongent dans sa cuve et ressortent chacune avec un lot caché (retiré du coffre s'il est gagné), un dé lent sous ses têtes choisit celle qui donne son lot au joueur, puis il s'enfonce de nouveau dans la vapeur. Celui-là est un acteur de case : invulnérable, immobile, ni monture ni seau, jamais sauvegardé.
 
 ## Pour vos mini-jeux
 
