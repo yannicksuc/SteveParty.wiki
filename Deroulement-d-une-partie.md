@@ -14,7 +14,7 @@ Un Party Controller lance la partie, enchaîne les tours et les mini-jeux ; un C
 
   | | | |
   |---|---|---|
-  | carte | | torche de redstone |
+  | carte | verre | torche de redstone |
   | lingot d'or | coffre | lingot d'or |
   | lingot de fer | lingot de fer | lingot de fer |
 - **Utiliser** :
