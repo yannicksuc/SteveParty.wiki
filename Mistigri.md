@@ -40,13 +40,27 @@ Le chat enfle alors par à-coups, se hérisse, et devient un Mistigri, dans un n
 
 ### Un chat
 
-- **Fait tomber les objets** : de temps en temps (une à deux minutes entre deux), il va jusqu'à un cadre (à 10 blocs au plus, accroché à 2,5 blocs de haut au plus) et en fait tomber l'objet d'un coup de patte. Il fait aussi tomber un livre d'une **bibliothèque ciselée**.
+- **Fait tomber les objets** : de temps en temps (une à deux minutes entre deux), il va jusqu'à un cadre ou un cadre lumineux (à 10 blocs au plus) et en fait tomber l'objet d'un coup de patte. Cadre **au mur** jusqu'à 3 blocs au-dessus de ses pattes (il se dresse et saute pour les plus hauts), **au sol**, ou **au plafond** à 3 blocs au plus (au besoin il saute d'abord sur un bloc voisin). Le cadre n'est jamais cassé. Il fait aussi tomber un livre d'une **bibliothèque ciselée**.
 
 <img src="media/mistigri-cadre.jpg" width="520" alt="Le Mistigri vient de faire tomber l'émeraude d'un cadre">
 
-- **S'endort sur les coffres** : il saute sur un coffre, un tonneau ou un coffre de l'Ender proche et s'y endort de tout son long, sur le flanc, comme un pacha : l'œil fermé, la respiration lente, il ronronne et une note s'échappe de temps en temps. **Le coffre ne s'ouvre plus** tant qu'il dort dessus, jusqu'à ce qu'on le réveille : du **poisson cru**, un **coup**, ou la main vide de **son maître**.
+<img src="media/mistigri-cadre-haut.jpg" width="520" alt="Le Mistigri saute vers un cadre accroché haut sur un mur">
+
+- **S'endort sur les coffres** : il saute sur un coffre, un tonneau ou un coffre de l'Ender proche et s'y endort de tout son long, couché sur le flanc à plat sur le couvercle, bien au milieu (au milieu des deux moitiés d'un grand coffre), dans la longueur du coffre, comme un pacha : l'œil fermé, la respiration lente, il ronronne et une note s'échappe de temps en temps. **Le coffre ne s'ouvre plus** tant qu'il dort dessus, jusqu'à ce qu'on le réveille : du **poisson cru**, un **coup**, ou la main vide de **son maître**.
 
 <img src="media/mistigri-coffre.jpg" width="520" alt="Le Mistigri endormi de tout son long sur un coffre">
+
+- **Joue avec un gland** : un **gland** lancé ou posé à 12 blocs au plus lui fait tout oublier (même sa colère) : il court dessus et joue avec comme avec une pelote, 30 s à 1 min. Coups de patte qui le font rouler et il lui court après, lancer en l'air, affût puis bond dessus, roulé sur le dos en le tenant entre ses pattes. Il ne le prend jamais : n'importe qui peut le ramasser, et le jeu s'arrête.
+
+<img src="media/mistigri-gland-lancer.jpg" width="520" alt="Le Mistigri lance un gland en l'air">
+
+<img src="media/mistigri-gland-affut.jpg" width="520" alt="Le Mistigri à l'affût devant un gland">
+
+<img src="media/mistigri-gland-dos.jpg" width="520" alt="Le Mistigri roulé sur le dos, joueur">
+
+- **Chat et souris avec les Glandouilles** : il traque une Glandouille à l'affût, bondit, elle s'enfuit apeurée et il la poursuit en jouant, un moment. Il ne lui fait jamais de mal. Jamais avec une Glandouille du plateau ou d'une case, ni avec une Glandouille portée par un joueur.
+
+<img src="media/mistigri-glandouille.jpg" width="520" alt="Le Mistigri bondit sur une Glandouille">
 
 - **Suit en fixant** : un Mistigri sauvage choisit parfois un joueur proche, le suit à quelques blocs et le fixe quand il s'arrête.
 - Il fait sa toilette, s'étire, bâille, fait la sieste en boule, se promène de sa démarche lourde de vieux matou.
