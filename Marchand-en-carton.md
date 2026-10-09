@@ -15,7 +15,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 *Avant / après le piston.*
 
 - Un **piston tourné vers le bas** qui s'étend sur la tête d'un **villageois adulte** (pieds du villageois 2 blocs sous le piston) le transforme en Bloc de villageois. La case de ses pieds doit être vide (air, herbe haute…). Pas avec un bébé.
-- Aussi dans l'onglet créatif du mod. Pas de recette.
+- Aussi dans l'onglet créatif **Fête de Steve : créatures**. Pas de recette.
 - Le bloc tombe comme du sable, se casse à la main en 1,5 s (il supplie) et se ramasse avec son villageois dedans ; un piston collant l'en fait ressortir. Il est vivant : ~70 réactions, voir [Bloc de villageois](Objets-divers#bloc-de-villageois).
 
 **Œuf d'apparition de Marchand en carton** <img src="media/marchand-icone-oeuf.png" width="32" alt="Œuf d'apparition de Marchand en carton">

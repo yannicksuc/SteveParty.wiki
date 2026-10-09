@@ -9,7 +9,7 @@ Un petit wagonnet vivant et grognon, chargé de TNT, comme un bouledogue. Nom an
 | Vie | 12 (6 cœurs) |
 | Où | puits de mine abandonnés (rarement), et très rarement dans les grottes autour ; toujours seul |
 | Butin | 1 à 4 pépites de fer (+1 avec Butin), et sa charge s'il n'est pas allumé |
-| Œuf d'apparition | <img src="media/petaroule-icone-oeuf.png" width="32"> onglet créatif **Fête de Steve** |
+| Œuf d'apparition | <img src="media/petaroule-icone-oeuf.png" width="32"> onglet créatif **Fête de Steve : créatures** |
 
 ## Apparition
 

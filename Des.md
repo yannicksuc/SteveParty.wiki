@@ -17,7 +17,7 @@ On lance un dé sur un mob ou un joueur : il flotte au-dessus de sa tête, tourn
 | **Dé triple** | 3, liés | somme des 3 (3 à 30) |
 | **Dé forgé** | 1 | ses propres faces, voir [Forge à dés](Forge-a-des) |
 
-Empilables par 64. Onglet créatif **Fête de Steve**.
+Empilables par 64. Onglet créatif **Fête de Steve : plateau**.
 
 Dans la main, l'inventaire, un cadre ou au sol, les dés roulent sur eux-mêmes : toutes les secondes environ, chaque dé fait un quart de tour et montre d'autres faces, prises parmi **ses** faces (1 à 10 pour un dé par défaut, les faces gravées pour un dé forgé, avec leurs couleurs : maudites violettes, Pièces, Dette, Échange...). Le Double et le Triple montrent leurs 2 ou 3 dés, légèrement décalés.
 

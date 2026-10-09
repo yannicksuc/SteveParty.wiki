@@ -18,7 +18,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 
 1. Installer Fabric Loader pour Minecraft 1.21.1.
 2. Déposer dans `mods/` : Fabric API, GeckoLib et le `.jar` de SteveParty (`./gradlew build` → `build/libs/steveparty-0.1-SNAPSHOT.jar`, voir [[Développement|Developpement]]).
-3. Lancer le profil Fabric. Tous les objets sont dans l'onglet créatif **Fête de Steve**.
+3. Lancer le profil Fabric. Les objets sont rangés dans quatre onglets créatifs : **Fête de Steve : plateau** (Contrôleur de fête, cartes de partie, cases, cartouches, pions, boutique, Pièces et Étoiles, dés et Forge à dés, bonus), **Fête de Steve : mini-jeux** (Contrôleur de mini-jeu, pages, tuyaux, mâts, podiums, gadgets), **Fête de Steve : créatures** (les œufs d'apparition, chacun suivi de ce qui va avec la créature) et **Fête de Steve : construction** (pochoirs, panneaux, plastique, blocs polis ; la bibliothèque complète des pochoirs ferme l'onglet).
 
 **Lire une infobulle.** Toutes les infobulles du mod suivent le même ordre : sous le nom, les **étiquettes** (`[Cartouche]`, `[Bonus]`, `[Consommé]`…, une couleur par étiquette) ; puis l'**état** de cet exemplaire (contenu, réglages, signataire…) ; puis une phrase qui dit à quoi il sert. Maintenez **Maj** pour la suite : **Utilisation** (chaque contrôle en `[Touche] action`, avec vos touches), **Fabrication** et **Bon à savoir**.
 
