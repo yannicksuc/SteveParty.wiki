@@ -49,6 +49,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | [Fumerolle](Fumerolle) | La tortue du Nether à trois têtes et citerne de lave : elle pompe la lave, crache de la vapeur brûlante, s'apprivoise à la crème de magma et se monte à trois. |
 | [Glandouille](Glandouille) | Le gland grognon des forêts : il charge et bouscule sans blesser, s'empile en tours, se fait écraser (« pouic »). |
 | [Mistigri](Mistigri) | Le gros chat noir de la malchance : né d'un chat noir et d'un dé tombé sur 1, il porte malheur à qui croise son chemin, fait tomber les objets, dort sur les coffres ; sa case rend des sentences. |
+| [Pie](Pie) | La gardienne du Pot commun : elle vit sur son nid près de la case, va chercher les mises et apporte le pot au gagnant. |
 | [Pétaroule](Petaroule) | Le wagonnet vivant des mines, chargé de TNT ou de fusées : rails, et patate chaude au briquet. |
 | [Mula](Mula) | La petite créature d'étoile volante : nourriture, croissance, étoile filante, renaissance. |
 | [Mula et Forge](Mula-et-Forge) | La forge à dés devient la maison des Mulas proches, qui dansent autour. |

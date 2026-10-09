@@ -18,6 +18,7 @@
 - [[Fumerolle|Fumerolle]]
 - [[Glandouille|Glandouille]]
 - [[Mistigri|Mistigri]]
+- [[Pie|Pie]]
 - [[Pétaroule|Petaroule]]
 - [[Mula|Mula]]
   - [[Mula et Forge|Mula-et-Forge]]

@@ -115,6 +115,10 @@ Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer
 | Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une autre case Téléportation de son réseau | violet (réseau : violet, vert, orange ou bleu) |
 | Cartouche d'inventaire | Cartouche + coffre (sans forme) | donne ou prend des objets | bleu #1566E0 (bonus) / rouge #D42A2A (malus) / orange #FF9A1F (rien) |
 | Cartouche Glandouille | Cartouche + [gland](Glandouille#glands) (sans forme) | une tour de Glandouilles pousse le pion en avant ou en arrière (−5 par défaut), une Glandouille tombe par pion rencontré (voir [[Glandouille|Glandouille#sur-le-plateau]]) | brun #9A5A2A |
+| Cartouche Obstacle à seuil | Cartouche + barreaux de fer (sans forme) | le pion ne passe que si son lancer remplit la condition, sinon il s'arrête ici (voir [Obstacle à seuil](#obstacle-à-seuil)) | bleu acier #6F8FAF |
+| Cartouche Pot commun | Cartouche + [Nid de pie](Pie) (sans forme) | les pions qui passent misent, celui qui s'arrête gagne le pot (voir [Pot commun](#pot-commun)) | paille #C0A060 |
+| Cartouche Portail à clé | Cartouche + Clé de portail (sans forme) | des portails ferment des sorties, une Clé de portail les ouvre (voir [Portail à clé](#portail-à-clé)) | turquoise #109090 |
+| Cartouche Piège | Cartouche + Piège (sans forme) | les joueurs y posent leurs Pièges, les autres les déclenchent (voir [Piège](#piège)) | vert mousse #407010 |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 
@@ -130,6 +134,10 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 | Avancer / Reculer | sens et nombre de cases |
 | Boutique | achats par arrêt et marchand |
 | Inventaire | objets donnés ou pris (molette pour la quantité), coffre lié, mode |
+| Obstacle à seuil | testé (total, double, triple), comparaison, valeur |
+| Pot commun | mise, pot de départ, plafond, pie voleuse (%), le gagnant mise aussi |
+| Portail à clé | sorties verrouillées, options sans clé, tours où il reste ouvert |
+| Piège | effet, pièces ou cases, remplacement d'un piège posé |
 | Stop, Rejouer, Simple, Départ | description et couleur de la case |
 
 Accroupi + molette et les teintures sur la case marchent toujours.
@@ -221,6 +229,59 @@ Transforme une case en arrêt boutique.
   <img src="media/plateau-couleurs-cases.jpg" width="480" alt="Raccourci de tuiles rouges (cartouches d'inventaire négatives) au milieu d'une boucle">
 - **Astuces** : bleu = case « bonne », rouge = « mauvaise », orange = neutre. Ces couleurs forment les équipes des mini-jeux (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
 
+### Obstacle à seuil
+
+<img src="media/plateau-obstacle-seuil.png" width="480" alt="Un pion arrêté sur un obstacle « 7 ou plus » après un lancer de 3">
+
+- **Obtenir** : *Cartouche Obstacle à seuil* = Cartouche + barreaux de fer (sans forme). Sa case est bleu acier et montre une barrière rayée ; la condition flotte au-dessus de la case, toujours visible (« 7 ou plus », « DOUBLE »…), aussi sur un Point de déclenchement.
+- **Utiliser** : un mur sur le chemin. Un pion qui **arrive** sur la case pendant son déplacement, avec des pas restants, ne passe que si **le lancer de ce déplacement** remplit la condition : le total des dés, modules et bonus compris (ce n'est pas le nombre de pas restants). Sinon il **s'arrête ici** : ses pas restants sont perdus, son de choc, barrière, « ⛔ … est arrêté par l'obstacle (7 ou plus, lancer de 3) », et il atterrit sur la case (aussi sur un Point de déclenchement). S'il passe : carillon et il continue.
+- C'est un mur : sur une Tuile aussi, le test se fait **au passage** (exception à la règle « une Tuile agit à l'arrivée »). Un pion dont le lancer se termine pile sur l'obstacle s'y arrête sans test.
+- **Au tour suivant**, le pion bloqué repart normalement, sans retester l'obstacle où il se trouve.
+- Un pion qui recule (case Reculer, module Inversé) n'est jamais arrêté. Le module de dé **Passe-partout** n'ouvre pas les obstacles (il ignore seulement les cases Stop).
+- **Réglages** : ce qui est testé (**Total** du lancer, **Double** : deux dés montrent le même nombre, **Triple** : trois dés), la comparaison du total (≥ par défaut, ≤, >, <, =) et la valeur (1 à 30, 7 par défaut). Un lancer à un seul dé ne fait jamais de double.
+- **Routeur** : niveau 15 quand un pion franchit l'obstacle, rien quand il est arrêté.
+- `/move_token <nom> <n>` compte comme un lancer d'un dé montrant n.
+
+### Pot commun
+
+<img src="media/plateau-pot-commun.png" width="480" alt="Une case Pot commun « Pot : 6 », son nid et sa pie">
+
+- **Obtenir** : *Cartouche Pot commun* = Cartouche + [Nid de pie](Pie) (sans forme). Sa case est couleur paille et montre un nid plein de pièces ; le contenu du pot flotte au-dessus (« Pot : 6 »).
+- **Utiliser** : chaque pion qui **passe** sur la case met une **mise** dans le pot (1 pièce par défaut) ; si son joueur en a moins, il donne tout ce qu'il a, sans dette. Le pion qui **s'arrête** sur la case **remporte tout le pot** (pièces et objets volés), avec une petite fanfare ; le pot repart de son pot de départ.
+- Seulement des **pièces** (la pièce de la partie ; hors partie, la pièce du mod). Les pièces volées par un Piège ne passent jamais par un pot.
+- **Réglages** (un bouton choisit le nombre réglé) : **Mise** (0 à 100), **Base** = pot de départ et après chaque gain (0 par défaut), **Max** = plafond (0 : aucun ; le pot ne prend pas plus), **Vol** = la *Pie voleuse* : chance en % qu'elle vole aussi un **objet** (jamais des pièces ni des étoiles) au joueur d'un pion qui passe, pour le pot ; et « Le gagnant mise aussi » (non par défaut).
+- Le pot est gardé dans la cartouche, donc dans la tuile : il survit au rechargement du monde, et plusieurs pots sur le plateau sont indépendants. Sur un Point de déclenchement, personne ne s'arrête : le pot grandit sans jamais être gagné (mettez-le sur une tuile).
+- **La pie** : posez un [Nid de pie](Pie) à 6 blocs au plus de la case. La pie vient y vivre, va chercher les mises (une pièce au bec) et apporte le pot au gagnant ; les pièces se voient dans le nid, plus ou moins nombreuses. Sans nid, le pot marche pareil, sans sa gardienne.
+
+### Portail à clé
+
+<img src="media/plateau-portail-a-cle.png" width="400" alt="Un portail turquoise sur la sortie d'une case Portail à clé"> <img src="media/plateau-portail-a-cle-choix.png" width="400" alt="« Un portail arrête Rouge » : Utiliser la Clé de portail / Garder la clé">
+
+- **Obtenir** : *Cartouche Portail à clé* = Cartouche + Clé de portail (sans forme). *Clé de portail* = lingot d'or + éclat d'améthyste (sans forme) ; elle se trouve aussi en boutique, en récompense de mini-jeu, dans un pot, sur une case Inventaire, comme n'importe quel objet.
+- Sa case est turquoise (une clé dans un portail). Sur chaque **sortie verrouillée** (vers une destination de la cartouche), un **portail** se dresse au bord de la case : un cadre et un voile qui ondule, dans la couleur de la cartouche (une teinture la change). Marche dans une Tuile comme dans un Point de déclenchement.
+- **Utiliser** : un pion qui quitte la case par une sortie verrouillée, portail fermé, a besoin d'une **Clé de portail** (ou d'un objet du tag `steveparty:gate_keys`, qu'un datapack peut compléter) :
+  - **à un embranchement**, les flèches montrent tous les chemins ; choisir le chemin verrouillé affiche « Ce portail demande une Clé de portail » et un choix ; sans clé, ce chemin est refusé (« Prendre un autre chemin ») ;
+  - **si le seul chemin est verrouillé**, le pion s'arrête devant le portail et son joueur choisit ;
+  - **avec une clé** : « Utiliser la Clé de portail » (consommée, le portail s'ouvre en son et en particules, le pion continue avec ses pas restants) ou « Garder la clé » (comme sans clé) ;
+  - **sans clé** : « Attendre sur place » (pas restants perdus, toujours proposé), « Refaire le déplacement » (le pion revient sur sa case de départ du tour et refait son déplacement avec le même lancer, ce qui permet de prendre un autre chemin ; une fois par déplacement), « Retourner au départ » (la case Départ de son joueur, sinon la plus proche ; sans perte de pièces).
+  - Sans réponse, la clé est gardée et le pion attend. Un pion sans joueur attend.
+- **Réglages** : la sortie réglée (**N**, **E**, **S**, **O**) et si elle est **libre** ou **verrouillée** (toutes verrouillées par défaut), ce qui est proposé sans clé en plus d'attendre (**Non**, **Rej.** refaire, **Dép.** départ, **Tout** par défaut), et « Ouvert » : le nombre de tours de la partie pendant lesquels le portail reste ouvert après une clé (0 : il se referme derrière le pion ; 10 : pour toujours, un raccourci débloqué pour tout le monde).
+- Le module de dé **Passe-partout** n'ouvre pas les portails.
+- **Routeur** : niveau 15 à l'arrêt sur la case quand le portail est ouvert, 10 quand il est fermé.
+
+### Piège
+
+<img src="media/plateau-piege.png" width="480" alt="Deux cases Piège, l'une avec un piège rouge posé">
+
+- **Obtenir** : *Cartouche Piège* = Cartouche + Piège (sans forme). *Piège* = crochet de fil de déclenchement + lingot de fer (sans forme) ; il se trouve aussi en boutique, en récompense de mini-jeu, dans un pot, sur une case Inventaire.
+- Sa case est vert mousse (des mâchoires ouvertes). Un piège posé se voit : une plaque à la couleur de son poseur, entourée de mâchoires de fer.
+- **Poser** : pendant une partie, un pion qui s'arrête sur une case Piège, son joueur ayant un Piège, propose « Poser un Piège ici ? » ; oui : le Piège est consommé et posé. Seulement sur la case où s'arrête **son propre pion**. Le tour attend la réponse (15 s).
+- **Déclencher** : le prochain pion d'un **autre joueur** qui s'**arrête** sur la case déclenche le piège, au profit du poseur, puis le piège disparaît (arrivée malus, « ✖ … tombe dans un piège ! ») : **vol de N pièces** (5 par défaut ; au plus ce que le joueur a), **recul de N cases** (3 par défaut, par le chemin d'où il vient), **perte du prochain tour**, ou **vol d'un objet** (jamais des pièces ni des étoiles), selon la cartouche. Un Cadenas désarme le piège.
+- Le poseur ne déclenche jamais son propre piège, ni ses autres pions (pas d'équipes sur le plateau : les pions d'un joueur sont son équipe). Passer sur la case ne fait rien. Un vol attend que le poseur et la victime soient connectés.
+- **Un seul piège par case** : en poser un sur une case piégée est refusé, sauf si la cartouche dit « Remplace un piège posé ».
+- **Réglages** : l'effet (**Pièce**, **Recul**, **Tour**, **Obj.**), le nombre de pièces ou de cases (1 à 20), le remplacement.
+- **Routeur** : niveau malus (13) quand un piège s'est déclenché.
+
 ## REI (Roughly Enough Items)
 
 Facultatif : le mod fonctionne sans. Si [REI](https://modrinth.com/mod/rei) est installé, Steve Party y ajoute toutes ses tuiles :
@@ -264,6 +325,8 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
   | 5 | arrêt Boutique (tuile boutique, ou pion retenu par un point de déclenchement boutique) |
   | 1 | un pion passe |
   | 0 | rien |
+
+  Tous les niveaux sont pris : les nouvelles cases réutilisent ceux qui leur ressemblent. Obstacle à seuil : **15** quand un pion le franchit, rien quand il est arrêté. Portail à clé : **15** portail ouvert, **10** portail fermé. Piège : **13** (malus) quand un piège se déclenche. Pot commun : **14** (bonus).
 
   L'info-bulle et l'écran du routeur rappellent ce tableau. La sortie du comparateur n'alimente pas le routeur : menez-la ailleurs.
 - **Astuces** : un seul levier change tout un plateau à distance ; un comparateur + des lampes ou un piston réagissent à ce qui se passe sur le plateau.
