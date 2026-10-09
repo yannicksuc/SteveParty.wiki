@@ -159,6 +159,10 @@ Comme un cheval, mais seul celui qui **l'a vidé** peut l'apprivoiser.
 - Sa lave se répand : jets de lave et grosse fumée. Avec la règle **mobGriefing** active, il pose une source de lave par tranche de 9 seaux, au plus 3, là où il meurt (seulement dans l'air ou des blocs remplaçables).
 - Il lâche sa selle et 0 à 2 crèmes de magma.
 
+## Sur le plateau
+
+La [Cartouche Trichaudron](Plateau-et-cases#case-trichaudron) (Cartouche d'inventaire + seau de lave) en fait une case à lots : quand un pion s'y arrête, il surgit du sol dans la vapeur, ses trois têtes plongent dans sa cuve et ressortent chacune avec un lot caché, un dé lent sous ses têtes choisit celle qui donne son lot au joueur, puis il s'enfonce de nouveau dans la vapeur. Celui-là est un acteur de case : invulnérable, immobile, ni monture ni seau, jamais sauvegardé.
+
 ## Pour vos mini-jeux
 
 Pas de mini-jeu tout fait : ses mécaniques sont des briques. Joutes de souffle et de boucliers dans une arène de lave, courses à trois cavaliers par tortue (il faut s'accorder pour aller vite), escalade de falaises au saut propulsé, défense d'une tourelle à trois têtes…
