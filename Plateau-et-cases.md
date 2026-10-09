@@ -231,7 +231,7 @@ Transforme une case en arrêt boutique.
 
 <img src="media/plateau-obstacle-seuil.png" width="480" alt="Un pion arrêté sur un obstacle « 7 ou plus » après un lancer de 3">
 
-- **Obtenir** : *Cartouche Obstacle à seuil* = Cartouche + barreaux de fer (sans forme). Sa case est bleu acier et montre une barrière rayée ; la condition flotte au-dessus de la case, toujours visible (« 7 ou plus », « DOUBLE »…), aussi sur un Point de déclenchement.
+- **Obtenir** : *Cartouche Obstacle à seuil* = Cartouche + barreaux de fer (sans forme). Sa case est bleu acier et montre une barrière rayée ; sa condition (« 7 ou plus », « DOUBLE »…) est dans le [panneau de la case](#voir-les-infos-du-plateau), aussi sur un Point de déclenchement.
 - **Utiliser** : un mur sur le chemin. Un pion qui **arrive** sur la case pendant son déplacement, avec des pas restants, ne passe que si **le lancer de ce déplacement** remplit la condition : le total des dés, modules et bonus compris (ce n'est pas le nombre de pas restants). Sinon il **s'arrête ici** : ses pas restants sont perdus, son de choc, barrière, « ⛔ … est arrêté par l'obstacle (7 ou plus, lancer de 3) », et il atterrit sur la case (aussi sur un Point de déclenchement). S'il passe : carillon et il continue.
 - C'est un mur : sur une Tuile aussi, le test se fait **au passage** (exception à la règle « une Tuile agit à l'arrivée »). Un pion dont le lancer se termine pile sur l'obstacle s'y arrête sans test.
 - **Au tour suivant**, le pion bloqué repart normalement, sans retester l'obstacle où il se trouve.
@@ -242,9 +242,9 @@ Transforme une case en arrêt boutique.
 
 ### Pot commun
 
-<img src="media/plateau-pot-commun.png" width="480" alt="Une case Pot commun « Pot : 6 », son nid et sa pie">
+<img src="media/plateau-pot-commun-infos.png" width="480" alt="Une case Pot commun visée : sa cagnotte et sa mise, les objets volés qui tournent autour">
 
-- **Obtenir** : *Cartouche Pot commun* = Cartouche + [Nid de pie](Pie) (sans forme). Sa case est couleur paille et montre un nid plein de pièces ; le contenu du pot flotte au-dessus (« Pot : 6 »).
+- **Obtenir** : *Cartouche Pot commun* = Cartouche + [Nid de pie](Pie) (sans forme). Sa case est couleur paille et montre un nid plein de pièces ; le [panneau de la case](#voir-les-infos-du-plateau) dit ce que contient le pot et la mise, ses objets volés tournent autour.
 - **Utiliser** : chaque pion qui **passe** sur la case met une **mise** dans le pot (1 pièce par défaut) ; si son joueur en a moins, il donne tout ce qu'il a, sans dette. Le pion qui **s'arrête** sur la case **remporte tout le pot** (pièces et objets volés), avec une petite fanfare ; le pot repart de son pot de départ.
 - Seulement des **pièces** (la pièce de la partie ; hors partie, la pièce du mod). Les pièces volées par un Piège ne passent jamais par un pot.
 - **Réglages** (un bouton choisit le nombre réglé) : **Mise** (0 à 100), **Base** = pot de départ et après chaque gain (0 par défaut), **Max** = plafond (0 : aucun ; le pot ne prend pas plus), **Vol** = la *Pie voleuse* : chance en % qu'elle vole aussi un **objet** (jamais des pièces ni des étoiles) au joueur d'un pion qui passe, pour le pot ; et « Le gagnant mise aussi » (non par défaut).
@@ -277,7 +277,7 @@ Le Piège est un bonus (power-up) : il ne demande aucune cartouche, il se pose s
 - **Vierge**, il vole **10 pièces**. **Accroupi + clic droit** ouvre son réglage, comme un livre et une plume : ce qu'il fait (**vol de N pièces**, 1 à 30 ; **recul de N cases**, 1 à 10 ; **perte du prochain tour** ; **vol d'un objet**), puis **Signer** : il fait cela pour de bon, ne se règle plus, et son infobulle montre « Signé par … : » suivi de son effet.
 - **S'empile** avec les Pièges identiques (deux vierges, ou deux signés pareil : même effet, même nombre, même signataire). **Copie** à la table de craft, comme un livre écrit : un Piège signé + des Pièges vierges (sans forme) donnent autant de copies signées ; le signé reste dans la grille.
 - **Poser** : pendant son tour, avant le lancer (un bonus par tour), clic droit : le piège se pose sur la case où **son propre Pion** s'est arrêté. Tout le monde est prévenu, avec son effet. **Un seul piège par case** : sur une case piégée, il est refusé et gardé.
-- **Visible de tous** : des mâchoires à la couleur du poseur entourent la case, à sa taille et dans son sens (petite, standard ou grande tuile, tournée de 45°, abaissée ou en pente ; petites mâchoires autour d'un point de passage), et une icône flotte au-dessus : une pièce barrée, une flèche de recul, un sablier, une main qui attrape.
+- **Visible de tous** : des mâchoires à la couleur du poseur entourent la case, à sa taille et dans son sens (petite, standard ou grande tuile, tournée de 45°, abaissée ou en pente ; petites mâchoires autour d'un point de passage), et une icône flotte au-dessus : une pièce barrée, une flèche de recul, un sablier, une main qui attrape. Le [panneau de la case](#voir-les-infos-du-plateau) dit son effet et qui l'a posé.
 
 <img src="media/plateau-piege-45.png" width="360" alt="Les mâchoires d'un piège autour d'une tuile tournée de 45°">
 
@@ -388,6 +388,22 @@ Pinceau en main, son **HUD** se place juste au-dessus de la barre d'objets, à l
 - **Diagnostic** : clic de Clé sur le [[Contrôleur de fête|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases d'inventaire sans coffre, cases boutique sans marchand, cases Téléportation seules de leur réseau, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
 
 <img src="media/plateau-diagnostic.jpg" width="660" alt="Diagnostic du plateau dans le chat">
+
+## Voir les infos du plateau
+
+Trois couches, chacune à sa place ; une couche ne répète pas celle du dessous, elle s'empile au-dessus.
+
+<img src="media/plateau-infos-case.png" width="420" alt="Case visée (un pion dessus) : son panneau au-dessus du nom du pion, ses objets qui tournent autour"> <img src="media/plateau-infos-destination.png" width="420" alt="À un embranchement : le bout de chaque chemin sur une plaque dorée">
+
+| Couche | Quand | Ce qui s'affiche |
+|---|---|---|
+| **Jeu** (tout le monde, rien en main) | vous **visez une case** (jusqu'à 16 blocs ; viser un pion, c'est viser sa case) ; la case où **votre pion va s'arrêter** pendant son déplacement, et à un embranchement le bout de chaque chemin (plaque dorée) | le **panneau de la case** : son rôle et l'essentiel (ce qu'elle donne ou prend et ce qu'il en reste au coffre, la cagnotte et la mise du pot, la condition du seuil, portail ouvert ou fermé, le piège posé et par qui, les sentences de Mistigri, le prix de l'étoile…), au-dessus du plus haut pion ; ses **objets tournent en anneau** autour de la case (+ donné, − pris). Visée de 16 à 32 blocs : le même panneau sous le viseur |
+| **Construction** (pinceau, clé, cartouche en main) | tant que l'outil est en main | ce que l'outil construit : vue du plateau (pinceau), destinations encadrées, coffres numérotés (cartouche d'inventaire), HUD de l'outil. Le panneau de jeu se pose au-dessus des plaques |
+| **Explorateur** (casque d'explorateur porté, lampe allumée, touche G) | toujours | la vue du plateau, les détails de construction des cases proches, **et le panneau de toutes les cases à moins de 8 blocs** (titre et première ligne ; la case visée en entier) |
+
+<img src="media/plateau-infos-pinceau.png" width="280" alt="Pinceau en main : le panneau au-dessus des plaques de la vue du plateau"> <img src="media/plateau-infos-casque.png" width="280" alt="Casque porté : détails de construction, panneau de la case visée et des cases proches"> <img src="media/plateau-infos-loin.png" width="280" alt="Case visée de loin : le panneau sous le viseur">
+
+Sans casque, on ne voit jamais toutes les cases à la fois. Les mâchoires et l'icône d'un piège, les portails, l'étoile disent *qu'il y a* quelque chose ; le panneau dit *quoi*.
 
 ## Clé
 
