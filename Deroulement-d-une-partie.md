@@ -14,9 +14,9 @@ Un Party Controller lance la partie, enchaîne les tours et les mini-jeux ; un C
 
   | | | |
   |---|---|---|
-  | carte | verre teinté | torche de redstone |
-  | pied de champignon | fabricateur | pied de champignon |
-  | lingot de fer | redstone | lingot de fer |
+  | carte | | torche de redstone |
+  | lingot d'or | coffre | lingot d'or |
+  | lingot de fer | lingot de fer | lingot de fer |
 - **Utiliser** :
   - **Clic droit** : ouvre son tableau de bord à cinq onglets, qui tient en entier même avec une grande échelle d'interface. Chaque page a un « i » jaune en haut à droite : le survoler explique à quoi elle sert ; survoler un emplacement ou un bouton dit ce qu'il fait. Un « ! » sur un onglet signale ce qui manque (plateau, pions, catalogue) ; survoler l'onglet dit quoi.
     - **État** : liste ce qu'il faut pour lancer une partie (cliquer une ligne mène à l'onglet qui la règle ; « Lancer la partie » ne s'active que lorsque tout est prêt), puis la suit : le tour, l'étape, ce qui se passe et le joueur en tête, avec une **frise des étapes** : l'étape en cours en doré, les suivantes dans l'ordre (la tête du joueur dont ce sera le tour, les mini-jeux, les évènements), avec le numéro de chaque tour ; la molette la fait défiler. À la fin, le podium et « Nouvelle partie ».
