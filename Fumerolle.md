@@ -32,7 +32,7 @@ Une tortue énorme et lente du Nether, à **trois têtes** au bout de longs cous
 
 ## Son caractère
 
-- **Neutre et territoriale** : elle se défend contre qui la frappe (joueur ou monstre), et un joueur qui s'approche à **12 blocs** ou moins de sa carapace (du bord de son corps, pas de son centre) la fâche pour 30 s. Elle se calme quand on s'éloigne.
+- **Neutre** : elle laisse les joueurs tranquilles, même tout près, tant qu'on ne la **provoque** pas : la frapper (projectiles compris), lui **prendre de la lave** au seau quand elle est sauvage, ou **lui monter dessus** quand elle est sauvage. Elle se fâche alors **contre ce joueur seulement**, pour 30 s, et se calme une fois ce temps passé si on s'est éloigné (16 blocs de sa carapace). Les monstres qui la frappent, elle les combat aussi. Son maître et les joueurs à qui ses trois têtes font confiance ne la fâchent jamais.
 - **Lente** et lourde : elle marche lentement, se retourne lentement (elle pivote sur place avant de repartir), ses têtes bougent posément ; seuls ses cous qui visent sont vifs.
 
 ### Le souffle thermique
@@ -44,7 +44,7 @@ Chaque tête est une tourelle : elle vise une cible jusqu'à **30 blocs** qu'ell
 3. **Un peu moins d'une demi-seconde avant le tir, la visée se fige** là où était la cible : un pas de côté à ce moment-là, et le jet vous rate.
 4. Le cou se détend et le jet de vapeur part en ligne droite vers ce point figé (il ne vous suit pas), épais (1,5 bloc de rayon), et s'arrête au premier bloc plein.
 
-- **Sauvage, une seule tête tire à la fois**, chacune son tour. Les têtes se partagent les ennemis présents (sa cible, celui qui l'a frappée, les joueurs de son territoire), ou visent toutes le même. Elles se reposent ensemble 4 à 6 s entre deux jets : trois têtes ne tirent pas plus souvent qu'une.
+- **Sauvage, une seule tête tire à la fois**, chacune son tour. Les têtes se partagent les ennemis présents (sa cible, celui qui l'a frappée, les joueurs qui l'ont provoquée), ou visent toutes le même. Elles se reposent ensemble 4 à 6 s entre deux jets : trois têtes ne tirent pas plus souvent qu'une.
 - **Chaque jet coûte 1 seau.** Citerne vide, une tête ne fait plus qu'une **bouffée** faible : 6 blocs, 1 cœur, sans feu, une petite poussée. Elle part alors pomper si de la lave est proche.
 
 **Les dégâts**
@@ -63,18 +63,18 @@ Chaque tête est une tourelle : elle vise une cible jusqu'à **30 blocs** qu'ell
 
 <img src="media/fumerolle-apprivoisee.jpg" width="560" alt="Les trois têtes de la Fumerolle apprivoisée, entourées de cœurs">
 
-1. **Videz sa citerne** avec des seaux vides. À 0 seau, elle devient **apprivoisable** : elle soupire et ses têtes boudent un instant.
+1. **Videz sa citerne** avec des seaux vides. Chaque seau pris la fâche contre vous : attendez-vous à ses jets (une crème de magma par tête d'abord les calme). À 0 seau, elle devient **apprivoisable** : elle soupire et ses têtes boudent un instant.
 2. **Donnez une crème de magma à chacune de ses trois têtes** : clic droit en **visant la tête**. Les têtes sont loin de la coque : on les atteint jusqu'à 12 blocs.
 3. Les trois têtes nourries par **le même joueur** : elle est apprivoisée, ce joueur est son maître (cœurs, les trois têtes se trémoussent).
 
 - **Une tête nourrie fait confiance** à ce joueur : elle ne le vise plus jamais, même si les autres têtes l'attaquent encore. Cela marche aussi avant de vider la citerne, pour calmer les têtes une par une.
-- Apprivoisée, elle ne se fâche plus contre les joueurs qui approchent, ne vise jamais son maître et ne disparaît plus. Une crème de magma la **soigne** (5 cœurs).
+- Apprivoisée, prendre sa lave ou la monter ne la fâche plus ; elle ne vise jamais son maître et ne disparaît plus. Une crème de magma la **soigne** (5 cœurs).
 
 ## Monter dessus
 
 ### Sauvage : le rodéo
 
-Comme un cheval, une Fumerolle sauvage **laisse monter** (clic droit main vide). Après quelques secondes, ses têtes s'agitent et se tournent vers vous, de petites bouffées s'échappent, puis **une tête se retourne et vous asperge** : vous êtes éjecté haut et en arrière, avec 2 s de feu (sauf Résistance au feu). Un bouclier levé vers la tête évite l'éjection et le feu, mais vous descendez quand même. Cela ne l'apprivoise pas.
+Comme un cheval, une Fumerolle sauvage **laisse monter** (clic droit main vide). Après quelques secondes, ses têtes s'agitent et se tournent vers vous, de petites bouffées s'échappent, puis **une tête se retourne et vous asperge** : vous êtes éjecté haut et en arrière, avec 2 s de feu (sauf Résistance au feu). Un bouclier levé vers la tête évite l'éjection et le feu, mais vous descendez quand même. Cela ne l'apprivoise pas, et la fâche contre vous.
 
 ### Apprivoisée : la selle
 
@@ -119,7 +119,7 @@ Comme un cheval, une Fumerolle sauvage **laisse monter** (clic droit main vide).
 
 <img src="media/fumerolle-lave.jpg" width="560" alt="La Fumerolle nage dans un lac de lave, la citerne hors de la lave">
 
-- Dans une lave assez profonde, elle **flotte**, la citerne hors de la lave, et **nage**. Sauvage, elle y passe sans détour ; montée, on la pilote aussi en nageant, un peu moins vite.
+- Dans une lave assez profonde, elle **flotte** à 2 blocs de profondeur, la citerne hors de la lave, et **nage**. Debout dans une lave peu profonde, elle s'y enfonce d'un demi-bloc. Sauvage, elle y passe sans détour ; montée, on la pilote aussi en nageant, un peu moins vite.
 - En sortant d'un lac, elle **s'ébroue** : la carapace tremble et la lave dégoutte.
 
 ## Ses petites manies
