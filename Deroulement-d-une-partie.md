@@ -115,7 +115,7 @@ Un Contrôleur de fête lance la partie, enchaîne les tours et les mini-jeux ; 
   | Description | but, règles, astuces. Elle s'écrit comme dans un traitement de texte : sélectionne du texte puis clique sur G, I ou une couleur de la palette (ou Ctrl+B / Ctrl+I) ; ce que tu tapes ensuite prend le même style, et le compteur indique les caractères affichés, **400** au maximum. |
   | Image | bouton « Choisir une image… » ou fichier PNG / JPEG déposé sur la fenêtre ; réduite à 640 × 360 au plus |
 - Le contenu est gardé par le serveur. L'image apparaît dans l'infobulle de la page (inventaire, catalogue, Contrôleur de fête) et sur une grande carte à l'écran quand le mini-jeu est tiré, avec le compte à rebours, jusqu'au départ.
-- **Copies liées** : bouton « Copier » (contre une feuille de papier), ou page + papier à l'établi → une copie liée (« Copie liée » dans l'infobulle) ; modifier une copie les modifie toutes. « Délier » en fait une page à part, avec le même contenu.
+- **Copies liées** : bouton « Copier » (contre une feuille de papier), ou page + papier à l'établi → une copie liée (étiquette « [Copie liée] » dans l'infobulle) ; modifier une copie les modifie toutes. « Délier » en fait une page à part, avec le même contenu.
 - Il faut pouvoir construire pour écrire sur une page (lecture seule en aventure et en spectateur). Les images sont enregistrées avec le nom de qui les a envoyées.
 - **Astuces** : la roulette ne tire que les pages dont un format convient aux équipes du moment et qui ont les tuyaux qu'il faut.
 

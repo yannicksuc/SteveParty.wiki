@@ -25,7 +25,7 @@ Petite créature d'étoile volante. Elle mange la nourriture de sa couleur, gros
 
 ## Nourrir
 
-Une Mula mange **uniquement ce qui est de sa couleur ET comestible**. L'infobulle des objets indique « Nourriture de Mula : <couleur> ».
+Une Mula mange **uniquement ce qui est de sa couleur ET comestible**. Son infobulle porte l'étiquette « [Nourriture de Mula : <couleur>] », sous le nom.
 
 | Couleur | Nourriture (points = nutrition vanilla) | Graines (2 pts chacune) |
 |---|---|---|

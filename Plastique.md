@@ -124,7 +124,7 @@ L'Interrupteur sauteur (Hop Switch) fait **disparaître / apparaître** des bloc
 - **Redstone** : entrée : un signal qui s'allume le déclenche. Sortie : comparateur = 15 tant qu'il est enfoncé, 0 sinon. Il n'émet pas de courant direct.
 - **Astuces** : posé sur de la **laine**, le clic de l'interrupteur est silencieux. Une plateforme de plastique en mode Disparaître fait un piège ; en mode Apparaître, un pont temporaire.
 
-**Blocs basculants** (infobulle « ⇄ Basculable ») :
+**Blocs basculants** (étiquette « [Basculable] » sous le nom) :
 
 - Par défaut : tout le plastique (blocs, plots, barrières, dalles, escaliers, murets). Le panneau routier ne l'est **pas** (il a une entité de bloc).
 - Un bloc éteint est invisible, sans collision, avec une toute petite zone de sélection au centre. Il garde son état exact. Le miner prend le même temps que l'original et donne les mêmes objets (rien sans le bon outil). Les pistons et les explosions ne le touchent pas, et l'eau ne le remplit pas.
