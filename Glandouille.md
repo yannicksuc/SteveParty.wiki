@@ -44,7 +44,7 @@ Tous mesurent 60 % de leur modèle : des petites choses.
 - **Spontanées** : deux Glandouilles calmes qui se croisent grimpent l'un sur l'autre, jusqu'à **5**.
 - Seul celui du bas réfléchit : la tour marche, **vacille** et charge avec lui. Elle ne **s'écroule** que s'il charge dans un mur : tout le monde tombe en éventail, sonné.
 - **Pichenette** : frappe un Glandouille au milieu d'une tour, il part comme un missile, seul. Ceux du dessus sautent et retombent sur celui du dessous. Un Glandouille projeté qui touche une autre tour (ou un Glandouille seul) **atterrit dessus**.
-- **Le porter** : clic droit main vide sur l'un d'eux, tu le portes devant toi avec tous ceux du dessus. Clic droit main vide sur une autre tour : ils s'empilent dessus ; sur un bloc : tu les poses. **Clic gauche** : lance celui du bas. Frappé pendant que tu portes, tu les lâches.
+- **Le porter** : clic droit main vide sur l'un d'eux, tu le tiens dans ta main principale (comme un objet), avec tous ceux du dessus. Tu te déconnectes en le portant : tu le retrouves en main en revenant. Clic droit main vide sur une autre tour : ils s'empilent dessus ; sur un bloc : tu les poses. **Clic gauche** : lance celui du bas vers ton viseur. Frappé pendant que tu portes, tu les lâches.
 - Une tour bâtie à la main n'a pas d'autre limite que celle de sécurité du serveur (64 par défaut ; message « Cette tour serait trop haute »).
 - Un **glacé** qui glisse emporte sur lui ce qu'il percute et continue, un peu plus lentement par gland ; une tour posée sur un vieux moussu est trop lourde : il s'arrête et grimpe dessus.
 
