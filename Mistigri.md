@@ -36,6 +36,7 @@ Le chat enfle alors par à-coups, se hérisse, et devient un Mistigri, dans un n
 
 - **Passer devant lui** : un joueur qui croise sa ligne de vue entre 0,5 et 5 blocs devant lui reçoit **Malchance** pendant **1 minute** (au plus une fois toutes les 5 s). Passer derrière lui ne fait rien. Son maître n'est jamais concerné.
 - **Le frapper** le met en colère, et celui qui l'a frappé reçoit **Malchance** pendant **2 minutes**.
+- L'effet **Malchance** a pour icône un chat noir aux yeux jaune-vert. Il agit comme la Malchance de Minecraft : **chance −1** (pêche et butins moins bons).
 
 ### Un chat
 
