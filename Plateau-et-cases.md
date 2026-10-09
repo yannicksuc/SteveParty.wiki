@@ -118,7 +118,6 @@ Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer
 | Cartouche Obstacle à seuil | Cartouche + barreaux de fer (sans forme) | le pion ne passe que si son lancer remplit la condition, sinon il s'arrête ici (voir [Obstacle à seuil](#obstacle-à-seuil)) | bleu acier #6F8FAF |
 | Cartouche Pot commun | Cartouche + [Nid de pie](Pie) (sans forme) | les pions qui passent misent, celui qui s'arrête gagne le pot (voir [Pot commun](#pot-commun)) | paille #C0A060 |
 | Cartouche Portail à clé | Cartouche + Clé de portail (sans forme) | des portails ferment des sorties, une Clé de portail les ouvre (voir [Portail à clé](#portail-à-clé)) | turquoise #109090 |
-| Cartouche Piège | Cartouche + Piège (sans forme) | les joueurs y posent leurs Pièges, les autres les déclenchent (voir [Piège](#piège)) | vert mousse #407010 |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 
@@ -137,7 +136,6 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 | Obstacle à seuil | testé (total, double, triple), comparaison, valeur |
 | Pot commun | mise, pot de départ, plafond, pie voleuse (%), le gagnant mise aussi |
 | Portail à clé | sorties verrouillées, options sans clé, tours où il reste ouvert |
-| Piège | effet, pièces ou cases, remplacement d'un piège posé |
 | Stop, Rejouer, Simple, Départ | description et couleur de la case |
 
 Accroupi + molette et les teintures sur la case marchent toujours.
@@ -271,16 +269,21 @@ Transforme une case en arrêt boutique.
 
 ### Piège
 
-<img src="media/plateau-piege.png" width="480" alt="Deux cases Piège, l'une avec un piège rouge posé">
+<img src="media/plateau-piege.png" width="480" alt="Trois cases piégées : des mâchoires à la couleur du poseur autour de chaque case, une icône au-dessus (pièce, flèche de recul, sablier)">
 
-- **Obtenir** : *Cartouche Piège* = Cartouche + Piège (sans forme). *Piège* = crochet de fil de déclenchement + lingot de fer (sans forme) ; il se trouve aussi en boutique, en récompense de mini-jeu, dans un pot, sur une case Inventaire.
-- Sa case est vert mousse (des mâchoires ouvertes). Un piège posé se voit : une plaque à la couleur de son poseur, entourée de mâchoires de fer.
-- **Poser** : pendant une partie, un pion qui s'arrête sur une case Piège, son joueur ayant un Piège, propose « Poser un Piège ici ? » ; oui : le Piège est consommé et posé. Seulement sur la case où s'arrête **son propre pion**. Le tour attend la réponse (15 s).
-- **Déclencher** : le prochain pion d'un **autre joueur** qui s'**arrête** sur la case déclenche le piège, au profit du poseur, puis le piège disparaît (arrivée malus, « ✖ … tombe dans un piège ! ») : **vol de N pièces** (5 par défaut ; au plus ce que le joueur a), **recul de N cases** (3 par défaut, par le chemin d'où il vient), **perte du prochain tour**, ou **vol d'un objet** (jamais des pièces ni des étoiles), selon la cartouche. Un Cadenas désarme le piège.
-- Le poseur ne déclenche jamais son propre piège, ni ses autres pions (pas d'équipes sur le plateau : les pions d'un joueur sont son équipe). Passer sur la case ne fait rien. Un vol attend que le poseur et la victime soient connectés.
-- **Un seul piège par case** : en poser un sur une case piégée est refusé, sauf si la cartouche dit « Remplace un piège posé ».
-- **Réglages** : l'effet (**Pièce**, **Recul**, **Tour**, **Obj.**), le nombre de pièces ou de cases (1 à 20), le remplacement.
-- **Routeur** : niveau malus (13) quand un piège s'est déclenché.
+Le Piège est un bonus (power-up) : il ne demande aucune cartouche, il se pose sur n'importe quelle case.
+
+- **Obtenir** : en boutique (10 pièces par défaut), en récompense, comme les autres bonus.
+- **Vierge**, il vole **10 pièces**. **Accroupi + clic droit** ouvre son réglage, comme un livre et une plume : ce qu'il fait (**vol de N pièces**, 1 à 30 ; **recul de N cases**, 1 à 10 ; **perte du prochain tour** ; **vol d'un objet**), puis **Signer** : il fait cela pour de bon, ne se règle plus, et son infobulle montre son effet et « Signé par … ».
+- **S'empile** avec les Pièges identiques (deux vierges, ou deux signés pareil : même effet, même nombre, même signataire). **Copie** à la table de craft, comme un livre écrit : un Piège signé + des Pièges vierges (sans forme) donnent autant de copies signées ; le signé reste dans la grille.
+- **Poser** : pendant son tour, avant le lancer (un bonus par tour), clic droit : le piège se pose sur la case où **son propre Pion** s'est arrêté. Tout le monde est prévenu, avec son effet. **Un seul piège par case** : sur une case piégée, il est refusé et gardé.
+- **Visible de tous** : des mâchoires à la couleur du poseur entourent la case, à sa taille et dans son sens (petite, standard ou grande tuile, tournée de 45°, abaissée ou en pente ; petites mâchoires autour d'un point de passage), et une icône flotte au-dessus : une pièce barrée, une flèche de recul, un sablier, une main qui attrape.
+
+<img src="media/plateau-piege-45.png" width="360" alt="Les mâchoires d'un piège autour d'une tuile tournée de 45°">
+
+- **Déclencher** : le prochain Pion d'un **autre joueur** qui s'**arrête** sur la case le déclenche, au profit du poseur, puis le piège disparaît : les pièces (au plus ce que le joueur a) ou l'objet (jamais des pièces ni des étoiles) vont au poseur, sans passer par la banque ni un pot ; le recul suit le chemin d'où le Pion vient, et la case d'arrivée joue son rôle ; un tour perdu est sauté au prochain tour du Pion. Un Cadenas désarme le piège.
+- Le poseur ne déclenche jamais son propre piège, ni ses autres Pions (pas d'équipes sur le plateau : les Pions d'un joueur sont son équipe). Passer sur la case ne fait rien. Un vol attend que le poseur et la victime soient connectés.
+- Les pièges disparaissent à la fin de la partie (et au début de la suivante).
 
 ## REI (Roughly Enough Items)
 
@@ -326,7 +329,7 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
   | 1 | un pion passe |
   | 0 | rien |
 
-  Tous les niveaux sont pris : les nouvelles cases réutilisent ceux qui leur ressemblent. Obstacle à seuil : **15** quand un pion le franchit, rien quand il est arrêté. Portail à clé : **15** portail ouvert, **10** portail fermé. Piège : **13** (malus) quand un piège se déclenche. Pot commun : **14** (bonus).
+  Tous les niveaux sont pris : les nouvelles cases réutilisent ceux qui leur ressemblent. Obstacle à seuil : **15** quand un pion le franchit, rien quand il est arrêté. Portail à clé : **15** portail ouvert, **10** portail fermé. Pot commun : **14** (bonus).
 
   L'info-bulle et l'écran du routeur rappellent ce tableau. La sortie du comparateur n'alimente pas le routeur : menez-la ailleurs.
 - **Astuces** : un seul levier change tout un plateau à distance ; un comparateur + des lampes ou un piston réagissent à ce qui se passe sur le plateau.
