@@ -19,6 +19,8 @@ On lance un dé sur un mob ou un joueur : il flotte au-dessus de sa tête, tourn
 
 Empilables par 64. Onglet créatif **Fête de Steve**.
 
+Dans la main, l'inventaire, un cadre ou au sol, les dés roulent sur eux-mêmes : toutes les secondes environ, chaque dé fait un quart de tour et montre d'autres faces, prises parmi **ses** faces (1 à 10 pour un dé par défaut, les faces gravées pour un dé forgé, avec leurs couleurs : maudites violettes, Pièces, Dette, Échange...). Le Double et le Triple montrent leurs 2 ou 3 dés, légèrement décalés.
+
 ## Obtenir
 
 <p>
