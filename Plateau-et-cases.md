@@ -135,7 +135,7 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 | Avancer / Reculer | sens et nombre de cases |
 | Boutique | achats par arrêt et marchand |
 | Inventaire | objets donnés ou pris (molette pour la quantité), coffre lié, mode |
-| Obstacle à seuil | testé (total, double, triple), comparaison, valeur |
+| Obstacle à seuil | condition (total, double, triple), comparaison, valeur, mode (passage, barrière), ouverture (pour tous, par pion) |
 | Pot commun | mise, pot de départ, plafond, pie voleuse (%), le gagnant mise aussi |
 | Portail à clé | sorties verrouillées, options sans clé, tours où il reste ouvert |
 | Trichaudron | jusqu'à 5 lots à prendre dans les coffres (un objet par case, molette pour la quantité ; aucun : les 5 premiers trouvés), coffres liés |
@@ -238,9 +238,11 @@ Transforme une case en arrêt boutique.
 - **Obtenir** : *Cartouche Obstacle à seuil* = Cartouche + barreaux de fer (sans forme). Sa case est bleu acier et montre une barrière rayée ; sa condition (« 7 ou plus », « DOUBLE »…) est dans le [panneau de la case](#voir-les-infos-du-plateau), aussi sur un Point de déclenchement.
 - **Utiliser** : un mur sur le chemin. Un pion qui **arrive** sur la case pendant son déplacement, avec des pas restants, ne passe que si **le lancer de ce déplacement** remplit la condition : le total des dés, modules et bonus compris (ce n'est pas le nombre de pas restants). Sinon il **s'arrête ici** : ses pas restants sont perdus, son de choc, barrière, « ⛔ … est arrêté par l'obstacle (7 ou plus, lancer de 3) », et il atterrit sur la case (aussi sur un Point de déclenchement). S'il passe : carillon et il continue.
 - C'est un mur : sur une Tuile aussi, le test se fait **au passage** (exception à la règle « une Tuile agit à l'arrivée »). Un pion dont le lancer se termine pile sur l'obstacle s'y arrête sans test.
-- **Au tour suivant**, le pion bloqué repart normalement, sans retester l'obstacle où il se trouve.
+- **Au tour suivant**, le pion bloqué repart normalement, sans retester l'obstacle où il se trouve (mode **Passage**, par défaut).
+- **Mode Barrière** : l'obstacle se franchit **une fois**. Un pion qui ne l'a pas encore franchi est testé en passant **ou en s'arrêtant pile dessus**. Réussi : « ✔ … franchit la barrière » et il continue. Raté : il s'arrête dessus, pas restants perdus. À chacun de ses tours suivants, son lancer (dés, modules et bonus compris) est un nouvel essai, annoncé au début du tour (« Barrière : … doit faire ≥ 7 pour passer ») : réussi, il avance avec ce lancer ; raté, « tour passé », il reste devant. Un lancer qui n'avance pas (pièces, échange, recul) n'est pas un essai.
+- **Ouverture** (mode Barrière) : **Pour tous** (par défaut) : le premier pion qui réussit l'ouvre pour tout le monde jusqu'à la fin de la partie, la marque de barrière au-dessus de la case disparaît et le panneau affiche « Barrière : Ouverte ». **Par pion** : chaque pion doit la franchir une fois ; le panneau affiche combien l'ont franchie (« 2/4 »), le Casque d'explorateur dit qui. Une nouvelle partie referme toutes les barrières ; leur état est sauvegardé avec la partie.
 - Un pion qui recule (case Reculer, module Inversé) n'est jamais arrêté. Le module de dé **Passe-partout** n'ouvre pas les obstacles (il ignore seulement les cases Stop).
-- **Réglages** : ce qui est testé (**Total** du lancer, **Double** : deux dés montrent le même nombre, **Triple** : trois dés), la comparaison du total (≥ par défaut, ≤, >, <, =) et la valeur (1 à 30, 7 par défaut). Un lancer à un seul dé ne fait jamais de double.
+- **Réglages** : la **Condition** (**Total** du lancer, **Double** : deux dés montrent le même nombre, **Triple** : trois dés), la comparaison du total (≥ par défaut, ≤, >, <, =) et la valeur (1 à 30, 7 par défaut) ; le **Mode** (**Passage** (à chaque passage) / **Barrière**) ; l'**Ouverture** (mode Barrière : **Pour tous** / **Par pion**). Un lancer à un seul dé ne fait jamais de double.
 - **Routeur** : niveau 15 quand un pion franchit l'obstacle, rien quand il est arrêté.
 - `/move_token <nom> <n>` compte comme un lancer d'un dé montrant n.
 
