@@ -92,6 +92,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 </p>
 
 - Le Bandana s'équipe sur la **tête** (aucune protection). Ne s'empile pas. Pas de recette : on l'obtient seulement en le volant.
+- C'est l'ingrédient de la [[Cartouche Boutique|Plateau-et-cases#cartouche-boutique]] (Cartouche + bandana).
 - Les marchands **ignorent** les joueurs qui en portent un : ils ne les regardent pas, ne leur font pas de petites animations et ne sont pas contents de les voir. Ils s'ouvrent quand même pour eux, même accroupis, et leur vendent normalement.
 
 ## Costume de carton
@@ -141,8 +142,15 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 
 - **Clic droit** sur le marchand (ouvert ou fermé) : écran d'échange avec les offres de ses étals. Voir [[Boutiques|Boutiques]] pour l'installation, le stock et l'argent.
 - Un seul client à la fois (« Le marchand est occupé. »).
-- Sur le plateau, une [[Cartouche Boutique|Plateau-et-cases]] ouvre son écran au joueur dont le pion s'y arrête (marchand le plus proche, 32 blocs).
+- Sur le plateau, c'est la case Boutique qui fait apparaître son propre marchand, voir [Sur le plateau](#sur-le-plateau). Les marchands du monde n'y jouent aucun rôle.
 - Clic droit avec une [[Clé du Marchand|Boutiques]], une laisse, des cisailles ou un bandana : action de l'objet à la place (cisailles : le bandana d'abord, puis l'apparence de la boîte, voir [Costume de carton](#costume-de-carton) ; sur un marchand à la boîte en damier, un Costume de carton ou un bloc plein lui rend une apparence).
+
+## Sur le plateau
+
+- Une case [[Boutique|Plateau-et-cases#cartouche-boutique]] fait apparaître **son** Marchand en carton quand un pion s'y arrête (ou passe, sur un point de déclenchement) : un hologramme, sur le Repère de la case ou à côté d'elle, qui vend les offres réglées dans la cartouche et disparaît à la fin des achats.
+- On ne peut ni le frapper, ni le tondre, ni lui parler : seul le joueur du pion achète, par l'écran qui s'ouvre tout seul.
+- Un vrai Étal du marchand juste devant lui affiche ses offres le temps de l'arrêt ; sinon il apporte le sien.
+- La limite d'achats par arrêt ne vaut que pour lui. Les marchands du monde (étals, coffres, caisses, Clé du Marchand) restent une boutique libre entre joueurs, sans limite.
 
 ## Astuces
 

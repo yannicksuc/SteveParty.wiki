@@ -110,7 +110,7 @@ Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer
 | Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations | blanc |
 | Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion | couleur du joueur |
 | Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe | anthracite #454B5A |
-| Cartouche Boutique | Cartouche + émeraude + pépite d'or (sans forme) | arrêt boutique chez le marchand le plus proche | vert clair #A6E22E |
+| Cartouche Boutique | Cartouche + [bandana](Marchand-en-carton#bandanas) (sans forme) | arrêt boutique : la case fait apparaître son Marchand en carton | vert clair #A6E22E |
 | Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière | vert #2DB84C / rose-magenta #E23C9A |
 | Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt | cyan #1CC6D6 |
 | Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une autre case Téléportation de son réseau | violet (réseau : violet, vert, orange ou bleu) |
@@ -133,7 +133,7 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 |---|---|
 | Téléportation | réseau, arrivée, effet de la case suivante, choix parmi plusieurs cases |
 | Avancer / Reculer | sens et nombre de cases |
-| Boutique | achats par arrêt et marchand |
+| Boutique | offres (objet vendu, prix, 2e prix ; molette pour les quantités), achats par arrêt, coffres liés |
 | Inventaire | objets donnés ou pris (molette pour la quantité), coffre lié, mode |
 | Obstacle à seuil | condition (total, double, triple), comparaison, valeur, mode (passage, barrière), ouverture (pour tous, par pion) |
 | Pot commun | mise, pot de départ, plafond, pie voleuse (%), le gagnant mise aussi |
@@ -166,17 +166,21 @@ Accroupi + molette et les teintures sur la case marchent toujours.
 
 ### Cartouche Boutique
 
-<img src="media/plateau-recette-cartouche-boutique.png" width="336" alt="Cartouche + émeraude + pépite d'or : Cartouche Boutique">
+Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchand-en-carton]] que la case fait apparaître.
 
-Transforme une case en arrêt boutique.
+- **Obtenir** : Cartouche + **bandana** (sans forme, n'importe quelle couleur). Le bandana ne s'obtient qu'en le volant à un Marchand en carton, qui naît d'un Bloc de villageois : REI montre ces étapes.
 
 - **Dans un Point de déclenchement** (il devient un cristal jaune) : tout pion qui passe s'arrête. Le point ne compte toujours pas comme une case.
 - **Dans une Tuile** : la boutique ne s'ouvre que si un pion y **termine** son déplacement. La case Boutique montre le Marchand en carton qui sort la tête de son carton ouvert (bandana, sourcil, yeux et nez au-dessus du bord, ruban adhésif sur le devant, rabats ouverts), dans le jaune de sa cartouche ; sur une petite case, une tête plus petite au-dessus du carton.
-- Le joueur du pion reçoit alors, où qu'il soit, l'écran d'échange du **marchand le plus proche** (un [[Marchand en carton|Marchand-en-carton]] qui possède des étals, à moins de **32 blocs**), qui brille et scintille pour tout le monde. Pendant une partie, le tour attend la fin des achats ; les autres joueurs voient « … fait ses achats… ».
+- **Le marchand** : un Marchand en carton **hologramme** surgit (règle des mobs de case : invulnérable, inerte, on ne peut pas le cliquer, jamais sauvegardé) sur le [Repère](#repère) de la case (sens, hauteur, « toujours visible » compris), sinon **2 blocs à droite du pion**, tourné vers lui. Il disparaît dans un nuage à la fin de l'arrêt.
+- **L'étal** : si un vrai [Étal du marchand](Boutiques#étal-du-marchand-trading-stall) se trouve juste devant lui, ses offres s'affichent dessus le temps de l'arrêt (son contenu n'est pas touché). Sinon il apporte le sien, dessiné avec lui (pas un bloc : on le traverse, il part avec lui), les objets vendus posés dessus.
+- Le joueur du pion reçoit, où qu'il soit, l'écran d'échange du marchand, qui brille et scintille pour tout le monde. Pendant une partie, le tour attend la fin des achats ; les autres joueurs voient « … fait ses achats… ».
+- **Offres** : dans le menu de la cartouche, jusqu'à **3 offres**, une par colonne : l'objet vendu, son prix, un 2e prix facultatif (molette : les quantités ; un bonus sans prix se vend à son prix par défaut en pièces). Le prix doit correspondre exactement, comme à un étal.
+- **Stock et caisse** : chaque vente est prise dans les **coffres liés** à la cartouche (au [Pinceau lieur](#relier-les-cases) ou en cliquant un coffre avec la cartouche), sinon dans la **banque** du Party Controller de la partie. Les paiements vont à la banque (hors partie : dans les coffres liés). Une offre dont l'objet manque est **épuisée** (grisée).
 - **Achats** : jusqu'à N objets (**1** par défaut ; accroupi + molette avec la cartouche en main, de **1 à 9** ; c'est la cartouche qui fixe ce nombre). Bouton « Ne rien acheter » (« J'ai fini » après un achat) ; fermer l'écran revient au même.
 - **Jamais bloqué** : sans choix, la boutique ferme au bout de **60 s** (règle de jeu `stevepartyShopStopSeconds`, 5 à 600) ; si le joueur se déconnecte, meurt ou change de monde, le pion repart.
-- **Imposer un marchand** : peindre la case au [Pinceau lieur](#relier-les-cases) (elle devient son ancre), puis clic droit sur le marchand, un de ses étals ou une de ses caisses (recliquer le même revient au plus proche).
-- Sans marchand autour, ou pour un pion sans propriétaire connecté, le pion passe simplement. Le [diagnostic du plateau](#vue-du-plateau-et-diagnostic) signale les cases boutique sans marchand.
+- **Infos de la case** : le nombre d'achats, puis chaque offre avec l'icône de sa vraie monnaie (« 10 → Clé de portail », « épuisée »), les objets vendus tournant au-dessus.
+- Sans offre réglée (« Aucune offre »), ou pour un pion sans propriétaire connecté, le pion passe simplement. Le [diagnostic du plateau](#vue-du-plateau-et-diagnostic) signale les cases boutique sans offre.
 
 ### Case Avancer / Reculer
 
@@ -353,7 +357,7 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
 
 ## Repère
 
-Le **Repère** (Spawn Marker) dit où apparaît le mob d'une case à mob ([Frousseux](Frousseux), [Glandouille](Glandouille), [Mistigri](Mistigri), [Trichaudron](Trichaudron)) et dans quel sens il regarde.
+Le **Repère** (Spawn Marker) dit où apparaît le mob d'une case à mob ([Frousseux](Frousseux), [Glandouille](Glandouille), [Mistigri](Mistigri), [Trichaudron](Trichaudron), le [Marchand en carton](#cartouche-boutique) d'une case Boutique) et dans quel sens il regarde.
 
 - **Obtenir** : bâton + papier (sans forme) donnent 2 Repères.
 - **Poser** : un petit piquet sur une plaque, presque invisible pendant une partie ; on le traverse, il se casse à la main. Le mob regardera vers celui qui l'a posé (la petite pointe rouge). **Pinceau, Clé ou cartouche en main**, ou Casque d'explorateur allumé : il s'illumine en turquoise, avec une flèche du sens du mob et l'étiquette « Repère ».
@@ -385,9 +389,9 @@ Le **Repère** (Spawn Marker) dit où apparaît le mob d'une case à mob ([Frous
 - **Repasser sur un lien dans le même sens** : il est effacé. Dans l'autre sens : le retour est ajouté, les deux sens sont gardés.
 - **Liens qui pendent** (vers une case sans tuile) : ils apparaissent en fantômes ; les peindre depuis leur tuile les efface.
 - **Un pâté** : s'attarder sur un endroit sans tuile y relie la dernière tuile du trait ; la case est prévue pour une tuile et reste un fantôme jusqu'à ce qu'on en pose une.
-- **La cible décide** : de la tuile vers une **autre case**, c'est une destination ; vers un **coffre** (tout bloc à inventaire : coffre, coffre piégé, tonneau, shulker…), un coffre de sa cartouche si elle en prend ([Inventaire](#cartouche-dinventaire), [Trichaudron](#case-trichaudron)), ajouté à la fin de sa liste ; vers un [Repère](#repère), l'endroit où apparaît le mob de sa case ([Frousseux](Frousseux), [Glandouille](Glandouille), [Mistigri](Mistigri), [Trichaudron](Trichaudron)), un seul (un nouveau remplace l'ancien). Ce que sa cartouche ne prend pas est refusé, en rouge dans le chat (« sa cartouche ne prend pas de coffre », « sa cartouche n'invoque pas de mob ») ; sur tout autre bloc, rien n'est fait.
+- **La cible décide** : de la tuile vers une **autre case**, c'est une destination ; vers un **coffre** (tout bloc à inventaire : coffre, coffre piégé, tonneau, shulker…), un coffre de sa cartouche si elle en prend ([Inventaire](#cartouche-dinventaire), [Trichaudron](#case-trichaudron), [Boutique](#cartouche-boutique)), ajouté à la fin de sa liste ; vers un [Repère](#repère), l'endroit où apparaît le mob de sa case ([Frousseux](Frousseux), [Glandouille](Glandouille), [Mistigri](Mistigri), [Trichaudron](Trichaudron), Boutique), un seul (un nouveau remplace l'ancien). Ce que sa cartouche ne prend pas est refusé, en rouge dans le chat (« sa cartouche ne prend pas de coffre », « sa cartouche n'invoque pas de mob ») ; sur tout autre bloc, rien n'est fait.
 - **Voir les liens** : pinceau en main, chaque case montre ses liens en chevrons : verts vers ses destinations, bleus vers ses coffres, turquoise vers son Repère ; sur la case visée, ses coffres portent leur numéro dans l'ordre. Une case qui prend des coffres sans en avoir montre des **pointillés bleus** vers le Party Controller le plus proche, étiqueté « Banque du Party Controller » quand on la vise. Le [Casque d'explorateur](#voir-les-infos-du-plateau) encadre les coffres et le Repère de la case visée.
-- **Ancre** : la dernière tuile peinte. Clic droit sur un **coffre** : l'ajoute à cette case d'inventaire ou l'en retire. Clic droit sur un **Marchand en carton**, un **étal** ou une **caisse** : devient la boutique de cette case Boutique.
+- **Ancre** : la dernière tuile peinte. Clic droit sur un **coffre** : l'ajoute aux coffres de cette case (Inventaire, Trichaudron, Boutique) ou l'en retire.
 - **En main secondaire** : chaque tuile posée est reliée à l'ancre et orientée, jusqu'à **10 blocs** ; plus loin, elle n'est pas reliée (il faut la peindre).
 - Les tuiles gardent l'orientation de leur pose : un lien ne les tourne pas.
 - **Erreurs** (pas de cartouche à mettre, tuile trop loin…) : en **rouge dans le chat**, la même pas plus d'une fois toutes les 3 s.
@@ -418,7 +422,7 @@ Pinceau en main, son **HUD** se place juste au-dessus de la barre d'objets, à l
 <img src="media/plateau-vue-du-plateau.jpg" width="560" alt="Vue du plateau : chemins de chevrons, numéros de pas, Départ, « ? » à la bifurcation, « ! » à l'impasse, HUD">
 
 - **Pinceau en main** (l'une ou l'autre main), ou **Casque d'explorateur** porté lampe allumée, à moins de **48 blocs** : chaque lien est un chemin de chevrons qui défilent vers la case suivante, une couleur par branche. Chaque case porte une plaque : son nombre de pas depuis le départ le plus proche, « Départ » en vert, « ? » doré aux bifurcations, « ! » rouge aux impasses, « ! » orange aux cases injoignables. Les cases Téléportation d'un même réseau sont reliées par des arcs pointillés de la couleur du réseau ; une case seule de son réseau porte un « ! » violet. Vous seul la voyez.
-- **Diagnostic** : clic de Clé sur le [[Party Controller|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases sans coffre (pour information : elles puisent dans la banque du Party Controller), cases boutique sans marchand, cases Téléportation seules de leur réseau, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
+- **Diagnostic** : clic de Clé sur le [[Party Controller|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases sans coffre (pour information : elles puisent dans la banque du Party Controller), cases boutique sans offre, cases Téléportation seules de leur réseau, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
 
 <img src="media/plateau-diagnostic.jpg" width="660" alt="Diagnostic du plateau dans le chat">
 
