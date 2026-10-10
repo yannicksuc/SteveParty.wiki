@@ -398,13 +398,13 @@ Le **Repère** (Spawn Marker) dit où apparaît le mob d'une case à mob ([Frous
 
 ### HUD et roue
 
-<img src="media/plateau-pinceau-hud.jpg" width="660" alt="HUD du pinceau au-dessus de la barre d'objets : rappel des commandes, plaque « Liaison par défaut »">
+Pinceau en main, son **HUD** se place juste au-dessus de la barre d'objets, à la place du nom de l'objet (caché pendant ce temps) ; le Marteau à pochoirs utilise la même disposition. Il ne montre que ce que fera le prochain trait :
 
-Pinceau en main, son **HUD** se place juste au-dessus de la barre d'objets, à la place du nom de l'objet (caché pendant ce temps) ; le Marteau à pochoirs utilise la même disposition. De bas en haut :
-
-- la **cartouche** que recevra la prochaine tuile reliée et combien il en reste, quand il en faut une (case rouge grisée et « Aucune Cartouche de réserve pour cette tuile » quand il n'y en a plus, en survie) ;
-- une plaque verte avec le **niveau** de liaison ;
-- le rappel des commandes, en transparence.
+- **Mode remplacement** (une sorte de cartouche choisie dans « Mode de liaison ») : une pastille **orange** « [cartouche de la tuile visée, ou une Tuile] → [nouvelle cartouche] » (avec le nombre qu'il en reste, en survie) et la plaque « Remplace par : … ». Visée sur une tuile dont la cartouche a un **rôle** (Trichaudron, Boutique, Mistigri… : tout sauf la Cartouche simple), la pastille passe au **rouge** et une plaque rouge « Remplacera : … » nomme ce qui serait perdu.
+- **Garder leur cartouche** : rien, sauf visée sur une tuile vide : la **cartouche** qu'elle recevra et combien il en reste.
+- Plus aucune cartouche à mettre (survie) : case rouge grisée et « Aucune Cartouche de réserve pour cette tuile ».
+- Une plaque verte avec le **niveau** seulement quand un niveau de **Liaison par courant** est choisi.
+- Le rappel des commandes, en transparence, seulement les 5 premières secondes après avoir pris le pinceau en main.
 
 <img src="media/plateau-pinceau-roue.jpg" width="480" alt="Roue du pinceau, secteur « Mode de liaison » survolé avec son explication">
 
