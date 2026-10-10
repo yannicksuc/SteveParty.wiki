@@ -101,7 +101,7 @@ Un pion qui s'arrête sur la case, dans une partie en cours : le Mistigri bondit
 | Maudit | son prochain lancer est maudit : 1 à 3 seulement | 2 |
 | Pitié | il ne prend qu'une pièce, « pour le poisson » | 2 |
 
-- Jamais plus que ce que le joueur possède. Les pièces et étoiles prises disparaissent.
+- Jamais plus que ce que le joueur possède. Les pièces et étoiles prises vont dans la **banque** du [Party Controller](Deroulement-d-une-partie) (ce qui n'y tient pas tombe à côté du contrôleur).
 - Après **Recul**, le tour continue jusqu'à ce que le pion arrive sur sa nouvelle case, qui joue son propre rôle. Après les autres sentences, le tour se termine quand il est reparti.
 - Sans joueur en ligne pour le pion, ou si aucune sentence ne peut être tirée : un atterrissage ordinaire et un message.
 - Le Mistigri et son dé sont des **acteurs du plateau** : invulnérables, jamais sauvegardés, toujours retirés à la fin, même si la partie s'arrête au milieu.

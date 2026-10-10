@@ -136,7 +136,7 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 | Boutique | offres (objet vendu, prix, 2e prix ; molette pour les quantités), achats par arrêt, coffres liés |
 | Inventaire | objets donnés ou pris (molette pour la quantité), coffre lié, mode |
 | Obstacle à seuil | condition (total, double, triple), comparaison, valeur, mode (passage, barrière), ouverture (pour tous, par pion) |
-| Pot commun | mise, pot de départ, plafond, pie voleuse (%), le gagnant mise aussi |
+| Pot commun | mise, base (depuis la banque), plafond, pie voleuse (%), le gagnant mise aussi |
 | Portail à clé | sorties verrouillées, options sans clé, tours où il reste ouvert |
 | Trichaudron | jusqu'à 5 lots à prendre dans les coffres (un objet par case, molette pour la quantité ; aucun : les 5 premiers trouvés), coffres liés |
 | Stop, Rejouer, Simple, Départ | description et couleur de la case |
@@ -255,9 +255,9 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 <img src="media/plateau-pot-commun-infos.png" width="480" alt="Une case Pot commun visée : « Cagnotte 14 », « −1 au passage », les objets volés qui tournent autour">
 
 - **Obtenir** : *Cartouche Pot commun* = Cartouche + [Nid de pie](Pie) (sans forme). Sa case est couleur paille et montre un nid plein de pièces ; le [panneau de la case](#voir-les-infos-du-plateau) dit ce que contient le pot et la mise, ses objets volés tournent autour.
-- **Utiliser** : chaque pion qui **passe** sur la case met une **mise** dans le pot (1 pièce par défaut) ; si son joueur en a moins, il donne tout ce qu'il a, sans dette. Le pion qui **s'arrête** sur la case **remporte tout le pot** (pièces et objets volés), avec une petite fanfare ; le pot repart de son pot de départ.
+- **Utiliser** : chaque pion qui **passe** sur la case met une **mise** dans le pot (1 pièce par défaut) ; si son joueur en a moins, il donne tout ce qu'il a, sans dette. Le pion qui **s'arrête** sur la case **remporte tout le pot** (pièces et objets volés), avec une petite fanfare ; le pot repart de sa base.
 - Les mises sont des **pièces** (la pièce de la partie ; hors partie, la pièce du mod) ; les objets du pot (volés par la Pie voleuse ou mis dans son nid) reviennent aussi au gagnant. Les pièces volées par un Piège ne passent jamais par un pot.
-- **Réglages** (un bouton choisit le nombre réglé) : **Mise** (0 à 100), **Base** = pot de départ et après chaque gain (0 par défaut), **Max** = plafond (0 : aucun ; le pot ne prend pas plus), **Vol** = la *Pie voleuse* : chance en % qu'elle vole aussi un **objet** (jamais des pièces ni des étoiles) au joueur d'un pion qui passe, pour le pot ; et « Le gagnant mise aussi » (non par défaut).
+- **Réglages** (un bouton choisit le nombre réglé) : **Mise** (0 à 100), **Base** = pièces que le pot reçoit de la **banque** du [Party Controller](Deroulement-d-une-partie) quand il sert pour la première fois dans une partie et juste après chaque gain (0 par défaut ; rien n'est créé : une banque qui en manque donne ce qu'elle a ; hors partie, rien. Le panneau de la case affiche « Repart à N depuis la banque »), **Max** = plafond (0 : aucun ; le pot ne prend pas plus), **Vol** = la *Pie voleuse* : chance en % qu'elle vole aussi un **objet** (jamais des pièces ni des étoiles) au joueur d'un pion qui passe, pour le pot ; et « Le gagnant mise aussi » (non par défaut).
 - Le pot est gardé dans la cartouche, donc dans la tuile : il survit au rechargement du monde, et plusieurs pots sur le plateau sont indépendants. Sur un Point de déclenchement, personne ne s'arrête : le pot grandit sans jamais être gagné (mettez-le sur une tuile).
 - **La pie** : posez un [Nid de pie](Pie) à 6 blocs au plus de la case. La pie vient y vivre, va chercher les mises (une pièce au bec) et apporte le pot au gagnant. **Le nid est le pot** : chaque pièce ou objet du pot y fait une pièce de plus sur la pile ; des pièces ou objets brillants mis dans le nid (à la main, par un entonnoir) vont au pot, et le gagnant vide le nid. Sans nid, le pot marche pareil, sans sa gardienne.
 
