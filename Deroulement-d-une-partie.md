@@ -305,6 +305,10 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 | 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podiums](#podiums) ou Contrôleur de pas (voir « Fin du mini-jeu et gains ») |
 | 6 | Fin | « La partie est terminée ! » Les pions sont libérés. | un nouveau front redstone relance une partie |
 
+**Retour des pions** : à la fin de la partie, chaque pion est libéré et retourne sur **sa** case de départ (celle d'où il est parti), immobile, avec un petit nuage de fumée là où il part et là où il arrive. Il descend de ce qu'il chevauchait (tuyau…) et ce qui le chevauche vient avec lui ; son déplacement en cours est oublié. Un pion dont la case de départ a disparu (cassée ou devenue une autre case) reste où il est. Un pion ou une case de départ dans un chunk non chargé : le pion y retourne dès que les deux sont chargés. Un Contrôleur de pas en mode « étape précédente » qui rouvre la partie remet chaque pion sur la case où il se trouvait à la fin.
+
+**Arrêter la partie** : le bouton « Arrêter la partie » de l'onglet État (deux clics), la commande `/steveparty party stop <x y z>` ou un Party Controller cassé terminent la partie aussitôt, sans gagnant : l'étape en cours s'arrête (un mini-jeu ramène ses joueurs sans gains), les spectacles des cases en cours (Glandouille, Frousseux, Mistigri) s'interrompent et les pions retournent sur leurs cases de départ comme ci-dessus.
+
 **Équipes du mini-jeu** (d'après la case où se trouve chaque pion)
 - **Équipe A** : les joueurs dont le pion est sur une case positive ; **Équipe B** : ceux sur une case négative, quel que soit leur nombre (1 contre 3 compris). Les joueurs sur une case neutre vont dans l'une ou l'autre.
 - À trois ou quatre joueurs, un mini-jeu à 3 ou 4 équipes se joue à un joueur par équipe.
