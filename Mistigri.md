@@ -92,7 +92,7 @@ Un pion qui s'arrête sur la case, dans une partie en cours : le Mistigri bondit
 
 ### La roulette des sentences
 
-La sentence est tirée d'avance (avec les poids de la cartouche), puis **toute la partie** la voit venir, sur un grand panneau qui flotte au-dessus du Mistigri, tourné vers chaque joueur et visible à travers le décor :
+La sentence est tirée d'avance (avec les poids de la cartouche), puis **toute la partie** la voit venir, sur un grand panneau qui flotte au-dessus du Mistigri, tourné vers chaque joueur, assez haut pour que le décor le cache rarement, et plus grand de loin pour rester lisible :
 
 1. **Lecture** (3 s) : « LordFinn tombe sur le Mistigri ! », « Quelle sentence va tomber ? », puis **toutes les sentences possibles**, une par ligne, avec leur icône et leur chance (en rouge, en vert pour la clémente). Une barre sous la liste montre le temps de lecture qui reste ; un « dun-dun » grave l'ouvre.
 2. **Le tirage** (6 s) : le dé jaillit et reste suspendu en tournoyant ; une lumière dorée descend les lignes, de haut en bas puis de nouveau en haut, un « tic » à chaque ligne, d'abord vite puis de plus en plus lentement (environ 0,6 s entre les dernières).
