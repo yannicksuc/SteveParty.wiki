@@ -131,7 +131,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 ## Repère (Spawn Marker)
 
 - **Obtenir** : bâton + papier (sans forme) donnent 2 Repères.
-- **Utiliser** : posé près d'une case à mob et relié au [Pinceau lieur](Plateau-et-cases#relier-les-cases), le mob de la case y apparaît, tourné dans son sens. Main vide : « seulement à l'arrivée » ou « toujours visible » ; accroupi : le tourner. Détails : [Repère](Plateau-et-cases#repère).
+- **Utiliser** : posé près d'une case à mob et relié au [Pinceau lieur](Plateau-et-cases#relier-les-cases), le mob de la case y apparaît, tourné dans son sens. Main vide : son menu (« à l'arrivée » ou « toujours visible », hauteur de −4 à +8 blocs) ; accroupi : le tourner. Détails : [Repère](Plateau-et-cases#repère).
 
 ## Boule de cristal en lapis
 
