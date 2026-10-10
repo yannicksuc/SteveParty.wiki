@@ -90,6 +90,18 @@ C'est aussi l'ingrédient de la **Cartouche Mistigri**.
 
 Un pion qui s'arrête sur la case, dans une partie en cours : le Mistigri bondit sur la case à côté du pion, envoie d'un coup de patte son **dé pipé géant** en l'air, et le dé rend une **sentence** contre le joueur du pion. Il crache (ou bâille, pour la sentence clémente), puis repart d'un bond dans un nuage de fumée.
 
+### La roulette des sentences
+
+La sentence est tirée d'avance (avec les poids de la cartouche), puis **toute la partie** la voit venir, sur un grand panneau qui flotte au-dessus du Mistigri, tourné vers chaque joueur et visible à travers le décor :
+
+1. **Lecture** (3 s) : « LordFinn tombe sur le Mistigri ! », « Quelle sentence va tomber ? », puis **toutes les sentences possibles**, une par ligne, avec leur icône et leur chance (en rouge, en vert pour la clémente). Une barre sous la liste montre le temps de lecture qui reste ; un « dun-dun » grave l'ouvre.
+2. **Le tirage** (6 s) : le dé jaillit et reste suspendu en tournoyant ; une lumière dorée descend les lignes, de haut en bas puis de nouveau en haut, un « tic » à chaque ligne, d'abord vite puis de plus en plus lentement (environ 0,6 s entre les dernières).
+3. **L'arrêt** (1,5 s) : la lumière s'arrête sur la sentence, qui clignote (une cloche, et un ricanement de sorcière pour une sentence dure) pendant que les autres s'estompent ; le dé retombe au même moment. Ensuite seulement, la sentence s'applique.
+
+- La roulette ne se passe pas. Tous les joueurs voient la même ligne allumée au même moment ; un joueur qui rejoint pendant la roulette la voit là où elle en est.
+- Panneau trop loin (plus de 24 blocs), derrière soi ou hors de l'écran : un bandeau compact sur la gauche de l'écran le remplace, avec la ligne allumée puis la sentence.
+- Seules les sentences de poids supérieur à 0 sont listées.
+
 | Sentence | Ce qu'elle fait | Poids par défaut |
 |---|---|---|
 | Petite amende | perdre 10 pièces | 4 |
