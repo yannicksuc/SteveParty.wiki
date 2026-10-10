@@ -6,7 +6,7 @@ Une énorme tortue du Nether, lente, à **trois têtes** au bout de longs cous, 
 
 | | |
 |---|---|
-| Vie | 80 (40 cœurs), armure 10, aucun recul |
+| Vie | 80 (40 cœurs), armure 10, aucun recul ; coups sur les têtes ×1,5 |
 | Où | Terres du Nether, deltas de basalte, vallées de sable des âmes : au bord de la lave ou dans la lave elle-même ; rare et seul |
 | Feu, lave | insensible ; il nage dans la lave |
 | Butin | 0 à 2 crèmes de magma (une de plus avec Butin), sa selle, et sa lave qui se répand |
@@ -29,6 +29,12 @@ Une énorme tortue du Nether, lente, à **trois têtes** au bout de longs cous, 
 - Quand sa cuve n'est pas pleine, il marche (ou nage) jusqu'à la lave, plonge la buse de sa tête du centre et boit : **1 seau par gorgée**.
 - **La lave reste** : il boit sans prendre la source, les lacs ne se vident jamais.
 - Au plus une gorgée toutes les 3 s, et 6 par minute.
+
+## Le combattre
+
+- Ses **têtes** et ses **cous** se frappent comme son corps, même loin de sa carapace : chaque tête et le milieu de chaque cou ont leur propre zone de frappe, qui suit la tête quand elle vise. Les flèches et autres projectiles les touchent aussi.
+- Un coup sur une **tête** fait 1,5 fois plus de dégâts ; sur un cou, autant que sur le corps.
+- Ses cavaliers ne le blessent jamais, ni au corps ni aux têtes. Un clic droit sur une tête fait comme un clic sur lui (seau, monter dessus).
 
 ## Son caractère
 
@@ -161,7 +167,7 @@ Comme un cheval, mais seul celui qui **l'a vidé** peut l'apprivoiser.
 
 ## Sur le plateau
 
-La [Cartouche Trichaudron](Plateau-et-cases#case-trichaudron) (Cartouche d'inventaire + seau de lave) en fait une case à lots, pris dans les coffres liés à la cartouche : quand un pion s'y arrête, il surgit du sol dans la vapeur, ses trois têtes plongent dans sa cuve et ressortent chacune avec un lot caché (retiré du coffre s'il est gagné), un dé lent sous ses têtes choisit celle qui donne son lot au joueur, puis il s'enfonce de nouveau dans la vapeur. Celui-là est un acteur de case : invulnérable, immobile, ni monture ni seau, jamais sauvegardé.
+La [Cartouche Trichaudron](Plateau-et-cases#case-trichaudron) (Cartouche d'inventaire + seau de lave) en fait une case à lots, pris dans les coffres liés à la cartouche : quand un pion s'y arrête, il surgit du sol dans la vapeur avec **une tête par lot en jeu** (1 à 5), ses têtes plongent dans sa cuve et ressortent chacune avec un lot, puis se tendent vers le joueur en se balançant. Le joueur **frappe ou clique une tête** : à l'aveugle par défaut (les lots mélangés, rien ne se voit), ou en vrai choix (chaque tête montre son lot). La tête choisie recule, puis crache le lot au visage du pion (sans dégât, même pour qui se tient là), le lot est retiré du coffre et donné, puis il s'enfonce de nouveau dans la vapeur. Un lot gagné n'est plus proposé jusqu'à la fin de la partie, sauf réglage « Permanents ». Celui-là est un acteur de case : invulnérable, immobile, ni monture ni seau, jamais sauvegardé.
 
 ## Pour vos mini-jeux
 
