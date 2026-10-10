@@ -1,9 +1,9 @@
-# SteveParty
+<p align="center"><img src="media/home-hero.jpg" alt="Steve Party Maker" width="100%"></p>
+
+# Steve Party Maker
 
 Un jeu de plateau façon « party game » dans Minecraft : construisez un plateau, lancez les dés, déplacez vos pions, gagnez des étoiles.
 Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
-
-<img src="media/home-hero.jpg" width="800">
 
 ## Installation
 
