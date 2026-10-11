@@ -88,15 +88,15 @@ C'est aussi l'ingrédient de la **Cartouche Mistigri**.
 
 **Recette** : une cartouche simple + un Dé du Mistigri (sans forme). La case est **prune** (une teinture la change).
 
-Un pion qui s'arrête sur la case, dans une partie en cours : le Mistigri bondit sur la case à côté du pion, envoie d'un coup de patte son **dé pipé géant** en l'air, et le dé rend une **sentence** contre le joueur du pion. Il crache (ou bâille, pour la sentence clémente), puis repart d'un bond dans un nuage de fumée.
+Un pion qui s'arrête sur la case, dans une partie en cours : le Mistigri bondit sur la case à côté du pion, se roule sur le dos et jongle avec son **dé pipé** entre ses pattes, et le dé rend une **sentence** contre le joueur du pion. Il crache (ou bâille, pour la sentence clémente), puis repart d'un bond dans un nuage de fumée.
 
 ### La roulette des sentences
 
-La sentence est tirée d'avance (avec les poids de la cartouche), puis **toute la partie** la voit venir, sur un grand panneau qui flotte au-dessus du Mistigri, tourné vers chaque joueur, assez haut pour que le décor le cache rarement, et plus grand de loin pour rester lisible :
+La sentence est tirée d'avance (avec les poids de la cartouche), puis **toute la partie** la voit venir, sur un grand panneau qui flotte juste au-dessus du Mistigri (environ 2,5 blocs), tourné vers chaque joueur, et plus grand de loin pour rester lisible :
 
 1. **Lecture** (3 s) : « LordFinn tombe sur le Mistigri ! », « Quelle sentence va tomber ? », puis **toutes les sentences possibles**, une par ligne, avec leur icône et leur chance (en rouge, en vert pour la clémente). Une barre sous la liste montre le temps de lecture qui reste ; un « dun-dun » grave l'ouvre.
-2. **Le tirage** (6 s) : le dé jaillit et reste suspendu en tournoyant ; une lumière dorée descend les lignes, de haut en bas puis de nouveau en haut, un « tic » à chaque ligne, d'abord vite puis de plus en plus lentement (environ 0,6 s entre les dernières).
-3. **L'arrêt** (1,5 s) : la lumière s'arrête sur la sentence, qui clignote (une cloche, et un ricanement de sorcière pour une sentence dure) pendant que les autres s'estompent ; le dé retombe au même moment. Ensuite seulement, la sentence s'applique.
+2. **Le tirage** (6 s) : le Mistigri se roule sur le dos, pattes en l'air, et fait sauter le dé entre ses pattes avant, qui tournoie au-dessus de son ventre ; une lumière dorée descend les lignes, de haut en bas puis de nouveau en haut, un « tic » à chaque ligne, d'abord vite puis de plus en plus lentement (environ 0,6 s entre les dernières).
+3. **L'arrêt** (1,5 s) : la lumière s'arrête sur la sentence, qui clignote (une cloche, et un ricanement de sorcière pour une sentence dure) pendant que les autres s'estompent ; au même moment, il lance le dé en l'air, se remet sur ses pattes, et le dé retombe devant lui. Ensuite seulement, la sentence s'applique.
 
 - La roulette ne se passe pas. Tous les joueurs voient la même ligne allumée au même moment ; un joueur qui rejoint pendant la roulette la voit là où elle en est.
 - Panneau trop loin (plus de 24 blocs), derrière soi ou hors de l'écran : un bandeau compact sur la gauche de l'écran le remplace, avec la ligne allumée puis la sentence.
