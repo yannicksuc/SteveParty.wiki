@@ -369,7 +369,7 @@ Le **Repère** (Spawn Marker) dit où apparaît le mob d'une case à mob ([Frous
   - **Hauteur au-dessus du repère** : de −4 à +8 blocs, par demi-bloc (Maj : par bloc, la molette aussi). Le Repère peut se cacher sous le sol ou dans un mur : le mob apparaît à la hauteur voulue et y flotte, même au-dessus du vide. Pinceau, Clé ou casque : le contour du mob montre où il sera.
 - Accroupi + clic droit, main vide : tourne le Repère d'un seizième de tour (22,5°) dans le sens des aiguilles d'une montre ; la barre d'action dit où regardera le mob (N, NNE, NE, ENE, E…).
 - **Sans Repère** : le mob apparaît à côté de la case, du côté du pion, comme avant. Un Repère cassé est oublié par sa case.
-- Comme tous les mobs invoqués par une case, c'est un **hologramme** : invulnérable, aucun butin ni expérience, on ne peut ni l'apprivoiser, ni le monter, ni le pousser ; il n'est jamais sauvegardé (recréé au rechargement en pleine partie).
+- Comme tous les mobs invoqués par une case, c'est un **hologramme** : invulnérable, aucun butin ni expérience, on ne peut ni l'apprivoiser, ni le monter, ni le pousser ; il n'est jamais sauvegardé (recréé au rechargement en pleine partie). On ne peut pas le **viser** : le viseur passe à travers jusqu'au bloc derrière (le Repère, une case), sauf quand son spectacle attend des coups (la défense du Frousseux, les têtes du Trichaudron).
 - Le panneau de la case (outil en main) dit « Mob : à côté de la case », « sur le repère x y z » ou « vit sur le repère x y z ».
 
 ## Pinceau lieur de tuiles
