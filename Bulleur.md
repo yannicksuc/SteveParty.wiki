@@ -19,19 +19,23 @@ Le Bulleur sert aussi à fabriquer la [Bulle d'apparition](Plateau-et-cases#bull
 - **Hauteur** : la bulle monte d'autant de blocs que le **signal de redstone** reçu par le Bulleur (1 à 15) ; sans signal, **15 blocs**. Les petites bulles du Bulleur montent exactement jusque-là : elles montrent où la bulle s'arrêtera.
 - **En haut**, la bulle **flotte** sur place en se balançant doucement, jusqu'à ce que son passager décide.
 - Plusieurs entités qui entrent ensemble se retrouvent dans **une seule grosse bulle**.
+- **Dans la colonne du Bulleur** (au-dessus de lui, jusqu'à sa hauteur de vol), la bulle est **incassable au contact** : elle peut monter dans un puits étroit en frottant les murs, frôler un mob ou attendre en haut aussi longtemps qu'il faut. Seuls un coup, un projectile venu de l'extérieur ou la sortie d'un passager l'y éclatent.
 
 ## Piloter
 
 - **Propulsion** : maintenir **Saut** charge un souffle, comme la barre de saut d'un cheval ; au relâchement, un souffle d'air propulse la bulle **là où l'on regarde** (en 3D : vers le haut, le bas, les côtés). Pleine charge : une quinzaine de blocs. On peut recommencer un peu après, n'importe où, pas seulement en haut.
 - **Dériver** : ZQSD (WASD) poussent la bulle aussi, mais bien plus lentement, avec de l'inertie.
 - Une bulle poussée ou propulsée ne revient plus à sa hauteur : elle flotte librement, l'air la freine peu à peu.
+- **Tension** : un souffle seul ne fait jamais éclater la bulle, et un souffle toutes les deux secondes non plus. Mais des souffles enchaînés trop vite la tendent, et chaque souffle sur une bulle tendue risque de l'éclater (dès le 3e souffle rapide, le risque grimpe vite). Quelques secondes de calme la détendent. Ça se voit sans rien lire : la bulle gonfle comme un ballon trop soufflé, son film s'amincit et rosit vers le rouge, elle ondule plus vite et plus serré, tremble après un souffle violent, perd des gouttes et grince de plus en plus aigu ; dans la barre de charge du passager, une zone rouge grignote la barre par la droite, et la charge rougit et pulse quand le prochain souffle devient risqué.
 
 ## Sortir, éclater
 
+- **Trop de souffles** : voir la tension, plus haut.
 - **Sortir** : frapper (touche d'attaque) depuis l'intérieur : on sort, la bulle éclate. S'accroupir fait de même.
 - **Coups** : frapper une bulle de l'extérieur la **pousse** (dans le sens du coup) avec une chance sur 4 de l'éclater. Avec un outil **Toucher de soie**, elle n'éclate **jamais** : elle est seulement poussée.
-- **Projectiles** : une flèche (ou tout autre projectile) l'éclate, **sauf une boule de neige**, qui la pousse dans son sens. Un distributeur qui tire des boules de neige fait un **canon à bulles**.
-- **Durée** : une bulle éclate d'elle-même au bout de **30 secondes**.
+- **Projectiles** : une flèche (ou tout autre projectile) venue de l'extérieur l'éclate, **sauf une boule de neige**, qui la pousse dans son sens. Un distributeur qui tire des boules de neige fait un **canon à bulles**. Ce que les passagers tirent ou lancent **depuis l'intérieur** traverse la bulle sans l'éclater ni la pousser (voir [Bulle](#leffet-bulle)).
+- **Contact** : hors de la colonne du Bulleur, une bulle qui **touche un bloc** (mur, sol, plafond ; pas l'eau ni les herbes) ou **un mob, un joueur, un bateau, un wagonnet** éclate. Deux bulles qui se touchent fusionnent au lieu d'éclater.
+- **Immobile** : hors de la colonne du Bulleur, une bulle (pas une bulle de l'effet Bulle, qui dure le temps de l'effet) qui **ne bouge plus pendant 15 secondes** éclate d'elle-même (son léger balancement ne compte pas). Tant qu'elle voyage, elle ne s'use jamais. Dans ses 3 dernières secondes elle **faiblit** sous les yeux de tous : elle tremble et ondule plus vite, son film pâlit et clignote, des gouttes en tombent, elle grince. La faire bouger annule tout.
 - **Mini-jeux** : une bulle qui franchit la limite d'une zone de mini-jeu éclate.
 - Le feu, la lave, une explosion l'éclatent aussi.
 - **En éclatant**, les passagers reçoivent **Chute lente** : au moins 3 secondes, plus longtemps s'ils sont haut, assez pour atterrir sans se blesser. Un objet retombe tel quel.
@@ -42,10 +46,19 @@ Deux bulles **occupées** qui se touchent **fusionnent** en une bulle plus gross
 
 ## Bulles d'objets
 
-Un objet lâché sur le Bulleur flotte dans une petite bulle, qui monte comme les autres. On la pousse aux coups et aux boules de neige ; en éclatant, elle laisse tomber l'objet.
+Un objet lâché sur le Bulleur flotte dans une petite bulle, qui monte comme les autres. On la pousse aux coups et aux boules de neige ; elle éclate comme les autres (contact, 15 s immobile) et laisse alors tomber l'objet.
+
+## L'effet Bulle
+
+**Bulle** (Bubbled) est un effet de statut : tant qu'il dure, l'entité flotte dans une bulle de savon qui monte de 3 blocs puis flotte sur place. Un joueur sous Bulle **pilote** sa bulle comme celle d'un Bulleur (souffle chargé au Saut, dérive aux touches de déplacement).
+
+- **L'obtenir** : un projectile tiré ou lancé **depuis l'intérieur d'une bulle** par un passager (flèche, trident, boule de neige, œuf, potion...) devient « bullé » : une traînée de petites étincelles irisées le suit. L'entité vivante qu'il touche subit son effet normal (dégâts, feu d'une flèche enflammée, effets d'une potion) **et** reçoit Bulle pendant **8 secondes**.
+- **Fin** : quand l'effet se termine, la bulle éclate (elle faiblit visiblement dans ses 3 dernières secondes) et son passager reçoit Chute lente. Une bulle d'effet éclate aussi plus tôt pour les mêmes raisons qu'une autre (coup, projectile venu de l'extérieur, bloc, mob, sortie du passager, limite de zone de mini-jeu) ; l'effet prend fin avec elle. Elle ne fusionne pas avec les autres bulles.
+- **Immunisés** : les boss (dragon de l'Ender, Wither), les acteurs des cases du plateau et les mobs trop gros pour une bulle.
+- Aucune potion de Bulle pour l'instant.
 
 ## À voir
 
-- De l'extérieur, les passagers flottent debout dans la bulle, qui ondule et se balance comme une bulle de savon ; ses bords sont irisés.
-- À la première personne, un léger halo irisé borde l'écran : on est dans une bulle.
+- De l'extérieur, les passagers **flottent** dans la bulle comme en apesanteur : jambes pendantes qui se balancent, bras légèrement écartés qui dérivent, corps qui oscille doucement, chacun à son rythme. La bulle ondule et se balance comme une bulle de savon ; ses bords sont irisés, et son film teinte tout ce qu'elle contient (corps, armure, cape, objets tenus).
+- À la première personne, on voit le **film de sa propre bulle** autour de soi, plus discret, comme dans un cube de verre.
 - Sons : un « bloup » à l'entrée, un souffle à la propulsion, un petit « pop » à l'éclatement, un bouillonnement discret près du Bulleur.
