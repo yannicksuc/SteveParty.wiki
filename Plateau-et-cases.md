@@ -129,7 +129,7 @@ Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
 
 L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait celle-ci et comment s'en servir.
 
-**Programmer une cartouche.** Chaque cartouche a son menu : clic droit dans le vide (accroupi ou non) avec la cartouche en main, ou dans l'interface de sa tuile, à droite des emplacements (sur une Tuile avancée, clic droit sur une cartouche de la grille pour afficher le sien ; clic gauche la prend toujours). Le menu a la forme de la cartouche : son étiquette en haut, ses réglages numérotés dessous, reliés aux contacts dorés par des pistes où passe le courant. Le bouton éclair de l'étiquette coupe l'animation du courant.
+**Programmer une cartouche.** Chaque cartouche a son menu : clic droit dans le vide (accroupi ou non) avec la cartouche en main, ou dans l'interface de sa tuile, à droite des emplacements (sur une Tuile avancée, clic droit sur une cartouche de la grille pour afficher le sien ; clic gauche la prend toujours). Le menu a la forme de la cartouche : son étiquette en haut, ses réglages numérotés dessous, reliés aux contacts dorés par des pistes où passe le courant. Sur une tuile à plusieurs cartouches, l'étiquette montre la puissance de redstone qui choisit celle-ci (0 à 15).
 
 | Cartouche | Réglages du menu |
 |---|---|
