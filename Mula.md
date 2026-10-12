@@ -128,6 +128,10 @@ La nuit, des Mulas tenues **en laisse** par un joueur peuvent l'emporter dans le
 
 Voix d'Allay, légèrement différente pour chaque Mula. Au quotidien, elle scintille toutes les **2,5 à 7 s** (**8 à 16 s** au repos) : carillons, petits arpèges, pépiements, bulles. Repas : son d'Allay qui prend un objet puis carillon d'améthyste. Refus : petit son grave. Éclatement : cri aigu + scintillement de feu d'artifice. Apprivoisement / renaissance : son d'Allay joyeux + carillon.
 
+## Hôte de l'étoile
+
+Sur le plateau, une Mula tient l'étoile de chaque [case Étoile](Plateau-et-cases#case-étoile) : elle apparaît quand un pion l'atteint, joue avec l'étoile pendant que le joueur choisit, danse et la lui lance s'il l'achète, ou repart déçue. C'est un hologramme de case : rien de sa vie de Mula sauvage (ni faim, ni apprivoisement, ni danse autour d'une forge), jamais sauvegardée.
+
 ## Commandes (op, niveau 2)
 
 | Commande | Effet |

@@ -297,6 +297,17 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 - Le Trichaudron est un acteur de case : invulnérable, jamais sauvegardé, retiré à la fin avec les boîtes de ses têtes (même si la partie s'arrête au milieu). Pion sans joueur connecté : arrivée simple.
 - **Routeur** : niveau Bonus à l'arrêt.
 
+### Case Étoile
+
+- **Cartouche Étoile** (jaune) : la case est une case étoile. Au début d'une partie, l'**étoile de la partie** (l'objet Étoile de l'onglet Gains du [Party Controller](Deroulement-d-une-partie), une [Party Star](Etoiles#party-star) par défaut) se pose sur l'une des cases étoile actives du plateau, au hasard. Elle flotte au-dessus en tournant, dans un grand faisceau de lumière doré visible de loin.
+- **Menu** : **Prix** (pièces, 20 par défaut), **Vendue aux pions** « Au passage » (un pion qui passe s'arrête pour l'acheter, comme un arrêt boutique) ou « À l'arrêt », **Case désactivée** : l'étoile « repart » sur une autre case étoile ou « reste » en attendant.
+- **L'hôte : une [Mula](Mula)**. Quand un pion atteint l'étoile, une Mula apparaît d'un coup dans un éclat d'étincelles, sur la [Bulle d'apparition](#bulle-dapparition) de la case si sa cartouche y est reliée, sinon en l'air à côté de la case, à droite du pion, et se tourne vers lui. Elle **tient l'étoile** au-dessus de sa tête (l'étoile ne flotte plus au-dessus de la case, le faisceau reste) : quel que soit l'objet Étoile de la partie, c'est lui qu'elle tient (un bloc de terre : un petit bloc de terre).
+- **Pendant que le joueur choisit** (boutons « Acheter » / « Non merci » dans le chat, 15 s, puis achat automatique), elle joue avec l'étoile, au hasard : la lance en l'air et la rattrape, la fait tourner sur une main, jongle d'une main à l'autre, la frotte pour la faire briller, la cache dans son dos puis la ressort.
+- **Achetée** : le prix part dans la banque de la partie, une étoile de la banque va au joueur. La Mula fait une petite danse (deux sauts, une pirouette), lance l'étoile qui file en arc vers le joueur (vers le pion s'il est loin) dans une traînée d'étincelles, applaudit puis salue de la main, et disparaît dans un scintillement. Si l'étoile part sur une autre case, elle se tourne vers elle et la montre avant de partir.
+- **Refusée**, ou **pas assez de pièces** : la Mula baisse la tête, la secoue lentement, soupire dans un petit nuage gris, puis s'éloigne les mains vides en s'effaçant ; l'étoile reprend sa place au-dessus de la case.
+- Le pion n'attend jamais la Mula : il repart dès que le choix est fait, ses adieux se jouent pendant ce temps. La banque vide : pas d'étoile à vendre, pas de Mula.
+- La Mula est un acteur de case : hologramme invulnérable, jamais sauvegardée, retirée à la fin de sa scène (ou aussitôt si la partie s'arrête). Sur une Bulle « toujours visible », une Mula habite le plateau pendant la partie et laisse la place à l'hôte quand un pion atteint l'étoile.
+
 ### Piège
 
 <img src="media/plateau-piege.png" width="480" alt="Trois cases piégées : des mâchoires à la couleur du poseur autour de chaque case, une icône au-dessus (pièce, flèche de recul, sablier)">
@@ -366,7 +377,7 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
 
 ## Bulle d'apparition
 
-La **Bulle d'apparition** (Spawn Bubble) dit où apparaît le mob d'une case à mob ([Frousseux](Frousseux), [Glandouille](Glandouille), [Mistigri](Mistigri), [Trichaudron](Trichaudron), le [Marchand en carton](#cartouche-boutique) d'une case Boutique, le [Pétaroule](Petaroule) d'une case [Avancer / Reculer](#case-avancer--reculer)) et dans quel sens il regarde.
+La **Bulle d'apparition** (Spawn Bubble) dit où apparaît le mob d'une case à mob ([Frousseux](Frousseux), [Glandouille](Glandouille), [Mistigri](Mistigri), [Trichaudron](Trichaudron), le [Marchand en carton](#cartouche-boutique) d'une case Boutique, le [Pétaroule](Petaroule) d'une case [Avancer / Reculer](#case-avancer--reculer), la [Mula](Mula) d'une [case Étoile](#case-étoile)) et dans quel sens il regarde.
 
 - **Obtenir** : un bloc de verre posé sur un [Bulleur](Bulleur) donne 1 Bulle.
 - **Poser** : une fine plaque bleue, et au-dessus une **bulle de savon** cubique qui sort de la plaque en gonflant. La bulle flotte doucement de haut en bas ; sa pellicule est presque transparente, ses bords irisés (cyan, lavande, rose, une pointe de vert-jaune) changent lentement de teinte, un reflet passe sur ses faces. On la traverse, plaque comprise ; on la vise pour la casser à la main, et sa bulle éclate. **Pendant une partie**, plaque et bulle sont invisibles ; Pinceau, Clé, cartouche en main ou Casque d'explorateur allumé : elles réapparaissent.
