@@ -28,6 +28,7 @@
 **Décor et objets**
 - [[Plastique|Plastique]]
 - [[Tuyaux|Tuyaux]]
+- [[Bulleur|Bulleur]]
 - [[Panneaux et pochoirs|Panneaux-et-pochoirs]]
 - [[Blocs de construction|Blocs-de-construction]]
 - [[Objets divers|Objets-divers]]

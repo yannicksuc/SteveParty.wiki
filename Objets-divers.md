@@ -16,6 +16,7 @@ Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois
 | Télescope | rejoue les nuits d'étoiles filantes pour retrouver les Mulas ([Éphéméride](Ephemeride#télescope)) | établi |
 | Pièce | monnaie par défaut d'une partie | établi |
 | Contrôleur de mini-jeu | l'arène d'un mini-jeu : jouer hors partie, manche d'essai ([Déroulement d'une partie](Deroulement-d-une-partie#contrôleur-de-mini-jeu)) | établi |
+| Bulleur | des bulles qui emportent joueurs, mobs et objets, pilotables ([Bulleur](Bulleur)) | établi |
 | Catalogue de mini-jeux | range les pages de mini-jeux ([Déroulement d'une partie](Deroulement-d-une-partie)) | établi |
 
 ## Boîte à butin (Looting Box)
@@ -130,7 +131,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 
 ## Bulle d'apparition (Spawn Bubble)
 
-- **Obtenir** : bâton + papier (sans forme) donnent 2 Bulles.
+- **Obtenir** : [Bulleur](Bulleur) + verre (sans forme) donnent 2 Bulles.
 - **Utiliser** : posée près d'une case à mob et reliée au [Pinceau lieur](Plateau-et-cases#relier-les-cases), le mob de la case y apparaît, tourné dans son sens. Main vide : son menu (« à l'arrivée » ou « toujours visible », hauteur de −4 à +8 blocs) ; accroupi : la tourner. Une bulle de savon flotte au-dessus de sa plaque : une flèche dedans, ou la miniature du mob relié. Détails : [Bulle d'apparition](Plateau-et-cases#bulle-dapparition).
 
 ## Boule de cristal en lapis
