@@ -44,7 +44,7 @@ Tenez une vraie boutique : un [[Marchand en carton|Marchand-en-carton]] vend les
   - Le seul moyen de rattacher un marchand à un étal est la [Clé du Marchand](#clé-du-marchand-shopkeeper-key) ; un marchand lié reste près de sa boutique.
 - **Astuces** :
   - Se casse plus vite à la hache. Cassé, l'étal tombe avec ses couleurs et tout son contenu.
-  - Sur le plateau, la [[Cartouche Boutique|Plateau-et-cases#cartouche-boutique]] a son propre marchand ; un étal posé juste devant son Repère affiche ses offres pendant l'arrêt.
+  - Sur le plateau, la [[Cartouche Boutique|Plateau-et-cases#cartouche-boutique]] a son propre marchand ; un étal posé juste devant sa Bulle d'apparition affiche ses offres pendant l'arrêt.
 
 ## Caisse enregistreuse (Cash Register)
 

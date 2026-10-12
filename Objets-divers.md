@@ -125,13 +125,13 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   - Ouvre les blocs à cartouches : clic droit (Looting Box, interrupteur, case, Routeur…).
   - Diagnostique le plateau sur le Party Controller ; règle podiums et mâts d'arrivée.
   - Les liens entre cases se peignent au [Pinceau lieur de tuiles](Plateau-et-cases#pinceau-lieur-de-tuiles), qui montre aussi le plateau.
-  - En main, montre les [Repères](Plateau-et-cases#repère) autour.
+  - En main, montre les [Bulles d'apparition](Plateau-et-cases#bulle-dapparition) autour.
   - Démonte tout bloc en plastique d'un coup ([[Plastique|Plastique]]).
 
-## Repère (Spawn Marker)
+## Bulle d'apparition (Spawn Bubble)
 
-- **Obtenir** : bâton + papier (sans forme) donnent 2 Repères.
-- **Utiliser** : posé près d'une case à mob et relié au [Pinceau lieur](Plateau-et-cases#relier-les-cases), le mob de la case y apparaît, tourné dans son sens. Main vide : son menu (« à l'arrivée » ou « toujours visible », hauteur de −4 à +8 blocs) ; accroupi : le tourner. Détails : [Repère](Plateau-et-cases#repère).
+- **Obtenir** : bâton + papier (sans forme) donnent 2 Bulles.
+- **Utiliser** : posée près d'une case à mob et reliée au [Pinceau lieur](Plateau-et-cases#relier-les-cases), le mob de la case y apparaît, tourné dans son sens. Main vide : son menu (« à l'arrivée » ou « toujours visible », hauteur de −4 à +8 blocs) ; accroupi : la tourner. Une bulle de savon flotte au-dessus de sa plaque : une flèche dedans, ou la miniature du mob relié. Détails : [Bulle d'apparition](Plateau-et-cases#bulle-dapparition).
 
 ## Boule de cristal en lapis
 
