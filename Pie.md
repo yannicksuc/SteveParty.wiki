@@ -63,7 +63,7 @@ Une pie noir et blanc, ailes et longue queue aux reflets bleu-vert. Nom anglais 
 
 <img src="media/pie-poussins.png" width="560" alt="Trois poussins de pie (pâle, classique, azuré) dans leur nid">
 
-- **Graines** : nourrie de graines (n'importe lesquelles), une pie sauvage tombe amoureuse comme les animaux. Deux pies amoureuses à 8 blocs au plus se rejoignent (l'une vole se poser à côté de l'autre) et un **poussin** naît, de la couleur de l'un des parents, avec leur nid. Les parents se reposent ensuite 5 minutes avant de pouvoir recommencer.
+- **Graines** : nourrie de graines (n'importe lesquelles), une pie sauvage tombe amoureuse comme les animaux. Deux pies amoureuses à 8 blocs au plus se rejoignent (l'une vole se poser à côté de l'autre), même si le joueur garde ses graines en main, et un **poussin** naît, de la couleur de l'un des parents, avec leur nid. Les parents se reposent ensuite 5 minutes avant de pouvoir recommencer.
 - **Le poussin** : une petite boule de duvet, grosse tête, ailes et queue courtes, avec le bec jaune aux coins des oisillons, dans les six couleurs.
 - **Avec un nid**, il y reste presque tout le temps : assis dedans (plusieurs poussins côte à côte, et à côté d'une pie adulte), endormi la nuit. De temps en temps il saute sur un bloc à 3 blocs au plus du nid, puis revient. Il ne s'envole pas quand on approche.
 - **Sans nid**, il marche au sol comme les autres animaux et ne vole presque pas : un petit saut en battant des ailes de temps en temps. S'il passe à 8 blocs d'un nid libre, il en fait le sien.
