@@ -99,7 +99,7 @@ La sentence est tirée d'avance (avec les poids de la cartouche), puis **toute l
 3. **L'arrêt** (1,5 s) : la lumière s'arrête sur la sentence, qui clignote (une cloche, et un ricanement de sorcière pour une sentence dure) pendant que les autres s'estompent ; au même moment, il lance le dé en l'air, se remet sur ses pattes, et le dé retombe devant lui. Ensuite seulement, la sentence s'applique.
 
 - La roulette ne se passe pas. Tous les joueurs voient la même ligne allumée au même moment ; un joueur qui rejoint pendant la roulette la voit là où elle en est.
-- Panneau trop loin (plus de 24 blocs), derrière soi ou hors de l'écran : un bandeau compact sur la gauche de l'écran le remplace, avec la ligne allumée puis la sentence.
+- Panneau trop loin (plus de 24 blocs), derrière soi ou hors de l'écran : une petite carte à gauche de l'écran, à mi-hauteur, le remplace, avec la ligne allumée puis la sentence.
 - Seules les sentences de poids supérieur à 0 sont listées.
 
 | Sentence | Ce qu'elle fait | Poids par défaut |
