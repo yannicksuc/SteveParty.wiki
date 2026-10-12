@@ -205,6 +205,14 @@ Pendant une partie, l'interface s'affiche pour les joueurs qui la suivent. Elle 
 - **Disposer** : on place chaque élément où l'on veut avec la touche **M** (« Configurer l'interface de partie ») ou la commande **/partyhud** : chacun s'ancre à l'un des neuf points de l'écran (coins, milieux des bords, centre) et grandit depuis ce point. La touche **H** masque ou affiche toute l'interface.
 - Ils s'écartent des barres de boss et des effets, disparaissent avec **F1**, et la disposition est gardée dans `config/steveparty-hud.json`.
 
+### Faisceau sur le pion
+
+Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **à la couleur du pion** (celle donnée par la [Baguette de pions](Pions#baguette-de-pions-tokenizer-wand), sinon celle de son nom, sinon blanc), monte au-dessus d'un pion pour montrer à tous qui on attend. Il suit le pion quand il se déplace, apparaît et s'efface en fondu, et se voit de loin, par-dessus les cases et l'eau.
+
+- **Un choix à faire** : tant que le joueur du pion doit décider, du moment où on lui demande jusqu'à ce qu'il ait choisi : le dé de l'ordre de jeu, le dé de son tour (il peut d'abord utiliser un power-up), une fourche, une boutique ou un arrêt boutique, l'achat de l'étoile, une porte à clé, les têtes du [Trichaudron](Trichaudron), et toute fenêtre de choix (dé Chance ou Choix, relancer ou garder, pion à échanger, cible d'un power-up, victime du [Frousseux](Frousseux)…).
+- **Une arrivée** : quand un pion s'arrête sur une case, environ **4 s**.
+- Rien hors partie ; tous les faisceaux disparaissent à la fin de la partie.
+
 ## Boucle de partie pilotée par redstone
 
 <img src="media/partie-cartes.png" width="460" alt="Cartes de partie : Tour de jeu, Mini-jeu, Événement, Répéter, Début de séquence">
