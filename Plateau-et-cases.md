@@ -364,7 +364,7 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
 
 La **Bulle d'apparition** (Spawn Bubble) dit où apparaît le mob d'une case à mob ([Frousseux](Frousseux), [Glandouille](Glandouille), [Mistigri](Mistigri), [Trichaudron](Trichaudron), le [Marchand en carton](#cartouche-boutique) d'une case Boutique) et dans quel sens il regarde.
 
-- **Obtenir** : une vitre posée sur un [Bulleur](Bulleur) donne 1 Bulle.
+- **Obtenir** : un bloc de verre posé sur un [Bulleur](Bulleur) donne 1 Bulle.
 - **Poser** : une fine plaque bleue, et au-dessus une **bulle de savon** cubique qui sort de la plaque en gonflant. La bulle flotte doucement de haut en bas ; sa pellicule est presque transparente, ses bords irisés (cyan, lavande, rose, une pointe de vert-jaune) changent lentement de teinte, un reflet passe sur ses faces. On la traverse, plaque comprise ; on la vise pour la casser à la main, et sa bulle éclate. **Pendant une partie**, plaque et bulle sont invisibles ; Pinceau, Clé, cartouche en main ou Casque d'explorateur allumé : elles réapparaissent.
 - **Le sens** : le mob regardera vers celui qui l'a posée, dans 16 directions comme un panneau, diagonales comprises. La plaque marque la plus proche des 8 directions principales (le repère jaune) ; dans la bulle, une **flèche bleue** montre la direction exacte.
 - **Dans la bulle** : la flèche tant qu'aucune case n'y est reliée ; reliée, une **miniature du mob** de la case, tournée dans son sens (le Marchand en carton sorti de sa boîte), qui flotte avec la bulle ; plusieurs cases reliées : leurs mobs à tour de rôle, 2 secondes chacun. Au-delà de 8 blocs, la flèche. Un mob « toujours visible » pendant une partie : la bulle est vide, le vrai mob est là.

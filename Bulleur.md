@@ -11,7 +11,7 @@ Le **Bulleur** (Bubbler) est une plaque bleue basse, une grille au milieu, qui s
 | [granulés de plastique](Plastique) | seau d'eau | granulés de plastique |
 | granulés de plastique | redstone | granulés de plastique |
 
-Le Bulleur sert aussi à fabriquer la [Bulle d'apparition](Plateau-et-cases#bulle-dapparition) : une vitre posée sur un Bulleur donne 1 Bulle.
+Le Bulleur sert aussi à fabriquer la [Bulle d'apparition](Plateau-et-cases#bulle-dapparition) : un bloc de verre posé sur un Bulleur donne 1 Bulle.
 
 ## La montée
 
