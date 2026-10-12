@@ -57,6 +57,10 @@ Sous terre dans l'Overworld, au moins 8 blocs sous le niveau de la mer, sans lum
 
 Grognon : il **rugit** quand un joueur s'approche à moins de 3 blocs, quand un joueur le frappe, ou quand on lui redonne la charge qu'il a déjà.
 
+## Sur le plateau
+
+C'est l'acteur de la [case Avancer / Reculer](Plateau-et-cases#case-avancer--reculer) : un **hologramme** (invulnérable, inerte, jamais sauvegardé) qui sort de la [Bulle d'apparition](Plateau-et-cases#bulle-dapparition) de la case ou du chemin. En avant, il roule derrière le pion, mèche allumée, et **explose** : le pion est propulsé en sautant de case en case. En arrière, il fonce sur le pion de face et le **percute** : le pion est projeté en arrière. Son explosion n'est qu'un spectacle (particules et sons) : aucun bloc cassé, personne de blessé. Il disparaît avec elle.
+
 ## Sons
 
 Il ronchonne, encaisse, roule, engloutit sa charge, rugit, panique ; sa mèche s'allume et grésille ; le briquet crépite quand on ne peut pas le relancer ; il éclate. Chaque son a son sous-titre.
