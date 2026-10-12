@@ -112,7 +112,7 @@ Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer
 | Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations | blanc |
 | Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion | couleur du joueur |
 | Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe | anthracite #454B5A |
-| Cartouche Boutique | Cartouche + [bandana](Marchand-en-carton#bandanas) (sans forme) | arrêt boutique : la case fait apparaître son Marchand en carton | vert clair #A6E22E |
+| Cartouche Boutique | [Cartouche d'inventaire](#cartouche-dinventaire) + [bandana](Marchand-en-carton#bandanas) (sans forme) | arrêt boutique : la case fait apparaître son Marchand en carton | vert clair #A6E22E |
 | Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière | vert #2DB84C / rose-magenta #E23C9A |
 | Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt | cyan #1CC6D6 |
 | Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une autre case Téléportation de son réseau | violet (réseau : violet, vert, orange ou bleu) |
@@ -170,7 +170,7 @@ Accroupi + molette et les teintures sur la case marchent toujours.
 
 Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchand-en-carton]] que la case fait apparaître.
 
-- **Obtenir** : Cartouche + **bandana** (sans forme, n'importe quelle couleur). Le bandana ne s'obtient qu'en le volant à un Marchand en carton, qui naît d'un Bloc de villageois : REI montre ces étapes.
+- **Obtenir** : Cartouche d'inventaire + **bandana** (sans forme, n'importe quelle couleur). Le bandana ne s'obtient qu'en le volant à un Marchand en carton, qui naît d'un Bloc de villageois : REI montre ces étapes.
 
 - **Dans un Point de déclenchement** (il devient un cristal jaune) : tout pion qui passe s'arrête. Le point ne compte toujours pas comme une case.
 - **Dans une Tuile** : la boutique ne s'ouvre que si un pion y **termine** son déplacement. La case Boutique montre le Marchand en carton qui sort la tête de son carton ouvert (bandana, sourcil, yeux et nez au-dessus du bord, ruban adhésif sur le devant, rabats ouverts), dans le jaune de sa cartouche ; sur une petite case, une tête plus petite au-dessus du carton.
@@ -364,7 +364,7 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
 
 La **Bulle d'apparition** (Spawn Bubble) dit où apparaît le mob d'une case à mob ([Frousseux](Frousseux), [Glandouille](Glandouille), [Mistigri](Mistigri), [Trichaudron](Trichaudron), le [Marchand en carton](#cartouche-boutique) d'une case Boutique) et dans quel sens il regarde.
 
-- **Obtenir** : [Bulleur](Bulleur) + verre (sans forme) donnent 2 Bulles.
+- **Obtenir** : une vitre posée sur un [Bulleur](Bulleur) donne 1 Bulle.
 - **Poser** : une fine plaque bleue, et au-dessus une **bulle de savon** cubique qui sort de la plaque en gonflant. La bulle flotte doucement de haut en bas ; sa pellicule est presque transparente, ses bords irisés (cyan, lavande, rose, une pointe de vert-jaune) changent lentement de teinte, un reflet passe sur ses faces. On la traverse, plaque comprise ; on la vise pour la casser à la main, et sa bulle éclate. **Pendant une partie**, plaque et bulle sont invisibles ; Pinceau, Clé, cartouche en main ou Casque d'explorateur allumé : elles réapparaissent.
 - **Le sens** : le mob regardera vers celui qui l'a posée, dans 16 directions comme un panneau, diagonales comprises. La plaque marque la plus proche des 8 directions principales (le repère jaune) ; dans la bulle, une **flèche bleue** montre la direction exacte.
 - **Dans la bulle** : la flèche tant qu'aucune case n'y est reliée ; reliée, une **miniature du mob** de la case, tournée dans son sens (le Marchand en carton sorti de sa boîte), qui flotte avec la bulle ; plusieurs cases reliées : leurs mobs à tour de rôle, 2 secondes chacun. Au-delà de 8 blocs, la flèche. Un mob « toujours visible » pendant une partie : la bulle est vide, le vrai mob est là.

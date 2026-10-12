@@ -131,7 +131,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 
 ## Bulle d'apparition (Spawn Bubble)
 
-- **Obtenir** : [Bulleur](Bulleur) + verre (sans forme) donnent 2 Bulles.
+- **Obtenir** : une vitre posée sur un [Bulleur](Bulleur) donne 1 Bulle.
 - **Utiliser** : posée près d'une case à mob et reliée au [Pinceau lieur](Plateau-et-cases#relier-les-cases), le mob de la case y apparaît, tourné dans son sens. Main vide : son menu (« à l'arrivée » ou « toujours visible », hauteur de −4 à +8 blocs) ; accroupi : la tourner. Une bulle de savon flotte au-dessus de sa plaque : une flèche dedans, ou la miniature du mob relié. Détails : [Bulle d'apparition](Plateau-et-cases#bulle-dapparition).
 
 ## Boule de cristal en lapis
