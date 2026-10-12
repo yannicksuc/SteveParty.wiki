@@ -48,7 +48,9 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 **Commun à toutes les cases**
 - Ouvrir l'interface : clic droit avec la Clé, ou clic droit avec une cartouche en main.
-- Clic droit avec une teinture : colore la cartouche active (sans cartouche : rien).
+- Clic droit avec une teinture : colore la cartouche active (1 teinture, rien en créatif ; sans cartouche ou déjà de cette couleur : rien). La couleur suit la cartouche ; un point de passage prend la couleur de la teinture.
+- Éponge, éponge mouillée ou pinceau d'archéologie : enlèvent la teinture, la cartouche retrouve sa propre couleur. Rien d'utilisé (le pinceau s'use comme quand il brosse), rien ne se passe sans teinture. Sur une tuile tamponnée, l'éponge mouillée et le pinceau enlèvent d'abord le tampon, la teinture au clic suivant. La Boutique, l'Étoile, la Téléportation, Avancer / Reculer et la case Objet gardent la couleur de leur réglage.
+- **Encre luisante** (tuile ou point de passage) : voir [plus bas](#tamponner-une-tuile).
 - Casser la case rend ses cartouches (avec Toucher de soie, la tuile les garde : voir [plus bas](#récupérer-une-tuile-avec-ses-cartouches)).
 - **Redstone** : sortie comparateur = remplissage de l'inventaire de cartouches.
 
@@ -94,8 +96,8 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 - **Utiliser** : pochoir + teinture (une dans chaque main), ou le [[Marteau à pochoirs|Panneaux-et-pochoirs]] : la tuile prend la couleur de la teinture, motif dessiné dans une teinte plus foncée. 1 teinture (rien en créatif, rien si le look ne change pas).
 - **Sans cartouche** : le look reste sur la tuile.
 - **Avec une cartouche** : c'est la cartouche active qui est tamponnée. Elle garde son look une fois retirée (info-bulle « ✎ Tamponnée » + le motif), et la tuile retrouve alors le sien.
-- **Éponge mouillée** : efface le tampon.
-- **Encre luisante** : un sac d'encre luisante fait briller toute la tuile en pleine lumière (lisible dans le noir, comme le texte d'un panneau ; le remplissage sous une tuile en pente reste éclairé normalement) ; un sac d'encre l'éteint. 1 sac (rien en créatif, rien si rien ne change). L'objet de la tuile la garde (étiquette « Luisante »).
+- **Éponge mouillée** ou **pinceau d'archéologie** : efface le tampon.
+- **Encre luisante** : un sac d'encre luisante fait briller toute la tuile en pleine lumière (lisible dans le noir, comme le texte d'un panneau ; le remplissage sous une tuile en pente reste éclairé normalement) ; un sac d'encre l'éteint. 1 sac (rien en créatif, rien si rien ne change). L'objet de la tuile la garde (étiquette « Luisante »). Pareil sur un point de passage : tout le cube brille, teinture comprise, et son objet garde l'encre.
 
 ## Cartouches
 
