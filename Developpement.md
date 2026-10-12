@@ -7,7 +7,7 @@ Compiler, tester et lancer un serveur + client de dev. JDK 21, tout passe par le
 | Commande | Effet |
 |---|---|
 | `./gradlew build` | compile le mod → `build/libs/steveparty-0.1-SNAPSHOT.jar` |
-| `./gradlew runGametest` | tests en jeu (Fabric GameTest) sur un serveur dédié : **~300 tests** dans 29 classes (`src/gametest`), rapport `build/gametest/junit.xml` |
+| `./gradlew runGametest` | tests en jeu (Fabric GameTest) sur un serveur dédié : **~300 tests** dans 29 classes (`src/gametest`), rapport `build/gametest/junit.xml` ; chaque échec aussi dans la console (`FAILED <test>: <raison>`) |
 | `./gradlew runDatagen` | régénère `src/main/generated` (recettes, modèles, tables de butin, tags) |
 | `./gradlew runClient` | client solo (Sodium, Iris et REI chargés en dev) |
 | `./gradlew runServer` / `runClientJoin` | serveur de dev / client qui le rejoint, au premier plan |
