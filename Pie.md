@@ -30,7 +30,7 @@ Une pie noir et blanc, ailes et longue queue aux reflets bleu-vert. Nom anglais 
 - Elle **apparaît** sur le nid dès que la case a sa cartouche Pot commun, et **s'en va** (petit nuage) quand la cartouche ou le nid disparaît. Elle n'est pas une créature invoquée pour un moment : elle reste tant que la case est un pot, sauvegardée avec le monde.
 - **Au passage d'un pion**, elle s'envole jusqu'à lui, prend la mise et la rapporte au nid, une pièce au bec. Avec la **Pie voleuse** (réglage de la cartouche), elle peut aussi voler un **objet** du joueur (jamais des pièces ni des étoiles) : il va au pot et revient au gagnant.
 - **Au gain**, elle apporte le pot au gagnant : les pièces jaillissent au-dessus de son pion.
-- Perchée, elle regarde autour d'elle et agite la queue. Elle ne marche pas et ne cherche aucun chemin : ses vols sont tracés d'avance, pour ménager le serveur. Rien ne la blesse et on ne peut pas la frapper.
+- Perchée, elle regarde autour d'elle et agite la queue. Elle ne marche pas et ne cherche aucun chemin : ses vols sont tracés d'avance, pour ménager le serveur. Rien ne la blesse et on ne peut pas la frapper. Ce n'est pas un animal : les graines ne lui font rien, elle ne se reproduit jamais.
 
 ## Les pies sauvages
 
@@ -40,18 +40,30 @@ Une pie noir et blanc, ailes et longue queue aux reflets bleu-vert. Nom anglais 
 |---|---|
 | Où | les forêts : toutes les forêts (bouleaux, chênes noirs, fleurie, bosquet compris), toutes les taïgas, le bosquet de cerisiers et la forêt balayée par les vents ; par 1 à 3, le jour |
 | Vie | 4 (2 cœurs) |
-| Butin | 0 à 2 **plumes** (+1 avec Butin) |
+| Butin | 1 à 3 **plumes** (jusqu'à +1 par niveau de Butin), et ce qu'elle tenait au bec |
+| Nourriture | toutes les **graines** (blé, betterave, melon, citrouille, fleur-torche, cosse de sarracénie, et les graines des autres mods) |
 | Œuf d'apparition | onglet créatif **Steve Party : créatures** : une couleur au hasard |
 
 - Elle **vole d'arbre en arbre** : elle se pose un moment, puis repart vers un autre perchoir à 16 blocs au plus, en montant au-dessus du chemin puis en planant pour redescendre.
 - Ses perchoirs préférés : les **barrières**, les **murets**, les **bûches** et le **bois** (écorcés ou non) et les **chaînes**. Sinon la cime des arbres, ou le sol, d'où elle repart vite.
 - Elle se pose **sur ce qu'on voit** du bloc : sur le poteau d'une barrière ou d'un muret (en haut du bloc, et non à 1,5 bloc comme leur collision), au centre d'une chaîne, sur le dessus d'une dalle, sur la marche haute d'un escalier.
 - Perchée, elle regarde autour d'elle, se lisse les plumes, sautille sur place, agite la queue et lance de temps en temps son cri : **« piou piou piou »**. La nuit, elle dort sur son perchoir, la tête dans les plumes.
-- Elle **s'envole** quand un joueur s'approche à moins de 6 blocs (2,5 en s'accroupissant ; 3 si elle dort) ou quand on la frappe.
+- **De temps en temps, un long vol** : elle monte haut et part bien plus loin, 32 à 64 blocs. Si elle a un nid, elle revient ensuite vers lui (plus loin que 32 blocs de son nid, elle rentre toujours par un long vol) ; sans nid, elle s'installe là-bas. Elle ne vole jamais vers des terres non chargées : son vol s'arrête avant, et si les terres devant elle se déchargent en plein vol, elle fait demi-tour pour se poser près d'où elle est.
+- Elle **s'envole** quand un joueur s'approche à moins de 6 blocs (2,5 en s'accroupissant ; 3 si elle dort) ou quand on la frappe. Pas si le joueur tient des **graines** : on peut l'approcher pour la nourrir.
 - **La nuit, elle dort dans un nid** à 24 blocs au plus, s'il y en a un de libre (le sien d'abord ; une pie par nid, jamais le nid d'un Pot commun) : au milieu du nid, tournée comme lui, ou, si des pièces s'y empilent, sur le **coin libre du bord**, en diagonale. Elle en repart au matin.
 - **Elle ramasse ce qui brille** : le jour, un objet brillant posé **au sol** à 12 blocs au plus (jamais dans l'inventaire d'un joueur), un à la fois, dans son bec, qu'elle rapporte à **son nid** (le plus proche, à 32 blocs au plus, qu'elle adopte). Sans nid, elle finit par le lâcher.
 - **Nids dans les arbres** : dans ses forêts, de temps en temps, un nid se trouve sur la cime d'un arbre, souvent vide, parfois avec quelques pépites ou pièces ; 1 à 3 pies naissent avec lui et en font leur nid. Il ne pourrit pas avec les feuilles et se casse comme un autre nid.
-- Loin de tout joueur (plus de 64 blocs), elle peut disparaître comme un monstre ; une pie **nommée**, qui a **son nid** ou quelque chose au bec reste.
+- Loin de tout joueur (plus de 64 blocs), elle peut disparaître comme un monstre ; une pie **nommée**, qui a **son nid** ou quelque chose au bec reste, et un poussin aussi.
+
+### Les petits
+
+<img src="media/pie-poussins.png" width="560" alt="Trois poussins de pie (pâle, classique, azuré) dans leur nid">
+
+- **Graines** : nourrie de graines (n'importe lesquelles), une pie sauvage tombe amoureuse comme les animaux. Deux pies amoureuses à 8 blocs au plus se rejoignent (l'une vole se poser à côté de l'autre) et un **poussin** naît, de la couleur de l'un des parents, avec leur nid. Les parents se reposent ensuite 5 minutes avant de pouvoir recommencer.
+- **Le poussin** : une petite boule de duvet, grosse tête, ailes et queue courtes, avec le bec jaune aux coins des oisillons, dans les six couleurs.
+- **Avec un nid**, il y reste presque tout le temps : assis dedans (plusieurs poussins côte à côte, et à côté d'une pie adulte), endormi la nuit. De temps en temps il saute sur un bloc à 3 blocs au plus du nid, puis revient. Il ne s'envole pas quand on approche.
+- **Sans nid**, il marche au sol comme les autres animaux et ne vole presque pas : un petit saut en battant des ailes de temps en temps. S'il passe à 8 blocs d'un nid libre, il en fait le sien.
+- Il **grandit** en 20 minutes (des graines le font grandir plus vite) et devient une pie adulte qui garde son nid.
 
 <img src="media/pie-nid-nuit.png" width="560" alt="La nuit, deux pies sauvages endormies : au milieu d'un nid vide, sur le coin d'un nid à pièces">
 
