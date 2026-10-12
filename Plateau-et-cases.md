@@ -105,11 +105,11 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 *Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche Avancer / Reculer, Cartouche Rejouer, Cartouche Téléportation, Cartouche d'inventaire, Clé.*
 
-Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer d'un coup d'œil sur le plateau : Bonus en bleu, Malus en rouge, case Objet (rien à donner ni à prendre) en orange, Boutique en vert clair, Stop en anthracite, Avancer en vert, Reculer en rose-magenta, Rejouer en cyan et Téléportation en violet, Glandouille en brun ; une case sans rôle reste blanche et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
+Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer d'un coup d'œil sur le plateau : Bonus en bleu, Malus en rouge, case Objet (rien à donner ni à prendre) en orange, Boutique en vert clair, Stop en anthracite, Avancer en vert, Reculer en rose-magenta, Rejouer en cyan et Téléportation en violet, Glandouille en brun ; une Cartouche simple garde la couleur de base de ce qui la tient (blanche sur une tuile, bleue dans un point de déclenchement) et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
 
 | Cartouche | Obtenir | Rôle donné à la case | Couleur |
 |---|---|---|---|
-| Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations | blanc |
+| Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations | couleur de base (tuile blanche, point de déclenchement bleu) |
 | Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion | couleur du joueur |
 | Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe | anthracite #454B5A |
 | Cartouche Boutique | [Cartouche d'inventaire](#cartouche-dinventaire) + [bandana](Marchand-en-carton#bandanas) (sans forme) | arrêt boutique : la case fait apparaître son Marchand en carton | vert clair #A6E22E |
@@ -141,7 +141,7 @@ L'info-bulle de chaque cartouche explique ce qu'est une cartouche, ce que fait c
 | Pot commun | mise, base (depuis la banque), plafond, pie voleuse (%), le gagnant mise aussi |
 | Portail à clé | sorties verrouillées, options sans clé, tours où il reste ouvert |
 | Trichaudron | jusqu'à 5 lots à prendre dans les coffres (un objet par case, molette pour la quantité ; aucun : les 5 premiers trouvés), **Lots gagnés** (Consommés / Permanents), le choix (À l'aveugle / Vrai choix), coffres liés |
-| Stop, Rejouer, Simple, Départ | description et couleur de la case |
+| Stop, Rejouer, Simple, Départ | description et couleur ; la dernière pastille (« Couleur de base ») enlève la teinture : la couleur propre de la cartouche, sinon celle de ce qui la tient |
 
 Accroupi + molette et les teintures sur la case marchent toujours.
 
