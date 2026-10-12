@@ -130,7 +130,7 @@ Voix d'Allay, légèrement différente pour chaque Mula. Au quotidien, elle scin
 
 ## Hôte de l'étoile
 
-Sur le plateau, une Mula tient l'étoile de chaque [case Étoile](Plateau-et-cases#case-étoile) : elle apparaît quand un pion l'atteint, joue avec l'étoile pendant que le joueur choisit, danse et la lui lance s'il l'achète, ou repart déçue. C'est un hologramme de case : rien de sa vie de Mula sauvage (ni faim, ni apprivoisement, ni danse autour d'une forge), jamais sauvegardée.
+Sur le plateau, une Mula attend avec l'étoile sur la [case Étoile](Plateau-et-cases#case-étoile) qui l'a, toute la partie, en jouant avec ; elle la présente au pion qui l'atteint, danse et la lance au joueur s'il l'achète (une autre Mula l'attend alors sur sa nouvelle case), ou se montre déçue puis attend de nouveau. Sur une Bulle « toujours visible », les Mulas des cases sans l'étoile dorment. C'est un hologramme de case : rien de sa vie de Mula sauvage (ni faim, ni apprivoisement, ni danse autour d'une forge), jamais sauvegardée.
 
 ## Commandes (op, niveau 2)
 

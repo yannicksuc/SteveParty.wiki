@@ -16,14 +16,14 @@ Le Bulleur sert aussi à fabriquer la [Bulle d'apparition](Plateau-et-cases#bull
 ## La montée
 
 - **Entrer** : marcher sur le Bulleur (ou y tomber, ou y lâcher un objet). Accroupi, un joueur passe dessus sans être pris. Les mobs trop gros (plus de 1,5 bloc de large ou 2,6 de haut) passent aussi.
-- **Hauteur** : la bulle monte d'autant de blocs que le **signal de redstone** reçu par le Bulleur (1 à 15) ; sans signal, **15 blocs**. Les petites bulles du Bulleur montent exactement jusque-là : elles montrent où la bulle s'arrêtera.
+- **Hauteur** : la bulle monte de **2 blocs par niveau** de **signal de redstone** reçu par le Bulleur (signal 1 à 15 : 2 à 30 blocs) ; sans signal, **30 blocs**. Les petites bulles du Bulleur montent exactement jusque-là : elles montrent où la bulle s'arrêtera.
 - **En haut**, la bulle **flotte** sur place en se balançant doucement, jusqu'à ce que son passager décide.
 - Plusieurs entités qui entrent ensemble se retrouvent dans **une seule grosse bulle**.
 - **Dans la colonne du Bulleur** (au-dessus de lui, jusqu'à sa hauteur de vol), la bulle est **incassable au contact** : elle peut monter dans un puits étroit en frottant les murs, frôler un mob ou attendre en haut aussi longtemps qu'il faut. Seuls un coup, un projectile venu de l'extérieur ou la sortie d'un passager l'y éclatent.
 
 ## Piloter
 
-- **Propulsion** : maintenir **Saut** charge un souffle, comme la barre de saut d'un cheval ; au relâchement, un souffle d'air propulse la bulle **là où l'on regarde** (en 3D : vers le haut, le bas, les côtés). Pleine charge : une quinzaine de blocs. On peut recommencer un peu après, n'importe où, pas seulement en haut.
+- **Propulsion** : maintenir **Saut** charge un souffle, comme la barre de saut d'un cheval ; au relâchement, un souffle d'air propulse la bulle **là où l'on regarde** (en 3D : vers le haut, le bas, les côtés). Pleine charge : une quinzaine de blocs, et vers le haut le souffle porte plus loin (environ 25 blocs à la verticale). On peut recommencer un peu après, n'importe où, pas seulement en haut.
 - **Dériver** : ZQSD (WASD) poussent la bulle aussi, mais bien plus lentement, avec de l'inertie.
 - Une bulle poussée ou propulsée ne revient plus à sa hauteur : elle flotte librement, l'air la freine peu à peu.
 - **Tension** : un souffle seul ne fait jamais éclater la bulle, et un souffle toutes les deux secondes non plus. Mais des souffles enchaînés trop vite la tendent, et chaque souffle sur une bulle tendue risque de l'éclater (dès le 3e souffle rapide, le risque grimpe vite). Quelques secondes de calme la détendent. Ça se voit sans rien lire : la bulle gonfle comme un ballon trop soufflé, son film s'amincit et rosit vers le rouge, elle ondule plus vite et plus serré, tremble après un souffle violent, perd des gouttes et grince de plus en plus aigu ; dans la barre de charge du passager, une zone rouge grignote la barre par la droite, et la charge rougit et pulse quand le prochain souffle devient risqué.
@@ -35,7 +35,7 @@ Le Bulleur sert aussi à fabriquer la [Bulle d'apparition](Plateau-et-cases#bull
 - **Coups** : frapper une bulle de l'extérieur la **pousse** (dans le sens du coup) avec une chance sur 4 de l'éclater. Avec un outil **Toucher de soie**, elle n'éclate **jamais** : elle est seulement poussée.
 - **Projectiles** : une flèche (ou tout autre projectile) venue de l'extérieur l'éclate, **sauf une boule de neige**, qui la pousse dans son sens. Un distributeur qui tire des boules de neige fait un **canon à bulles**. Ce que les passagers tirent ou lancent **depuis l'intérieur** traverse la bulle sans l'éclater ni la pousser (voir [Bulle](#leffet-bulle)).
 - **Contact** : hors de la colonne du Bulleur, une bulle qui **touche un bloc** (mur, sol, plafond ; pas l'eau ni les herbes) ou **un mob, un joueur, un bateau, un wagonnet** éclate. Deux bulles qui se touchent fusionnent au lieu d'éclater.
-- **Immobile** : hors de la colonne du Bulleur, une bulle (pas une bulle de l'effet Bulle, qui dure le temps de l'effet) qui **ne bouge plus pendant 15 secondes** éclate d'elle-même (son léger balancement ne compte pas). Tant qu'elle voyage, elle ne s'use jamais. Dans ses 3 dernières secondes elle **faiblit** sous les yeux de tous : elle tremble et ondule plus vite, son film pâlit et clignote, des gouttes en tombent, elle grince. La faire bouger annule tout.
+- **Immobile** : hors de la colonne du Bulleur, une bulle (y compris celle de l'effet Bulle) qui **ne bouge plus pendant 15 secondes** éclate d'elle-même (son léger balancement ne compte pas). Tant qu'elle voyage, elle ne s'use jamais. Dans ses 3 dernières secondes elle **faiblit** sous les yeux de tous : elle tremble et ondule plus vite, son film pâlit et clignote, des gouttes en tombent, elle grince. La faire bouger annule tout.
 - **Mini-jeux** : une bulle qui franchit la limite d'une zone de mini-jeu éclate.
 - Le feu, la lave, une explosion l'éclatent aussi.
 - **En éclatant**, les passagers reçoivent **Chute lente** : au moins 3 secondes, plus longtemps s'ils sont haut, assez pour atterrir sans se blesser. Un objet retombe tel quel.
@@ -50,10 +50,10 @@ Un objet lâché sur le Bulleur flotte dans une petite bulle, qui monte comme le
 
 ## L'effet Bulle
 
-**Bulle** (Bubbled) est un effet de statut : tant qu'il dure, l'entité flotte dans une bulle de savon qui monte de 3 blocs puis flotte sur place. Un joueur sous Bulle **pilote** sa bulle comme celle d'un Bulleur (souffle chargé au Saut, dérive aux touches de déplacement).
+**Bulle** (Bubbled) est un effet de statut : l'entité flotte dans une bulle de savon qui monte de 6 blocs puis flotte sur place ; l'effet dure autant que la bulle. Un joueur sous Bulle **pilote** sa bulle comme celle d'un Bulleur (souffle chargé au Saut, dérive aux touches de déplacement).
 
-- **L'obtenir** : un projectile tiré ou lancé **depuis l'intérieur d'une bulle** par un passager (flèche, trident, boule de neige, œuf, potion...) devient « bullé » : une traînée de petites étincelles irisées le suit. L'entité vivante qu'il touche subit son effet normal (dégâts, feu d'une flèche enflammée, effets d'une potion) **et** reçoit Bulle pendant **8 secondes**.
-- **Fin** : quand l'effet se termine, la bulle éclate (elle faiblit visiblement dans ses 3 dernières secondes) et son passager reçoit Chute lente. Une bulle d'effet éclate aussi plus tôt pour les mêmes raisons qu'une autre (coup, projectile venu de l'extérieur, bloc, mob, sortie du passager, limite de zone de mini-jeu) ; l'effet prend fin avec elle. Elle ne fusionne pas avec les autres bulles.
+- **L'obtenir** : un projectile tiré ou lancé **depuis l'intérieur d'une bulle** par un passager (flèche, trident, boule de neige, œuf, potion...) devient « bullé » : une traînée de petites étincelles irisées le suit. L'entité vivante qu'il touche subit son effet normal (dégâts, feu d'une flèche enflammée, effets d'une potion) **et** reçoit Bulle, **sans limite de durée** : sa bulle tient jusqu'à ce qu'elle éclate.
+- **Fin** : une bulle d'effet éclate pour les mêmes raisons qu'une autre (immobile 15 secondes, coup, projectile venu de l'extérieur, bloc, mob, trop de souffles, sortie du passager, limite de zone de mini-jeu) ; l'effet prend fin avec elle et son passager reçoit Chute lente. Un mob qui ne la pilote pas y reste donc 15 secondes. Donné avec une durée (commande), l'effet fait aussi éclater la bulle à sa fin (elle faiblit visiblement dans ses 3 dernières secondes). Elle ne fusionne pas avec les autres bulles.
 - **Immunisés** : les boss (dragon de l'Ender, Wither), les acteurs des cases du plateau et les mobs trop gros pour une bulle.
 - Aucune potion de Bulle pour l'instant.
 
