@@ -106,7 +106,7 @@ Comme un cheval, mais seul celui qui **l'a vidé** peut l'apprivoiser.
 
 ### Apprivoisé : la selle
 
-- **Son écran**, comme celui d'un cheval : monté, appuyez sur la touche d'**inventaire** (E) ; sinon, **accroupi**, cliquez dessus. On y voit le Trichaudron, un emplacement de **selle** et la jauge de lave de sa cuve.
+- **Son écran**, comme celui d'un cheval : monté, appuyez sur la touche d'**inventaire** (E) ; sinon, **accroupi**, cliquez dessus. On y voit son emplacement de **selle** et le Trichaudron devant un bassin de lave : la lave monte avec le plein de sa cuve (un cran tous les 9 seaux, le compte au survol).
 - Son maître peut aussi lui poser la selle d'un clic droit, la selle en main.
 
 ### Trois cavaliers

@@ -20,7 +20,7 @@ Tenez une vraie boutique : un [[Marchand en carton|Marchand-en-carton]] vend les
 1. **Clic droit sur le marchand** avec une Clé du Marchand : la clé est liée (elle brille). Le premier joueur qui lie une clé devient **propriétaire** du marchand.
 2. **Clic droit sur chaque bloc** avec la clé : étal, coffre(s) de stock, caisse(s). Un 2e clic délie le bloc.
 3. **Remplissez l'étal** (prix + marchandise) et **le coffre** (le vrai stock).
-4. Les clients font **clic droit sur le marchand** et achètent.
+4. Les clients font **clic droit sur le marchand** et achètent dans son écran en carton : les offres en cartes à gauche (prix → objet ; un prix qu'on n'a pas sur soi en rouge, une offre épuisée grisée et barrée), un clic sur une carte remplit les cases de paiement.
 
 <img src="media/boutiques-etape-4-acheter.jpg" width="400" alt="Écran d'échange du marchand">
 
