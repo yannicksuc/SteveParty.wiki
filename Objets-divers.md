@@ -30,7 +30,7 @@ Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois
   | lingot d'or | éclat d'améthyste | lingot d'or |
 
 - **Utiliser**
-  - Clic droit avec la [clé](#clé-wrench) : un emplacement qui n'accepte qu'une **cartouche d'inventaire**, reliée à un coffre (voir [[Plateau et cases|Plateau-et-cases]]).
+  - Clic droit avec la [clé](#clé-wrench) : un emplacement qui n'accepte qu'une **cartouche d'inventaire**, reliée à un coffre (voir [[Plateau et cases|Plateau-et-cases]]). Le [menu de la cartouche](Plateau-et-cases#cartouches) s'affiche à droite : objets, quantités et mode se règlent sur place, comme dans une case.
   - Sauter sous la boîte et la frapper de la tête : elle lâche sous elle des objets pris dans le coffre relié, selon le mode de la cartouche (tout, le suivant dans l'ordre, ou un au hasard). Les objets marqués « à retirer » sont ignorés.
   - Un coup par saut. Après **2 coups**, la boîte se désactive **3 s** puis se recharge.
   - Sans cartouche, ou cartouche vide : boîte inactive.

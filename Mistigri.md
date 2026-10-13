@@ -88,47 +88,92 @@ C'est aussi l'ingrédient de la **Cartouche Mistigri**.
 
 **Recette** : une cartouche simple + un Dé du Mistigri (sans forme). La case est **prune** (une teinture la change).
 
-Un pion qui s'arrête sur la case, dans une partie en cours : le Mistigri bondit sur la case à côté du pion, se roule sur le dos et jongle avec son **dé pipé** entre ses pattes, et le dé rend une **sentence** contre le joueur du pion. Il crache (ou bâille, pour la sentence clémente), puis repart d'un bond dans un nuage de fumée.
+Un pion qui s'arrête sur la case, dans une partie en cours : le Mistigri bondit sur la case à côté du pion, se roule sur le dos et jongle avec son **dé pipé** entre ses pattes, et le dé rend une **sentence**, tirée de la liste que vous avez écrite dans la cartouche. Il crache (ou bâille, pour une sentence clémente), puis repart d'un bond dans un nuage de fumée.
 
 ### La roulette des sentences
 
-La sentence est tirée d'avance (avec les poids de la cartouche), puis **toute la partie** la voit venir, sur un grand panneau qui flotte juste au-dessus du Mistigri (environ 2,5 blocs), tourné vers chaque joueur, et plus grand de loin pour rester lisible :
+La sentence est tirée d'avance, puis **toute la partie** la voit venir, sur un grand panneau qui flotte juste au-dessus du Mistigri (environ 2,5 blocs), tourné vers chaque joueur, et plus grand de loin pour rester lisible :
 
-1. **Lecture** (3 s) : « LordFinn tombe sur le Mistigri ! », « Quelle sentence va tomber ? », puis **toutes les sentences possibles**, une par ligne, avec leur icône et leur chance (en rouge, en vert pour la clémente). Une barre sous la liste montre le temps de lecture qui reste ; un « dun-dun » grave l'ouvre.
+1. **Lecture** (3 s) : « LordFinn tombe sur le Mistigri ! », « Quelle sentence va tomber ? », puis **les sentences tirées pour cet arrêt**, une par ligne, avec leur icône et leur chance (en rouge les pertes, en vert la pitié, en blanc les pots communs). Une barre sous la liste montre le temps de lecture qui reste ; un « dun-dun » grave l'ouvre.
 2. **Le tirage** (6 s) : le Mistigri se roule sur le dos, pattes en l'air, et fait sauter le dé entre ses pattes avant, qui tournoie au-dessus de son ventre ; une lumière dorée descend les lignes, de haut en bas puis de nouveau en haut, un « tic » à chaque ligne, d'abord vite puis de plus en plus lentement (environ 0,6 s entre les dernières).
 3. **L'arrêt** (1,5 s) : la lumière s'arrête sur la sentence, qui clignote (une cloche, et un ricanement de sorcière pour une sentence dure) pendant que les autres s'estompent ; au même moment, il lance le dé en l'air, se remet sur ses pattes, et le dé retombe devant lui. Ensuite seulement, la sentence s'applique.
 
 - La roulette ne se passe pas. Tous les joueurs voient la même ligne allumée au même moment ; un joueur qui rejoint pendant la roulette la voit là où elle en est.
 - Panneau trop loin (plus de 24 blocs), derrière soi ou hors de l'écran : une petite carte à gauche de l'écran, à mi-hauteur, le remplace, avec la ligne allumée puis la sentence.
-- Seules les sentences de poids supérieur à 0 sont listées.
+- Une ligne dit **qui** puis **quoi**, la cible dans **sa couleur** : « LordFinn : −10 pièces » (le joueur qui tombe ici, par son nom), « 1er : 20 % des pièces au pot commun », « Tout le monde : −5 pièces »…
 
-| Sentence | Ce qu'elle fait | Poids par défaut |
-|---|---|---|
-| Petite amende | perdre 10 pièces | 4 |
-| Grosse amende | perdre 20 pièces | 2 |
-| Moitié | perdre la moitié de ses pièces (arrondie en dessous) | 1 |
-| Étoile | perdre une étoile (rare) | 1 |
-| Tous paient | chaque joueur de la partie perd 5 pièces | 2 |
-| Recul | reculer de 3 cases (par le chemin d'où le pion vient) | 3 |
-| Maudit | son prochain lancer est maudit : 1 à 3 seulement | 2 |
-| Pitié | il ne prend qu'une pièce, « pour le poisson » | 2 |
+**Comment la sentence est choisie**, à chaque arrêt :
 
-- Jamais plus que ce que le joueur possède. Les pièces et étoiles prises vont dans la **banque** du [Party Controller](Deroulement-d-une-partie) (ce qui n'y tient pas tombe à côté du contrôleur).
-- Après **Recul**, le tour continue jusqu'à ce que le pion arrive sur sa nouvelle case, qui joue son propre rôle. Après les autres sentences, le tour se termine quand il est reparti.
-- Sans joueur en ligne pour le pion, ou si aucune sentence ne peut être tirée : un atterrissage ordinaire et un message.
+1. Parmi les sentences de poids supérieur à 0, la cartouche en **tire au hasard** autant que son réglage « Sur la roulette » (toutes par défaut), **chacune avec la même chance** : les poids ne comptent pas encore.
+2. Parmi celles-là, celle qui tombe est tirée **selon leurs poids** : un poids 4 tombe deux fois plus souvent qu'un poids 2.
+
+Ainsi une liste de 10 sentences avec « 5 sur 10 » montre une roulette différente à chaque arrêt.
+
+### Les sentences
+
+Chaque sentence a un **type**, une **cible**, un **nombre** (pour la plupart) et un **poids**.
+
+| Type | Icône | Ce qu'il fait | Nombre |
+|---|---|---|---|
+| Vol de pièces | pièce, moins rouge | chaque joueur visé perd des pièces, versées à la **banque** de la partie | 1 à 99 pièces, ou 1 à 100 % de ses pièces |
+| Vol d'étoiles | étoile, moins rouge | chaque joueur visé perd des étoiles, versées à la banque | 1 à 9 étoiles, ou 1 à 100 % de ses étoiles |
+| Pot commun de pièces | pièce, flèches bleues | chaque joueur visé verse des pièces dans un pot, partagé pièce par pièce entre **les autres**, les plus pauvres d'abord ; entre tous si tous ont versé | 1 à 99 pièces, ou un pourcentage |
+| Pot commun d'étoiles | étoile, flèches bleues | pareil avec des étoiles, ceux qui en ont le moins d'abord | 1 à 9 étoiles, ou un pourcentage |
+| Recul | flèche | le joueur qui tombe ici recule (par le chemin d'où le pion vient) | 1 à 9 cases |
+| Dé maudit | dé maudit | le prochain lancer de chaque joueur visé ne donne que 1 à 3 | aucun |
+| Pitié | poisson, plus vert | chaque joueur visé reçoit des pièces, **prises à la banque** de la partie | 1 à 99 pièces |
+
+| Cible | Nom sur la roulette | Couleur | Pictogramme | Qui |
+|---|---|---|---|---|
+| Qui tombe ici | son nom | violet | un joueur sur une case | le joueur du pion qui s'arrête |
+| Le premier | 1er | or | une couronne | le plus d'étoiles, puis le plus de pièces |
+| Le dernier | Dernier | olive | un nuage de pluie | le moins d'étoiles, puis le moins de pièces |
+| Tout le monde | Tout le monde | orange | trois joueurs | tous les joueurs de la partie |
+| Les autres | Les autres | rose | trois joueurs, celui du milieu grisé | tous sauf celui qui tombe ici |
+| Le plus riche | Plus riche | sarcelle | une pile de pièces | le plus de pièces |
+| Le plus pauvre | Plus pauvre | brun | une pièce vide | le moins de pièces |
+| Un joueur au hasard | Au hasard | bleu | un point d'interrogation | un joueur de la partie, tiré quand la sentence tombe |
+
+Chaque cible garde **la même couleur partout** : sur les lignes de la roulette (panneau et carte), dans le chat, sur les pictogrammes et les infobulles du menu.
+
+- Rangs, pièces et étoiles sont comptés **au moment où la sentence tombe**. **Ex aequo** : tous les joueurs à égalité sont visés (en début de partie, tout le monde est premier).
+- Un **pourcentage** est arrondi en dessous : 50 % de 31 pièces = 15 pièces.
+- Le **Recul** ne vise que le joueur qui tombe ici : les autres pions ne sont pas en train de jouer.
+- **Rien n'est créé** : jamais plus que ce que le joueur possède ; ce qui est pris va dans la banque du [Party Controller](Deroulement-d-une-partie) (ce qui n'y tient pas tombe à côté du contrôleur) ; la pitié ne donne que ce que la banque contient (banque vide : rien) ; le pot commun ne fait que passer des pièces ou des étoiles d'un joueur à l'autre.
+- Le chat dit ce qui a bougé : « (LordFinn −10 Pièce, Steve +5 Pièce) ».
+- Après un **Recul**, le tour continue jusqu'à ce que le pion arrive sur sa nouvelle case, qui joue son propre rôle. Après les autres sentences, le tour se termine quand il est reparti.
+- Sans joueur en ligne pour le pion, ou si aucune sentence ne peut tomber (liste vide, ou tous les poids à 0) : un atterrissage ordinaire et un message.
 - Le Mistigri et son dé sont des **acteurs du plateau** : invulnérables, jamais sauvegardés, toujours retirés à la fin, même si la partie s'arrête au milieu.
 - **Routeur** : la case du Mistigri compte comme une case malus (niveau **13**).
 
+**Les sentences d'une cartouche neuve** (toutes sur la roulette) :
+
+| Sentence | Cible | Poids | Chance |
+|---|---|---|---|
+| −10 pièces | qui tombe ici | 4 | 24 % |
+| −50 % des pièces | qui tombe ici | 1 | 6 % |
+| −1 étoile | qui tombe ici | 1 | 6 % |
+| −5 pièces | tout le monde | 2 | 12 % |
+| 20 % des pièces au pot commun | le premier | 2 | 12 % |
+| Recule de 3 cases | qui tombe ici | 3 | 18 % |
+| Dé maudit au prochain tour | qui tombe ici | 2 | 12 % |
+| +2 pièces, par pitié | qui tombe ici | 2 | 12 % |
+
 ### Réglages de la cartouche
 
-Clic droit en l'air avec la cartouche (ou depuis la tuile) :
+Clic droit en l'air avec la cartouche (ou depuis la tuile) : la liste des **Sentences**, dans un cadre qui défile (molette).
 
-- **Sentence** : une rangée de pastilles, une par sentence ; la sentence choisie se règle en dessous.
-- **Poids (0 : jamais)** : de 0 à 9. Plus le poids est grand, plus la sentence tombe souvent ; 0 ne la tire jamais.
-- **Pièces ou cases** : la petite et la grosse amende (1 à 99 pièces), ce que paie chacun (1 à 99), le nombre de cases à reculer (1 à 6). Grisé pour les sentences sans nombre.
-- **Tirée … % des fois** : la chance de la sentence choisie avec les poids actuels.
+- **Une ligne par sentence** : l'icône de son type, le pictogramme de sa cible, son nombre (« −10 », « −50% », « +2 », « 1-3 »), sa chance à chaque arrêt et une croix **×**. Survoler la ligne affiche la sentence en toutes lettres.
+- **Cliquer une ligne l'ouvre** (une seule à la fois) ; dessous :
+  - les **7 types** en icônes, le type choisi enfoncé en or ;
+  - les **8 cibles** en pictogrammes (pour un Recul, seule « Qui tombe ici » reste active) ;
+  - le **nombre** avec **−** / **+** (molette sur le chiffre, Maj : par 10), et **#** / **%** : un nombre ou une part de ce que le joueur possède (les pourcentages vont de 5 en 5) ;
+  - le **poids** (le petit poids), de 0 à 9 : 0 la retire de la roulette sans la supprimer.
+  - Changer de type remet le nombre par défaut de ce type.
+- **×** transforme la ligne en « **Supprimer ?** **Oui** / **Non** » ; rien n'est supprimé sans le **Oui**.
+- Sous le cadre : **+ Ajouter** (une petite amende, ouverte aussitôt pour la régler ; 12 sentences au plus) et, à droite, les cartes **« 5/8 »** : combien de sentences vont sur la roulette à chaque arrêt, sur combien possibles. Au maximum : toutes, et la roulette suit la liste quand on en ajoute.
 
-L'infobulle de la cartouche liste les sentences possibles et leur chance.
+En regardant la case en jeu : ses trois sentences les plus probables et leur chance ; avec le Casque d'explorateur, les autres aussi.
 
 ## Pour vos mini-jeux
 

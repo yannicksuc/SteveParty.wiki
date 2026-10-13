@@ -50,6 +50,7 @@ Dans la main, l'inventaire, un cadre ou au sol, les dés roulent sur eux-mêmes 
 - *Un dé double qui tombe sur un **6 et un 7** cache une petite surprise : à essayer entre amis.*
 - Le pion ne part qu'**une fois le total affiché**.
 - Le résultat fait avancer un pion du propriétaire (ou un pion sans propriétaire) à 25 blocs au plus, 1,5 s après le total : voir [[Pions|Pions]]. En partie, seul le pion dont c'est le tour bouge : voir [[Déroulement d'une partie|Deroulement-d-une-partie]].
+- **Un seul lancer.** En partie (le dé de son tour, le dé de l'ordre de jeu), le premier dé lancé est le lancer, quel qu'il soit (un Double ou Triple dé est un seul lancer) : un autre dé est refusé (« Tu as déjà lancé ton dé », il reste en main, rien n'est dépensé) tant que ce dé roule et une fois son résultat compté. On relance quand c'est prévu : module Relance ou Chanceux (dans le même lancer), faces vierges (rien ne se passe : on relance), case Rejouer, « rejouer » du Contrôleur de pas, tour suivant. Hors partie, rien ne change.
 
 ## Après le lancer
 

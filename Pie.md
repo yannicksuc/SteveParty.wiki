@@ -3,13 +3,13 @@
 Une pie noir et blanc, ailes et longue queue aux reflets bleu-vert. Nom anglais : **Magpie**. Il y en a deux sortes :
 
 - la **pie sauvage**, qui vit dans les forêts et vole d'arbre en arbre ([plus bas](#les-pies-sauvages)) ;
-- la **gardienne du [Pot commun](Plateau-et-cases#pot-commun)**, qui vit sur son nid près de la case et ne quitte pas son pot des yeux.
+- la **gardienne du [Pot commun](Plateau-et-cases#pot-commun)**, qui vit sur le nid relié à la case et ne quitte pas son pot des yeux.
 
 <img src="media/pie-nid.png" width="560" alt="La pie sur son nid, à côté d'une case Pot commun">
 
 | | |
 |---|---|
-| Où | sur un **Nid de pie** posé à 6 blocs au plus d'une case Pot commun |
+| Où | sur le **Nid de pie** relié à une cartouche Pot commun |
 | Vie | aucune : elle fait partie de la case, rien ne la blesse |
 | Butin | aucun |
 
@@ -20,15 +20,15 @@ Une pie noir et blanc, ailes et longue queue aux reflets bleu-vert. Nom anglais 
 - **27 emplacements de 256** : comme un coffre, mais chaque emplacement tient jusqu'à **256** objets d'une même sorte. Un objet déjà présent rejoint son emplacement ; une nouvelle sorte prend le suivant libre, dans l'ordre d'arrivée. Un **entonnoir** au-dessus le remplit, un entonnoir en dessous le vide (sauf le nid d'un pot). Cassé, il lâche tout en piles normales.
 - **Voir ce qu'il contient** : en regardant le nid, en partie ou non, un petit panneau au-dessus montre ses objets, icône et nombre, 4 à la fois ; à le regarder plus longtemps, il passe aux suivants en boucle (des points indiquent où on en est). De loin ou hors de vue, la même carte à gauche de l'écran. Un nid vide ne montre rien.
 - **La pile** : chaque objet du nid, pièce ou non, ajoute une pièce à la pile qui monte du nid, aussi haut qu'il faut (64 pièces dessinées au plus). Elle ne gêne rien : on peut poser un bloc au-dessus, la pile passe au travers.
-- Posé à **6 blocs au plus** d'une case [Pot commun](Plateau-et-cases#pot-commun), il devient le nid de ce pot : **tout ce qu'il contient est le pot**. Les mises y arrivent, ce qu'on y met va au pot (les pièces jusqu'au plafond), et le gagnant emporte tout, nid vidé. Ce que le nid contenait avant rejoint le pot. Personne ne reprend rien dans le nid d'un pot (« La pie garde le pot »).
-- Plusieurs pots ont chacun leur nid (le plus proche qui n'est pas déjà celui d'une autre pie).
+- **Relié** à une cartouche [Pot commun](Plateau-et-cases#pot-commun) (clic sur le nid avec la cartouche, ou au Pinceau depuis la case), il devient le nid de ce pot : **tout ce qu'il contient est le pot**. Les mises y arrivent en vraies pièces, ce qu'on y met est au pot (les pièces jusqu'au plafond), et le gagnant emporte tout, nid vidé. Personne ne reprend rien dans le nid d'un pot (« La pie garde le pot ») ; à la fin de la partie, ses pièces retournent au stockage de la case. Un nid posé près d'une case n'est jamais relié tout seul.
+- Plusieurs pots ont chacun leur nid. Détaché (cartouche retirée ou reliée à un autre nid), il redevient un nid ordinaire et garde ce qu'il contient ; cassé, il lâche tout.
 
 <img src="media/pie-nid-pile.png" width="560" alt="Des nids de pie avec 0, 3, 10, 30 et 64 pièces ; un bloc posé au-dessus d'une haute pile">
 
 ## La pie
 
-- Elle **apparaît** sur le nid dès que la case a sa cartouche Pot commun, et **s'en va** (petit nuage) quand la cartouche ou le nid disparaît. Elle n'est pas une créature invoquée pour un moment : elle reste tant que la case est un pot, sauvegardée avec le monde.
-- **Au passage d'un pion**, elle s'envole jusqu'à lui, prend la mise et la rapporte au nid, une pièce au bec. Avec la **Pie voleuse** (réglage de la cartouche), elle peut aussi voler un **objet** du joueur (jamais des pièces ni des étoiles) : il va au pot et revient au gagnant.
+- Elle **apparaît** sur le nid dès que la case a sa cartouche Pot commun reliée à ce nid, et **s'en va** (petit nuage) quand la cartouche, le lien ou le nid disparaît. Elle n'est pas une créature invoquée pour un moment : elle reste tant que la case est un pot, sauvegardée avec le monde.
+- **Au passage d'un pion**, elle s'envole jusqu'à lui, prend la mise et la rapporte au nid, une pièce au bec.
 - **Au gain**, elle apporte le pot au gagnant : les pièces jaillissent au-dessus de son pion.
 - Perchée, elle regarde autour d'elle et agite la queue. Elle ne marche pas et ne cherche aucun chemin : ses vols sont tracés d'avance, pour ménager le serveur. Rien ne la blesse et on ne peut pas la frapper. Ce n'est pas un animal : les graines ne lui font rien, elle ne se reproduit jamais.
 
@@ -50,12 +50,12 @@ Une pie noir et blanc, ailes et longue queue aux reflets bleu-vert. Nom anglais 
 - Perchée, elle regarde autour d'elle, se lisse les plumes, sautille sur place, agite la queue et lance de temps en temps son cri : **« piou piou piou »**. La nuit, elle dort sur son perchoir, la tête dans les plumes.
 - **De temps en temps, un long vol** : elle monte haut et part bien plus loin, 32 à 64 blocs. Si elle a un nid, elle revient ensuite vers lui (plus loin que 32 blocs de son nid, elle rentre toujours par un long vol) ; sans nid, elle s'installe là-bas. Elle ne vole jamais vers des terres non chargées : son vol s'arrête avant, et si les terres devant elle se déchargent en plein vol, elle fait demi-tour pour se poser près d'où elle est.
 - Elle **s'envole** quand un joueur s'approche à moins de 6 blocs (2,5 en s'accroupissant ; 3 si elle dort) ou quand on la frappe. Pas si le joueur tient des **graines** : on peut l'approcher pour la nourrir.
-- **Les graines l'attirent**, comme le blé une vache : à 10 blocs au plus d'un joueur qui tient des graines (dans une main ou l'autre), elle le regarde et vient à lui par petits sauts bas, se pose à 2 blocs environ de lui (jamais à la place d'une autre pie) et le suit quand il bouge. Les poussins aussi : celui d'un nid saute jusqu'à lui (puis rentre au nid ensuite), celui qui marche vient en se dandinant. Graines rangées ou joueur trop loin, elle reprend sa vie.
+- **Les graines l'attirent**, comme le blé une vache : à 10 blocs au plus d'un joueur qui tient des graines (dans une main ou l'autre), elle le regarde et vient à lui par petits sauts bas, se pose à 2 blocs environ de lui (jamais à la place d'une autre pie) et le suit quand il bouge. Les poussins aussi : celui d'un nid saute jusqu'à lui (puis rentre au nid ensuite), celui qui marche vient en se dandinant. Graines rangées ou joueur trop loin, elle reprend sa vie. Avec quelque chose au bec, elle le rapporte d'abord au nid.
 
 <img src="media/pie-graines.png" width="560" alt="Des pies et des poussins réunis autour d'un joueur qui tient des graines">
 
 - **La nuit, elle dort dans un nid** à 24 blocs au plus, s'il y en a un de libre (le sien d'abord ; une pie par nid, jamais le nid d'un Pot commun) : au milieu du nid, tournée comme lui, ou, si des pièces s'y empilent, sur le **coin libre du bord**, en diagonale. Elle en repart au matin.
-- **Elle ramasse ce qui brille** : le jour, un objet brillant posé **au sol** à 12 blocs au plus (jamais dans l'inventaire d'un joueur), un à la fois, dans son bec, qu'elle rapporte à **son nid** (le plus proche, à 32 blocs au plus, qu'elle adopte). Sans nid, elle finit par le lâcher.
+- **Elle ramasse ce qui brille** : le jour, un objet brillant posé **au sol** à 12 blocs au plus (jamais dans l'inventaire d'un joueur), un à la fois, dans son bec, qu'elle rapporte à **son nid** (sans nid : le plus proche, à 32 blocs au plus, qu'elle adopte) et y dépose, même au milieu des feuilles d'une cime (elle y descend d'en haut). Sans nid, elle finit par le lâcher.
 - **Nids dans les arbres** : dans ses forêts, de temps en temps, un nid se trouve sur la cime d'un arbre, souvent vide, parfois avec quelques pépites ou pièces ; 1 à 3 pies naissent avec lui et en font leur nid. Il ne pourrit pas avec les feuilles et se casse comme un autre nid.
 - Loin de tout joueur (plus de 64 blocs), elle peut disparaître comme un monstre ; une pie **nommée**, qui a **son nid** ou quelque chose au bec reste, et un poussin aussi.
 

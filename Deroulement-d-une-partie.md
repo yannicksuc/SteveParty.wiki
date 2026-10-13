@@ -1,6 +1,6 @@
 # Déroulement d'une partie
 
-Un Party Controller lance la partie, enchaîne les tours et les mini-jeux ; un Contrôleur de pas avance, rejoue ou recule d'une étape.
+Un Party Controller lance la partie, enchaîne les tours et les mini-jeux ; un Contrôleur de pas fait avancer ou rejouer une partie à la redstone.
 
 <img src="media/partie-poste-de-commande.jpg" width="660">
 
@@ -48,18 +48,22 @@ Un Party Controller lance la partie, enchaîne les tours et les mini-jeux ; un C
   | teinture bleue | sable | teinture rouge |
   | lingot d'or | fiole | lingot d'or |
   | lingot de fer | redstone | lingot de fer |
-- **Utiliser** : clic droit = change de mode :
+- **Utiliser** : clic droit = change de mode. Une impulsion n'interrompt jamais rien : si elle ne peut rien faire maintenant, son d'échec.
 
-  | Mode (flèche) | Effet |
-  |---|---|
-  | haut | étape suivante |
-  | côté | recommencer l'étape en cours |
-  | bas | étape précédente (peut rouvrir une partie terminée) |
-- **Redstone** : un front montant agit sur la partie. Un Contrôleur de pas **non lié** agit sur le Party Controller le plus proche à moins de **64 blocs** ; aucune partie : son d'échec.
-- **Lié à un mini-jeu** : Page de mini-jeu en main, un clic sur un Contrôleur de pas le lie à cette page (un second clic le délie). Il apparaît dans l'onglet « Résultats » de la page, et son étiquette « Lié : … » s'affiche quand on le regarde avec la Clé ou une page en main.
-  - Lié, une impulsion agit sur la partie qui joue ce mini-jeu, même très loin ou dans une autre dimension. Si aucune partie ne joue ce mini-jeu, l'impulsion ne fait rien.
-  - Mode « étape suivante » : le mini-jeu se termine avec les places telles qu'elles sont sur les [podiums](#podiums) (les joueurs sans podium sont participants), les gains sont payés et les joueurs reviennent.
-  - Modes « recommencer » et « étape précédente » : le mini-jeu s'arrête sans résultats.
+  | Moment de la partie | Haut : suivant | Côté : rejouer |
+  |---|---|---|
+  | Lancers d'ordre de jeu | clos : qui n'a pas lancé joue en dernier | tout le monde relance |
+  | Tour pas encore lancé (ou pion absent) | tour passé | le joueur rejoue juste après ce tour (une fois) |
+  | Tour lancé (pion en route, choix en cours) | rien : le tour finit seul | le joueur rejoue juste après ce tour (une fois) |
+  | Cloche de fête qui retient la partie | relâchée | rien |
+  | Manche d'entraînement | la vraie manche commence | l'entraînement recommence |
+  | Mini-jeu en cours | terminé avec les places des [podiums](#podiums), gains payés | la manche recommence (podiums vidés, sortie des tuyaux) |
+  | Tirage, compte à rebours, résultats du mini-jeu ; fin de partie | rien | rien |
+- **Ce qu'il pilote** :
+  - **Lié au Pinceau lieur de tuiles** à n'importe quel élément d'une partie : une case ou tout bloc du plateau qui tient une cartouche (la partie de ce plateau), le Party Controller, un Contrôleur de mini-jeu, un podium, un socle de mât ou un tuyau d'une page (le mini-jeu de cette page, joué par une partie ou en test), même très loin ou dans une autre dimension. Pinceau tenu : glisser du Contrôleur de pas à l'élément, ou d'une case / du Party Controller au Contrôleur de pas ; repasser efface le lien, annuler/rétablir du pinceau compris. Un seul élément à la fois. Pinceau en main, le lien se voit en pointillés jaunes.
+  - Sinon, **lié à une page** : Page de mini-jeu en main, un clic sur le Contrôleur de pas le lie à cette page (un second clic le délie) ; il apparaît dans l'onglet « Résultats » de la page, et son étiquette « Lié : … » s'affiche quand on le regarde avec la Clé ou une page en main. Il pilote le mini-jeu de cette page.
+  - Sinon, la partie en cours la plus proche à moins de **64 blocs**.
+- **Comparateur** : lit la phase de la partie pilotée, comme sur le Party Controller (0 aucune, 1 préparation, 2 tour, 3 mini-jeu, 4 cloche, 5 fin).
 
 ## Catalogue et pages de mini-jeux
 
@@ -286,7 +290,7 @@ Les podiums retiennent **qui a gagné** un mini-jeu : plus la colonne est haute,
 
 ### Tirelire
 
-La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, avec une fente à pièces sur le dos ; elle regarde vers le joueur qui la pose et scintille quand elle donne ou prend avec succès.
+La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, avec une fente à pièces sur le dos ; elle regarde vers le joueur qui la pose. Quand elle paie, elle grogne de contentement, les objets jaillissent de la fente et autour de chaque joueur payé, et ce qu'il a reçu (« +5 », en vert) ou payé (« -20 », en rouge) flotte au-dessus du cochon et de sa tête ; quand elle ne peut rien faire, grognement déçu et petit nuage au groin.
 
 - **Obtenir** : 1 tirelire.
 
@@ -295,7 +299,13 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
   | | pépite d'or | |
   | terre cuite rose | coffre | terre cuite rose |
   | terre cuite rose | redstone | terre cuite rose |
-- **Utiliser** : à chaque impulsion redstone, applique sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) : donne les objets du coffre lié, prend au joueur les objets marqués négatifs. Cible au clic droit : le joueur du tour, les gagnants du dernier mini-jeu, tous les joueurs de la partie, ou le joueur le plus proche.
+- **Utiliser** : à chaque impulsion redstone, applique sa [cartouche d'inventaire](Plateau-et-cases#cartouche-dinventaire) : donne les objets des stockages liés, prend au joueur les objets marqués négatifs. Sans stockage lié, elle puise dans la banque de la partie, comme une case.
+- **Menu** (clic droit main vide, ou à la clé) : l'emplacement de la cartouche et un bouton par cible (le nom au survol) ; à droite, le [menu de la cartouche](Plateau-et-cases#cartouches) insérée, pour régler sur place ce qui est donné ou pris :
+  - dé : le **joueur du tour**. Entre deux tours, celui qui vient de jouer : une cloche « fin de tour » branchée à la tirelire paie le joueur dont le tour se termine, une cloche « début de tour » celui qui commence ; pendant un mini-jeu ou un événement, le dernier à avoir joué. Hors partie : le joueur le plus proche ;
+  - podium d'or : les **gagnants du dernier mini-jeu** de la partie (personne avant le premier mini-jeu) ;
+  - Party Controller : **tous les joueurs de la partie** (hors partie : tous les joueurs à 8 blocs) ;
+  - boussole : le **joueur le plus proche** (à 8 blocs, spectateurs exclus).
+- **La regarder** : un petit panneau doré au-dessus montre sa cible et ce que donne sa cartouche (« +N » en vert) ou ce qu'elle prend (« -N » en rouge), un « / » entre les objets quand un seul passe à la fois (aléatoire ou à tour de rôle).
 - En mode « tous les objets », c'est tout ou rien : de quoi vendre une étoile contre des pièces.
 - Comparateur : **15** si la dernière impulsion a réussi.
 - Elle agit sur la partie du Party Controller le plus proche à moins de **64 blocs** (le joueur « le plus proche » : à 8 blocs) : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
@@ -307,13 +317,13 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 | # | Étape | Ce qui se passe | Fin de l'étape |
 |---|---|---|---|
 | 1 | Démarrage | Les pions **liés à une case de départ** entrent en jeu ; leurs propriétaires suivent la partie. Chat : « Le jeu a commencé ! » | automatique |
-| 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
+| 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion, un seul lancer chacun. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
 | 3 | Préparation | Crée la suite de la partie : les [cartes](#boucle-de-partie-pilotée-par-redstone) de l'onglet Programme, ou sans carte les **manches** réglées (un tour par pion puis un mini-jeu), et la fin. « La fête peut commencer. » | 1 s après |
-| 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
+| 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, un seul ([un seul lancer](Des#lancer)), le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
 | 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podiums](#podiums) ou Contrôleur de pas (voir « Fin du mini-jeu et gains ») |
 | 6 | Fin | « La partie est terminée ! » Les pions sont libérés. | un nouveau front redstone relance une partie |
 
-**Retour des pions** : à la fin de la partie, chaque pion est libéré et retourne sur **sa** case de départ (celle d'où il est parti), immobile, avec un petit nuage de fumée là où il part et là où il arrive. Il descend de ce qu'il chevauchait (tuyau…) et ce qui le chevauche vient avec lui ; son déplacement en cours est oublié. Un pion dont la case de départ a disparu (cassée ou devenue une autre case) reste où il est. Un pion ou une case de départ dans un chunk non chargé : le pion y retourne dès que les deux sont chargés. Un Contrôleur de pas en mode « étape précédente » qui rouvre la partie remet chaque pion sur la case où il se trouvait à la fin.
+**Retour des pions** : à la fin de la partie, chaque pion est libéré et retourne sur **sa** case de départ (celle d'où il est parti), immobile, avec un petit nuage de fumée là où il part et là où il arrive. Il descend de ce qu'il chevauchait (tuyau…) et ce qui le chevauche vient avec lui ; son déplacement en cours est oublié. Un pion dont la case de départ a disparu (cassée ou devenue une autre case) reste où il est. Un pion ou une case de départ dans un chunk non chargé : le pion y retourne dès que les deux sont chargés.
 
 **Arrêter la partie** : le bouton « Arrêter la partie » de l'onglet État (deux clics), la commande `/steveparty party stop <x y z>` ou un Party Controller cassé terminent la partie aussitôt, sans gagnant : l'étape en cours s'arrête (un mini-jeu ramène ses joueurs sans gains), les spectacles des cases en cours (Glandouille, Frousseux, Mistigri) s'interrompent et les pions retournent sur leurs cases de départ comme ci-dessus.
 
