@@ -208,6 +208,8 @@ Pendant une partie, l'interface s'affiche pour les joueurs qui la suivent. Elle 
 - **Annonce** : ce qui se passe, à qui de jouer, compteur ; à ton tour, seulement l'action (« Lance le dé ! »).
 - **Disposer** : on place chaque élément où l'on veut avec la touche **M** (« Configurer l'interface de partie ») ou la commande **/partyhud** : chacun s'ancre à l'un des neuf points de l'écran (coins, milieux des bords, centre) et grandit depuis ce point. La touche **H** masque ou affiche toute l'interface.
 - Ils s'écartent des barres de boss et des effets, disparaissent avec **F1**, et la disposition est gardée dans `config/steveparty-hud.json`.
+- **Quelle partie ?** Pendant une partie, l'écran de disposition (**M**) montre sous son titre où est son Party Controller (`x, y, z · distance`, ou sa dimension s'il est ailleurs) et un bouton **Quitter la partie** (deux clics). Au début de la partie, et à chaque connexion tant qu'elle dure, le chat rappelle « Partie en cours : Party Controller en x, y, z. **[Quitter la partie]** ».
+- Une partie qui n'existe plus (finie, ou son Party Controller cassé pendant ton absence) ne laisse pas d'interface : elle s'efface à la connexion.
 
 ### Faisceau sur le pion
 
@@ -327,6 +329,10 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 
 **Arrêter la partie** : le bouton « Arrêter la partie » de l'onglet État (deux clics), la commande `/steveparty party stop <x y z>` ou un Party Controller cassé terminent la partie aussitôt, sans gagnant : l'étape en cours s'arrête (un mini-jeu ramène ses joueurs sans gains), les spectacles des cases en cours (Glandouille, Frousseux, Mistigri) s'interrompent et les pions retournent sur leurs cases de départ comme ci-dessus.
 
+**Quitter la partie** : `/steveparty leave`, le **[Quitter la partie]** du chat ou le bouton de l'écran **M**, de n'importe où, même si le Party Controller est loin ou dans un chunk non chargé. Tu ne suis plus la partie (son interface disparaît) et chacun de tes pions en sort comme à la fin : ses dés rendus, son magasin et son choix d'étoile annulés, ses tours suivants retirés, libéré et renvoyé sur sa case de départ. Si c'était ton tour, le joueur suivant joue aussitôt ; pendant les lancers de l'ordre de jeu, la partie part sans toi dès que les autres ont lancé ; pendant un mini-jeu, tu récupères ce que tu possèdes et reviens là où tu étais. Tu **gardes** tes Pièces, Étoiles et bonus : rien n'est pris ni donné. Tout le monde est prévenu (« X a quitté la partie »). Si le dernier joueur part, la partie se termine comme si elle était arrêtée.
+
+Un joueur dont un pion est dans la partie mais qui était absent à son lancement la suit dès qu'il se connecte.
+
 **Équipes du mini-jeu** (d'après la case où se trouve chaque pion)
 - **Équipe A** : les joueurs dont le pion est sur une case positive ; **Équipe B** : ceux sur une case négative, quel que soit leur nombre (1 contre 3 compris). Les joueurs sur une case neutre vont dans l'une ou l'autre.
 - À trois ou quatre joueurs, un mini-jeu à 3 ou 4 équipes se joue à un joueur par équipe.
@@ -350,6 +356,8 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 |---|---|---|
 | `/steveparty skip_turn [pion] [position du contrôleur]` | passe le tour en cours **s'il attend un pion absent** | participant (suit la partie ou possède un pion) à 100 blocs du contrôleur ; opérateur partout |
 | `/steveparty exclude <pion> [position du contrôleur]` | retire le pion et tous ses tours suivants ; si c'était son tour, la partie continue | participant à 100 blocs : pour son propre pion, ou pour le pion absent dont c'est le tour ; baguette [Maître du jeu](Pions) en main à 100 blocs : n'importe quel pion ; opérateur : partout |
+| `/steveparty leave` | quitte la partie que tu suis ou joues (voir [Quitter la partie](#les-étapes)), où qu'elle soit ; sans partie, efface son interface | tout joueur |
+| `/steveparty kick <joueurs>` | fait quitter la partie à ces joueurs (connectés ou non), comme `leave` | opérateur ; baguette [Maître du jeu](Pions) en main : les joueurs d'une partie à 100 blocs |
 | `/move_token <nom> <1-10>` | fait avancer de N pas le mob portant ce nom, à 5 blocs ou moins | tout joueur |
 | `/steveparty minigamepage list` | liste les pages de mini-jeu qui ont une image, avec qui l'a envoyée | opérateur |
 | `/steveparty minigamepage clearimage <uuid>` | retire l'image d'une page | opérateur |
