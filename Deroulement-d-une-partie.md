@@ -1,6 +1,6 @@
 # Déroulement d'une partie
 
-Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux ; un Contrôleur de pas fait avancer ou rejouer une partie à la redstone.
+Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux ; un Magnéto de Party la fait avancer, rejouer ou reculer à la redstone.
 
 <img src="media/partie-poste-de-commande.jpg" width="660">
 
@@ -40,7 +40,9 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
 - **Astuces** : touche **M** (« Configurer l'interface de Party ») pour disposer l'interface. Le contrôleur ne prend que les cases de départ liées à lui au [Pinceau lieur](Plateau-et-cases#lier-les-cases) (du contrôleur vers chaque départ, un par joueur), dans les chunks chargés : sans départ lié, pas de partie. La Clé à molette sur le contrôleur ouvre aussi cet écran.
 - Tant que sa partie est sur une étape de mini-jeu, le Contrôleur de Party garde son propre chunk chargé : le mini-jeu peut se terminer, payer les gains et ramener les joueurs même si tout le monde est loin ou dans une autre dimension. L'endroit du mini-jeu, lui, n'est pas gardé chargé.
 
-## Contrôleur de pas (Step Controller)
+## Magnéto de Party (Party Rewinder)
+
+<img src="media/magneto.png" width="240">
 
 - **Obtenir** :
 
@@ -49,17 +51,20 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   | teinture bleue | sable | teinture rouge |
   | lingot d'or | fiole | lingot d'or |
   | lingot de fer | redstone | lingot de fer |
-- **Utiliser** : clic droit = change de mode (son nom s'affiche au-dessus de la barre d'objets). Une impulsion n'interrompt jamais rien : si elle ne peut rien faire maintenant, son d'échec.
+- **Utiliser** : un magnétophone à trois boutons sur le dessus, de gauche à droite vu de face : ⏮ **Précédent** (bleu), ↻ **Rejouer** (jaune), ⏭ **Suivant** (vert). Posé, il fait face à celui qui le pose.
+  - **Clic droit sur un bouton** : choisit ce mode ; le bouton reste enfoncé et allumé. Ailleurs (la trappe, les côtés) ou accroupi : le mode suivant.
+  - Au-dessus de la barre d'objets, le mode et ce qu'une impulsion ferait maintenant : « ↻ Rejouer : le tour de Bob », « ⏮ Précédent : 2 tours possibles », « ⏭ Suivant : passe le tour de Bob ».
+  - **Impulsion de redstone** : le bouton s'enfonce et les bobines tournent (en arrière pour Précédent, en arrière puis lecture pour Rejouer, en avance rapide pour Suivant), avec le bruit de la bande. Une impulsion n'interrompt jamais rien : si elle ne peut rien faire maintenant, le magnéto tremble avec un clic d'échec.
 
-  | Moment de la partie | Haut : suivant | Côté : rejouer | Bas : précédent |
+  | Moment de la partie | ⏮ Précédent | ↻ Rejouer | ⏭ Suivant |
   |---|---|---|---|
-  | Lancers d'ordre de jeu | clos : qui n'a pas lancé joue en dernier | tout le monde relance | retour au dernier tour joué |
-  | Tour pas encore lancé (ou pion absent) | tour passé | le tour est défait et recommence | retour au tour d'avant |
-  | Tour lancé, rien en cours | rien : le tour finit seul | le tour est défait et recommence | retour au tour d'avant |
+  | Lancers d'ordre de jeu | retour au dernier tour joué | tout le monde relance | clos : qui n'a pas lancé joue en dernier |
+  | Tour pas encore lancé (ou pion absent) | retour au tour d'avant | le tour est défait et recommence | tour passé |
+  | Tour lancé, rien en cours | retour au tour d'avant | le tour est défait et recommence | rien : le tour finit seul |
   | Pion en route, dé qui roule, choix en cours, boutique ouverte | rien | rien | rien |
-  | Cloche de fête qui retient la partie | relâchée | rien | retour au dernier tour joué |
-  | Manche de chauffe | la manche officielle commence | l'entraînement recommence | rien |
-  | Mini-jeu en cours | terminé avec les places des [podiums](#podiums), gains payés | la manche recommence (podiums vidés, sortie des tuyaux) | rien |
+  | Cloche de Party qui retient la partie | retour au dernier tour joué | rien | relâchée |
+  | Manche de chauffe | rien | l'entraînement recommence | la manche officielle commence |
+  | Mini-jeu en cours | rien | la manche recommence (podiums vidés, sortie des tuyaux) | terminé avec les places des [podiums](#podiums), gains payés |
   | Tirage, compte à rebours, résultats du mini-jeu ; fin de partie | rien | rien | rien |
 - **Revenir en arrière** (rejouer un tour, précédent) : la partie tient un journal de ses 12 dernières étapes (tours et mini-jeux), gardé avec le Contrôleur de Party (il survit à un redémarrage).
   - Le pion revient où il était, tourné pareil ; ce que le jeu a donné ou pris pendant le tour revient d'où il vient : pièces, étoiles, objets des cases et cartouches (Inventaire, Trichaudron, pot et nid, Mistigri, Frousseux…), achats en boutique et étoile achetée, power-ups utilisés et dés dépensés (repris au Stockage), clés de porte. Les cases reviennent comme avant : porte ouverte, compteur « à tour de rôle », piège posé, base du pot. L'étoile revient sur sa case.
@@ -68,8 +73,8 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   - **Pas défait** : ce que le map maker ou les joueurs font eux-mêmes (redstone, commandes, Tirelire, coffres remplis à la main, hoppers).
   - Un joueur qui quitte la partie (ou un pion exclu) vide le journal : on ne peut plus revenir avant.
 - **Ce qu'il pilote** :
-  - **Lié au Pinceau lieur** à n'importe quel élément d'une partie : une case ou tout bloc du plateau qui tient une cartouche (la partie de ce plateau), le Contrôleur de Party, un Contrôleur de mini-jeu, un podium, un socle de mât ou un tuyau d'une page (le mini-jeu de cette page, joué par une partie ou en test), même très loin ou dans une autre dimension. Pinceau tenu : glisser du Contrôleur de pas à l'élément, ou d'une case / du Contrôleur de Party au Contrôleur de pas ; repasser efface le lien, annuler/rétablir du pinceau compris. Un seul élément à la fois. Pinceau en main, le lien se voit en pointillés jaunes.
-  - Sinon, **lié à une page** : Page de mini-jeu en main, un clic sur le Contrôleur de pas le lie à cette page (un second clic le délie) ; il apparaît dans l'onglet « Résultats » de la page, et son étiquette « Lié : … » s'affiche quand on le regarde avec la Clé à molette ou une page en main. Il pilote le mini-jeu de cette page.
+  - **Lié au Pinceau lieur** à n'importe quel élément d'une partie : une case ou tout bloc du plateau qui tient une cartouche (la partie de ce plateau), le Contrôleur de Party, un Contrôleur de mini-jeu, un podium, un socle de mât ou un tuyau d'une page (le mini-jeu de cette page, joué par une partie ou en test), même très loin ou dans une autre dimension. Pinceau tenu : glisser du Magnéto à l'élément, ou d'une case / du Contrôleur de Party au Magnéto ; repasser efface le lien, annuler/rétablir du pinceau compris. Un seul élément à la fois. Pinceau en main, le lien se voit en pointillés jaunes.
+  - Sinon, **lié à une page** : Page de mini-jeu en main, un clic sur le Magnéto le lie à cette page (un second clic le délie) ; il apparaît dans l'onglet « Résultats » de la page, et son étiquette « Lié : … » s'affiche quand on le regarde avec la Clé à molette ou une page en main. Il pilote le mini-jeu de cette page.
   - Sinon, la partie en cours la plus proche à moins de **64 blocs**.
 - **Comparateur** : lit la phase de la partie pilotée, comme sur le Contrôleur de Party (0 aucune, 1 préparation, 2 tour, 3 mini-jeu, 4 cloche, 5 fin).
 
@@ -89,7 +94,7 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   | | papier | |
   | papier | [Cartouche](Plateau-et-cases#cartouches) | papier |
   | | papier | |
-- **Tuyaux d'un mini-jeu** : page en main, clic sur l'embouchure d'un [[tuyau|Tuyaux]] pour le lier ou le délier : même son et même message que pour une cartouche, et les tuyaux liés brillent tant que la page est en main. Page (ou Clé à molette) en main, s'accroupir devant un tuyau ne fait pas entrer dedans. Un tuyau, un podium, un socle de mât ou un Contrôleur de pas cassé (ou remplacé) est oublié par la page dès qu'on la tient en main. La couleur du tuyau donne son rôle :
+- **Tuyaux d'un mini-jeu** : page en main, clic sur l'embouchure d'un [[tuyau|Tuyaux]] pour le lier ou le délier : même son et même message que pour une cartouche, et les tuyaux liés brillent tant que la page est en main. Page (ou Clé à molette) en main, s'accroupir devant un tuyau ne fait pas entrer dedans. Un tuyau, un podium, un socle de mât ou un Magnéto de Party cassé (ou remplacé) est oublié par la page dès qu'on la tient en main. La couleur du tuyau donne son rôle :
 
   | Couleur du tuyau | Rôle |
   |---|---|
@@ -114,17 +119,17 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   - accroupi + clic droit dans le vide ou Échap pour finir.
   - **Options de la page** (désactivées par défaut) : « **Restaurer** » (une page avec une zone : remettre l'arène en état, voir [Zone de mini-jeu](#zone-de-mini-jeu)) et « **Aventure** » (les joueurs ne peuvent ni casser ni poser de blocs pendant la manche ; leur mode de jeu leur est rendu à la fin). Le Contrôleur de mini-jeu affiche l'option Aventure (« Mode aventure : oui / non »).
   - La taille s'affiche dans l'éditeur (« Zone : … », bouton « Effacer la zone ») et sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu). Toutes les copies liées partagent la zone. Voir [Zone de mini-jeu](#zone-de-mini-jeu).
-- **Onglet « Résultats »** de l'éditeur : il liste ce qui termine le mini-jeu et donne les places : les [podiums](#podiums), les compteurs (socles de mât) et les [Contrôleurs de pas](#contrôleur-de-pas-step-controller) ; on les lie en cliquant dessus page en main (re-clic pour délier), et le « i » de l'onglet rappelle comment ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
+- **Onglet « Résultats »** de l'éditeur : il liste ce qui termine le mini-jeu et donne les places : les [podiums](#podiums), les compteurs (socles de mât) et les [Magnétos de Party](#magnéto-de-party-party-rewinder) ; on les lie en cliquant dessus page en main (re-clic pour délier), et le « i » de l'onglet rappelle comment ; chaque podium et chaque compteur lié est une carte (clic : le repérer, clic droit : délier). Sans podium lié, le mini-jeu ne désigne aucun gagnant : tous les joueurs sont « participants ».
 - **Jouer hors partie** : dans l'éditeur, le bouton « Tester » (ou « Jouer » sur le [Contrôleur de mini-jeu](#contrôleur-de-mini-jeu)) lance le mini-jeu tout de suite, sans Contrôleur de Party.
   - Jouent tous les joueurs à **10 blocs** ou moins d'un tuyau lié à la page, avec le rôle du tuyau le plus proche : vert = joueur, bleu / rouge / violet / orange = équipes A à D, blanc ou verre = spectateur ; les tuyaux Entrée et Sortie ne recrutent personne. Seuls les joueurs de la partie de celui qui lance sont pris (s'il n'est dans aucune partie, ceux qui n'en suivent aucune). Celui qui lance loin des tuyaux ne fait qu'observer.
   - Chaque joueur pris le lit dans le chat, avec un bouton **[Quitter le mini-jeu]** ; `/steveparty leave` (ou `/leave`) fait de même : il récupère ses affaires et revient là où il était, le mini-jeu continue sans lui (et s'arrête si plus aucun joueur ne reste).
   - Le mini-jeu se joue dans le mode de jeu qui convient au plus de joueurs.
-  - Tout se passe comme dans une partie : podiums vidés, compteurs à 0, carte du mini-jeu, sortie par les tuyaux, podiums réservés aux joueurs, fin quand toutes les places sont prises, quand tout le monde est placé ou par un Contrôleur de pas lié.
+  - Tout se passe comme dans une partie : podiums vidés, compteurs à 0, carte du mini-jeu, sortie par les tuyaux, podiums réservés aux joueurs, fin quand toutes les places sont prises, quand tout le monde est placé ou par un Magnéto de Party lié.
   - La carte de résultats indique ce que vaudrait chaque place, avec « Hors partie : gains non versés » : rien n'est payé, puis chacun revient où il était.
   - Le même bouton devient « Arrêter » : il ramène tout le monde aussitôt, sans carte de résultats.
   - Le bouton est grisé, avec la raison en infobulle (« Impossible de jouer : … »), si la page n'a pas ses tuyaux, si personne n'est près d'un tuyau, s'il manque des joueurs ou si une partie joue déjà ce mini-jeu.
 - **Hors partie** : on entre dans le mini-jeu par un [Tuyau de mini-jeu](Tuyaux#tuyaux-de-mini-jeu) (en cuivre, en fer ou en or) programmé avec la page.
-- **Éditeur** : clic droit page en main, dans le vide ou sur n'importe quel bloc sauf ceux que la page lie ou dans lesquels elle se range (tuyau, podium, socle de mât, Contrôleur de pas, Contrôleur de mini-jeu) (onglets en intercalaires sur le bord droit, avec une icône ; leur nom, « Page », « Modes de jeu », « Tuyaux » ou « Résultats », s'affiche au survol).
+- **Éditeur** : clic droit page en main, dans le vide ou sur n'importe quel bloc sauf ceux que la page lie ou dans lesquels elle se range (tuyau, podium, socle de mât, Magnéto de Party, Contrôleur de mini-jeu) (onglets en intercalaires sur le bord droit, avec une icône ; leur nom, « Page », « Modes de jeu », « Tuyaux » ou « Résultats », s'affiche au survol).
 
   | Champ | Contenu |
   |---|---|
@@ -146,7 +151,7 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   | lingot d'or | tuyau de mini-jeu (n'importe lequel) | lingot d'or |
   | lingot de fer | lingot de fer | lingot de fer |
 - **Utiliser** : posé dans l'arène, il reçoit la Page de son mini-jeu : clic avec la page pour l'installer, accroupi + clic à mains vides pour la reprendre. Une page n'a qu'un contrôleur.
-- **Au pinceau** : avec le [[Pinceau lieur|Plateau-et-cases]], glisser du contrôleur vers une embouchure de tuyau, un podium, un socle de mât ou un Contrôleur de pas les inscrit sur sa page, comme un clic page en main ; vers un Tuyau de mini-jeu, y imprime la page. Repasser efface le lien ; annuler/rétablir du pinceau compris. Sans page dans le contrôleur, un message le rappelle.
+- **Au pinceau** : avec le [[Pinceau lieur|Plateau-et-cases]], glisser du contrôleur vers une embouchure de tuyau, un podium, un socle de mât ou un Magnéto de Party les inscrit sur sa page, comme un clic page en main ; vers un Tuyau de mini-jeu, y imprime la page. Repasser efface le lien ; annuler/rétablir du pinceau compris. Sans page dans le contrôleur, un message le rappelle.
 - **Télécommande** : accroupi + clic sur un Contrôleur de mini-jeu ou sur le Contrôleur de Party pour la lier (encore : délier) ; un clic n'importe où ouvre l'écran de ce contrôleur à distance, même dans une autre dimension (Jouer, Arrêter, Prêt…).
 - Le bloc se tourne vers le joueur qui le pose et montre la page quand il en contient une (une petite feuille sur sa tête).
 - **Lampe** : elle indique où en est son mini-jeu : **rouge** quand personne n'y joue, **orange** pendant la manche de chauffe d'une partie, **verte** quand il se joue pour de bon (manche officielle d'une partie, ou jeu hors partie).
@@ -240,7 +245,7 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 |---|---|---|
 | Tour de jeu | bleu | chaque pion joue une fois |
 | Mini-jeu | vert clair | un mini-jeu du catalogue |
-| Évènement | orange | un **temps mort** : fait sonner les Cloches « Évènement » (canal = taille de la pile) ; clic droit sur l'embouchure de [[tuyaux|Tuyaux]] avec la carte pour les lier (8 au plus, re-clic : délié) : les joueurs en sortent ; clic droit en l'air : son **sablier** (aucun, 0:30, 1:00, 2:00, 5:00). Fin au sablier, par une cloche en attente ou un Contrôleur de pas, puis chacun revient (voir [Case Évènement](Plateau-et-cases#case-évènement)). Shift sur la carte l'explique |
+| Évènement | orange | un **temps mort** : fait sonner les Cloches « Évènement » (canal = taille de la pile) ; clic droit sur l'embouchure de [[tuyaux|Tuyaux]] avec la carte pour les lier (8 au plus, re-clic : délié) : les joueurs en sortent ; clic droit en l'air : son **sablier** (aucun, 0:30, 1:00, 2:00, 5:00). Fin au sablier, par une cloche en attente ou un Magnéto de Party, puis chacun revient (voir [Case Évènement](Plateau-et-cases#case-évènement)). Shift sur la carte l'explique |
 | Répéter | violet | rejoue, autant de fois qu'il y a de cartes dans sa pile, les cartes placées entre la carte Début de séquence la plus proche à sa gauche et elle-même ; sans Début de séquence, elle reprend depuis la carte Répéter précédente ou le début du programme |
 | Début de séquence | rose | la carte Répéter suivante reprend d'ici ; sans Répéter après elle, elle ne change rien |
 | Fin | jaune | ne joue aucune étape (la fin vient toujours en dernier) ; clic droit sur l'embouchure d'un [[tuyau|Tuyaux]] avec la carte pour la lier (re-clic : déliée) : à la fin de la partie, les joueurs **sortent de ce tuyau** |
@@ -285,7 +290,7 @@ Les podiums retiennent **qui a gagné** un mini-jeu : plus la colonne est haute,
 Une colonne qui mélange les deux familles répond aux deux.
 
 - **Obtenir** :
-  - Podium redstone : `GPG` / `QRQ` / `QQQ` (G = lingot d'or, P = plaque de pression lourde, Q = bloc de quartz, R = redstone) → 1.
+  - Podium redstone : `RRR` / `QQQ` (R = redstone, Q = bloc de quartz) → 2.
   - Podium d'or / de fer / de cuivre : `MMM` / `QQQ` (M = lingot d'or / de fer / de cuivre, Q = bloc de quartz) → 2.
 - **Poser** : un podium se pose comme une dalle ; en poser un second dessus en fait un bloc plein, et on peut en empiler davantage. Les podiums empilés forment **une seule colonne**. Un podium plein, une fois cassé, rend deux dalles.
 - **Groupe** : les colonnes qui se touchent côte à côte forment un groupe. Les colonnes liées à la même [Page de mini-jeu](#catalogue-et-pages-de-mini-jeux) (page en main, clic sur le podium) rejoignent le groupe, même de loin (**64 colonnes** au plus).
@@ -341,7 +346,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 | 2 | Lancers de départ | Chaque propriétaire lance un [dé](Des) par pion, un seul lancer chacun. Ordre = lancer le plus haut d'abord (égalité : ordre précédent ; pion sans lancer : dernier). | quand tous les pions dont le propriétaire est connecté ont lancé |
 | 3 | Préparation | Crée la suite de la partie : les [cartes](#boucle-de-partie-pilotée-par-redstone) de l'onglet Programme, ou sans carte les **manches** réglées (un tour par pion puis un mini-jeu), et la fin. « La fête peut commencer. » | 1 s après |
 | 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, un seul ([un seul lancer](Des#lancer)), le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
-| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podiums](#podiums) ou Contrôleur de pas (voir « Fin du mini-jeu et gains ») |
+| 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podiums](#podiums) ou Magnéto de Party (voir « Fin du mini-jeu et gains ») |
 | 6 | Fin | « La partie est terminée ! » Une carte « Fin de la partie » en haut de l'écran (12 s) et le chat donnent le classement : une place par joueur, avec ses pièces et ses étoiles ; les étoiles d'abord, puis les pièces, puis le meilleur dé de départ. Les pions sont libérés. | un nouveau front redstone relance une partie |
 
 ### Fin de la partie
@@ -374,7 +379,7 @@ Un joueur dont un pion est dans la partie mais qui était absent à son lancemen
   - puis un décompte discret de **5 s** (les chiffres en sous-titre, l'arène reste visible) et « Partez ! ».
   - Une manche qui recommence (manche de chauffe, manche officielle après l'essai, manche rejouée) n'a que le décompte. En [partie rapide](#contrôleur-de-party) : description d'un bloc, sans vote, décompte de **3 s**.
 - **Encart du mini-jeu** : tant qu'un joueur est dans une manche (en partie ou hors partie), l'interface de Party (frise, classement) laisse place, en haut de l'écran, à un encart : le nom du mini-jeu, son objectif (la première phrase de sa description), son équipe (sa couleur ; « Spectateur » pour le public) et le type (« Chacun pour soi », « Tous ensemble », « 2 contre 2 »…).
-- **Fin du mini-jeu et gains** : le mini-jeu se termine quand toutes les places sont prises, quand tous les joueurs (ou équipes) en ont une, ou par un [Contrôleur de pas](#contrôleur-de-pas-step-controller). Les joueurs sans place sont « participants ». Une carte « Résultats » s'affiche pour les joueurs du mini-jeu et ceux de la partie (pas pour les autres joueurs proches), et les [gains](#contrôleur-de-party) sont payés.
+- **Fin du mini-jeu et gains** : le mini-jeu se termine quand toutes les places sont prises, quand tous les joueurs (ou équipes) en ont une, ou par un [Magnéto de Party](#magnéto-de-party-party-rewinder). Les joueurs sans place sont « participants ». Une carte « Résultats » s'affiche pour les joueurs du mini-jeu et ceux de la partie (pas pour les autres joueurs proches), et les [gains](#contrôleur-de-party) sont payés.
 - **Retour** : 5 s plus tard, tout le monde revient là où il était. Pendant une manche, les tuyaux liés à la page sont fermés à ses joueurs et spectateurs : la fin de la manche les ramène où ils étaient. Hors manche, un tuyau lié ramène par le dernier Tuyau de mini-jeu emprunté s'il est programmé avec cette page et à portée (cuivre 100 blocs, fer la dimension, or partout), sinon par le plus proche à portée, en sortant par l'embouchure de la même couleur ; sans Tuyau de mini-jeu à portée, c'est un tuyau ordinaire. Un joueur mort ou déconnecté pendant la manche est remis en état et ramené à sa place à son retour.
 - **Déconnexion** : si tu quittes le serveur pendant un mini-jeu, tu es ramené là où tu étais avant le mini-jeu dès ta reconnexion, même après un redémarrage du serveur, avec ton inventaire. Si tu te reconnectes mort, tu es ramené après ta réapparition.
 
