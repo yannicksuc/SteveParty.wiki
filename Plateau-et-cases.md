@@ -122,6 +122,8 @@ Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer
 | Cartouche Pot commun | Cartouche + [Nid de pie](Pie) (sans forme) | les pions qui passent misent, celui qui s'arrête gagne le pot (voir [Pot commun](#pot-commun)) | paille #C0A060 |
 | Cartouche Portail à clé | Cartouche + Clé de portail (sans forme) | des portails ferment des sorties, une Clé de portail les ouvre (voir [Portail à clé](#portail-à-clé)) | turquoise #109090 |
 | Cartouche Arrivée | Cartouche + n'importe quelle bannière (sans forme) | fin du plateau : le pion s'y arrête et la partie file vers sa fin (voir [Case Arrivée](#case-arrivée)) | framboise #D94F70 |
+| Cartouche Événement | Cartouche + horloge (sans forme) | un temps mort : les cloches Événement sonnent, les joueurs sortent par ses tuyaux, puis tout le monde revient (voir [Case Événement](#case-événement)) | violet #9B6BE0 |
+| Cartouche Mini-jeu | Cartouche + carte de partie Mini-jeu (sans forme) | un mini-jeu juste après le tour : VS, chacun pour soi ou au choix du joueur (voir [Case Mini-jeu](#case-mini-jeu)) | orange #F08A24 |
 | Cartouche Trichaudron | Cartouche d'inventaire + seau de lave (sans forme, le seau est rendu) | le [Trichaudron](Trichaudron) sort une tête par lot pris dans ses coffres liés, le joueur en frappe une (voir [Case Trichaudron](#case-trichaudron)) | croûte de magma #64200C |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
@@ -316,6 +318,28 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 - **Relier au Party Controller** ([Pinceau](#relier-les-cases)) : à la fin de la partie, les pions s'y rassemblent (voir [[Fin de la partie|Deroulement-d-une-partie#fin-de-la-partie]]).
 - **Panneau de la case** : « Ensuite : … », « Classement : … ».
 
+### Case Événement
+
+- **Obtenir** : *Cartouche Événement* = Cartouche + horloge (sans forme). Sa case est violette et porte un sablier.
+- **Utiliser** (en partie) : un pion qui s'y arrête lance un **temps mort** juste après son tour. Le reste, c'est ta redstone et tes commandes :
+  - les [Cloches de partie](Deroulement-d-une-partie#cloche-de-partie) **Événement** sonnent, avec le **canal** de la cartouche (1 à 15) ; un [Aiguilleur](#aiguilleur-de-cases) sous la case donne aussi l'arrivée au comparateur ;
+  - les joueurs de la partie **sortent par ses tuyaux** (liés au [Pinceau](#lier-les-cases), 8 au plus), un tuyau après l'autre ; sans tuyau, ils restent où ils sont ;
+  - le temps mort finit quand son **sablier** est écoulé (barre en haut de l'écran : « Événement · encore 0:42 »), quand une cloche Événement **en attente** reçoit un signal redstone, ou avec un [Contrôleur de pas](Deroulement-d-une-partie#contrôleur-de-pas-step-controller) ;
+  - puis chacun **revient là où il était** et la partie reprend, dans la même manche.
+- **Menu** : **Sablier** (— : aucun, 30 s, **1 min** par défaut, 2 min, 5 min), **Canal des cloches**, couleur.
+- **Panneau de la case** : « Sablier : 1:00 », « Tuyaux : 2 ».
+
+### Case Mini-jeu
+
+- **Obtenir** : *Cartouche Mini-jeu* = Cartouche + [carte de partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone) Mini-jeu (sans forme). Sa case est orange et porte « VS ».
+- **Utiliser** (en partie) : un pion qui s'y arrête lance un **mini-jeu juste après son tour**, tiré du catalogue du Contrôleur de Party comme pour une carte Mini-jeu (même départ, même vote Prêt, mêmes gains), dans la même manche.
+- **Mode** (menu) :
+  - **VS** (par défaut) : le joueur qui est tombé dessus **contre tous les autres** ; si aucune page ne se joue ainsi, les équipes du plateau (jamais chacun pour soi) ;
+  - **Chacun** : chacun pour soi ;
+  - **Choix** : ce joueur choisit dans le chat, **[VS]** ou **[Chacun]** (ou `/steveparty minigame_mode vs|ffa`) ; sans réponse en 20 s, c'est tiré au hasard.
+  - Si aucune page du catalogue ne se joue dans ce mode, le chat le dit et le plateau décide, comme pour une carte.
+- **Panneau de la case** : « Mode : VS ».
+
 ### Case Étoile
 
 - **Cartouche Étoile** (jaune) : la case est une case étoile. Au début d'une partie, l'**étoile de la partie** (l'objet Étoile de l'onglet Gains du [Party Controller](Deroulement-d-une-partie), une [Party Star](Etoiles#party-star) par défaut) se pose sur l'une des cases étoile actives du plateau, au hasard. Un grand faisceau de lumière doré monte de la case, visible de loin.
@@ -431,6 +455,7 @@ La **Bulle d'apparition** (Spawn Bubble) dit où apparaît le mob d'une case à 
 - Le trait se peint comme de la peinture fraîche, qui sèche puis disparaît en 3 s. Un frottement doux de pinceau accompagne le geste.
 - **Repasser sur un lien dans le même sens** : il est effacé. Dans l'autre sens : le retour est ajouté, les deux sens sont gardés.
 - **Départs** : du Party Controller vers chaque case de départ (ou l'inverse), le départ est relié ; repeint, il est délié. Seuls ces départs comptent pour la partie. **Vers** une case de départ, rien n'est relié (« Rien ne mène à une case départ », en rouge dans la barre d'action) : le trait repart d'elle.
+- **Tuyaux d'un événement** : d'une [case Événement](#case-événement) vers l'embouchure d'un tuyau (le côté visé) : les joueurs en sortent pour l'événement ; repeint, délié. Pointillés violets.
 - **Arrivées et podiums** : du Party Controller vers une case Arrivée (ou l'inverse), vers un podium (n'importe quel bloc de la colonne : tout son groupe compte) ; repeint, délié. Les tuiles traversées en chemin ne sont pas reliées. À la fin de la partie, les meilleurs pions montent sur les podiums, les autres se rassemblent sur les cases Arrivée (voir [[Fin de la partie|Deroulement-d-une-partie#fin-de-la-partie]]).
 - **Suggestions** : pinceau en main, sans tracer, viser une case qui ne mène nulle part montre en **flèches grises** la case la plus proche vers laquelle rien ne mène (jamais un départ). Viser le Party Controller les montre vers ses départs pas encore reliés, et vers le coffre le plus proche pour sa banque (sans coffre, un **coffre fantôme** à 1-2 blocs). Une case à mob sans Bulle d'apparition montre une **bulle fantôme** là où son mob apparaît. Rien n'est relié tant qu'on ne peint pas.
 - **Tutoriel** : tant qu'il n'est pas fini, pinceau en main, des notifications comme celles de Minecraft (en haut à droite, avec leur son et une barre de progression) guident : relier le Party Controller à un départ, les départs au plateau, 4 liens entre cases, puis retirer un lien. Sans Party Controller ou départ à proximité, l'étape suivante passe d'abord. Retenu par joueur sur cet ordinateur ; `/brushtutorial reset` le relance.

@@ -231,7 +231,7 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 |---|---|---|
 | Tour de jeu | bleu | chaque pion joue une fois |
 | Mini-jeu | vert clair | un mini-jeu du catalogue |
-| Événement | orange | fait sonner les Cloches « Événement » ; canal = taille de la pile |
+| Événement | orange | un **temps mort** : fait sonner les Cloches « Événement » (canal = taille de la pile) ; clic droit sur l'embouchure de [[tuyaux|Tuyaux]] avec la carte pour les lier (8 au plus, re-clic : délié) : les joueurs en sortent ; clic droit en l'air : son **sablier** (aucun, 30 s, 1 min, 2 min, 5 min). Fin au sablier, par une cloche en attente ou un Contrôleur de pas, puis chacun revient (voir [Case Événement](Plateau-et-cases#case-événement)). Shift sur la carte l'explique |
 | Répéter | violet | rejoue, autant de fois qu'il y a de cartes dans sa pile, les cartes placées entre la carte Début de séquence la plus proche à sa gauche et elle-même ; sans Début de séquence, elle reprend depuis la carte Répéter précédente ou le début du programme |
 | Début de séquence | rose | la carte Répéter suivante reprend d'ici ; sans Répéter après elle, elle ne change rien |
 | Fin | jaune | ne joue aucune étape (la fin vient toujours en dernier) ; clic droit sur l'embouchure d'un [[tuyau|Tuyaux]] avec la carte pour la lier (re-clic : déliée) : à la fin de la partie, les joueurs **sortent de ce tuyau** |
@@ -260,7 +260,7 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
   | Fin de tour | rang du pion |
   | Mini-jeu tiré | 1 chacun pour soi, sinon le nombre d'équipes |
   | Fin de mini-jeu | nombre de gagnants |
-  | Carte Événement | canal de la carte |
+  | Carte ou case Événement | canal de la carte ou de la cartouche |
   | Fin de partie | nombre de pions |
 - **Mode attente** (avec la [Clé](Plateau-et-cases#clé)) : la partie se fige à ce moment jusqu'à ce que la cloche reçoive un signal redstone.
 - Elle écoute la partie du Party Controller le plus proche à moins de **64 blocs** : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
@@ -350,6 +350,7 @@ Un joueur dont un pion est dans la partie mais qui était absent à son lancemen
 - Seules les pages dont un format convient à ces équipes (et dont les tuyaux les accueillent) sont gardées ; le format le plus précis est joué, en gardant l'ordre du plateau si possible.
 - Roulette de 12 à 19 titres de pages dans la barre d'action, puis le mini-jeu choisi en titre, avec la carte de sa page (image, compte à rebours).
 - Pas de catalogue, catalogue vide ou aucune page compatible : l'étape est passée.
+- Une [case Mini-jeu](Plateau-et-cases#case-mini-jeu) lance aussi un mini-jeu, juste après le tour du pion qui s'y arrête : ses équipes suivent son mode (VS : ce joueur contre les autres ; chacun pour soi ; ou au choix de ce joueur).
 - **Départ** : après la roulette et le compte à rebours de **3 s**, tous les joueurs sortent en même temps d'un tuyau de leur rôle (plusieurs joueurs par tuyau compris) ; s'il y en a plusieurs, ils sont répartis dans l'ordre des tours et dans l'ordre où les tuyaux ont été liés. Le public sort par les tuyaux Spectateurs. En sortant, chacun regarde dans le sens du tuyau : celui de l'embouchure si elle est sur le côté, celui du tuyau avant qu'il ne monte pour une embouchure vers le haut.
 - **Début du mini-jeu** : les joueurs restent figés (ni marcher, ni sauter, ni frapper, ni utiliser) :
   - le chat des joueurs et du public reçoit « Mini-jeu : … », puis la description **phrase par phrase**, chacune laissée le temps d'être lue (2 à 8 s selon sa longueur) ;
