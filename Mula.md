@@ -25,7 +25,7 @@ Petite créature d'étoile volante. Elle mange la nourriture de sa couleur, gros
 
 ## Nourrir
 
-Une Mula mange **uniquement ce qui est de sa couleur ET comestible**. Son infobulle porte l'étiquette « [Nourriture de Mula : <couleur>] », sous le nom.
+Un Mula mange **uniquement ce qui est de sa couleur ET comestible**. Son infobulle porte l'étiquette « [Nourriture de Mula : <couleur>] », sous le nom.
 
 | Couleur | Nourriture (points = nutrition vanilla) | Graines (2 pts chacune) |
 |---|---|---|
@@ -36,10 +36,10 @@ Une Mula mange **uniquement ce qui est de sa couleur ET comestible**. Son infobu
 | Violet | Fruit de chorus (4), betterave (1), soupe de betterave (6) | — |
 | Noir | Algue séchée (1), cookie (2), ragoût de champignons (6), ragoût de lapin (10), steak (8), mouton cuit (6) | Graines de pastèque |
 
-- **Potions** (à boire) : mangées par la Mula dont la couleur est la plus proche de celle du liquide (liquide très sombre = noir). Valeur = somme sur les effets de **minutes × (niveau × 2)** ; un effet instantané compte 1 minute. Ex. Force II 1:30 → 1 × (2 × 2) = **4**. La fiole vide revient au joueur. Une fiole d'eau (sans effet) est refusée.
+- **Potions** (à boire) : mangées par le Mula dont la couleur est la plus proche de celle du liquide (liquide très sombre = noir). Valeur = somme sur les effets de **minutes × (niveau × 2)** ; un effet instantané compte 1 minute. Ex. Force II 1:30 → 1 × (2 × 2) = **4**. La fiole vide revient au joueur. Une fiole d'eau (sans effet) est refusée.
 - **Utiliser** : clic droit avec l'aliment → la barre d'action affiche `Satiété : X/40 - <objet> : +N`. 1 repas par seconde max.
-- Tout le reste (colorant, minerai, mauvaise couleur, repas trop rapide) : elle secoue la tête. Elle dit pourquoi dans la barre d'action : « Ça ne se mange pas » (rien qu'une Mula mange), ou « Je n'aime pas les nourritures de cette couleur » (la nourriture d'une autre couleur, sans jamais dire laquelle).
-- Un joueur à moins de 5 blocs qui tient sa nourriture : elle se tourne vers lui, les yeux brillants.
+- Tout le reste (teinture, minerai, mauvaise couleur, repas trop rapide) : il secoue la tête. Il dit pourquoi dans la barre d'action : « Ça ne se mange pas » (rien qu'un Mula mange), ou « Je n'aime pas les nourritures de cette couleur » (la nourriture d'une autre couleur, sans jamais dire laquelle).
+- Un joueur à moins de 5 blocs qui tient sa nourriture : il se tourne vers lui, les yeux brillants.
 
 <img src="media/mula-potion-1-donnee.jpg" width="240"> <img src="media/mula-potion-2-absorbee.jpg" width="240"> <img src="media/mula-potion-3-apres.jpg" width="240">
 
@@ -47,40 +47,40 @@ Une Mula mange **uniquement ce qui est de sa couleur ET comestible**. Son infobu
 
 ## Grossir et éclater
 
-- Satiété max : **40**. La taille suit la satiété : ×1 à vide → **×3** pleine.
-- **Halo** à sa couleur (blanc pour la noire), qui enfle doucement à chaque repas et battement ; ses lumières intérieures (les repas absorbés) restent au centre du corps.
-- Au-delà de **70 %** (28/40), une grosse Mula ne **tremble** que si un joueur est à moins de **2 blocs** ou juste après un repas (~4 s) ; sinon le battement et le halo annoncent seuls l'éclatement.
-- À 40 : elle **éclate**, lâche **64 fragments d'étoile** de sa couleur (noire : **1**), puis part en **étoile filante**.
-- L'étoile vole 4 à 10 s et retombe à **100-400 blocs** (noire : **500-2000**), dans une direction au hasard ; plus l'arc est haut, plus c'est loin.
+- Satiété max : **40**. La taille suit la satiété : ×1 à vide → **×3** plein.
+- **Halo** à sa couleur (blanc pour le noir), qui enfle doucement à chaque repas et battement ; ses lumières intérieures (les repas absorbés) restent au centre du corps.
+- Au-delà de **70 %** (28/40), un gros Mula ne **tremble** que si un joueur est à moins de **2 blocs** ou juste après un repas (~4 s) ; sinon le battement et le halo annoncent seuls l'éclatement.
+- À 40 : il **éclate**, lâche **64 fragments d'étoile** de sa couleur (noir : **1**), puis part en **étoile filante**.
+- L'étoile vole 4 à 10 s et retombe à **100-400 blocs** (noir : **500-2000**), dans une direction au hasard ; plus l'arc est haut, plus c'est loin.
 - **Renaissance** là où l'étoile atterrit, dès que le chunk est chargé : même Mula (couleur, propriétaire, nom), ventre vide, 2,5 blocs au-dessus du sol. Survit aux redémarrages.
-- Au plus **4 renaissances par seconde**, et **256 Mulas sauvages** en attente par dimension : au-delà, une Mula sauvage qui éclate ne renaît pas. Une Mula sauvage dont le chunk reste déchargé un jour Minecraft après l'atterrissage est oubliée. Une Mula apprivoisée ou nommée renaît toujours.
-- Si elle vit à une [[Forge à dés|Forge-a-des]] active : l'étoile fait une petite boucle et retombe à 2-4 blocs de la forge (voir [[Mula et Forge à dés|Mula-et-Forge]]).
+- Au plus **4 renaissances par seconde**, et **256 Mulas sauvages** en attente par dimension : au-delà, un Mula sauvage qui éclate ne renaît pas. Un Mula sauvage dont le chunk reste déchargé un jour Minecraft après l'atterrissage est oublié. Un Mula apprivoisé ou nommé renaît toujours.
+- S'il vit à une [[Forge à dés|Forge-a-des]] active : l'étoile fait une petite boucle et retombe à 2-4 blocs de la forge (voir [[Mula et Forge à dés|Mula-et-Forge]]).
 
-<img src="media/mula-repas-etapes.jpg" width="100%" alt="Mula vide, pleine (×3), puis qui éclate">
+<img src="media/mula-repas-etapes.jpg" width="100%" alt="Mula vide, plein (×3), puis qui éclate">
 
-*Vide → pleine (×3) → éclatement.*
+*Vide → plein (×3) → éclatement.*
 
-<img src="media/mula-etoile-filante.gif" width="440" alt="La Mula éclate en étoile filante et renaît plus loin">
+<img src="media/mula-etoile-filante.gif" width="440" alt="Le Mula éclate en étoile filante et renaît plus loin">
 
 **Astuces**
-- 64 fragments par Mula pleine : la meilleure source de fragments d'étoile.
-- Les aliments à forte valeur (steak 8, ragoût de lapin 10, longues potions) la remplissent en quelques clics.
+- 64 fragments par Mula plein : la meilleure source de fragments d'étoile.
+- Les aliments à forte valeur (steak 8, ragoût de lapin 10, longues potions) le remplissent en quelques clics.
 
 ## Apprivoiser
 
-- **Utiliser** : clic droit sur une Mula sauvage avec un **[[fragment d'étoile|Etoiles]] de sa couleur**. 1 fragment consommé, **1 chance sur 3**.
-- Réussi : cœurs, anneau d'étincelles, petite danse de joie. Raté : fumée, elle se cache timidement.
-- Sur une Mula déjà apprivoisée, le fragment n'est pas consommé.
+- **Utiliser** : clic droit sur un Mula sauvage avec un **[[fragment d'étoile|Etoiles]] de sa couleur**. 1 fragment consommé, **1 chance sur 3**.
+- Réussi : cœurs, anneau d'étincelles, petite danse de joie. Raté : fumée, il se cache timidement.
+- Sur un Mula déjà apprivoisé, le fragment n'est pas consommé.
 
 <img src="media/mula-apprivoisement-etapes.jpg" width="100%" alt="Apprivoisement raté (fumée), réussi (cœurs), joie">
 
 *Raté (fumée) → réussi (cœurs) → joie.*
 
-## Mula apprivoisée
+## Mula apprivoisé
 
-- **Assis / debout** : le propriétaire fait clic droit main vide (ou avec un objet qu'elle ne mange pas, fragment compris). Elle s'assoit, somnole ; frappée, elle se relève.
+- **Assis / debout** : le propriétaire fait clic droit main vide (ou avec un objet qu'il ne mange pas, fragment compris). Il s'assoit, somnole ; frappé, il se relève.
 - **Suivre** : flotte à ~2 blocs au-dessus du propriétaire, accélère quand il s'éloigne, se téléporte au-delà de **20 blocs**.
-- **Orbite** : propriétaire immobile **3 s** → elle tourne lentement autour de sa tête (rayon 1,7 bloc). Elle repart dès qu'il bouge.
+- **Orbite** : propriétaire immobile **3 s** → il tourne lentement autour de sa tête (rayon 1,7 bloc). Il repart dès qu'il bouge.
 
 <img src="media/mula-assis-1-assis.jpg" width="240"> <img src="media/mula-assis-2-somnole.jpg" width="240"> <img src="media/mula-assis-3-debout.jpg" width="240">
 
@@ -94,44 +94,44 @@ Actifs seulement si un joueur est à moins de 48 blocs.
 
 | Comportement | Ce qui se passe |
 |---|---|
-| **Nuées** | Petits groupes : chacune suit sa voisine (de préférence de sa couleur). ▶ [Vidéo](media/mula-nuee.mp4) |
-| **Curiosité** | Joueur à moins de 10 blocs avec des fragments d'étoile ou sa nourriture : elle approche à 2,6 blocs, à 1,8 si vous restez immobile 2 s, recule à 4,5 si vous sprintez. ▶ [Vidéo](media/mula-curiosite.mp4) |
-| **Ciel de nuit** | La nuit, elle monte à 10-18 blocs du sol et scintille avec les autres. |
-| **Perchoir de l'aube** | De l'aube au milieu de matinée, elle redescend se poser sur une fleur ou une touffe d'herbe (8 blocs autour), endormie. ▶ [Vidéo](media/mula-perchoir-aube.mp4) |
+| **Nuées** | Petits groupes : chacun suit son voisin (de préférence de sa couleur). ▶ [Vidéo](media/mula-nuee.mp4) |
+| **Curiosité** | Joueur à moins de 10 blocs avec des fragments d'étoile ou sa nourriture : il approche à 2,6 blocs, à 1,8 si vous restez immobile 2 s, recule à 4,5 si vous sprintez. ▶ [Vidéo](media/mula-curiosite.mp4) |
+| **Ciel de nuit** | La nuit, il monte à 10-18 blocs du sol et scintille avec les autres. |
+| **Perchoir de l'aube** | De l'aube au milieu de matinée, il redescend se poser sur une fleur ou une touffe d'herbe (8 blocs autour), endormi. ▶ [Vidéo](media/mula-perchoir-aube.mp4) |
 | **Jeu** | Deux Mulas proches se poursuivent en spirale 4,5-7 s, puis sautillent. ▶ [Vidéo](media/mula-jeu.mp4) |
-| **Timidité** | Frappée : elle fuit, se cache (derrière son propriétaire si apprivoisée, sinon dans des feuilles ou derrière un bloc), jette un œil, revient (~6 s). ▶ [Vidéo](media/mula-timide.mp4) |
-| **Objets brillants** | Fragments ou sa nourriture au sol, bloc de fragments d'étoile, Forge à dés, noyau de gravité (7 blocs) : elle tourne autour ~7 s, puis l'ignore 1 min. Elle ne ramasse jamais rien. ▶ [Vidéo](media/mula-brillant.mp4) |
+| **Timidité** | Frappé : il fuit, se cache (derrière son propriétaire si apprivoisé, sinon dans des feuilles ou derrière un bloc), jette un œil, revient (~6 s). ▶ [Vidéo](media/mula-timide.mp4) |
+| **Objets brillants** | Fragments ou sa nourriture au sol, bloc de fragments d'étoile, Forge à dés, noyau de gravité (7 blocs) : il tourne autour ~7 s, puis l'ignore 1 min. Il ne ramasse jamais rien. ▶ [Vidéo](media/mula-brillant.mp4) |
 
-Elle joue aussi de petites animations au hasard toutes les 8 à 25 s (regarder autour, pencher la tête, pirouette, salto, orbite d'étoiles, bâillement…).
+Il joue aussi de petites animations au hasard toutes les 8 à 25 s (regarder autour, pencher la tête, pirouette, salto, orbite d'étoiles, bâillement…).
 
 <img src="media/mula-ciel-nocturne.gif" width="440" alt="Mulas qui scintillent haut dans le ciel de nuit">
 
 ## Envol nocturne en laisse
 
-La nuit, des Mulas tenues **en laisse** par un joueur peuvent l'emporter dans le ciel, comme des ballons.
+La nuit, des Mulas tenus **en laisse** par un joueur peuvent l'emporter dans le ciel, comme des ballons.
 
 - Portance de chaque Mula selon sa satiété : **> 60 %** = 1 · **> 30 %** = 0,5 · sinon = 0,34.
-- Emporté quand le total atteint **1** : une grosse Mula, deux à moitié pleines, ou trois de n'importe quelle taille.
+- Emporté quand le total atteint **1** : un gros Mula, deux à moitié pleins, ou trois de n'importe quelle taille.
 - Monte jusqu'à **12 blocs** au-dessus du sol (jamais plus de 20), dérive lentement, sans pilotage. Portance ≥ 2 : montée plus rapide.
 - Seulement la nuit, dans une dimension avec ciel, jamais au-dessus du vide, pas en vol créatif.
-- Lâcher la laisse, une Mula qui éclate, portance insuffisante ou le lever du jour : **chute lente** jusqu'au sol. Aucun dégât de chute.
-- Une Mula en laisse attachée à une barrière flotte au-dessus du nœud en tirant vers le haut.
+- Lâcher la laisse, un Mula qui éclate, portance insuffisante ou le lever du jour : **chute lente** jusqu'au sol. Aucun dégât de chute.
+- Un Mula en laisse attachée à une barrière flotte au-dessus du nœud en tirant vers le haut.
 
 <img src="media/mula-envol-nocturne.gif" width="440" alt="Joueur emporté dans la nuit par trois Mulas en laisse">
 
 ## Immunités et physique
 
 - Aucun dégât de : chute, collision en vol, suffocation, entassement, noyade, feu, lave, bloc de magma, feu de camp, autre Mula.
-- 30 PV. Elle n'est pas solide : on ne peut pas se tenir dessus, les Mulas se traversent.
-- Si elle grossit dans un bloc, elle remonte doucement pour en sortir.
+- 30 PV. Il n'est pas solide : on ne peut pas se tenir dessus, les Mulas se traversent.
+- S'il grossit dans un bloc, il remonte doucement pour en sortir.
 
 ## Sons
 
-Voix d'Allay, légèrement différente pour chaque Mula. Au quotidien, elle scintille toutes les **2,5 à 7 s** (**8 à 16 s** au repos) : carillons, petits arpèges, pépiements, bulles. Repas : son d'Allay qui prend un objet puis carillon d'améthyste. Refus : petit son grave. Éclatement : cri aigu + scintillement de feu d'artifice. Apprivoisement / renaissance : son d'Allay joyeux + carillon.
+Voix d'Allay, légèrement différente pour chaque Mula. Au quotidien, il scintille toutes les **2,5 à 7 s** (**8 à 16 s** au repos) : carillons, petits arpèges, pépiements, bulles. Repas : son d'Allay qui prend un objet puis carillon d'améthyste. Refus : petit son grave. Éclatement : cri aigu + scintillement de feu d'artifice. Apprivoisement / renaissance : son d'Allay joyeux + carillon.
 
 ## Hôte de l'étoile
 
-Sur le plateau, une Mula attend avec l'étoile sur la [case Étoile](Plateau-et-cases#case-étoile) qui l'a, toute la partie, en jouant avec ; elle la présente au pion qui l'atteint, danse et la lance au joueur s'il l'achète (une autre Mula l'attend alors sur sa nouvelle case), ou se montre déçue puis attend de nouveau. Sur une Bulle « toujours visible », les Mulas des cases sans l'étoile dorment. C'est un hologramme de case : rien de sa vie de Mula sauvage (ni faim, ni apprivoisement, ni danse autour d'une forge), jamais sauvegardée.
+Sur le plateau, un Mula attend avec l'étoile sur la [case Étoile](Plateau-et-cases#case-étoile) qui l'a, toute la partie, en jouant avec ; il la présente au pion qui l'atteint, danse et la lance au joueur s'il l'achète (un autre Mula l'attend alors sur sa nouvelle case), ou se montre déçu puis attend de nouveau. Sur une Bulle « toujours visible », les Mulas des cases sans l'étoile dorment. C'est un hologramme de case : rien de sa vie de Mula sauvage (ni faim, ni apprivoisement, ni danse autour d'une forge), jamais sauvegardé.
 
 ## Commandes (op, niveau 2)
 

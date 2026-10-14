@@ -1,22 +1,22 @@
 # Objets divers
 
-Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois](#bloc-de-villageois), chaussures, ventouse, clé, boule de lapis, enchantement Maître du jeu, catalogue.
+Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois](#bloc-de-villageois), chaussures, ventouse, Clé à molette, boule de lapis, enchantement Maître du jeu, catalogue.
 
 | Objet | En bref | Obtenir |
 |---|---|---|
 | Boîte à butin (Looting Box) | lâche des objets quand on la frappe en sautant | établi |
 | Bloc de villageois | villageois écrasé, vivant, ~70 réactions ; donne un [Marchand en carton](Marchand-en-carton) | piston |
 | Chaussures de triple saut | triple saut, glissade et saut mural ; double saut avec l'enchantement | établi |
-| Ventouse (Plunger) | rend un mob muet | établi |
-| Clé (Wrench) | ouvre les cases et les blocs à cartouches, diagnostique le plateau | établi |
+| Ventouse (Plunger) | rend une créature muette | établi |
+| Clé à molette (Wrench) | ouvre les cases, les blocs à cartouches et l'écran du Contrôleur de Party | établi |
 | Boule de cristal en lapis | ingrédient de la [baguette de pions](Pions) | établi |
 | Enchantement Maître du jeu | pouvoirs d'arbitre sur la baguette | butin |
 | Enchantement Double saut | un saut de plus en l'air, sur les chaussures de triple saut | table d'enchantement |
 | Cloche de partie, Podiums, Tirelire, cartes de partie | piloter la partie à la redstone ([Déroulement d'une partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone)) | établi |
 | Télescope | rejoue les nuits d'étoiles filantes pour retrouver les Mulas ([Éphéméride](Ephemeride#télescope)) | établi |
 | Pièce | monnaie par défaut d'une partie | établi |
-| Contrôleur de mini-jeu | l'arène d'un mini-jeu : jouer hors partie, manche d'essai ([Déroulement d'une partie](Deroulement-d-une-partie#contrôleur-de-mini-jeu)) | établi |
-| Bulleur | des bulles qui emportent joueurs, mobs et objets, pilotables ([Bulleur](Bulleur)) | établi |
+| Contrôleur de mini-jeu | l'arène d'un mini-jeu : jouer hors partie, manche de chauffe ([Déroulement d'une partie](Deroulement-d-une-partie#contrôleur-de-mini-jeu)) | établi |
+| Bulleur | des bulles qui emportent joueurs, créatures et objets, pilotables ([Bulleur](Bulleur)) | établi |
 | Catalogue de mini-jeux | range les pages de mini-jeux ([Déroulement d'une partie](Deroulement-d-une-partie)) | établi |
 
 ## Boîte à butin (Looting Box)
@@ -30,8 +30,8 @@ Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois
   | lingot d'or | éclat d'améthyste | lingot d'or |
 
 - **Utiliser**
-  - Clic droit avec la [clé](#clé-wrench) : un emplacement qui n'accepte qu'une **cartouche d'inventaire**, reliée à un coffre (voir [[Plateau et cases|Plateau-et-cases]]). Le [menu de la cartouche](Plateau-et-cases#cartouches) s'affiche à droite : objets, quantités et mode se règlent sur place, comme dans une case.
-  - Sauter sous la boîte et la frapper de la tête : elle lâche sous elle des objets pris dans le coffre relié, selon le mode de la cartouche (tout, le suivant dans l'ordre, ou un au hasard). Les objets marqués « à retirer » sont ignorés.
+  - Clic droit avec la [Clé à molette](#clé-à-molette-wrench) : un emplacement qui n'accepte qu'une **Cartouche Bonus / Malus**, liée à un coffre (voir [[Plateau et cases|Plateau-et-cases]]). Le [menu de la cartouche](Plateau-et-cases#cartouches) s'affiche à droite : objets, quantités et mode se règlent sur place, comme dans une case.
+  - Sauter sous la boîte et la frapper de la tête : elle lâche sous elle des objets pris dans le coffre lié, selon le mode de la cartouche (tout, le suivant dans l'ordre, ou un au hasard). Les objets marqués « à retirer » sont ignorés.
   - Un coup par saut. Après **2 coups**, la boîte se désactive **3 s** puis se recharge.
   - Sans cartouche, ou cartouche vide : boîte inactive.
 - **Redstone** : un comparateur lit si une cartouche est en place.
@@ -108,13 +108,13 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   | | boule de slime | |
   | bâton | | |
 
-- **Utiliser** : clic droit sur un mob : il devient muet (« Mob réduit au silence ! »). Encore une fois : il retrouve sa voix.
+- **Utiliser** : clic droit sur une créature : elle devient muette (« Créature réduite au silence ! »). Encore une fois : elle retrouve sa voix.
 
-## Clé (Wrench)
+## Clé à molette (Wrench)
 
 <img src="media/divers-icone-cle.png" width="48">
 
-- **Obtenir** : 1 clé.
+- **Obtenir** : 1 Clé à molette.
 
   | | | |
   |---|---|---|
@@ -123,16 +123,17 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   | redstone | | |
 
 - **Utiliser** (détails sur [[Plateau et cases|Plateau-et-cases]])
-  - Ouvre les blocs à cartouches : clic droit (Looting Box, interrupteur, case, Routeur…).
-  - Diagnostique le plateau sur le Party Controller ; règle podiums et mâts d'arrivée.
-  - Les liens entre cases se peignent au [Pinceau lieur de tuiles](Plateau-et-cases#pinceau-lieur-de-tuiles), qui montre aussi le plateau.
+  - Ouvre les blocs à cartouches : clic droit (Looting Box, interrupteur, case, Aiguilleur…).
+  - Ouvre l'écran du Contrôleur de Party ; règle podiums et mâts d'arrivée.
+  - Main vide sur un bloc qui ne s'édite qu'à elle : « S'édite avec la Clé à molette » dans la barre d'action.
+  - Les liens entre cases se peignent au [Pinceau lieur](Plateau-et-cases#pinceau-lieur), qui montre aussi le plateau.
   - En main, montre les [Bulles d'apparition](Plateau-et-cases#bulle-dapparition) autour.
   - Démonte tout bloc en plastique d'un coup ([[Plastique|Plastique]]).
 
 ## Bulle d'apparition (Spawn Bubble)
 
 - **Obtenir** : un bloc de verre posé sur un [Bulleur](Bulleur) donne 1 Bulle.
-- **Utiliser** : posée près d'une case à mob et reliée au [Pinceau lieur](Plateau-et-cases#relier-les-cases), le mob de la case y apparaît, tourné dans son sens. Main vide : son menu (« à l'arrivée » ou « toujours visible », hauteur de −4 à +8 blocs) ; accroupi : la tourner. Une bulle de savon flotte au-dessus de sa plaque : une flèche dedans, ou la miniature du mob relié. Détails : [Bulle d'apparition](Plateau-et-cases#bulle-dapparition).
+- **Utiliser** : posée près d'une case à créature et liée au [Pinceau lieur](Plateau-et-cases#lier-les-cases), la créature de la case y apparaît, tournée dans son sens. Main vide : son menu (« à l'arrivée » ou « toujours visible », hauteur de −4 à +8 blocs) ; accroupi : la tourner. Une bulle de savon flotte au-dessus de sa plaque : une flèche dedans, ou la miniature de la créature liée. Détails : [Bulle d'apparition](Plateau-et-cases#bulle-dapparition).
 
 ## Boule de cristal en lapis
 
@@ -167,11 +168,11 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
 ## Pièce
 
 - **Obtenir** : 1 pépite d'or → 1 Pièce (établi, sans forme ; pas de recette inverse).
-- **Utiliser** : c'est la **Pièce** par défaut d'une partie (l'Étoile par défaut est la [Party Star](Etoiles#party-star)) ; les deux se changent dans l'onglet Gains du [Party Controller](Deroulement-d-une-partie). Sert aussi à fabriquer la [face Pièces +1](Des#faces-spéciales).
+- **Utiliser** : c'est la **Pièce** par défaut d'une partie (l'Étoile par défaut est la [Party Star](Etoiles#party-star)) ; les deux se changent dans l'onglet Gains du [Contrôleur de Party](Deroulement-d-une-partie). Sert aussi à fabriquer la [face Pièces +1](Des#faces-spéciales).
 
 ## Catalogue de mini-jeux
 
 <img src="media/divers-icone-catalogue.png" width="48"> <img src="media/divers-icone-page-mini-jeu.png" width="48">
 
 - **Obtenir** : sans forme, livre et plume + carte + horloge + disque « otherside ».
-- **Utiliser** : clic droit dans le vide : 91 emplacements pour les pages de mini-jeux. À poser dans le Party Controller : voir [[Déroulement d'une partie|Deroulement-d-une-partie]].
+- **Utiliser** : clic droit dans le vide : 91 emplacements pour les pages de mini-jeux. À poser dans le Contrôleur de Party : voir [[Déroulement d'une partie|Deroulement-d-une-partie]].

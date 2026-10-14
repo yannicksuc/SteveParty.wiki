@@ -16,12 +16,12 @@ Des tuyaux de voyage : on entre par une embouchure et on ressort par une autre.
 ## Poser
 
 - Posé **contre** un tuyau ou **devant son embouchure**, un tuyau s'y raccorde, quels que soient la sorte et la couleur ; posé simplement à côté, non.
-- Posé contre un bloc solide, il s'y **fixe** (un seul bloc solide par tuyau ; la [[Clé|Plateau-et-cases]] change lequel, jusqu'à « aucun »).
+- Posé contre un bloc solide, il s'y **fixe** (un seul bloc solide par tuyau ; la [[Clé à molette|Plateau-et-cases]] change lequel, jusqu'à « aucun »).
 - Le bout de chaque tuyau devient une **embouchure**. S'il rentre dans son bloc solide, c'est un **bout bouché** : une téléportation.
 
 ## Voyager
 
-- **Entrer** par une embouchure : clic droit dessus, s'accroupir devant elle (ou dedans), ou y tomber ou voler assez vite, sans dégâts. Les mobs, les [[pions|Pions]] et les objets y entrent en tombant dedans. Une chute d'au moins **3 blocs** sur une embouchure y fait toujours entrer. S'accroupir ne fait pas entrer avec une Page de mini-jeu ou une Clé en main.
+- **Entrer** par une embouchure : clic droit dessus, s'accroupir devant elle (ou dedans), ou y tomber ou voler assez vite, sans dégâts. Les créatures, les [[pions|Pions]] et les objets y entrent en tombant dedans. Une chute d'au moins **3 blocs** sur une embouchure y fait toujours entrer. S'accroupir ne fait pas entrer avec une Page de mini-jeu ou une Clé à molette en main.
 - **Fermer** une embouchure : un bloc dont la face contre elle est pleine (bloc plein, piston ou sa tête poussée contre elle, dalle posée sur une embouchure vers le haut) la ferme : rien n'y entre. Une barrière ou une torche la laisse ouverte.
 - Le voyageur file dans le tuyau (qui gonfle sur son passage) et **ressort**, à la même vitesse, par une autre extrémité du réseau choisie au hasard.
 - **À l'intérieur**, le voyageur est dessiné aussi grand que le tube, nage dans les tuyaux horizontaux, se tient droit dans les verticaux et se plie dans les coudes ; la vue suit le tuyau en douceur, la souris reste libre. À la troisième personne (F5), la caméra garde sa distance normale et on voit son personnage dans le tuyau. Il file tête la première (les animaux museau en avant), s'étire avec la vitesse, s'écrase dans les coudes et rebondit en sortant.
@@ -42,8 +42,8 @@ Un **Tuyau de mini-jeu** est l'entrée du mini-jeu **hors partie**. Il en existe
 | **Tuyau de mini-jeu en fer** | `FSF` / `FTF` / `F F` : 6 lingots de fer, 1 [Party Star](Etoiles) en haut, le tuyau en cuivre au centre | toute sa dimension |
 | **Tuyau de mini-jeu en or** | `OEO` / `STS` / `O O` : 4 lingots d'or, 1 œil de l'Ender en haut, 2 Party Stars sur les côtés, le tuyau en fer au centre | toutes les dimensions |
 
-- C'est un tuyau comme les autres qu'on **programme avec une Page de mini-jeu** : clic dessus avec la page, elle se pose dans son encoche ; clic sur la page pour la reprendre. Sans page, il se comporte comme un tuyau ordinaire.
-- Reliez-lui des tuyaux de couleur : qui entre par une embouchure…
+- C'est un tuyau comme les autres sur lequel on **imprime une Page de mini-jeu** : clic dessus avec la page, elle apparaît dans son encoche et **reste dans la main** (rien à récupérer). Main vide sur l'encoche (ou accroupi) : la page s'efface. Cassé, le tuyau **garde sa page** et la remontre une fois reposé. Délier le tuyau dans l'éditeur de la page (onglet « Tuyaux ») efface aussi la page. Sans page, il se comporte comme un tuyau ordinaire.
+- Liez-lui des tuyaux de couleur : qui entre par une embouchure…
 
   | Embouchure | Ressort par un tuyau |
   |---|---|

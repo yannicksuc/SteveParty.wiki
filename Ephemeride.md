@@ -29,15 +29,15 @@ Une nuit d'étoiles filantes : des vagues d'étoiles rasent le ciel, et un group
 
 ## Les Mulas arrivent
 
-- Au point de chute : un groupe de **3 à 5 Mulas**, presque toutes de la même couleur (bleu, rouge, vert, jaune ou violet). 1 chance sur 3 qu'une d'elles soit d'une autre couleur, et parmi celles-là 1 sur 40 qu'elle soit **noire**.
-- Elles apparaissent dès que le chunk est chargé (en y allant), 3 blocs au-dessus du sol. Rien n'est généré à l'avance.
+- Au point de chute : un groupe de **3 à 5 Mulas**, presque tous de la même couleur (bleu, rouge, vert, jaune ou violet). 1 chance sur 3 que l'un d'eux soit d'une autre couleur, et parmi ceux-là 1 sur 40 qu'il soit **noir**.
+- Ils apparaissent dès que le chunk est chargé (en y allant), 3 blocs au-dessus du sol. Rien n'est généré à l'avance.
 - 1 groupe max par joueur et par éphéméride.
-- Les lieux d'apparition restent enregistrés avec le monde, même après l'arrivée des Mulas : au plus **10 par dimension** (`mulaMaxSites` dans `config/steveparty.json`). Quand une nouvelle éphéméride en crée un de plus, le plus ancien disparaît, avec ses Mulas sauvages restées sur place.
-- Sont conservées les Mulas apprivoisées, nommées, tenues en laisse, montées ou transportées, installées près d'une [[Forge à dés|Mula-et-Forge]], ou emmenées à plus de **48 blocs** de leur lieu d'apparition : elles ne dépendent alors plus d'aucun lieu.
+- Les lieux d'apparition restent enregistrés avec le monde, même après l'arrivée des Mulas : au plus **10 par dimension** (`mulaMaxSites` dans `config/steveparty.json`). Quand une nouvelle éphéméride en crée un de plus, le plus ancien disparaît, avec ses Mulas sauvages restés sur place.
+- Sont conservés les Mulas apprivoisés, nommés, tenus en laisse, montés ou transportés, installés près d'une [[Forge à dés|Mula-et-Forge]], ou emmenés à plus de **48 blocs** de leur lieu d'apparition : ils ne dépendent alors plus d'aucun lieu.
 
 **Astuces**
 - Notez la direction des étoiles de la première vague : c'est là qu'il faut marcher, entre 150 et 600 blocs.
-- Une forge au niveau max garantit l'événement chaque pleine lune (1 nuit sur 8).
+- Une forge au niveau max garantit l'évènement chaque pleine lune (1 nuit sur 8).
 
 ## Télescope
 

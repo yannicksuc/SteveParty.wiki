@@ -10,7 +10,7 @@ Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a
 
 *Les 16 fragments d'étoile et leurs blocs.*
 
-**16 couleurs.** Seul le fragment noir a la forme d'une étoile ; les autres sont des éclats. Les Mulas lâchent des fragments bleus, violets, rouges, jaunes, verts et (rarement) noirs. Les dix autres couleurs s'obtiennent en mélangeant des fragments dans la grille d'artisanat, comme des colorants : on récupère autant de fragments qu'on en a mis. Le fragment blanc naît des trois couleurs primaires : rouge + bleu + jaune → 3 blancs.
+**16 couleurs.** Seul le fragment noir a la forme d'une étoile ; les autres sont des éclats. Les Mulas lâchent des fragments bleus, violets, rouges, jaunes, verts et (rarement) noirs. Les dix autres couleurs s'obtiennent en mélangeant des fragments dans la grille d'artisanat, comme des teintures : on récupère autant de fragments qu'on en a mis. Le fragment blanc naît des trois couleurs primaires : rouge + bleu + jaune → 3 blancs.
 
 | Couleur | Mélange |
 |---|---|
@@ -28,12 +28,12 @@ Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a
 | Marron | orange + noir, ou rouge + vert |
 
 - **Obtenir** :
-  - une [[Mula|Mula]] nourrie jusqu'à éclater lâche **64 fragments** de sa couleur (une Mula noire : **1**) ;
+  - un [[Mula|Mula]] nourri jusqu'à éclater lâche **64 fragments** de sa couleur (un Mula noir : **1**) ;
   - les mélanges ci-dessus ;
   - 1 Bloc de fragments → 9 fragments.
 - **Utiliser** :
   - [[Forge à dés|Forge-a-des]] : 4 fragments de couleurs différentes par dé, 1 de chaque consommé ; le **noir** n'est jamais consommé et peut être répété. Ils font aussi monter le noyau (noir = 64).
-  - apprivoiser une [[Mula|Mula]] : seulement avec le fragment de **sa propre couleur**, clic droit ;
+  - apprivoiser un [[Mula|Mula]] : seulement avec le fragment de **sa propre couleur**, clic droit ;
   - Party Star, blocs, potion de chance, noyau de gravité (4 noirs) (ci-dessous) ;
   - [[Clé du Marchand|Boutiques]] : 1 fragment de n'importe quelle couleur.
 - **Astuces** : un seul fragment noir remplace pour toujours un emplacement de la forge. 4 noirs = forge au niveau maximal.
@@ -46,8 +46,8 @@ Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a
   - **Noir** : une nuit étoilée, plus opaque, aux étoiles qui scintillent chacune à son rythme (sans étoile filante) ; environ 1 bloc sur 7 porte une grande étoile à 4 branches.
   - De temps en temps, de petites éruptions de lumière autour du bloc : des croissants en pixel art (comme l'attaque balayante) qui tracent un arc autour de lui, blancs ou or pâle pour le noir. Plus rares quand les blocs sont serrés.
   - Deux blocs de même couleur côte à côte se fondent (pas de face entre eux).
-  - Plein pour marcher dessus, mais on n'y étouffe pas et aucun mob n'y apparaît. Se casse vite à la main (dureté 0,5), son d'améthyste.
-- **Astuces** : attire le regard des Mulas curieuses ([[Mula|Mula]]).
+  - Plein pour marcher dessus, mais on n'y étouffe pas et aucune créature n'y apparaît. Se casse vite à la main (dureté 0,5), son d'améthyste.
+- **Astuces** : attire le regard des Mulas curieux ([[Mula|Mula]]).
 
 <img src="media/etoiles-recette-bloc.png" width="336" alt="9 fragments bleus : 1 bloc de fragments bleus">
 
@@ -58,7 +58,7 @@ Les fragments d'étoile, en 16 couleurs, font tourner la [[Forge à dés|Forge-a
 - **Obtenir** (sans forme) :
   - 1 fragment de chaque couleur : **bleu, vert, jaune, rouge, violet** → 1 Party Star ;
   - ou **5 fragments noirs** → 1 Party Star.
-- **Utiliser** : objet **rare**, toujours brillant (enchanté). Ingrédient de la [[Forge à dés|Forge-a-des]] (en haut au centre). C'est aussi l'**Étoile** par défaut d'une partie (onglet Gains du [Party Controller](Deroulement-d-une-partie)).
+- **Utiliser** : objet **rare**, toujours brillant (enchanté). Ingrédient de la [[Forge à dés|Forge-a-des]] (en haut au centre). C'est aussi l'**Étoile** par défaut d'une partie (onglet Gains du [Contrôleur de Party](Deroulement-d-une-partie)).
 
 <p>
 <img src="media/etoiles-recette-etoile-de-fete.png" width="336" alt="5 fragments de couleur : Party Star">

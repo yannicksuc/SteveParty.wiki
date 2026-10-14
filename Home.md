@@ -18,9 +18,9 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 
 1. Installer Fabric Loader pour Minecraft 1.21.1.
 2. Déposer dans `mods/` : Fabric API, GeckoLib et le `.jar` de SteveParty (`./gradlew build` → `build/libs/steveparty-0.1-SNAPSHOT.jar`, voir [[Développement|Developpement]]).
-3. Lancer le profil Fabric. Les objets sont rangés dans quatre onglets créatifs : **Steve Party : plateau** (Party Controller, cartes de partie, cases, cartouches, pions, boutique, Pièces et Étoiles, dés et Forge à dés, bonus), **Steve Party : mini-jeux** (Contrôleur de mini-jeu, pages, tuyaux, mâts, podiums, gadgets), **Steve Party : créatures** (les œufs d'apparition, chacun suivi de ce qui va avec la créature) et **Steve Party : construction** (pochoirs, panneaux, plastique, blocs polis ; la bibliothèque complète des pochoirs ferme l'onglet).
+3. Lancer le profil Fabric. Les objets sont rangés dans quatre onglets créatifs : **Steve Party : plateau** (Contrôleur de Party, cartes de partie, cases, cartouches, pions, boutique, Pièces et Étoiles, dés et Forge à dés, power-ups), **Steve Party : mini-jeux** (Contrôleur de mini-jeu, pages, tuyaux, mâts, podiums, gadgets), **Steve Party : créatures** (les œufs d'apparition, chacun suivi de ce qui va avec la créature) et **Steve Party : construction** (pochoirs, panneaux, plastique, blocs polis ; la bibliothèque complète des pochoirs ferme l'onglet).
 
-**Lire une infobulle.** Elles sont courtes et suivent le même ordre : sous le nom, quelques **étiquettes** seulement quand elles apprennent quelque chose (`[Bonus]`, `[Configurable]`, `[Tamponnée]`…) ; ce que cet exemplaire a de particulier (contenu, réglage principal, signataire…) ; une phrase si le nom ne suffit pas. Maintenez **Maj** pour les contrôles qu'on ne devine pas (`[Touche] action`, avec vos touches) et les règles qui surprennent. Les recettes, y compris les spéciales (vider une tuile, tailles de tuile, copie d'un Piège signé), sont dans REI.
+**Lire une infobulle.** Elles sont courtes et suivent le même ordre : sous le nom, quelques **étiquettes** seulement quand elles apprennent quelque chose (`[Power-up]`, `[Configurable]`, `[Tamponnée]`…) ; ce que cet exemplaire a de particulier (contenu, réglage principal, signataire…) ; une phrase si le nom ne suffit pas. Maintenez **Maj** pour les contrôles qu'on ne devine pas (`[Touche] action`, avec vos touches) et les règles qui surprennent. Les recettes, y compris les spéciales (vider une tuile, tailles de tuile, copie d'un Piège signé), sont dans REI.
 
 ## Par où commencer
 
@@ -28,9 +28,9 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 
 | Page | En bref |
 |---|---|
-| [Plateau et cases](Plateau-et-cases) | Tuiles (poses, tailles, tampons), points de passage, cartouches, pinceau lieur, clé et routeur redstone : construire le parcours. |
-| [Pions](Pions) | N'importe quel mob devient un pion avec la baguette de pions ; le ranger et le poser avec un jeton. |
-| [Déroulement d'une partie](Deroulement-d-une-partie) | Party Controller, contrôleur de pas, tours, mini-jeux : lancer et mener une partie. |
+| [Plateau et cases](Plateau-et-cases) | Tuiles (poses, tailles, tampons), points de passage, cartouches, pinceau lieur, Clé à molette et aiguilleur redstone : construire le parcours. |
+| [Pions](Pions) | N'importe quelle créature devient un pion avec la baguette de pions ; le ranger et le poser avec un Réceptacle de Pion. |
+| [Déroulement d'une partie](Deroulement-d-une-partie) | Contrôleur de Party, contrôleur de pas, manches, mini-jeux : lancer et mener une partie. |
 | [Dés](Des) | Dés simple, double et triple : lancer, résultats, recettes. |
 | [Forge à dés](Forge-a-des) | Graver ses propres faces de dé et forger des dés sur mesure. |
 | [Étoiles](Etoiles) | Fragments d'étoile en 16 couleurs, blocs de fragments et Party Star. |
@@ -51,7 +51,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | [Trichaudron](Trichaudron) | La tortue du Nether à trois têtes et cuve de lave : il pompe la lave, crache de la vapeur brûlante, s'apprivoise comme un cheval quand on l'a vidé, et se monte à trois. |
 | [Glandouille](Glandouille) | Le gland grognon des forêts : il charge et bouscule sans blesser, s'empile en tours, se fait écraser (« pouic »). |
 | [Mistigri](Mistigri) | Le gros chat noir de la malchance : né d'un chat noir et d'un dé tombé sur 1, il porte malheur à qui croise son chemin, fait tomber les objets, dort sur les coffres ; sa case rend des sentences. |
-| [Pie](Pie) | La gardienne du Pot commun : elle vit sur son nid près de la case, va chercher les mises et apporte le pot au gagnant. |
+| [Pie](Pie) | La gardienne de la Cagnotte : elle vit sur son nid près de la case, va chercher les mises et apporte la cagnotte au gagnant. |
 | [Pétaroule](Petaroule) | Le wagonnet vivant des mines, chargé de TNT ou de fusées : rails, et patate chaude au briquet. |
 | [Mula](Mula) | La petite créature d'étoile volante : nourriture, croissance, étoile filante, renaissance. |
 | [Mula et Forge](Mula-et-Forge) | La forge à dés devient la maison des Mulas proches, qui dansent autour. |

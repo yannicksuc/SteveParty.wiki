@@ -55,7 +55,7 @@ Un joueur à moins de **24 blocs** qui le regarde droit dans les yeux (pas en sp
 
 - Un Frousseux **sauvage** vole **un** objet brillant à un joueur en survie qui passe à moins de **2 blocs** : un seul exemplaire d'une pile tirée au hasard, jamais l'armure. L'objet s'envole vers lui en étincelles, il le porte sous lui et s'enfuit en ricanant (6 s). Il ne vole qu'un objet à la fois, au plus une fois toutes les **15 s**.
 - **En multijoueur**, s'il y a un **autre joueur** (en survie ou en aventure) à moins de **48 blocs**, il ne garde pas l'objet : il file chez le plus proche, à travers les grottes et les murs fins comme toujours, et **le lui laisse tomber aux pieds** en ricanant, dans une pluie d'étincelles. La victime voit « Le Frousseux file chez *Joueur* avec ton *objet* ! », celui qui le reçoit « Le Frousseux t'apporte un cadeau… ». À toi de courir le récupérer avant lui ! Si ce joueur s'éloigne trop (plus de 64 blocs), se déconnecte ou meurt, il en choisit un autre ; s'il n'y a plus personne, ou s'il n'arrive pas à le rejoindre en 45 s, il garde l'objet et s'enfuit. Seul, il garde toujours l'objet. Il ne vole jamais celui à qui il vient de faire un cadeau.
-- **Objets visés** (tag d'objets `steveparty:shiny`, le même que la Pie, modifiable) : lingots, pépites et minerais bruts de fer et d'or, lingot et cuivre brut, diamant, émeraude, lapis-lazuli, redstone, éclat d'améthyste, et les **pièces** de Steve Party. La monnaie choisie dans un Party Controller ne compte que si elle est dans ce tag.
+- **Objets visés** (tag d'objets `steveparty:shiny`, le même que la Pie, modifiable) : lingots, pépites et minerais bruts de fer et d'or, lingot et cuivre brut, diamant, émeraude, lapis-lazuli, redstone, éclat d'améthyste, et les **pièces** de Steve Party. La monnaie choisie dans un Contrôleur de Party ne compte que si elle est dans ce tag.
 - **Jamais volé** : un joueur **en feu**, qui tient une **torche** ou une **lanterne** (normale, des âmes ou de redstone pour la torche) dans l'une ou l'autre main (tag `steveparty:frousseux_wards`), ou qui a un **Frousseux à lui**. Ni en créatif ni en spectateur.
 - Un voleur ne disparaît plus. Tué, il lâche l'objet ; apprivoisé, il le rend.
 
@@ -84,8 +84,8 @@ Il suit son propriétaire comme une lampe qui flotte, sans jamais gêner. Il cha
 
 | Lumière ambiante | Mode | Où il flotte |
 |---|---|---|
-| **5 à 15** (endroit éclairé) | éclairé | **devant toi**, un peu sur le côté et sous tes yeux ; il se voit et se clique comme un mob |
-| **0 à 3** (grotte, nuit noire) | lampe de mineur | **à ton épaule**, au-dessus et derrière, ou derrière, jamais dans un cône de 38° autour de là où tu regardes, toujours dans l'air libre. **Ton viseur passe à travers lui** : tes clics vont au bloc ou au mob derrière |
+| **5 à 15** (endroit éclairé) | éclairé | **devant toi**, un peu sur le côté et sous tes yeux ; il se voit et se clique comme une créature |
+| **0 à 3** (grotte, nuit noire) | lampe de mineur | **à ton épaule**, au-dessus et derrière, ou derrière, jamais dans un cône de 38° autour de là où tu regardes, toujours dans l'air libre. **Ton viseur passe à travers lui** : tes clics vont au bloc ou à la créature derrière |
 | 4 | il garde son mode | |
 
 <img src="media/frousseux-compagnon-eclaire.jpg" width="560" alt="Mode éclairé : le Frousseux flotte devant son propriétaire, en plein jour"> <img src="media/frousseux-compagnon-sombre.jpg" width="450" alt="Mode lampe de mineur : le Frousseux éclaire la grotte à l'épaule de son propriétaire">

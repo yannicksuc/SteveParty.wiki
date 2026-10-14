@@ -10,7 +10,7 @@ Découpe un motif 16x16 dans un pochoir, puis peins-le ou grave-le sur des panne
 |---|---|
 | Pochoir (Stencil) | Porte un motif 16x16 |
 | Fabrique de pochoirs (Stencil Maker) | Dessine le motif, garde ta bibliothèque |
-| Marteau à pochoirs (Stencil Hammer) | 9 pochoirs + 9 colorants, tamponne d'un coup de marteau |
+| Marteau à pochoirs (Stencil Hammer) | 9 pochoirs + 9 teintures, tamponne d'un coup de marteau |
 | Chevalet, Grand panneau en bois, Panneau en bois découpé, Pierre gravée, Panneau routier en plastique | Les panneaux qui reçoivent un symbole |
 
 ---
@@ -28,7 +28,7 @@ Découpe un motif 16x16 dans un pochoir, puis peins-le ou grave-le sur des panne
     ```
   - **Copie** : 1 pochoir découpé + 1 à 8 pochoirs vierges, n'importe où dans la grille → autant de copies **+ 1** (l'original revient).
   - **Coffres de structures** : 1 ou 2 pochoirs à motif, dans presque tous les coffres de structures (tableau ci-dessous). Toujours un motif à débloquer ; une fois sur deux, un motif que celui qui ouvre le coffre n'a pas encore.
-- **Utiliser** : pochoir dans une main, colorant dans l'autre, clic droit sur un panneau ou une face de bloc (voir [Peindre](#peindre)). Le pochoir n'est **jamais consommé**.
+- **Utiliser** : pochoir dans une main, teinture dans l'autre, clic droit sur un panneau ou une face de bloc (voir [Peindre](#peindre)). Le pochoir n'est **jamais consommé**.
 - **Astuces**
   - L'icône du pochoir montre son motif ; l'info-bulle donne son nom (ou « Motif personnalisé »).
   - Un pochoir vierge ne peint ni ne grave rien.
@@ -88,29 +88,29 @@ Coffres générés seulement ; une table remplacée par un datapack n'est pas mo
 
 <img src="media/panneaux-peindre.jpg" width="100%" alt="Le même chevalet gravé, peint en bleu, repeint en rouge">
 
-*Pochoir seul (gravé) → pochoir + colorant bleu → colorant rouge seul (repeint).*
+*Pochoir seul (gravé) → pochoir + teinture bleue → teinture rouge seule (repeint).*
 
 Un item dans chaque main, peu importe laquelle. Clic droit sur le panneau :
 
 | En main | Effet | Consommé |
 |---|---|---|
-| Pochoir + colorant | Peint le motif dans cette couleur | 1 colorant |
+| Pochoir + teinture | Peint le motif dans cette couleur | 1 teinture |
 | Pochoir seul | Grave le motif, sans peinture | rien |
-| Colorant seul | Repeint le symbole déjà là (et le ravive s'il était pâli) | 1 colorant |
+| Teinture seule | Repeint le symbole déjà là (et le ravive s'il était pâli) | 1 teinture |
 | Poche d'encre luisante | La peinture brille la nuit (symbole **peint** seulement) | 1 poche |
 | Éponge | La peinture ne brille plus | rien |
 | Éponge mouillée | Efface tout le symbole | rien |
 | Pinceau, maintenu | Pâlit le symbole d'un cran toutes les 0,5 s ; au 5e coup il disparaît | 1 usure par coup |
-| Marteau à pochoirs | Peint (ou grave) sa sélection | 1 colorant (rien si « Graver ») |
+| Marteau à pochoirs | Peint (ou grave) sa sélection | 1 teinture (rien si « Graver ») |
 
 Rien n'est consommé si rien ne change (même motif, même couleur) ni en créatif.
 
 ### Sur un mur, le sol ou le plafond
 
-- Pochoir + colorant (ou le marteau) sur la **face pleine** de n'importe quel bloc → **Peinture au pochoir** : une couche fine devant la face. 1 colorant.
+- Pochoir + teinture (ou le marteau) sur la **face pleine** de n'importe quel bloc → **Peinture au pochoir** : une couche fine devant la face. 1 teinture.
 - Il faut de la peinture : un mur ne se grave pas.
 - Le symbole est à l'endroit pour toi : droit sur un mur, tourné selon ton regard au sol et au plafond.
-- Se retouche comme un panneau (colorant, encre luisante, éponge). Pinceau ou éponge mouillée → elle disparaît.
+- Se retouche comme un panneau (teinture, encre luisante, éponge). Pinceau ou éponge mouillée → elle disparaît.
 - **Incassable en frappant** en survie et en aventure, quel que soit l'objet (outils compris) ; seul un joueur en créatif peut la casser.
 - Ne donne rien quand elle part. Elle part aussi si l'eau coule dessus, si un piston la pousse, ou si son bloc est cassé. On peut poser un bloc par-dessus.
 
@@ -120,7 +120,7 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
 
 <img src="media/panneaux-icone-marteau-a-pochoirs.png" width="96" alt="Marteau à pochoirs"> <img src="media/panneaux-recette-marteau.png" width="336" alt="Recette : cuir, planches, cuir / pochoir / bâton">
 
-- **Apparence** : un marteau-tambour en bois, fût cerclé de deux bandes de métal, avec une **fenêtre de niveau de peinture** sur le côté. Cette jauge prend la couleur du colorant choisi ; sans colorant (ou en « Graver »), c'est du verre vide. Ses peaux de tambour jaune pastel montrent le pochoir choisi dans la couleur choisie (empreinte sombre et translucide si « Graver », rien s'il est vide).
+- **Apparence** : un marteau-tambour en bois, fût cerclé de deux bandes de métal, avec une **fenêtre de niveau de peinture** sur le côté. Cette jauge prend la couleur de la teinture choisie ; sans teinture (ou en « Graver »), c'est du verre vide. Ses peaux de tambour jaune pastel montrent le pochoir choisi dans la couleur choisie (empreinte sombre et translucide si « Graver », rien s'il est vide).
 - **Obtenir** (ne s'empile pas), recette débloquée avec du cuir ou un pochoir :
   ```
   LPL      L = cuir, P = planches (toute essence)
@@ -128,15 +128,15 @@ Rien n'est consommé si rien ne change (même motif, même couleur) ni en créat
    K       K = bâton
   ```
 - **Utiliser**
-  - **Clic droit : frapper pour tamponner** (accroupi ou non). Le marteau s'élance puis frappe la surface visée : bruit sourd de tambour en bois, éclaboussure de peinture de la couleur choisie, le motif s'imprime en partant du point d'impact (« Graver » projette des miettes). Mêmes cibles que pochoir + colorant (panneau ou face de bloc), 1 colorant de la pile choisie par coup, un coup toutes les **0,45 s**. Sur un Panneau en bois découpé, « Graver » le découpe selon le pochoir.
-  - **Clic gauche : sa roue.** D'un côté les colorants chargés (avec leur nombre), de l'autre les pochoirs (leur nom au survol), en haut **Ajouter des munitions** : son inventaire, 1re ligne = 9 pochoirs, 2e ligne = 9 piles de colorants. Un choix s'applique aussitôt ; recliquer la couleur déjà choisie passe en **Graver** (pas de peinture : sur un panneau, le motif est gravé).
+  - **Clic droit : frapper pour tamponner** (accroupi ou non). Le marteau s'élance puis frappe la surface visée : bruit sourd de tambour en bois, éclaboussure de peinture de la couleur choisie, le motif s'imprime en partant du point d'impact (« Graver » projette des miettes). Mêmes cibles que pochoir + teinture (panneau ou face de bloc), 1 teinture de la pile choisie par coup, un coup toutes les **0,45 s**. Sur un Panneau en bois découpé, « Graver » le découpe selon le pochoir.
+  - **Clic gauche : sa roue.** D'un côté les teintures chargées (avec leur nombre), de l'autre les pochoirs (leur nom au survol), en haut **Ajouter des munitions** : son inventaire, 1re ligne = 9 pochoirs, 2e ligne = 9 piles de teintures. Un choix s'applique aussitôt ; recliquer la couleur déjà choisie passe en **Graver** (pas de peinture : sur un panneau, le motif est gravé).
 
-  <img src="media/panneaux-roue-marteau.jpg" width="420" alt="Roue du marteau : colorants à gauche, pochoirs à droite, Ajouter des munitions en haut">
-  - **HUD** juste au-dessus de la barre d'objets (au-dessus des cœurs en survie), à la place du nom de l'objet, caché pendant ce temps : le pochoir dans sa couleur et la peinture (une pioche en netherite pour « Graver », une hache devant un panneau découpé), sous le rappel des commandes en transparence. Même disposition que celui du [[Pinceau lieur de tuiles|Plateau-et-cases]].
+  <img src="media/panneaux-roue-marteau.jpg" width="420" alt="Roue du marteau : teintures à gauche, pochoirs à droite, Ajouter des munitions en haut">
+  - **HUD** juste au-dessus de la barre d'objets (au-dessus des cœurs en survie), à la place du nom de l'objet, caché pendant ce temps : le pochoir dans sa couleur et la peinture (une pioche en netherite pour « Graver », une hache devant un panneau découpé), sous le rappel des commandes en transparence. Même disposition que celui du [[Pinceau lieur|Plateau-et-cases]].
 
-  <img src="media/panneaux-hud-marteau.jpg" width="440" alt="HUD du marteau : pochoir étoile, colorant jaune ×32, rappel des commandes">
+  <img src="media/panneaux-hud-marteau.jpg" width="440" alt="HUD du marteau : pochoir étoile, teinture jaune ×32, rappel des commandes">
 - **Astuces**
-  - L'info-bulle dit combien de colorants restent.
+  - L'info-bulle dit combien de teintures restent.
   - Vide, il le dit : clic gauche, puis Ajouter des munitions en haut de la roue.
   - Marteau brûlé dans la lave ou détruit au sol : son contenu tombe, comme un sac.
   - « Graver » ne marche pas sur un mur (il faut une couleur).
@@ -175,14 +175,14 @@ Les recettes à matériau exigent **le même bloc** partout (pas de panneau moit
   - Non découpé : un carré plein.
   - **Pochoir + hache** (une dans chaque main), clic droit → la planche est découpée suivant le motif (1 pixel de bois par pixel découpé). 1 usure de hache.
   - Éponge mouillée → rend la planche entière.
-- **Astuces** : ni colorant, ni encre, ni pinceau dessus : c'est la silhouette qui compte.
+- **Astuces** : ni teinture, ni encre, ni pinceau dessus : c'est la silhouette qui compte.
 
 ### Pierre gravée
 
 - **Obtenir** : ` R ` / `RRR`, R = même roche → 1. Roches : pierre, granite, diorite, andésite, tuf, ardoise des abîmes, pierres taillées, pierre lisse, calcite, bloc de spéléothème, grès (et rouge, et lisses), netherrack, basalte, pierre noire, pierre de l'End, obsidienne, et les pierres des mods (tags `c:stones`, `c:cobblestones`, `c:sandstone_blocks`).
 - **Utiliser**
   - Pioche requise. Se pose sur un bloc à dessus plein, ou sur une barrière / un muret.
-  - Le pochoir **creuse** vraiment le motif ; un colorant peint la gravure.
+  - Le pochoir **creuse** vraiment le motif ; une teinture peint la gravure.
 - **Astuces**
   - Pierres côte à côte, tournées dans le même sens (un des 4 côtés) : leurs sommets se soudent en **un seul linteau**.
   - Un ou deux cailloux au pied, selon l'emplacement.
@@ -191,7 +191,7 @@ Les recettes à matériau exigent **le même bloc** partout (pas de panneau moit
 
 - **Obtenir** : un [[bloc de plastique|Plastique]] au-dessus de granulés de plastique → 2. La couleur du bloc = couleur de la plaque (16 couleurs).
 - **Utiliser**
-  - **[[Clé|Objets-divers]]** (main principale), clic droit → plaque suivante : ronde → carrée → losange → triangle → étoile → cœur.
+  - **[[Clé à molette|Objets-divers]]** (main principale), clic droit → plaque suivante : ronde → carrée → losange → triangle → étoile → cœur.
   - Se peint comme les autres.
 - **Astuces**
   - Pas sur un poteau (au sol, au mur, au plafond) : il **flotte** comme le [[plastique|Plastique]]. Sous l'eau il remonte et se couche à la surface, s'aplatit sous un bloc qui l'arrête, se couche sur le magma qui l'attire vers le bas. Une chaîne le retient.
@@ -219,7 +219,7 @@ Grand panneau en bois, Panneau en bois découpé et Panneau routier en plastique
 
 | Action | Coût |
 |---|---|
-| Peindre (pochoir, marteau, panneau ou mur) | 1 colorant |
+| Peindre (pochoir, marteau, panneau ou mur) | 1 teinture |
 | Graver, changer de plaque, éponge, éponge mouillée | rien |
 | Encre luisante | 1 poche |
 | Pinceau | 1 usure par coup (5 coups pour effacer) |

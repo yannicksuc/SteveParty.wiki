@@ -1,6 +1,6 @@
 # Dés
 
-On lance un dé sur un mob ou un joueur : il flotte au-dessus de sa tête, tourne, s'arrête sur une valeur et fait avancer le [[pion|Pions]] de son propriétaire.
+On lance un dé sur une créature ou un joueur : il flotte au-dessus de sa tête, tourne, s'arrête sur une valeur et fait avancer le [[pion|Pions]] de son propriétaire.
 
 <img src="media/des-lancer-sequence.jpg" width="100%" alt="Le dé visé sur un cochon, qui tourne au-dessus de lui, puis arrêté avec le résultat dans le chat">
 
@@ -42,14 +42,14 @@ Dans la main, l'inventaire, un cadre ou au sol, les dés roulent sur eux-mêmes 
 ## Lancer
 
 - **Clic droit** : le dé part devant vous et vise **votre pion**.
-  - **En partie** : celui dont c'est le tour, ou qui n'a pas encore lancé pour l'ordre de jeu ; **accroupi**, ou si votre pion est introuvable ou à plus de **30 blocs**, le dé reste **au-dessus de votre tête** (jamais sur un autre mob).
-  - **Hors partie** : votre pion le plus proche, à 64 blocs ; sans pion à vous, le **mob le plus proche** dans un rayon de **20 blocs**. **Accroupi** : il vise le **joueur** le plus proche.
-- **Partie rapide** (réglage du Party Controller) : le dé s'arrête tout seul **5 s** après être arrivé au-dessus du pion (ou de votre tête) ; le chat l'annonce (« Partie rapide : ton dé s'arrête tout seul dans 5 s »). En partie classique, c'est vous qui l'arrêtez.
+  - **En partie** : celui dont c'est le tour, ou qui n'a pas encore lancé pour l'ordre de jeu ; **accroupi**, ou si votre pion est introuvable ou à plus de **30 blocs**, le dé reste **au-dessus de votre tête** (jamais sur une autre créature).
+  - **Hors partie** : votre pion le plus proche, à 64 blocs ; sans pion à vous, la **créature la plus proche** dans un rayon de **20 blocs**. **Accroupi** : il vise le **joueur** le plus proche.
+- **Partie rapide** (réglage du Contrôleur de Party) : le dé s'arrête tout seul **5 s** après être arrivé au-dessus du pion (ou de votre tête) ; le chat l'annonce (« Partie rapide : ton dé s'arrête tout seul dans 5 s »). En partie classique, c'est vous qui l'arrêtez.
 - Il se place au-dessus de la tête de sa cible et la suit tant qu'il tourne. Le lanceur en est le **propriétaire**.
 - **Frapper** le dé qui tourne : il s'arrête (un dé ignore les coups de son lanceur pendant ses 10 premiers ticks). Frapper l'un des dés d'un double ou triple les arrête tous (l'un après l'autre : voir plus bas). Un dé **Lent** n'est arrêté que par son lanceur, sur la face affichée. Frapper un dé **déjà arrêté** le fait disparaître (un dé Infini revient à son lanceur) : il ne se relance pas.
 - **Le suspense.** Un dé double ou triple ne s'arrête pas d'un bloc : le 1er dé tombe tout de suite sur sa face, le 2e **0,7 s** après, le 3e encore 0,7 s après, puis le **total** 0,8 s plus tard. Chaque dé qui tombe fait un petit « pop » (une note qui monte d'un dé à l'autre), le total un son plus fort. Un dé simple donne son résultat aussitôt, comme avant ; les faces choisies avec le module **Choix** aussi (pas de suspense sur un choix).
 - **Le résultat se construit** à la place de la barre d'action, dans le style du HUD de partie : « LordFinn : 3 » → « 3 + 5 » → « 3 + 5 + 3 » → « = 11 », chaque valeur apparaissant quand son dé s'arrête (« ? » pour un dé qui tourne encore). Les faces spéciales gardent leur symbole et leur couleur (5★, 2☠, +3¢, −2¢, ⇄, –) ; le total s'écrit comme dans les messages de lancer (« 3, +2 pièces », « recule de 4 »...), avec ce qu'un power-up y ajoute. Le lanceur voit son nom sur une plaque dorée. Le voient : les joueurs à **20 blocs** des dés **et tous les joueurs de la partie** du lanceur, où qu'ils soient. Il reste 3,5 s après le total.
-- **Double ! Triple !** Dès que deux dés montrent le **même nombre**, « Double ! » s'affiche (pastille verte), les dés concernés **brillent** et un carillon sonne ; au troisième identique, « Triple ! » (pastille orange, les trois dés dorés, avec un feu d'artifice sonore). Comme pour l'[[obstacle à seuil|Plateau-et-cases]], seuls les nombres comptent (normal, premium ★, maudit ☠ : un 5 et un 5★ font un double) ; ni 0, ni face vierge, ni Pièces, Dette ou Échange.
+- **Double ! Triple !** Dès que deux dés montrent le **même nombre**, « Double ! » s'affiche (pastille verte), les dés concernés **brillent** et un carillon sonne ; au troisième identique, « Triple ! » (pastille orange, les trois dés dorés, avec un feu d'artifice sonore). Comme pour l'[[obstacle à seuil|Plateau-et-cases]], seuls les nombres comptent (normal, doré ★, maudit ☠ : un 5 et un 5★ font un double) ; ni 0, ni face vierge, ni Pièces, Dette ou Échange.
 - *Un dé double qui tombe sur un **6 et un 7** cache une petite surprise : à essayer entre amis.*
 - Le pion ne part qu'**une fois le total affiché**.
 - Le résultat fait avancer un pion du propriétaire (ou un pion sans propriétaire) à 25 blocs au plus, 1,5 s après le total : voir [[Pions|Pions]]. En partie, seul le pion dont c'est le tour bouge : voir [[Déroulement d'une partie|Deroulement-d-une-partie]].
@@ -65,20 +65,20 @@ Dans la main, l'inventaire, un cadre ou au sol, les dés roulent sur eux-mêmes 
 
 Les faces servent à graver des dés sur mesure dans la [[Forge à dés|Forge-a-des]].
 
-<img src="media/des-faces.png" width="624" alt="Face vierge, faces 1 à 10, faces premium 1 à 10, faces maudites 1 à 3">
+<img src="media/des-faces.png" width="624" alt="Face vierge, faces 1 à 10, faces dorées 1 à 10, faces maudites 1 à 3">
 
 | Face | Valeurs | Valeur sur le dé forgé | Affichage |
 |---|---|---|---|
 | **Face de dé vierge** | — | **0** (face vide) | `–` |
 | **Face de dé** | 1 à 10 | sa valeur | `3` |
-| **Face de dé premium** | 1 à 10 | sa valeur | `3★` (or) |
+| **Face de dé dorée** | 1 à 10 | sa valeur | `3★` (or) |
 | **Face de dé maudite** | 1 à 3 | sa valeur | `3☠` (violet) |
 
 - **Obtenir** :
   - 4 Faces vierges : 2 **lingots de fer** + 2 **quartz du Nether** en carré (`IQ` / `QI`).
   - **Tailleur de pierre** : 1 Face vierge → 1 face au choix (toutes les faces ci-dessus, et la Face 0), et toute face → 1 Face vierge.
 - **Utiliser** : dans la Forge à dés uniquement.
-- Les faces premium et maudites donnent pour l'instant **la même valeur** qu'une face normale ; seul l'affichage change.
+- Les faces dorées et maudites donnent pour l'instant **la même valeur** qu'une face normale ; seul l'affichage change.
 
 <img src="media/des-recette-faces-vierges.png" width="282" alt="2 lingots de fer + 2 quartz : 4 faces vierges">
 
@@ -91,8 +91,8 @@ En plus des nombres, la Forge à dés accepte quatre sortes de faces.
 | Face | Effet | Obtenir |
 |---|---|---|
 | **Face 0** | laisse le pion sur place et fait rejouer l'effet de la case où il se trouve | tailleur de pierre, dans une face vierge (comme les autres nombres) |
-| **Pièces +1 à +10** | donnent au lanceur autant de Pièces de la partie (l'objet choisi dans le [Party Controller](Deroulement-d-une-partie)), **prises dans sa banque** : si elle en a moins, il reçoit ce qu'elle a (« la banque est vide » à 0). *Double pièces* double le gain, le supplément venant aussi de la banque. Hors partie : rien | +1 : face vierge + Pièce (sans forme) ; les autres valeurs au tailleur de pierre, à partir d'une face Pièces |
-| **Dette −1 à −10** | retirent autant de Pièces au lanceur, sans jamais prendre plus que ce qu'il possède ; elles vont dans la banque de la partie. Hors partie : rien | −1 : face vierge + œil d'araignée ; les autres valeurs au tailleur de pierre, à partir d'une face Dette |
+| **Pièces +1 à +10** | donnent au lanceur autant de Pièces de la partie (l'objet choisi dans le [Contrôleur de Party](Deroulement-d-une-partie)), **prises dans son stockage** : s'il en a moins, le lanceur reçoit ce qu'il a (« le stockage est vide » à 0). *Pièces doublées* double le gain, le supplément venant aussi du stockage. Hors partie : rien | +1 : face vierge + Pièce (sans forme) ; les autres valeurs au tailleur de pierre, à partir d'une face Pièces |
+| **Dette −1 à −10** | retirent autant de Pièces au lanceur, sans jamais prendre plus que ce qu'il possède ; elles vont dans le stockage de la partie. Hors partie : rien | −1 : face vierge + œil d'araignée ; les autres valeurs au tailleur de pierre, à partir d'une face Dette |
 | **Échange** | le pion permute avec celui d'un autre joueur, choisi par le lanceur dans une petite fenêtre (au hasard s'il ne répond pas en **15 s**) ; chacun se retrouve sur la case de l'autre, sans en déclencher l'effet | face vierge + perle de l'Ender |
 
 - Avec les faces Pièces, Dette et Échange, le pion ne se déplace pas et le tour se termine.

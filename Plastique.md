@@ -9,17 +9,17 @@ Voir aussi : [[Tuyaux|Tuyaux]] (tuyaux de téléportation en plastique ou en ver
 ## Granulés de plastique
 
 - **Obtenir** : cuire de la **canne à sucre** au four (10 s, 0,1 XP) → 1 granulé.
-- **Utiliser** : base de tous les blocs de plastique et du panneau routier ; aussi dans la [[Cartouche|Plateau-et-cases]] (2) et le [[Pion|Pions]] (4).
+- **Utiliser** : base de tous les blocs de plastique et du panneau routier ; aussi dans la [[Cartouche|Plateau-et-cases]] (2) et le [[Réceptacle de Pion|Pions]] (4).
 
-<img src="media/plastique-recette-bloc.png" width="560" alt="Canne à sucre au four puis 4 granulés, 1 colorant et 1 éclat d'améthyste donnent 4 blocs">
+<img src="media/plastique-recette-bloc.png" width="560" alt="Canne à sucre au four puis 4 granulés, 1 teinture et 1 éclat d'améthyste donnent 4 blocs">
 
 ## Blocs de plastique
 
 <img src="media/plastique-couleurs.png" width="438" alt="Les 16 couleurs de bloc de plastique">
 
 - **Obtenir** :
-  - sans forme : 4 granulés + 1 colorant + 1 éclat d'améthyste → **4 blocs** de la couleur du colorant ;
-  - reteindre : 8 blocs de plastique (toutes couleurs) autour d'un colorant → **8 blocs** ;
+  - sans forme : 4 granulés + 1 teinture + 1 éclat d'améthyste → **4 blocs** de la couleur de la teinture ;
+  - reteindre : 8 blocs de plastique (toutes couleurs) autour d'une teinture → **8 blocs** ;
   - 4 plots en carré 2×2 → 1 bloc.
 - **Utiliser** : bloc plein, dureté 1 (comme le bambou). Plus rapide à la pioche, mais récupérable à la main. Non inflammable.
 - **Textures connectées** : les blocs voisins de même couleur fusionnent en une seule pièce, avec une bordure seulement autour de la pièce. Une pièce fait au plus **4×2×4** blocs (4 en largeur sur X et Z, 2 en hauteur). En rendu vanilla, les pièces se découpent en partant du bord de la construction ; avec **Sodium / Iris**, elles suivent une **grille fixe de 4×2×4 blocs** du monde : un carré 2×2 posé à cheval sur une ligne de cette grille s'affiche en deux pièces. Une double dalle compte comme un bloc plein de sa couleur. Dalles, escaliers et murets suivent la même règle (voir plus bas).
@@ -34,7 +34,7 @@ Voir aussi : [[Tuyaux|Tuyaux]] (tuyaux de téléportation en plastique ou en ver
 
 ## Plots en plastique (Plastic Stud)
 
-- **Obtenir** : 1 bloc de plastique (sans forme) → **4 plots** de sa couleur. Reteindre : 8 plots autour d'un colorant → 8.
+- **Obtenir** : 1 bloc de plastique (sans forme) → **4 plots** de sa couleur. Reteindre : 8 plots autour d'une teinture → 8.
 - **Utiliser** : petit pavé de 8×8×4 pixels, posé au **sol**, sur un **mur** ou au **plafond** (comme un bouton, sans redstone). Il n'a besoin d'aucun support et reste en place si on casse le bloc derrière. Peut être immergé (waterlogged).
 
 ## Dalles, escaliers, murets, bâtons, barrières
@@ -52,18 +52,18 @@ Voir aussi : [[Tuyaux|Tuyaux]] (tuyaux de téléportation en plastique ou en ver
 
 - Dalles, escaliers et murets se comportent comme leurs équivalents en pierre : ils **ne flottent pas** et **coupent** les colonnes de bulles.
 - **Textures connectées** aussi : deux formes de même couleur se raccordent là où leurs faces sont dans le même plan, tournées du même côté, sur toute la longueur de l'arête (dalles de même moitié côte à côte, escaliers alignés, poteaux de muret empilés, murets en ligne, dos d'escalier ou dessus de dalle haute contre un bloc plein). Sinon (côté d'une demi-dalle contre un bloc), chacune garde sa bordure. Elles comptent dans les pièces de 4×2×4.
-- Les barrières se relient entre elles et aux autres barrières, et portent les panneaux routiers. Même texture connectée que les blocs : une pièce fait au plus 4 barrières de long et 2 de haut.
+- Les barrières se lient entre elles et aux autres barrières, et portent les panneaux routiers. Même texture connectée que les blocs : une pièce fait au plus 4 barrières de long et 2 de haut.
 
 ## Panneau routier en plastique
 
 - **Obtenir** : un bloc de plastique au-dessus d'un granulé → **2 panneaux** de la couleur du bloc.
 - **Utiliser** : plaque posée sur une barrière ou un muret (plastique ou non), ou accrochée sur le côté d'un poteau. Tourne dans 16 directions. Les pochoirs peignent dessus (voir [[Panneaux et pochoirs|Panneaux-et-pochoirs]]).
-- **[[Clé|Objets-divers]]** : clic droit avec la clé → plaque suivante : ronde, carrée, losange, triangle, étoile, cœur.
+- **[[Clé à molette|Objets-divers]]** : clic droit avec la Clé à molette → plaque suivante : ronde, carrée, losange, triangle, étoile, cœur.
 - Posé sans poteau, il flotte comme un plot (voir plus bas).
 
 ## Casser le plastique
 
-- **[[Clé|Objets-divers]]** : casse **tout le plastique en un coup**, même sous l'eau ou en l'air.
+- **[[Clé à molette|Objets-divers]]** : casse **tout le plastique en un coup**, même sous l'eau ou en l'air.
 - **Cisailles** : vitesse 6 sur le plastique (plus rapide que la main), 1 point d'usure par bloc.
 - **Pioche** : outil normal, mais pas obligatoire.
 - Un bloc de plastique qui avait pris la place d'une source d'eau la rend quand on le casse (sauf dans le Nether).
@@ -89,7 +89,7 @@ Voir aussi : [[Tuyaux|Tuyaux]] (tuyaux de téléportation en plastique ou en ver
 | Bloc de magma | descend, jusqu'à se poser sur le magma | 0,6 bloc/tick (12 blocs/s) |
 
 - Aucune pièce (bloc, plot, barrière, panneau) ne **coupe** une colonne de bulles : elle continue au-dessus. Remplacer le sable des âmes par du magma inverse toute la colonne, pièces comprises.
-- **Monter dessus** : ce qui est posé sur la pièce (joueurs, mobs, objets) monte ou descend avec elle. Ce qui se trouve sur son chemin est soulevé (en montant) ou poussé devant elle (en descendant). Elle **n'écrase jamais** personne : sans place, elle attend. Sur une pièce, un joueur va à la vitesse de la pièce, la colonne de bulles ne le freine plus.
+- **Monter dessus** : ce qui est posé sur la pièce (joueurs, créatures, objets) monte ou descend avec elle. Ce qui se trouve sur son chemin est soulevé (en montant) ou poussé devant elle (en descendant). Elle **n'écrase jamais** personne : sans place, elle attend. Sur une pièce, un joueur va à la vitesse de la pièce, la colonne de bulles ne le freine plus.
 
 - **Tenir une pièce** : une **chaîne** accrochée (verticale dessous, pointée vers elle de côté, ou verticale au-dessus quand le magma tire vers le bas) l'empêche de bouger. Un panneau accroché dessus, sur son côté ou dessous la retient aussi (sinon il tomberait).
 
@@ -98,9 +98,9 @@ Voir aussi : [[Tuyaux|Tuyaux]] (tuyaux de téléportation en plastique ou en ver
   - Une chaîne sous le bloc = bouée ancrée. Casser la chaîne le libère.
   - Colonne de bulles + plots empilés : la colonne continue au travers, pratique pour décorer.
 
-## Interrupteur sauteur et blocs basculants
+## Interrupteur à saut et blocs basculants
 
-L'Interrupteur sauteur (Hop Switch) fait **disparaître / apparaître** des blocs ciblés pendant une durée réglable.
+L'Interrupteur à saut (Hop Switch) fait **disparaître / apparaître** des blocs ciblés pendant une durée réglable.
 
 <img src="media/plastique-interrupteur-etapes.jpg" width="100%" alt="Interrupteur au repos, pressé (pont disparu), puis retour">
 
@@ -108,10 +108,10 @@ L'Interrupteur sauteur (Hop Switch) fait **disparaître / apparaître** des bloc
 
 - **Obtenir** : `BSB` / `BCB` / `IRI` → 1 interrupteur (B = béton bleu, S = plaque de pression en pierre, C = horloge, I = lingot de fer, R = redstone).
 
-<img src="media/plastique-recette-interrupteur.png" width="280" alt="Recette de l'interrupteur sauteur">
+<img src="media/plastique-recette-interrupteur.png" width="280" alt="Recette de l'Interrupteur à saut">
 
 - **Cibles** : mettre une **Cartouche** dans son unique emplacement (voir [[Plateau et cases|Plateau-et-cases]]). Avant, clic droit sur chaque bloc à cibler avec la cartouche en main ; recliquer un bloc le retire de la liste.
-- **Ouvrir** : clic droit avec la clé ou une cartouche en main. Le bouton de l'écran change le mode.
+- **Ouvrir** : clic droit avec la Clé à molette ou une cartouche en main. Le bouton de l'écran change le mode.
 
 | Mode | À l'appui | À la fin de la durée |
 |---|---|---|

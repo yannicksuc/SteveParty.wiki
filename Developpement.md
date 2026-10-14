@@ -37,7 +37,7 @@ python scripts/demo-board/build_demo_board.py
 .\scripts\dev.ps1 cmd "function steveparty_demo:board"
 ```
 
-Construit une boucle de 20 cases (2 départs, 2 cases bleues et 2 rouges reliées à un coffre d'émeraudes), un Party Controller, un contrôleur de pas avec leviers, 2 pions et un kit (dés, baguette, pion, clé, cartouches) pour `LordFinn`.
+Construit une boucle de 20 cases (2 départs, 2 cases bleues et 2 rouges liées à un coffre d'émeraudes), un Contrôleur de Party, un contrôleur de pas avec leviers, 2 pions et un kit (dés, baguette, Réceptacle de Pion, Clé à molette, cartouches) pour `LordFinn`.
 
 ## Monde de test
 
@@ -49,13 +49,13 @@ python scripts/test-world/build_test_world.py
 .\scripts\dev.ps1 cmd "function steveparty_test:welcome"
 ```
 
-Zone à part (x 1936..2095, z 1952..2079, sol y 99) avec chaque fonction du mod : un plateau de 30 cases orientées avec diagonales, une zone de départ à 4 cases de départ (un pion chacune) et un raccourci dangereux (5 émeraudes par case, un piège « Stop » piloté par routeur + levier) ; à l'est, un terrain de 20×20 par thème (dés, boutiques, mât d'arrivée, plastique, panneaux, blocs, divers, coffres de chaque objet, enclos des Mulas autour d'une Forge à dés active). `welcome` (joueur connecté) donne le kit, met le jour et téléporte au plateau.
+Zone à part (x 1936..2095, z 1952..2079, sol y 99) avec chaque fonction du mod : un plateau de 30 cases orientées avec diagonales, une zone de départ à 4 cases de départ (un pion chacune) et un raccourci dangereux (5 émeraudes par case, un piège « Stop » piloté par aiguilleur + levier) ; à l'est, un terrain de 20×20 par thème (dés, boutiques, mât d'arrivée, plastique, panneaux, blocs, divers, coffres de chaque objet, enclos des Mulas autour d'une Forge à dés active). `welcome` (joueur connecté) donne le kit, met le jour et téléporte au plateau.
 
 ## Configuration du serveur
 
 Un seul fichier : `config/steveparty.json`.
 
-| Clé | Défaut | Rôle |
+| Clé à molette | Défaut | Rôle |
 |---|---|---|
 | `miniGameBubble` | `true` | protège les [zones de mini-jeu](Deroulement-d-une-partie#zone-de-mini-jeu) |
 | `miniGameBubbleMaxSize` | 128 | côté maximal d'une zone, en blocs |

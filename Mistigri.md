@@ -26,7 +26,7 @@ Il naît d'un **coup de malchance** :
 
 1. un **chat noir** vanilla (la variante toute noire, le chat des sorcières), **dans une cabane de sorcière ou à 16 blocs au plus** de ses murs ;
 2. un **dé du mod** (n'importe lequel, forgé ou non) **lié** à ce chat : **clic droit sur le chat avec le dé en main**. Le dé est lancé et flotte au-dessus du chat (un dé lancé normalement vise aussi la créature la plus proche, qui peut être le chat) ;
-3. le dé tombe sur **1**, quelle que soit sa couleur (normal, premium, maudit…), ou sur **0**. Avec plusieurs dés lancés ensemble, il faut que leurs nombres fassent 1 ou 0.
+3. le dé tombe sur **1**, quelle que soit sa couleur (normal, doré, maudit…), ou sur **0**. Avec plusieurs dés lancés ensemble, il faut que leurs nombres fassent 1 ou 0.
 
 Le chat enfle alors par à-coups, se hérisse, et devient un Mistigri, dans un nuage d'étincelles de sorcière, de fumée et d'encre. Sur un autre résultat, le chat crache seulement. Un chat noir apprivoisé reste à son maître une fois Mistigri.
 
@@ -117,13 +117,13 @@ Dans le menu, « Pièce » et « Party Star » sont remplacés par le nom des ob
 
 | Type | Icône | Ce qu'il fait | Nombre |
 |---|---|---|---|
-| Vol : Pièce | pièce, moins rouge | chaque joueur visé perd des pièces, versées à la **banque** de la partie | 1 à 99 pièces, ou 1 à 100 % de ses pièces |
-| Vol : Party Star | étoile, moins rouge | chaque joueur visé perd des étoiles, versées à la banque | 1 à 9 étoiles, ou 1 à 100 % de ses étoiles |
+| Vol : Pièce | pièce, moins rouge | chaque joueur visé perd des pièces, versées au **stockage** de la partie | 1 à 99 pièces, ou 1 à 100 % de ses pièces |
+| Vol : Party Star | étoile, moins rouge | chaque joueur visé perd des étoiles, versées au stockage | 1 à 9 étoiles, ou 1 à 100 % de ses étoiles |
 | Redistribue : Pièce | pièce, flèches bleues | chaque joueur visé donne des pièces, redistribuées pièce par pièce aux **autres**, les plus pauvres d'abord ; à tous si tous ont donné | 1 à 99 pièces, ou un pourcentage |
 | Redistribue : Party Star | étoile, flèches bleues | pareil avec des étoiles, ceux qui en ont le moins d'abord | 1 à 9 étoiles, ou un pourcentage |
 | Recul | flèche | le joueur qui tombe ici recule (par le chemin d'où le pion vient) | 1 à 9 cases |
 | Dé maudit | dé maudit | le prochain lancer de chaque joueur visé ne donne que 1 à 3 | aucun |
-| Pitié | poisson, plus vert | chaque joueur visé reçoit des pièces, **prises à la banque** de la partie | 1 à 99 pièces |
+| Pitié | poisson, plus vert | chaque joueur visé reçoit des pièces, **prises au stockage** de la partie | 1 à 99 pièces |
 
 | Cible | Nom sur la roulette | Couleur | Pictogramme | Qui |
 |---|---|---|---|---|
@@ -141,12 +141,12 @@ Chaque cible garde **la même couleur partout** : sur les lignes de la roulette 
 - Rangs, pièces et étoiles sont comptés **au moment où la sentence tombe**. **Ex aequo** : tous les joueurs à égalité sont visés (en début de partie, tout le monde est premier).
 - Un **pourcentage** est arrondi en dessous : 50 % de 31 pièces = 15 pièces.
 - Le **Recul** ne vise que le joueur qui tombe ici : les autres pions ne sont pas en train de jouer.
-- **Rien n'est créé** : jamais plus que ce que le joueur possède ; ce qui est pris va dans la banque du [Party Controller](Deroulement-d-une-partie) (ce qui n'y tient pas tombe à côté du contrôleur) ; la pitié ne donne que ce que la banque contient (banque vide : rien) ; une redistribution ne fait que passer des pièces ou des étoiles d'un joueur à l'autre.
+- **Rien n'est créé** : jamais plus que ce que le joueur possède ; ce qui est pris va dans le stockage du [Contrôleur de Party](Deroulement-d-une-partie) (ce qui n'y tient pas tombe à côté du contrôleur) ; la pitié ne donne que ce que le stockage contient (stockage vide : rien) ; une redistribution ne fait que passer des pièces ou des étoiles d'un joueur à l'autre.
 - Le chat dit ce qui a bougé : « (LordFinn −10 Pièce, Steve +5 Pièce) ».
 - Après un **Recul**, le tour continue jusqu'à ce que le pion arrive sur sa nouvelle case, qui joue son propre rôle. Après les autres sentences, le tour se termine quand il est reparti.
 - Sans joueur en ligne pour le pion, ou si aucune sentence ne peut tomber (liste vide, ou tous les poids à 0) : un atterrissage ordinaire et un message.
 - Le Mistigri et son dé sont des **acteurs du plateau** : invulnérables, jamais sauvegardés, toujours retirés à la fin, même si la partie s'arrête au milieu.
-- **Routeur** : la case du Mistigri compte comme une case malus (niveau **13**).
+- **Aiguilleur** : la case du Mistigri compte comme une case malus (niveau **13**).
 
 **Les sentences d'une cartouche neuve** (toutes sur la roulette) :
 
@@ -166,7 +166,7 @@ Chaque cible garde **la même couleur partout** : sur les lignes de la roulette 
 Clic droit en l'air avec la cartouche (ou depuis la tuile) : la liste des **Phrases**, dans un cadre qui défile (molette).
 
 - **Une ligne par sentence** : l'icône de son type, le pictogramme de sa cible, son nombre (« −10 », « −50% », « +2 », « 1-3 »), sa chance à chaque arrêt et une croix **×**. Survoler la ligne affiche la sentence exactement comme sur la roulette (la cible dans sa couleur), puis sa chance. L'infobulle de la cartouche les liste toutes avec **Maj**, de la plus probable à la moins probable.
-- **Cliquer une ligne l'ouvre** (une seule à la fois) ; dessous :
+- **Cliquer sur une ligne l'ouvre** (une seule à la fois) ; dessous :
   - les **7 types** en icônes, le type choisi cerclé d'or sur fond sombre ;
   - les **8 cibles** en pictogrammes, la choisie cerclée d'or (pour un Recul, seule « Qui tombe ici » reste active) ;
   - le **nombre** avec **−** / **+** (molette sur le chiffre, Maj : par 10), et **#** / **%** : un nombre ou une part de ce que le joueur possède (les pourcentages vont de 5 en 5) ;

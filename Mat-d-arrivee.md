@@ -23,8 +23,8 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 
 - **Utiliser** : posez le socle, puis empilez autant de segments que vous voulez dessus. Toute la colonne appartient au socle du dessous. Un segment ajouté reprend les réglages de la colonne.
 - Le segment du haut porte la boule dorée et le **drapeau** : un mât neuf arrive avec son drapeau rouge, en haut, tourné vers vous. Les segments ajoutés dessus le font monter (un seul drapeau par mât).
-- Un mât sans socle ne compte rien.
-- Le socle se règle à la **[[Clé|Objets-divers]]** (clic droit). Sans clé, un message le rappelle.
+- Un segment ne se pose **que sur un socle** ou sur un autre segment ; ailleurs, un message le rappelle.
+- Le socle se règle à la **[[Clé à molette|Objets-divers]]** (clic droit). Sans Clé à molette, un message le rappelle.
 
 ## Atterrir au sommet
 
@@ -51,16 +51,16 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 | Les points viennent de | Effet |
 |---|---|
 | **Arrivées sur ses mâts** (défaut) | 1 point par arrivée sur les mâts **de ce socle**. Chaque plateau compte ses propres arrivées. |
-| **Un critère de scoreboard** | Un joueur suivi marque 1 point chaque fois que le critère augmente pour lui (l'écran le dit pour chaque préréglage : « 1 point par saut », « 1 point par centimètre parcouru »...). Préréglages : arrivées sur n'importe quel mât, sauts, morts, joueurs tués, éliminations, `dummy` (commandes seulement). Tout autre critère valide est accepté. |
+| **Un critère du tableau des scores** | Un joueur suivi marque 1 point chaque fois que le critère augmente pour lui (l'écran le dit pour chaque préréglage : « 1 point par saut », « 1 point par centimètre parcouru »...). Préréglages : arrivées sur n'importe quel mât, sauts, morts, joueurs tués, éliminations, `dummy` (commandes seulement). Tout autre critère valide est accepté. |
 
 | Joueurs suivis | Qui compte |
 |---|---|
-| **Les joueurs de la partie** | Socle **lié à une Page de mini-jeu** (cliqué avec la page, ou touché par un podium lié) : les joueurs du mini-jeu de cette page, où que soit la partie qui le joue, même dans une autre dimension ; si aucune partie ne joue ce mini-jeu, personne ne compte. **Sans page liée** : les participants de la partie du **[Party Controller](Deroulement-d-une-partie)** le plus proche (**100 blocs** max) ; rien ne compte tant qu'elle n'est pas lancée. |
+| **Les joueurs de la partie** | Socle **lié à une Page de mini-jeu** (cliqué avec la page, ou touché par un podium lié) : les joueurs du mini-jeu de cette page, où que soit la partie qui le joue, même dans une autre dimension ; si aucune partie ne joue ce mini-jeu, personne ne compte. **Sans page liée** : les participants de la partie du **[Contrôleur de Party](Deroulement-d-une-partie)** le plus proche (**100 blocs** max) ; rien ne compte tant qu'elle n'est pas lancée. |
 | **Tous les joueurs** | Tout le monde. |
 | **Joueurs à proximité** | À moins de N blocs du socle au moment où ils marquent (**1 à 256**, défaut **16**). |
 | **Avancé : un sélecteur** | Sélecteur ou nom de joueur, comme dans les commandes (`@a[team=red]`, `@p`, `Steve`). Vérifié pendant la frappe ; `@s` refusé. |
 
-- **Lien avec la partie** : un socle posé à moins de 100 blocs d'un Party Controller suit d'office « les joueurs de la partie », sinon « tous les joueurs ». En mode partie, les points reviennent à **0 quand la partie démarre**.
+- **Lien avec la partie** : un socle posé à moins de 100 blocs d'un Contrôleur de Party suit d'office « les joueurs de la partie », sinon « tous les joueurs ». En mode partie, les points reviennent à **0 quand la partie démarre**.
 - Chaque point gagné fait apparaître un **+N** rouge au-dessus du socle.
 - Commandes : les points sont copiés dans l'objectif `steveparty_X_Y_Z` (coordonnées du socle ; nom de la dimension ajouté hors Overworld). `/scoreboard players set` dessus change les points. Casser le socle supprime ses objectifs.
 - Bas de l'écran : total actuel et état (**● compte** / **⏸ en pause**). Entrée valide, Échap annule.
@@ -69,10 +69,10 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 
 <img src="media/mat-encoches.jpg" width="200" alt="Encoches dorées et verte d'un mât à but par segment">
 
-- **Utiliser** : Clé sur un segment. Le mât s'allume quand le **total du socle** est `<`, `≤`, `=`, `≥` ou `>` à une valeur. Défaut : **au moins 1**.
+- **Utiliser** : Clé à molette sur un segment. Le mât s'allume quand le **total du socle** est `<`, `≤`, `=`, `≥` ou `>` à une valeur. Défaut : **au moins 1**.
 - Valeur : saisie, boutons **−/+**, molette ou flèches (Maj : ±10).
 - **Un seul but pour tout le mât** (défaut) : réglé depuis n'importe quel segment.
-- **Un but par segment (avancé)** : chaque segment a son propre but et son propre signal. Réglez chacun à la Clé. Une **encoche** sur chaque segment le signale : dorée, **verte** quand son but est atteint.
+- **Un but par segment (avancé)** : chaque segment a son propre but et son propre signal. Réglez chacun à la Clé à molette. Une **encoche** sur chaque segment le signale : dorée, **verte** quand son but est atteint.
 - **Points de qui** : « But : le total de tous » (les points de tous les joueurs additionnés) ou « **But : par joueur** » : chaque joueur a son propre but ; quand ses points l'atteignent, le mât se déclenche une fois pour lui (une impulsion au comparateur) et il prend la plus haute place libre des [podiums](Deroulement-d-une-partie#podiums) liés au socle (qui le touchent, ou liés à la même Page de mini-jeu).
 - But atteint : double carillon, une fois par mât (au segment le plus haut qui l'atteint).
 
@@ -89,11 +89,11 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 - **Boule allumée** : pleine lumière et halo qui respire tant que le but du segment du haut est atteint, avec un éclat d'1 s au moment où il l'est.
 
 <p>
-<img src="media/mat-details-cle.jpg" width="260" alt="Détails affichés avec la clé en main">
-<img src="media/mat-socle-ports.jpg" width="400" alt="Panneau du socle avec la clé en main : prise arrière, autres côtés, comparateur">
+<img src="media/mat-details-cle.jpg" width="260" alt="Détails affichés avec la Clé à molette en main">
+<img src="media/mat-socle-ports.jpg" width="400" alt="Panneau du socle avec la Clé à molette en main : prise arrière, autres côtés, comparateur">
 </p>
 
-- **Clé en main** (à 10 blocs, en regardant la colonne) :
+- **Clé à molette en main** (à 10 blocs, en regardant la colonne) :
   - au-dessus du mât : le but (ou celui de chaque segment, 8 lignes max, ✔ si atteint), les joueurs suivis, les 3 meilleurs scores ;
   - près du socle : état et total, la prise arrière, « Autres côtés : impulsion = remise à 0 », le mode du comparateur ;
   - un mât sans socle affiche « Pas de socle sous ce mât ».
@@ -150,7 +150,7 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 </p>
 
 - **But atteint** : le drapeau glisse jusqu'en bas du mât, rebondit un peu et s'empile sur les drapeaux en dessous. Il remonte, plus lentement, si le but n'est plus atteint (remise à 0).
-- Un **anneau** reste en haut, relié au drapeau par une **corde**.
+- Un **anneau** reste en haut, lié au drapeau par une **corde**.
 - Son de moulinet à la descente et à la montée (à 24 blocs).
 
 ### Option « un cran par point »
