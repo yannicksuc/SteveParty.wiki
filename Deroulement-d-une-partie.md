@@ -323,7 +323,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
   | | | |
   |---|---|---|
   | | pépite d'or | |
-  | terre cuite rose | coffre | terre cuite rose |
+  | bloc de plastique rose | coffre | bloc de plastique rose |
   | lingot de fer | redstone | lingot de fer |
 - **Utiliser** : à chaque impulsion redstone, applique sa [Cartouche Bonus / Malus](Plateau-et-cases#cartouche-bonus--malus) : donne les objets des coffres liés, prend au joueur les objets marqués négatifs. Sans coffre lié, elle puise dans le stockage de la partie, comme une case.
 - **Menu** (clic droit main vide, ou à la Clé à molette) : l'emplacement de la cartouche (vide, il montre en transparence la Cartouche Bonus / Malus attendue) et un bouton par cible (le nom au survol) ; à droite, le [menu de la cartouche](Plateau-et-cases#cartouches) insérée, pour régler sur place ce qui est donné ou pris :
