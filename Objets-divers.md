@@ -12,7 +12,7 @@ Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois
 | Boule de cristal en lapis | ingrédient de la [baguette de pions](Pions) | établi |
 | Enchantement Maître du jeu | pouvoirs d'arbitre sur la baguette | butin |
 | Enchantement Double saut | un saut de plus en l'air, sur les chaussures de triple saut | table d'enchantement |
-| Cloche de partie, Podiums, Tirelire, cartes de partie | piloter la partie à la redstone ([Déroulement d'une partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone)) | établi |
+| Cloche de Party, Podiums, Tirelire, cartes de Party | piloter la partie à la redstone ([Déroulement d'une partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone)) | établi |
 | Télescope | rejoue les nuits d'étoiles filantes pour retrouver les Mulas ([Éphéméride](Ephemeride#télescope)) | établi |
 | Pièce | monnaie par défaut d'une partie | établi |
 | Contrôleur de mini-jeu | l'arène d'un mini-jeu : jouer hors partie, manche de chauffe ([Déroulement d'une partie](Deroulement-d-une-partie#contrôleur-de-mini-jeu)) | établi |

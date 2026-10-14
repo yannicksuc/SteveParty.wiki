@@ -105,7 +105,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 *Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche Avancer / Reculer, Cartouche Rejouer, Cartouche Téléportation, Cartouche Bonus / Malus, Clé à molette.*
 
-Chaque rôle de case a sa propre couleur par défaut, rangée par famille : bleu = on gagne (Bonus), rouge = on perd (Malus), gris = case Objet (rien à donner ni à prendre), or = étoile, verts = argent (Boutique, Cagnotte), turquoises = déplacement (Avancer, Reculer, Rejouer), acier et anthracite = obstacles (Stop, Barrage, Portail à clé), magenta et violet = moments de partie (Évènement, Mini-jeu), et chaque créature a sa couleur (Glandouille brun, Mistigri noir, Trichaudron cuivre, Frousseux prune) ; une Cartouche simple garde la couleur de base de ce qui la tient (blanche sur une tuile, bleue dans un checkpoint) et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
+Chaque rôle de case a sa propre couleur par défaut, reprise du logo Steve Party pour les principales : bleu = on gagne (Bonus), rouge = on perd (Malus), violet clair = case Objet (rien à donner ni à prendre), jaune = étoile, vert émeraude = Boutique, vert menthe = Cagnotte, vert et rouge pastel = Avancer et Reculer, bleu acier = Rejouer, anthracite, turquoise et acier = obstacles (Stop, Barrage, Portail à clé), magenta et violet = Évènement et Mini-jeu, et chaque créature a sa couleur (Glandouille brun, Mistigri noir, Trichaudron orange, Frousseux crème) ; une Cartouche simple garde la couleur de base de ce qui la tient (blanche sur une tuile, bleue dans un checkpoint) et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
 
 | Cartouche | Obtenir | Rôle donné à la case | Couleur |
 |---|---|---|---|
@@ -113,17 +113,17 @@ Chaque rôle de case a sa propre couleur par défaut, rangée par famille : bleu
 | Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion | couleur du joueur |
 | Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe | anthracite #464A5C |
 | Cartouche Boutique | [Cartouche Bonus / Malus](#cartouche-bonus--malus) + [bandana](Marchand-en-carton#bandanas) (sans forme) | arrêt boutique : la case fait apparaître son Marchand en carton | vert #47C74C |
-| Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière | turquoise #2FCAC8 / bleu lagon #26B5CF |
-| Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt | cyan #24EAC8 |
+| Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière | vert #61CE65 / rouge #ED6466 |
+| Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt | bleu acier #6078AB |
 | Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une autre case Téléportation de son réseau | violet (réseau : violet, vert, orange ou bleu) |
-| Cartouche Bonus / Malus | Cartouche + coffre (sans forme) | donne ou prend des objets | bleu #488DD9 (Bonus) / rouge #E15558 (Malus) / gris #A498A6 (rien) |
+| Cartouche Bonus / Malus | Cartouche + coffre (sans forme) | donne ou prend des objets | bleu #206BC9 (Bonus) / rouge #CC2A2E (Malus) / gris rosé #D7C2DA (rien) |
 | Cartouche Glandouille | Cartouche + [gland](Glandouille#glands) (sans forme) | une tour de Glandouilles pousse le pion en avant ou en arrière (−5 par défaut), une Glandouille tombe par pion rencontré (voir [[Glandouille|Glandouille#sur-le-plateau]]) | brun #97662F |
-| Cartouche Barrage | Cartouche + barreaux de fer (sans forme) | le pion ne passe que si son lancer remplit la condition, sinon il s'arrête ici (voir [Barrage](#barrage)) | bleu acier #6078AB |
+| Cartouche Barrage | Cartouche + barreaux de fer (sans forme) | le pion ne passe que si son lancer remplit la condition, sinon il s'arrête ici (voir [Barrage](#barrage)) | turquoise #12C5C7 |
 | Cartouche Cagnotte | Cartouche + [Nid de pie](Pie) (sans forme) | les pions qui passent misent, celui qui s'arrête gagne la cagnotte (voir [Cagnotte](#cagnotte)) | vert menthe #55D488 |
 | Cartouche Portail à clé | Cartouche + Clé de portail (sans forme) | des portails ferment des sorties, une Clé de portail les ouvre (voir [Portail à clé](#portail-à-clé)) | acier #5B6C78 |
 | Cartouche Arrivée | Cartouche + n'importe quelle bannière (sans forme) | fin du plateau : le pion s'y arrête et la partie file vers sa fin (voir [Case Arrivée](#case-arrivée)) | gris #545454 |
-| Cartouche Évènement | Cartouche + horloge (sans forme) | un temps mort : les cloches Évènement sonnent, les joueurs sortent par ses tuyaux, puis tout le monde revient (voir [Case Évènement](#case-évènement)) | magenta #9F238E |
-| Cartouche Mini-jeu | Cartouche + carte de partie Mini-jeu (sans forme) | un mini-jeu juste après le tour : 1 vs 1, 1 vs tous, chacun pour soi, équipes, ou au choix du joueur (voir [Case Mini-jeu](#case-mini-jeu)) | violet #762BC3 |
+| Cartouche Évènement | Cartouche + horloge (sans forme) | un temps mort : les cloches Évènement sonnent, les joueurs sortent par ses tuyaux, puis tout le monde revient (voir [Case Évènement](#case-évènement)) | magenta #B6319C |
+| Cartouche Mini-jeu | Cartouche + carte de Party Mini-jeu (sans forme) | un mini-jeu juste après le tour : 1 vs 1, 1 vs tous, chacun pour soi, équipes, ou au choix du joueur (voir [Case Mini-jeu](#case-mini-jeu)) | violet #7516CA |
 | Cartouche Trichaudron | Cartouche Bonus / Malus + seau de lave (sans forme, le seau est rendu) | le [Trichaudron](Trichaudron) sort une tête par lot pris dans ses coffres liés, le joueur en frappe une (voir [Case Trichaudron](#case-trichaudron)) | croûte de magma #64200C |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
@@ -214,7 +214,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 
 - **Obtenir** : *Cartouche Rejouer* = Cartouche + répéteur (sans forme).
 - Sa tuile montre une flèche circulaire dessinée à la main (↻, trait épais) sur le biseau arrondi, cyan (teignable). L'icône de la cartouche est un dé qui roule.
-- **Utiliser** : quand un pion **termine** son déplacement sur cette case pendant le tour de son joueur, ce joueur **rejoue aussitôt** : arpège joyeux, spirale autour du pion, « 🎲 … rejoue ! » pour tous les joueurs de la partie, et l'interface de partie affiche « Rejoue ! ».
+- **Utiliser** : quand un pion **termine** son déplacement sur cette case pendant le tour de son joueur, ce joueur **rejoue aussitôt** : arpège joyeux, spirale autour du pion, « 🎲 … rejoue ! » pour tous les joueurs de la partie, et l'interface de Party affiche « Rejoue ! ».
 - Le dé dépensé (dé Power-up) revient dans l'inventaire, repris dans le stockage de la partie où il était allé (sauf en créatif) ; un dé ordinaire revient déjà tout seul : on relance avec n'importe quel dé, forgé compris.
 - Ce tour en plus n'en donne pas d'autre : une case Rejouer atteinte pendant ce tour ne fait rien de plus (« … a déjà rejoué : pas de tour en plus »). Ensuite, l'ordre des tours reprend normalement.
 
@@ -241,13 +241,13 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
   - Les cases prennent les objets dans le premier coffre qui les a et rangent dans le premier qui a de la place ; le stockage du [Contrôleur de Party](Deroulement-d-une-partie) paie dans cet ordre. Un coffre absent ou dans un chunk non chargé est sauté.
   - **Sans coffre lié**, pendant une partie, la case puise dans le **stockage du Contrôleur de Party** de la partie (son inventaire, puis ses coffres liés) et y range ce qu'elle prend : inutile de poser un coffre par case. Le panneau de la case affiche « Stockage du Contrôleur de Party ». Hors partie, sans coffre, elle ne donne rien : rien n'est jamais créé.
   - Clic droit dans le vide (l'une ou l'autre main) : son [menu](#cartouches), en deux blocs.
-    - **01 Objets donnés / pris** : 9 emplacements « fantômes » (copies, rien n'est consommé). Pose un objet de ton inventaire dans une case : il y est copié et la case est **choisie** (remplie de sa couleur, comme le bouton Donne / Prend choisi) ; clic sur une case pleine (main vide) pour la choisir, clic droit pour la vider. À droite, la case choisie se règle : **Donne** (vert) / **Prend** (rouge), **− quantité +** (Maj : ±10), de 1 à une pile de l'objet (64, 16 pour les perles, 1 pour un outil…), son nom et la **poubelle** qui vide la case. La molette sur une case ou sur la quantité la change aussi. Chaque case pleine est encadrée comme ces boutons : en vert si elle donne, en rouge si elle prend.
+    - **01 Objets donnés / pris** : 9 emplacements « fantômes » (copies, rien n'est consommé). Pose un objet de ton inventaire dans une case : il y est copié et la case est **choisie** (remplie de sa couleur, comme le bouton Donne / Prend choisi) ; clic sur une case pleine (main vide) pour la choisir, clic droit pour la vider. À droite, la case choisie se règle : **Donne** (bleu, comme une case Bonus) / **Prend** (rouge, comme une case Malus), **− quantité +** (Maj : ±10), de 1 à une pile de l'objet (64, 16 pour les perles, 1 pour un outil…), son nom et la **poubelle** qui vide la case. La molette sur une case ou sur la quantité la change aussi. Chaque case pleine est encadrée comme ces boutons : en bleu si elle donne, en rouge si elle prend.
     - **02 Stockages** : les coffres avec leur numéro, un bouton pour avancer un coffre dans l'ordre et une croix pour le retirer ; le (i) du titre rappelle l'ordre ; sans stockage, la ligne « Lier : /steveparty links » explique comment en lier (clic : l'aide dans le chat).
   - Mode de sélection : **au hasard** (défaut) · **tous** · **cycle** (un objet après l'autre, mémorisé par case).
 - **Effet** quand un pion **finit** son déplacement dessus, pour le propriétaire du pion :
   - objet positif : pris dans les coffres et donné au joueur (le trop-plein tombe à ses pieds) ;
   - objet négatif : pris au joueur et rangé dans les coffres (ce qui ne rentre pas reste au joueur).
-- **Couleur automatique** (d'après le 1er emplacement) : positif = bleu #488DD9 (Bonus), négatif = rouge #E15558 (Malus), vide = gris #A498A6.
+- **Couleur automatique** (d'après le 1er emplacement) : positif = bleu #206BC9 (Bonus), négatif = rouge #CC2A2E (Malus), vide = gris rosé #D7C2DA.
 
   <img src="media/plateau-couleurs-cases.jpg" width="480" alt="Raccourci de tuiles rouges (Cartouche Bonus / Malus négatives) au milieu d'une boucle">
 - **Astuces** : bleu = case « bonne », rouge = « mauvaise », orange = neutre. Ces couleurs forment les équipes des mini-jeux (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
@@ -324,7 +324,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 
 - **Obtenir** : *Cartouche Évènement* = Cartouche + horloge (sans forme). Sa case est violette et porte un point d'exclamation.
 - **Utiliser** (en partie) : un pion qui s'y arrête lance un **temps mort** juste après son tour. Le reste, c'est ta redstone et tes commandes :
-  - les [Cloches de partie](Deroulement-d-une-partie#cloche-de-partie) **Évènement** sonnent, avec le **canal** de la cartouche (1 à 15) ; un [Aiguilleur](#aiguilleur-de-cases) sous la case donne aussi l'arrivée au comparateur ;
+  - les [Cloches de Party](Deroulement-d-une-partie#cloche-de-partie) **Évènement** sonnent, avec le **canal** de la cartouche (1 à 15) ; un [Aiguilleur](#aiguilleur-de-cases) sous la case donne aussi l'arrivée au comparateur ;
   - les joueurs de la partie **sortent par ses tuyaux** (liés au [Pinceau](#lier-les-cases), 8 au plus), un tuyau après l'autre ; sans tuyau, ils restent où ils sont ;
   - le temps mort finit quand son **sablier** est écoulé (barre en haut de l'écran : « Évènement · encore 0:42 »), quand une cloche Évènement **en attente** reçoit un signal redstone, ou avec un [Contrôleur de pas](Deroulement-d-une-partie#contrôleur-de-pas-step-controller) ;
   - puis chacun **revient là où il était** et la partie reprend, dans la même manche.
@@ -333,7 +333,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 
 ### Case Mini-jeu
 
-- **Obtenir** : *Cartouche Mini-jeu* = Cartouche + [carte de partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone) Mini-jeu (sans forme). Sa case est orange et porte « VS ».
+- **Obtenir** : *Cartouche Mini-jeu* = Cartouche + [carte de Party](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone) Mini-jeu (sans forme). Sa case est orange et porte « VS ».
 - **Utiliser** (en partie) : un pion qui s'y arrête lance un **mini-jeu juste après son tour**, tiré du catalogue du Contrôleur de Party comme pour une carte Mini-jeu (même départ, même vote Prêt, mêmes gains), dans la même manche.
 - **Formats** (menu, boutons à allumer, au moins un) :
   - **1 vs 1** : le joueur qui est tombé dessus contre **un seul** autre joueur ; les autres regardent (tuyaux spectateurs de la page s'il y en a). **Adversaire du 1 vs 1** : **Choisi** (il le choisit dans le chat en cliquant sur un nom, ou `/steveparty minigame_opponent <uuid>` ; sans réponse en 20 s, tiré au hasard) ou **Au hasard** ;

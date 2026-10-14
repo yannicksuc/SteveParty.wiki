@@ -21,7 +21,7 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   - **Clic droit** : ouvre son tableau de bord à cinq onglets, qui tient en entier même avec une grande échelle d'interface. Chaque page a un « i » jaune en haut à droite : le survoler explique à quoi elle sert ; survoler un emplacement ou un bouton dit ce qu'il fait. Un « ! » sur un onglet signale ce qui manque (plateau, pions, catalogue) ; survoler l'onglet dit quoi.
     - **État** : liste ce qu'il faut pour lancer une partie (cliquer sur une ligne mène à l'onglet qui la règle ; « Lancer la partie » ne s'active que lorsque tout est prêt), puis la suit : la manche, l'étape, ce qui se passe et le joueur en tête, avec une **frise des étapes** : l'étape en cours en doré, les suivantes dans l'ordre (la tête du joueur dont ce sera le tour, les mini-jeux, les évènements), avec le numéro de chaque tour ; la molette la fait défiler. À la fin, le podium et « Nouvelle partie ».
     - **Joueurs** : les pions dans l'ordre de jeu, leur joueur, leurs étoiles, leurs pièces et le classement.
-    - **Programme** : l'emplacement du Catalogue de mini-jeux (ses mini-jeux sont listés dans son infobulle) et les **24 emplacements** de [cartes de partie](#boucle-de-partie-pilotée-par-redstone). Sans carte, la partie par défaut s'affiche en cartes translucides (Tour de jeu, Mini-jeu, Répéter autant de fois que de manches) ; poser une carte écrit votre propre programme. Avant de lancer, l'onglet montre la même frise pour le programme posé, boucles Répéter et Début de séquence déroulées.
+    - **Programme** : l'emplacement du Catalogue de mini-jeux (ses mini-jeux sont listés dans son infobulle) et les **24 emplacements** de [cartes de Party](#boucle-de-partie-pilotée-par-redstone). Sans carte, la partie par défaut s'affiche en cartes translucides (Tour de jeu, Mini-jeu, Répéter autant de fois que de manches) ; poser une carte écrit votre propre programme. Avant de lancer, l'onglet montre la même frise pour le programme posé, boucles Répéter et Début de séquence déroulées.
     - **Gains** : ce que la partie paie après chaque mini-jeu, selon la place : Pièces et Étoiles pour la 1re à la 4e place et pour les participants, de **0 à 99** chacun (défaut : 10 / 5 / 3 / 1 Pièces, 0 pour les participants, 0 Étoile). À partir de la 5e place, on est participant. En équipe, chaque membre reçoit le gain de la place de son équipe ; les ex æquo reçoivent le même gain. Au-dessus de chaque colonne, l'objet qui sert de **Pièce** (l'objet [Pièce](Objets-divers#pièce) par défaut) ou d'**Étoile** (la [Party Star](Etoiles#party-star) par défaut) : clic avec un objet pour le changer (rien n'est pris), à main vide pour revenir à celui par défaut. Pendant la partie, les messages, l'infobulle des cases, l'interface, les infobulles et les menus des cartouches (« Prix (Pépite d'or) ») nomment ces objets par leur nom (dans la langue de chaque joueur, ou leur nom personnalisé s'ils sont renommés) et écrivent les quantités « 5 × Pépite d'or ».
       - **Stockage** : le Contrôleur de Party a **son propre inventaire** de 27 cases, comme un coffre : le bouton **Stockage** de l'onglet Gains l'ouvre (pour qui peut modifier le contrôleur). Les entonnoirs le remplissent et le vident ; cassé, le contrôleur lâche son contenu. Le Contrôleur de Party ne crée aucune Pièce ni Étoile : tout ce que la partie paie vient de son stockage, et tout ce qu'elle prend y retourne.
       - **Coffres liés** (en option, pour la capacité ou l'automatisation) : une [Cartouche Bonus / Malus](Plateau-et-cases#cartouche-bonus--malus) dans la case à côté du bouton Stockage y ajoute ses coffres (clic droit sur un coffre, une main ou l'autre, ou le Pinceau lieur ; de nouveau pour l'oublier).
@@ -37,7 +37,7 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   - Clic droit avec un Catalogue de mini-jeux : l'insère (l'ancien vous revient).
   - Accroupi + clic droit main vide : reprend le catalogue (refusé tant que le contrôleur est alimenté).
 - **Redstone** : un front montant **démarre** la partie aussi (si aucune n'est en cours). Un comparateur lit la **phase** : 0 repos, 1 préparation, 2 tour, 3 mini-jeu, 4 attente d'une cloche, 5 fin.
-- **Astuces** : touche **M** (« Configurer l'interface de partie ») pour disposer l'interface. Le contrôleur ne prend que les cases de départ liées à lui au [Pinceau lieur](Plateau-et-cases#lier-les-cases) (du contrôleur vers chaque départ, un par joueur), dans les chunks chargés : sans départ lié, pas de partie. La Clé à molette sur le contrôleur ouvre aussi cet écran.
+- **Astuces** : touche **M** (« Configurer l'interface de Party ») pour disposer l'interface. Le contrôleur ne prend que les cases de départ liées à lui au [Pinceau lieur](Plateau-et-cases#lier-les-cases) (du contrôleur vers chaque départ, un par joueur), dans les chunks chargés : sans départ lié, pas de partie. La Clé à molette sur le contrôleur ouvre aussi cet écran.
 - Tant que sa partie est sur une étape de mini-jeu, le Contrôleur de Party garde son propre chunk chargé : le mini-jeu peut se terminer, payer les gains et ramener les joueurs même si tout le monde est loin ou dans une autre dimension. L'endroit du mini-jeu, lui, n'est pas gardé chargé.
 
 ## Contrôleur de pas (Step Controller)
@@ -209,7 +209,7 @@ Quand la page a une zone et l'option **« Restaurer »** cochée, chaque manche 
 - Pendant une manche, aucun bloc interdit ne peut être posé dans la zone, aucune entité interdite ne peut y apparaître, et les joueurs de la manche ne peuvent ni ramasser, ni utiliser, ni sortir d'un conteneur un objet interdit.
 - Les listes du fichier de configuration sont lues au démarrage du serveur ; les tags suivent le rechargement des data packs.
 
-## Interface de partie
+## Interface de Party
 
 Pendant une partie, l'interface s'affiche pour les joueurs qui la suivent. Elle a trois éléments : la **bande des tours** (en haut au centre), l'**annonce** (juste dessous, elle suit la bande) et le **tableau des scores** (au milieu à droite).
 
@@ -217,7 +217,7 @@ Pendant une partie, l'interface s'affiche pour les joueurs qui la suivent. Elle 
 - **Tableau des scores** : classe les pions par étoiles puis pièces, avec les objets Étoile et Pièce de la partie en tête de colonne et le nom de chaque pion. Ta propre ligne a un contour doré. La colonne des rangs n'apparaît que lorsque quelqu'un a des étoiles ou des pièces. Au-delà de 8 pions : les 3 premiers, ta ligne avec tes voisins, et le dernier. Un pion renommé pendant la partie (étiquette) montre aussitôt son nouveau nom.
   - Quand le classement change, les lignes glissent jusqu'à leur nouvelle place, et un nombre qui change fait un petit saut.
 - **Annonce** : ce qui se passe, à qui de jouer, compteur ; à ton tour, seulement l'action (« Lance le dé ! »).
-- **Disposer** : on place chaque élément où l'on veut avec la touche **M** (« Configurer l'interface de partie ») ou la commande **/partyhud** : chacun s'ancre à l'un des neuf points de l'écran (coins, milieux des bords, centre) et grandit depuis ce point. La touche **H** masque ou affiche toute l'interface.
+- **Disposer** : on place chaque élément où l'on veut avec la touche **M** (« Configurer l'interface de Party ») ou la commande **/partyhud** : chacun s'ancre à l'un des neuf points de l'écran (coins, milieux des bords, centre) et grandit depuis ce point. La touche **H** masque ou affiche toute l'interface.
 - Ils s'écartent des barres de boss et des effets, disparaissent avec **F1**, et la disposition est gardée dans `config/steveparty-hud.json`.
 - **Quelle partie ?** Pendant une partie, l'écran de disposition (**M**) montre sous son titre où est son Contrôleur de Party (`x, y, z · distance`, ou sa dimension s'il est ailleurs) et un bouton **Quitter la partie** (deux clics). Au début de la partie, et à chaque connexion tant qu'elle dure, le chat rappelle « Partie en cours : Contrôleur de Party en x, y, z. **[Quitter la partie]** ».
 - Une partie qui n'existe plus (finie, ou son Contrôleur de Party cassé pendant ton absence) ne laisse pas d'interface : elle s'efface à la connexion.
@@ -232,9 +232,9 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 
 ## Boucle de partie pilotée par redstone
 
-<img src="media/partie-cartes.png" width="460" alt="Cartes de partie : Tour de jeu, Mini-jeu, Évènement, Répéter, Début de séquence">
+<img src="media/partie-cartes.png" width="460" alt="Cartes de Party : Tour de jeu, Mini-jeu, Évènement, Répéter, Début de séquence">
 
-**Cartes de partie** (onglet « Programme » du Contrôleur de Party) : le programme d'une partie se lit de gauche à droite.
+**Cartes de Party** (onglet « Programme » du Contrôleur de Party) : le programme d'une partie se lit de gauche à droite.
 
 | Carte | Plot en plastique de la recette | Effet |
 |---|---|---|
@@ -249,7 +249,7 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 - On peut enchaîner plusieurs boucles indépendantes, par exemple : Début de séquence, Tour de jeu, Répéter ×3, Début de séquence, Mini-jeu, Répéter ×2.
 - Sans carte, la partie enchaîne le nombre de manches réglé, chacun suivi d'un mini-jeu.
 
-### Cloche de partie
+### Cloche de Party
 
 - **Obtenir** : 1 cloche.
 
@@ -373,7 +373,7 @@ Un joueur dont un pion est dans la partie mais qui était absent à son lancemen
   - **Prêt** : chaque joueur peut dire qu'il a compris, avec la touche **Y**, le bouton **[Y] Prêt** du chat ou en tapant **Y** dans le chat (ce « Y » n'est pas envoyé aux autres). En haut de l'écran, « [Y] Prêt 1/3 ». Dès que tous sont prêts, le reste de la description s'affiche d'un coup ;
   - puis un décompte discret de **5 s** (les chiffres en sous-titre, l'arène reste visible) et « Partez ! ».
   - Une manche qui recommence (manche de chauffe, manche officielle après l'essai, manche rejouée) n'a que le décompte. En [partie rapide](#contrôleur-de-party) : description d'un bloc, sans vote, décompte de **3 s**.
-- **Encart du mini-jeu** : tant qu'un joueur est dans une manche (en partie ou hors partie), l'interface de partie (frise, classement) laisse place, en haut de l'écran, à un encart : le nom du mini-jeu, son objectif (la première phrase de sa description), son équipe (sa couleur ; « Spectateur » pour le public) et le type (« Chacun pour soi », « Tous ensemble », « 2 contre 2 »…).
+- **Encart du mini-jeu** : tant qu'un joueur est dans une manche (en partie ou hors partie), l'interface de Party (frise, classement) laisse place, en haut de l'écran, à un encart : le nom du mini-jeu, son objectif (la première phrase de sa description), son équipe (sa couleur ; « Spectateur » pour le public) et le type (« Chacun pour soi », « Tous ensemble », « 2 contre 2 »…).
 - **Fin du mini-jeu et gains** : le mini-jeu se termine quand toutes les places sont prises, quand tous les joueurs (ou équipes) en ont une, ou par un [Contrôleur de pas](#contrôleur-de-pas-step-controller). Les joueurs sans place sont « participants ». Une carte « Résultats » s'affiche pour les joueurs du mini-jeu et ceux de la partie (pas pour les autres joueurs proches), et les [gains](#contrôleur-de-party) sont payés.
 - **Retour** : 5 s plus tard, tout le monde revient là où il était. Pendant une manche, les tuyaux liés à la page sont fermés à ses joueurs et spectateurs : la fin de la manche les ramène où ils étaient. Hors manche, un tuyau lié ramène par le dernier Tuyau de mini-jeu emprunté s'il est programmé avec cette page et à portée (cuivre 100 blocs, fer la dimension, or partout), sinon par le plus proche à portée, en sortant par l'embouchure de la même couleur ; sans Tuyau de mini-jeu à portée, c'est un tuyau ordinaire. Un joueur mort ou déconnecté pendant la manche est remis en état et ramené à sa place à son retour.
 - **Déconnexion** : si tu quittes le serveur pendant un mini-jeu, tu es ramené là où tu étais avant le mini-jeu dès ta reconnexion, même après un redémarrage du serveur, avec ton inventaire. Si tu te reconnectes mort, tu es ramené après ta réapparition.
@@ -394,6 +394,6 @@ Un joueur dont un pion est dans la partie mais qui était absent à son lancemen
 | `/move_token <nom> <1-10>` | fait avancer de N pas la créature portant ce nom, à 5 blocs ou moins (l'autocomplétion propose les créatures nommées proches) | opérateur |
 | `/steveparty minigamepage list` | liste les pages de mini-jeu qui ont une image, avec qui l'a envoyée | opérateur |
 | `/steveparty minigamepage clearimage <uuid>` | retire l'image d'une page | opérateur |
-| `/partyhud` | ouvre l'écran de disposition de l'[interface de partie](#interface-de-partie) (comme la touche **M**) | tout joueur (commande client) |
+| `/partyhud` | ouvre l'écran de disposition de l'[interface de Party](#interface-de-partie) (comme la touche **M**) | tout joueur (commande client) |
 
 - `<pion>` = UUID du pion (proposé par l'autocomplétion). Sans position : la partie en cours la plus proche à 100 blocs.
