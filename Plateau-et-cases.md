@@ -105,25 +105,25 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 *Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche Avancer / Reculer, Cartouche Rejouer, Cartouche Téléportation, Cartouche Bonus / Malus, Clé à molette.*
 
-Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer d'un coup d'œil sur le plateau : Bonus en bleu, Malus en rouge, case Objet (rien à donner ni à prendre) en orange, Boutique en vert clair, Stop en anthracite, Avancer en vert, Reculer en rose-magenta, Rejouer en cyan et Téléportation en violet, Glandouille en brun ; une Cartouche simple garde la couleur de base de ce qui la tient (blanche sur une tuile, bleue dans un checkpoint) et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
+Chaque rôle de case a sa propre couleur par défaut, rangée par famille : bleu = on gagne (Bonus), rouge = on perd (Malus), gris = case Objet (rien à donner ni à prendre), or = étoile, verts = argent (Boutique, Cagnotte), turquoises = déplacement (Avancer, Reculer, Rejouer), acier et anthracite = obstacles (Stop, Barrage, Portail à clé), magenta et violet = moments de partie (Évènement, Mini-jeu), et chaque créature a sa couleur (Glandouille brun, Mistigri noir, Trichaudron cuivre, Frousseux prune) ; une Cartouche simple garde la couleur de base de ce qui la tient (blanche sur une tuile, bleue dans un checkpoint) et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
 
 | Cartouche | Obtenir | Rôle donné à la case | Couleur |
 |---|---|---|---|
 | Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations | couleur de base (tuile blanche, checkpoint bleu) |
 | Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion | couleur du joueur |
-| Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe | anthracite #454B5A |
-| Cartouche Boutique | [Cartouche Bonus / Malus](#cartouche-bonus--malus) + [bandana](Marchand-en-carton#bandanas) (sans forme) | arrêt boutique : la case fait apparaître son Marchand en carton | vert clair #A6E22E |
-| Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière | vert #2DB84C / rose-magenta #E23C9A |
-| Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt | cyan #1CC6D6 |
+| Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe | anthracite #3A434A |
+| Cartouche Boutique | [Cartouche Bonus / Malus](#cartouche-bonus--malus) + [bandana](Marchand-en-carton#bandanas) (sans forme) | arrêt boutique : la case fait apparaître son Marchand en carton | vert sapin #287844 |
+| Cartouche Avancer / Reculer | Cartouche + piston (sans forme) | renvoie le pion de 1 à 6 cases en avant ou en arrière | turquoise #21ACC5 / sarcelle #087F79 |
+| Cartouche Rejouer | Cartouche + répéteur (sans forme) | le joueur rejoue aussitôt | cyan #5CDDF5 |
 | Cartouche Téléportation | Cartouche + perle de l'Ender (sans forme) | envoie le pion sur une autre case Téléportation de son réseau | violet (réseau : violet, vert, orange ou bleu) |
-| Cartouche Bonus / Malus | Cartouche + coffre (sans forme) | donne ou prend des objets | bleu #1566E0 (Bonus) / rouge #D42A2A (Malus) / orange #FF9A1F (rien) |
-| Cartouche Glandouille | Cartouche + [gland](Glandouille#glands) (sans forme) | une tour de Glandouilles pousse le pion en avant ou en arrière (−5 par défaut), une Glandouille tombe par pion rencontré (voir [[Glandouille|Glandouille#sur-le-plateau]]) | brun #9A5A2A |
-| Cartouche Barrage | Cartouche + barreaux de fer (sans forme) | le pion ne passe que si son lancer remplit la condition, sinon il s'arrête ici (voir [Barrage](#barrage)) | bleu acier #6F8FAF |
-| Cartouche Cagnotte | Cartouche + [Nid de pie](Pie) (sans forme) | les pions qui passent misent, celui qui s'arrête gagne la cagnotte (voir [Cagnotte](#cagnotte)) | paille #C0A060 |
-| Cartouche Portail à clé | Cartouche + Clé de portail (sans forme) | des portails ferment des sorties, une Clé de portail les ouvre (voir [Portail à clé](#portail-à-clé)) | turquoise #109090 |
-| Cartouche Arrivée | Cartouche + n'importe quelle bannière (sans forme) | fin du plateau : le pion s'y arrête et la partie file vers sa fin (voir [Case Arrivée](#case-arrivée)) | framboise #D94F70 |
-| Cartouche Évènement | Cartouche + horloge (sans forme) | un temps mort : les cloches Évènement sonnent, les joueurs sortent par ses tuyaux, puis tout le monde revient (voir [Case Évènement](#case-évènement)) | violet #9B6BE0 |
-| Cartouche Mini-jeu | Cartouche + carte de partie Mini-jeu (sans forme) | un mini-jeu juste après le tour : 1 vs 1, 1 vs tous, chacun pour soi, équipes, ou au choix du joueur (voir [Case Mini-jeu](#case-mini-jeu)) | orange #F08A24 |
+| Cartouche Bonus / Malus | Cartouche + coffre (sans forme) | donne ou prend des objets | bleu #1642C5 (Bonus) / rouge #DB2B41 (Malus) / gris #9F9F9F (rien) |
+| Cartouche Glandouille | Cartouche + [gland](Glandouille#glands) (sans forme) | une tour de Glandouilles pousse le pion en avant ou en arrière (−5 par défaut), une Glandouille tombe par pion rencontré (voir [[Glandouille|Glandouille#sur-le-plateau]]) | brun #85451F |
+| Cartouche Barrage | Cartouche + barreaux de fer (sans forme) | le pion ne passe que si son lancer remplit la condition, sinon il s'arrête ici (voir [Barrage](#barrage)) | bleu acier #4D647F |
+| Cartouche Cagnotte | Cartouche + [Nid de pie](Pie) (sans forme) | les pions qui passent misent, celui qui s'arrête gagne la cagnotte (voir [Cagnotte](#cagnotte)) | vert #36B165 |
+| Cartouche Portail à clé | Cartouche + Clé de portail (sans forme) | des portails ferment des sorties, une Clé de portail les ouvre (voir [Portail à clé](#portail-à-clé)) | acier #6E819A |
+| Cartouche Arrivée | Cartouche + n'importe quelle bannière (sans forme) | fin du plateau : le pion s'y arrête et la partie file vers sa fin (voir [Case Arrivée](#case-arrivée)) | gris #545454 |
+| Cartouche Évènement | Cartouche + horloge (sans forme) | un temps mort : les cloches Évènement sonnent, les joueurs sortent par ses tuyaux, puis tout le monde revient (voir [Case Évènement](#case-évènement)) | magenta #ED32A0 |
+| Cartouche Mini-jeu | Cartouche + carte de partie Mini-jeu (sans forme) | un mini-jeu juste après le tour : 1 vs 1, 1 vs tous, chacun pour soi, équipes, ou au choix du joueur (voir [Case Mini-jeu](#case-mini-jeu)) | violet #AD52E3 |
 | Cartouche Trichaudron | Cartouche Bonus / Malus + seau de lave (sans forme, le seau est rendu) | le [Trichaudron](Trichaudron) sort une tête par lot pris dans ses coffres liés, le joueur en frappe une (voir [Case Trichaudron](#case-trichaudron)) | croûte de magma #64200C |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
@@ -247,7 +247,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 - **Effet** quand un pion **finit** son déplacement dessus, pour le propriétaire du pion :
   - objet positif : pris dans les coffres et donné au joueur (le trop-plein tombe à ses pieds) ;
   - objet négatif : pris au joueur et rangé dans les coffres (ce qui ne rentre pas reste au joueur).
-- **Couleur automatique** (d'après le 1er emplacement) : positif = bleu #1566E0 (Bonus), négatif = rouge #D42A2A (Malus), vide = orange #FF9A1F.
+- **Couleur automatique** (d'après le 1er emplacement) : positif = bleu #1642C5 (Bonus), négatif = rouge #DB2B41 (Malus), vide = gris #9F9F9F.
 
   <img src="media/plateau-couleurs-cases.jpg" width="480" alt="Raccourci de tuiles rouges (Cartouche Bonus / Malus négatives) au milieu d'une boucle">
 - **Astuces** : bleu = case « bonne », rouge = « mauvaise », orange = neutre. Ces couleurs forment les équipes des mini-jeux (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
