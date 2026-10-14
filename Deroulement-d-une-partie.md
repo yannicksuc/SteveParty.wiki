@@ -16,7 +16,7 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   |---|---|---|
   | carte | verre | torche de redstone |
   | lingot d'or | coffre | lingot d'or |
-  | lingot de fer | lingot de fer | lingot de fer |
+  | lingot de fer | redstone | lingot de fer |
 - **Utiliser** :
   - **Clic droit** : ouvre son tableau de bord à cinq onglets, qui tient en entier même avec une grande échelle d'interface. Chaque page a un « i » jaune en haut à droite : le survoler explique à quoi elle sert ; survoler un emplacement ou un bouton dit ce qu'il fait. Un « ! » sur un onglet signale ce qui manque (plateau, pions, catalogue) ; survoler l'onglet dit quoi.
     - **État** : liste ce qu'il faut pour lancer une partie (cliquer sur une ligne mène à l'onglet qui la règle ; « Lancer la partie » ne s'active que lorsque tout est prêt), puis la suit : la manche, l'étape, ce qui se passe et le joueur en tête, avec une **frise des étapes** : l'étape en cours en doré, les suivantes dans l'ordre (la tête du joueur dont ce sera le tour, les mini-jeux, les évènements), avec le numéro de chaque tour ; la molette la fait défiler. À la fin, le podium et « Nouvelle partie ».
@@ -149,7 +149,7 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   |---|---|---|
   | papier | verre | torche de redstone |
   | lingot d'or | tuyau de mini-jeu (n'importe lequel) | lingot d'or |
-  | lingot de fer | lingot de fer | lingot de fer |
+  | lingot de fer | redstone | lingot de fer |
 - **Utiliser** : posé dans l'arène, il reçoit la Page de son mini-jeu : clic avec la page pour l'installer, accroupi + clic à mains vides pour la reprendre. Une page n'a qu'un contrôleur.
 - **Au pinceau** : avec le [[Pinceau lieur|Plateau-et-cases]], glisser du contrôleur vers une embouchure de tuyau, un podium, un socle de mât ou un Magnéto de Party les inscrit sur sa page, comme un clic page en main ; vers un Tuyau de mini-jeu, y imprime la page. Repasser efface le lien ; annuler/rétablir du pinceau compris. Sans page dans le contrôleur, un message le rappelle.
 - **Télécommande** : accroupi + clic sur un Contrôleur de mini-jeu ou sur le Contrôleur de Party pour la lier (encore : délier) ; un clic n'importe où ouvre l'écran de ce contrôleur à distance, même dans une autre dimension (Jouer, Arrêter, Prêt…).
@@ -324,7 +324,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
   |---|---|---|
   | | pépite d'or | |
   | terre cuite rose | coffre | terre cuite rose |
-  | terre cuite rose | redstone | terre cuite rose |
+  | lingot de fer | redstone | lingot de fer |
 - **Utiliser** : à chaque impulsion redstone, applique sa [Cartouche Bonus / Malus](Plateau-et-cases#cartouche-bonus--malus) : donne les objets des coffres liés, prend au joueur les objets marqués négatifs. Sans coffre lié, elle puise dans le stockage de la partie, comme une case.
 - **Menu** (clic droit main vide, ou à la Clé à molette) : l'emplacement de la cartouche (vide, il montre en transparence la Cartouche Bonus / Malus attendue) et un bouton par cible (le nom au survol) ; à droite, le [menu de la cartouche](Plateau-et-cases#cartouches) insérée, pour régler sur place ce qui est donné ou pris :
   - dé : le **joueur du tour**. Entre deux tours, celui qui vient de jouer : une cloche « fin de tour » branchée à la tirelire paie le joueur dont le tour se termine, une cloche « début de tour » celui qui commence ; pendant un mini-jeu ou un évènement, le dernier à avoir joué. Hors partie : le joueur le plus proche ;
