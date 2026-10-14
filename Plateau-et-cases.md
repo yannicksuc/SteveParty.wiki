@@ -123,7 +123,7 @@ Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer
 | Cartouche Portail à clé | Cartouche + Clé de portail (sans forme) | des portails ferment des sorties, une Clé de portail les ouvre (voir [Portail à clé](#portail-à-clé)) | turquoise #109090 |
 | Cartouche Arrivée | Cartouche + n'importe quelle bannière (sans forme) | fin du plateau : le pion s'y arrête et la partie file vers sa fin (voir [Case Arrivée](#case-arrivée)) | framboise #D94F70 |
 | Cartouche Évènement | Cartouche + horloge (sans forme) | un temps mort : les cloches Évènement sonnent, les joueurs sortent par ses tuyaux, puis tout le monde revient (voir [Case Évènement](#case-évènement)) | violet #9B6BE0 |
-| Cartouche Mini-jeu | Cartouche + carte de partie Mini-jeu (sans forme) | un mini-jeu juste après le tour : VS, chacun pour soi ou au choix du joueur (voir [Case Mini-jeu](#case-mini-jeu)) | orange #F08A24 |
+| Cartouche Mini-jeu | Cartouche + carte de partie Mini-jeu (sans forme) | un mini-jeu juste après le tour : 1 vs 1, 1 vs tous, chacun pour soi, équipes, ou au choix du joueur (voir [Case Mini-jeu](#case-mini-jeu)) | orange #F08A24 |
 | Cartouche Trichaudron | Cartouche Bonus / Malus + seau de lave (sans forme, le seau est rendu) | le [Trichaudron](Trichaudron) sort une tête par lot pris dans ses coffres liés, le joueur en frappe une (voir [Case Trichaudron](#case-trichaudron)) | croûte de magma #64200C |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
@@ -328,19 +328,22 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
   - les joueurs de la partie **sortent par ses tuyaux** (liés au [Pinceau](#lier-les-cases), 8 au plus), un tuyau après l'autre ; sans tuyau, ils restent où ils sont ;
   - le temps mort finit quand son **sablier** est écoulé (barre en haut de l'écran : « Évènement · encore 0:42 »), quand une cloche Évènement **en attente** reçoit un signal redstone, ou avec un [Contrôleur de pas](Deroulement-d-une-partie#contrôleur-de-pas-step-controller) ;
   - puis chacun **revient là où il était** et la partie reprend, dans la même manche.
-- **Menu** : **Sablier** (— : aucun, 30 s, **1 min** par défaut, 2 min, 5 min), **Canal des cloches**, couleur.
+- **Menu** : **Sablier** (aucun, 0:30, **1:00** par défaut, 2:00, 5:00), **Canal des cloches**, couleur. Le sablier s'écrit partout de la même façon : boutons, panneau, barre, infobulles.
 - **Panneau de la case** : « Sablier : 1:00 », « Tuyaux : 2 ».
 
 ### Case Mini-jeu
 
 - **Obtenir** : *Cartouche Mini-jeu* = Cartouche + [carte de partie](Deroulement-d-une-partie#boucle-de-partie-pilotée-par-redstone) Mini-jeu (sans forme). Sa case est orange et porte « VS ».
 - **Utiliser** (en partie) : un pion qui s'y arrête lance un **mini-jeu juste après son tour**, tiré du catalogue du Contrôleur de Party comme pour une carte Mini-jeu (même départ, même vote Prêt, mêmes gains), dans la même manche.
-- **Mode** (menu) :
-  - **VS** (par défaut) : le joueur qui est tombé dessus **contre tous les autres** ; si aucune page ne se joue ainsi, les équipes du plateau (jamais chacun pour soi) ;
+- **Formats** (menu, boutons à allumer, au moins un) :
+  - **1 vs 1** : le joueur qui est tombé dessus contre **un seul** autre joueur ; les autres regardent (tuyaux spectateurs de la page s'il y en a). **Adversaire du 1 vs 1** : **Choisi** (il le choisit dans le chat en cliquant sur un nom, ou `/steveparty minigame_opponent <uuid>` ; sans réponse en 20 s, tiré au hasard) ou **Au hasard** ;
+  - **1 vs tous** (par défaut) : ce joueur contre tous les autres ;
   - **Chacun** : chacun pour soi ;
-  - **Choix** : ce joueur choisit dans le chat, **[VS]** ou **[Chacun]** (ou `/steveparty minigame_mode vs|ffa`) ; sans réponse en 20 s, c'est tiré au hasard.
-  - Si aucune page du catalogue ne se joue dans ce mode, le chat le dit et le plateau décide, comme pour une carte.
-- **Panneau de la case** : « Mode : VS ».
+  - **Équipes** : les équipes du plateau (2 vs 2, 1 vs 3… selon la couleur des cases), jamais chacun pour soi ;
+  - **plusieurs allumés** : ce joueur choisit le format dans le chat parmi eux (ou `/steveparty minigame_mode <format>`) ; sans réponse en 20 s, tiré au hasard.
+  - Si aucune page ne se joue dans le format, le chat le dit et le plateau décide, comme pour une carte.
+- **Mini-jeu** (menu) : une [page de mini-jeu](Deroulement-d-une-partie#catalogue-et-pages-de-mini-jeux) posée dans la case du menu (prise sur le curseur, elle reste dans l'inventaire) : la case joue **toujours ce mini-jeu**, même hors du catalogue. Vide : tiré du catalogue. Clic droit : vider. Le Contrôleur de Party doit avoir un catalogue.
+- **Panneau de la case** : « Format : 1 vs tous » ou « Format : au choix (1 vs 1, Chacun) », et « Mini-jeu : <titre> » avec une page.
 
 ### Case Étoile
 
