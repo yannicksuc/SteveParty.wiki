@@ -30,7 +30,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 |---|---|
 | [Plateau et cases](Plateau-et-cases) | Tuiles (poses, tailles, tampons), points de passage, cartouches, pinceau lieur, Clé à molette et aiguilleur redstone : construire le parcours. |
 | [Pions](Pions) | N'importe quelle créature devient un pion avec la baguette de pions ; le ranger et le poser avec un Réceptacle de Pion. |
-| [Déroulement d'une partie](Deroulement-d-une-partie) | Contrôleur de Party, contrôleur de pas, manches, mini-jeux : lancer et mener une partie. |
+| [Déroulement d'une partie](Deroulement-d-une-partie) | Contrôleur de Party, Magnéto de Party, manches, mini-jeux : lancer et mener une partie. |
 | [Dés](Des) | Dés simple, double et triple : lancer, résultats, recettes. |
 | [Forge à dés](Forge-a-des) | Graver ses propres faces de dé et forger des dés sur mesure. |
 | [Étoiles](Etoiles) | Fragments d'étoile en 16 couleurs, blocs de fragments et Party Star. |
