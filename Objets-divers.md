@@ -17,6 +17,7 @@ Tout ce qui ne rentre pas dans une autre page : Looting Box, [bloc de villageois
 | Pièce | monnaie par défaut d'une partie | établi |
 | Contrôleur de mini-jeu | l'arène d'un mini-jeu : jouer hors partie, manche de chauffe ([Déroulement d'une partie](Deroulement-d-une-partie#contrôleur-de-mini-jeu)) | établi |
 | Bulleur | des bulles qui emportent joueurs, créatures et objets, pilotables ([Bulleur](Bulleur)) | établi |
+| Parachute | ralentit une chute, la sienne ou celle d'une créature ([Bulleur](Bulleur#parachute)) | établi |
 | Catalogue de mini-jeux | range les pages de mini-jeux ([Déroulement d'une partie](Deroulement-d-une-partie)) | établi |
 
 ## Boîte à butin (Looting Box)
