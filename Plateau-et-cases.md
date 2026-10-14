@@ -320,7 +320,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 
 ### Case Évènement
 
-- **Obtenir** : *Cartouche Évènement* = Cartouche + horloge (sans forme). Sa case est violette et porte un sablier.
+- **Obtenir** : *Cartouche Évènement* = Cartouche + horloge (sans forme). Sa case est violette et porte un point d'exclamation.
 - **Utiliser** (en partie) : un pion qui s'y arrête lance un **temps mort** juste après son tour. Le reste, c'est ta redstone et tes commandes :
   - les [Cloches de partie](Deroulement-d-une-partie#cloche-de-partie) **Évènement** sonnent, avec le **canal** de la cartouche (1 à 15) ; un [Aiguilleur](#aiguilleur-de-cases) sous la case donne aussi l'arrivée au comparateur ;
   - les joueurs de la partie **sortent par ses tuyaux** (liés au [Pinceau](#lier-les-cases), 8 au plus), un tuyau après l'autre ; sans tuyau, ils restent où ils sont ;
