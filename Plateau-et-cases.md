@@ -213,7 +213,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 - **Obtenir** : *Cartouche Rejouer* = Cartouche + répéteur (sans forme).
 - Sa tuile montre une flèche circulaire dessinée à la main (↻, trait épais) sur le biseau arrondi, cyan (teignable). L'icône de la cartouche est un dé qui roule.
 - **Utiliser** : quand un pion **termine** son déplacement sur cette case pendant le tour de son joueur, ce joueur **rejoue aussitôt** : arpège joyeux, spirale autour du pion, « 🎲 … rejoue ! » pour tous les joueurs de la partie, et l'interface de partie affiche « Rejoue ! ».
-- Le dé dépensé revient dans l'inventaire (sauf en créatif ; un dé Infini revient déjà tout seul) : on relance avec n'importe quel dé, forgé compris.
+- Le dé dépensé (dé Power-up) revient dans l'inventaire, repris dans le stockage de la partie où il était allé (sauf en créatif) ; un dé ordinaire revient déjà tout seul : on relance avec n'importe quel dé, forgé compris.
 - Ce tour en plus n'en donne pas d'autre : une case Rejouer atteinte pendant ce tour ne fait rien de plus (« … a déjà rejoué : pas de tour en plus »). Ensuite, l'ordre des tours reprend normalement.
 
 ### Case Téléportation
@@ -285,7 +285,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 - **Utiliser** : un pion qui quitte la case par une sortie verrouillée, portail fermé, a besoin d'une **Clé de portail** (ou d'un objet du tag `steveparty:gate_keys`, qu'un datapack peut compléter) :
   - **à un embranchement**, les flèches montrent tous les chemins ; choisir le chemin verrouillé affiche « Ce portail demande une Clé de portail » et un choix ; sans clé, ce chemin est refusé (« Prendre un autre chemin ») ;
   - **si le seul chemin est verrouillé**, le pion s'arrête devant le portail et son joueur choisit ;
-  - **avec une clé** : « Utiliser la Clé de portail » (consommée, le portail s'ouvre en son et en particules, le pion continue avec ses pas restants) ou « Garder la clé » (comme sans clé) ;
+  - **avec une clé** : « Utiliser la Clé de portail » (consommée : elle va au stockage de la partie ; le portail s'ouvre en son et en particules, le pion continue avec ses pas restants) ou « Garder la clé » (comme sans clé) ;
   - **sans clé** : « Attendre sur place » (pas restants perdus, toujours proposé), « Refaire le déplacement » (le pion revient sur sa case de départ du tour et refait son déplacement avec le même lancer, ce qui permet de prendre un autre chemin ; une fois par déplacement), « Retourner au départ » (la case Départ de son joueur, sinon la plus proche ; sans perte de pièces).
   - Sans réponse, la clé est gardée et le pion attend. Un pion sans joueur attend.
 - **Réglages** : chaque sortie (**Nord**, **Est**, **Sud**, **Ouest**, deux par ligne) **Libre** ou **Clé** (verrouillée ; toutes verrouillées par défaut), ce qui est proposé sans clé en plus d'attendre (**Non**, **Rej.** refaire, **Dép.** départ, **Tout** par défaut), et « Ouvert » : le nombre de tours de la partie pendant lesquels le portail reste ouvert après une clé (0 : il se referme derrière le pion ; 10 : pour toujours, un raccourci débloqué pour tout le monde).
