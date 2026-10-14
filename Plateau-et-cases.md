@@ -121,6 +121,7 @@ Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer
 | Cartouche Obstacle à seuil | Cartouche + barreaux de fer (sans forme) | le pion ne passe que si son lancer remplit la condition, sinon il s'arrête ici (voir [Obstacle à seuil](#obstacle-à-seuil)) | bleu acier #6F8FAF |
 | Cartouche Pot commun | Cartouche + [Nid de pie](Pie) (sans forme) | les pions qui passent misent, celui qui s'arrête gagne le pot (voir [Pot commun](#pot-commun)) | paille #C0A060 |
 | Cartouche Portail à clé | Cartouche + Clé de portail (sans forme) | des portails ferment des sorties, une Clé de portail les ouvre (voir [Portail à clé](#portail-à-clé)) | turquoise #109090 |
+| Cartouche Arrivée | Cartouche + n'importe quelle bannière (sans forme) | fin du plateau : le pion s'y arrête et la partie file vers sa fin (voir [Case Arrivée](#case-arrivée)) | framboise #D94F70 |
 | Cartouche Trichaudron | Cartouche d'inventaire + seau de lave (sans forme, le seau est rendu) | le [Trichaudron](Trichaudron) sort une tête par lot pris dans ses coffres liés, le joueur en frappe une (voir [Case Trichaudron](#case-trichaudron)) | croûte de magma #64200C |
 
 Recette de la Cartouche (`RR` / `LL` / `PP`) → 1 :
@@ -159,7 +160,8 @@ Accroupi + molette et les teintures sur la case marchent toujours.
   - Clic droit main vide : vous devenez propriétaire de la case et du pion lié ; re-clic = plus de propriétaire.
   - Taper le pion lié (ou le pousser) le détache ; il ne se relie pas pendant 3 s.
   - Teinture sur la case : recolore le pion lié (et la case).
-- **Astuces** : le Party Controller ne prend **que** les pions liés à une case de départ (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
+- **Affichage** : sur le socle, à l'avant, une petite **statue du joueur** de la case dans une pose de podium (une par case), et devant elle un **chevalet de lettres** façon jeu de mots : « Départ 2 · LordFinn », le numéro de la case parmi les départs reliés au Party Controller (sans numéro si elle n'est reliée à aucun). Sans joueur : Steve et « Départ libre ». Le nom reste affiché quand le joueur est absent ; il se lit jusqu'à 24 blocs.
+- **Astuces** : le Party Controller ne prend **que** les pions liés à une case de départ, et seulement les cases de départ **reliées à lui au [Pinceau](#relier-les-cases)** (une par joueur : un seul pion par départ). Un pion un peu à côté de sa case (poussé, à moins de 2,5 blocs) joue quand même et y est replacé au lancement. Un pion tué, ramassé ou supprimé est oublié par sa case (un autre pion peut s'y lier) et retiré de la partie en cours : jamais de joueur fantôme. Une case de départ ne fait pas partie de la boucle : ses liens partent d'elle, aucun lien ne mène vers elle (voir [[Déroulement d'une partie|Deroulement-d-une-partie]]).
 
 ### Cartouche Stop
 - Sa tuile devient une **case Stop**, anthracite, marquée d'un disque barré « sens interdit » sur son biseau arrondi, à toutes les tailles. Une teinture change sa couleur ; un tampon le remplace.
@@ -303,6 +305,17 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 - Le Trichaudron est un acteur de case : invulnérable, jamais sauvegardé, retiré à la fin avec les boîtes de ses têtes (même si la partie s'arrête au milieu). Pion sans joueur connecté : arrivée simple.
 - **Routeur** : niveau Bonus à l'arrêt.
 
+### Case Arrivée
+
+- **Obtenir** : *Cartouche Arrivée* = Cartouche + n'importe quelle bannière (sans forme). Sa case est framboise et porte un drapeau à damier.
+- **Utiliser** (en partie) : un pion qui l'atteint **s'y arrête** (comme un Stop), le chat annonce « Steve arrive 1er ! » et la partie file vers sa fin selon le menu :
+  - **Ensuite** : **Man.** (par défaut) : la manche en cours se termine pour tous, puis c'est la fin ; **Stop** : fin juste après ce tour ; **+1** : la manche se termine, puis un dernier tour pour ceux qui ne sont pas arrivés ; **Tous** : les pions arrivés **attendent** sur la case (leurs tours sont passés), la partie finit quand tous sont arrivés.
+  - **Classement** : **Arrivée** (par défaut) : les arrivés d'abord, dans leur ordre d'arrivée, les autres ensuite aux étoiles ; **Étoiles** : comme une partie sans case Arrivée.
+  - Seul le premier arrivé déclenche la fin ; les suivants s'ajoutent au classement.
+- **Plusieurs pions** sur la même case Arrivée : ils rapetissent et tournent lentement autour de son centre, pour qu'on les voie tous.
+- **Relier au Party Controller** ([Pinceau](#relier-les-cases)) : à la fin de la partie, les pions s'y rassemblent (voir [[Fin de la partie|Deroulement-d-une-partie#fin-de-la-partie]]).
+- **Panneau de la case** : « Ensuite : … », « Classement : … ».
+
 ### Case Étoile
 
 - **Cartouche Étoile** (jaune) : la case est une case étoile. Au début d'une partie, l'**étoile de la partie** (l'objet Étoile de l'onglet Gains du [Party Controller](Deroulement-d-une-partie), une [Party Star](Etoiles#party-star) par défaut) se pose sur l'une des cases étoile actives du plateau, au hasard. Un grand faisceau de lumière doré monte de la case, visible de loin.
@@ -417,12 +430,17 @@ La **Bulle d'apparition** (Spawn Bubble) dit où apparaît le mob d'une case à 
 - **Maintenir le clic droit en balayant** les tuiles, dans l'ordre où les pions les parcourront : chacune est reliée à la suivante. Vise jusqu'à **32 blocs**, les tuiles telles que tu les vois (un balayage rapide n'en saute aucune). Relâcher termine le trait.
 - Le trait se peint comme de la peinture fraîche, qui sèche puis disparaît en 3 s. Un frottement doux de pinceau accompagne le geste.
 - **Repasser sur un lien dans le même sens** : il est effacé. Dans l'autre sens : le retour est ajouté, les deux sens sont gardés.
+- **Départs** : du Party Controller vers chaque case de départ (ou l'inverse), le départ est relié ; repeint, il est délié. Seuls ces départs comptent pour la partie. **Vers** une case de départ, rien n'est relié (« Rien ne mène à une case départ », en rouge dans la barre d'action) : le trait repart d'elle.
+- **Arrivées et podiums** : du Party Controller vers une case Arrivée (ou l'inverse), vers un podium (n'importe quel bloc de la colonne : tout son groupe compte) ; repeint, délié. Les tuiles traversées en chemin ne sont pas reliées. À la fin de la partie, les meilleurs pions montent sur les podiums, les autres se rassemblent sur les cases Arrivée (voir [[Fin de la partie|Deroulement-d-une-partie#fin-de-la-partie]]).
+- **Suggestions** : pinceau en main, sans tracer, viser une case qui ne mène nulle part montre en **flèches grises** la case la plus proche vers laquelle rien ne mène (jamais un départ). Viser le Party Controller les montre vers ses départs pas encore reliés, et vers le coffre le plus proche pour sa banque (sans coffre, un **coffre fantôme** à 1-2 blocs). Une case à mob sans Bulle d'apparition montre une **bulle fantôme** là où son mob apparaît. Rien n'est relié tant qu'on ne peint pas.
+- **Tutoriel** : tant qu'il n'est pas fini, pinceau en main, des notifications comme celles de Minecraft (en haut à droite, avec leur son et une barre de progression) guident : relier le Party Controller à un départ, les départs au plateau, 4 liens entre cases, puis retirer un lien. Sans Party Controller ou départ à proximité, l'étape suivante passe d'abord. Retenu par joueur sur cet ordinateur ; `/brushtutorial reset` le relance.
 - **Liens qui pendent** (vers une case sans tuile) : ils apparaissent en fantômes ; les peindre depuis leur tuile les efface.
 - **Un pâté** : s'attarder sur un endroit sans tuile y relie la dernière tuile du trait ; la case est prévue pour une tuile et reste un fantôme jusqu'à ce qu'on en pose une.
 - **La cible décide** : de la tuile vers une **autre case**, c'est une destination ; vers un **coffre** (tout bloc à inventaire : coffre, coffre piégé, tonneau, shulker…), un coffre de sa cartouche si elle en prend ([Inventaire](#cartouche-dinventaire), [Trichaudron](#case-trichaudron), [Boutique](#cartouche-boutique)), ajouté à la fin de sa liste ; vers un [Bulle d'apparition](#bulle-dapparition), l'endroit où apparaît le mob de sa case ([Frousseux](Frousseux), [Glandouille](Glandouille), [Mistigri](Mistigri), [Trichaudron](Trichaudron), Boutique, Avancer / Reculer), un seul (un nouveau remplace l'ancien). Ce que sa cartouche ne prend pas est refusé, en rouge dans le chat (« sa cartouche ne prend pas de coffre », « sa cartouche n'invoque pas de mob ») ; sur tout autre bloc, rien n'est fait.
 - **Voir les liens** : pinceau en main, chaque case montre ses liens en chevrons : verts vers ses destinations, bleus vers ses coffres ; vers sa Bulle d'apparition, des **pointillés irisés**, bleu turquoise côté case, rose côté bulle, qui glissent doucement vers elle ; sur la case visée, ses coffres portent leur numéro dans l'ordre. Une case qui prend des coffres sans en avoir montre des **pointillés bleus** vers le Party Controller le plus proche, étiqueté « Banque du Party Controller » quand on la vise. Le [Casque d'explorateur](#voir-les-infos-du-plateau) encadre les coffres et le Repère de la case visée.
 - **Coffres alentour** : pinceau (ou cartouche qui prend des coffres) en main, un petit coffre flotte au-dessus de chaque coffre qu'on peut lier : gris quand rien ne le lie, sur une plaque verte avec son numéro quand une cartouche ou la banque du Party Controller le lie.
-- **[Lieur] et [Liable]** : dans l'infobulle, **[Lieur]** (une chaîne) marque ce qui crée des liens d'un clic : le pinceau, les cartouches, la Page de mini-jeu, la Clé du Marchand, la Télécommande de mini-jeu. **[Liable]** (une cible) marque les blocs auxquels on les lie : coffres et tout bloc à inventaire (vanilla compris), tuiles, Bulle d'apparition, tuyaux, podiums, Socle de mât d'arrivée, Contrôleur de pas, Étal du marchand, Caisse enregistreuse, Contrôleur de mini-jeu, Party Controller et les blocs du plateau qui tiennent une cartouche (un Contrôleur de pas y est lié au pinceau).
+- **[Lieur] et [Liable]** : dans l'infobulle, **[Lieur]** (une chaîne) marque ce qui crée des liens d'un clic : le pinceau, les cartouches, la Page de mini-jeu, la Clé du Marchand, la Télécommande. **[Liable]** (une cible) marque les blocs auxquels on les lie : coffres et tout bloc à inventaire (vanilla compris), tuiles, Bulle d'apparition, tuyaux, podiums, Socle de mât d'arrivée, Contrôleur de pas, Étal du marchand, Caisse enregistreuse, Contrôleur de mini-jeu, Party Controller et les blocs du plateau qui tiennent une cartouche (un Contrôleur de pas y est lié au pinceau).
+- **Blocs disparus** : un objet [Lieur] en main (cartouche, Clé du Marchand, Télécommande de mini-jeu), viser l'emplacement d'un bloc lié qui n'est plus là et faire clic droit oublie ce lien, comme le pinceau efface ses fantômes. La Page de mini-jeu oublie seule ses liens vers des blocs disparus.
 - **Ancre** : la dernière tuile peinte. Clic droit sur un **coffre** : l'ajoute aux coffres de cette case (Inventaire, Trichaudron, Boutique) ou l'en retire.
 - **En main secondaire** : chaque tuile posée est reliée à l'ancre et orientée, jusqu'à **10 blocs** ; plus loin, elle n'est pas reliée (il faut la peindre).
 - Les tuiles gardent l'orientation de leur pose : un lien ne les tourne pas.
@@ -453,8 +471,8 @@ Pinceau en main, son **HUD** se place juste au-dessus de la barre d'objets, à l
 
 <img src="media/plateau-vue-du-plateau.jpg" width="560" alt="Vue du plateau : chemins de chevrons, numéros de pas, Départ, « ? » à la bifurcation, « ! » à l'impasse, HUD">
 
-- **Pinceau en main** (l'une ou l'autre main), ou **Casque d'explorateur** porté lampe allumée, à moins de **48 blocs** : chaque lien est un chemin de chevrons qui défilent vers la case suivante, une couleur par branche. Chaque case porte une plaque : son nombre de pas depuis le départ le plus proche, « Départ » en vert, « ? » doré aux bifurcations, « ! » rouge aux impasses, « ! » orange aux cases injoignables. Les cases Téléportation d'un même réseau sont reliées par des arcs pointillés de la couleur du réseau (une case à liens TP : un arc vers chacun) ; une case seule de son réseau porte un « ! » violet. Vous seul la voyez.
-- **Diagnostic** : clic de Clé sur le [[Party Controller|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases sans coffre (pour information : elles puisent dans la banque du Party Controller), cases boutique sans offre, cases Téléportation seules de leur réseau, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
+- **Pinceau en main** (l'une ou l'autre main), ou **Casque d'explorateur** porté lampe allumée, à moins de **48 blocs** : chaque lien est un chemin de chevrons qui défilent vers la case suivante, une couleur par branche. Chaque case porte une plaque : son nombre de pas depuis le départ le plus proche, « Départ » en vert, « ? » doré aux bifurcations, « ! » rouge aux impasses, « ! » orange aux cases injoignables. Les cases Téléportation d'un même réseau sont reliées par des arcs pointillés de la couleur du réseau (une case à liens TP : un arc vers chacun) ; une case seule de son réseau porte un « ! » violet. Le lien d'une case vers elle-même est gardé mais pas dessiné : il ne fait pas de bifurcation, l'autre chemin garde sa couleur. Vous seul la voyez.
+- **Diagnostic** : onglet État du [[Party Controller|Deroulement-d-une-partie]], ou `/steveparty board check [pos]`. Liste les problèmes, positions cliquables (téléportation pour les opérateurs) : pas de départ, impasses, cases injoignables, liens vers un bloc qui n'est pas une case, cases sans coffre (pour information : elles puisent dans la banque du Party Controller), cases boutique sans offre, cases Téléportation seules de leur réseau, Routeurs mal réglés, départs sans pion. Le lancement d'une partie en affiche un résumé (sans la bloquer).
 
 <img src="media/plateau-diagnostic.jpg" width="660" alt="Diagnostic du plateau dans le chat">
 
@@ -485,7 +503,8 @@ Sans casque, on ne voit jamais toutes les cases à la fois. Les mâchoires et l'
   | redstone | |
 - **Clic droit sur une case ou un routeur** : ouvre ses cartouches, sans s'accroupir.
 - **Une autre cartouche en main secondaire**, clic droit sur une case : échange sa cartouche, liens gardés.
-- Clic sur le Party Controller : diagnostic du plateau. Règle aussi podiums et [[mâts d'arrivée|Mat-d-arrivee]].
+- Clic sur le Party Controller : ouvre son écran. Règle aussi podiums et [[mâts d'arrivée|Mat-d-arrivee]].
+- Main vide sur un bloc qui ne s'édite qu'à la Clé (case, routeur, Bulle d'apparition, socle de mât) : « S'édite avec la Clé » dans la barre d'action.
 - Casse en un coup tout bloc en [[plastique|Plastique]].
 - Les liens ne se font pas à la Clé : ils se peignent au [Pinceau lieur de tuiles](#pinceau-lieur-de-tuiles).
 

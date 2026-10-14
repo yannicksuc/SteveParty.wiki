@@ -233,6 +233,7 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 | Événement | orange | fait sonner les Cloches « Événement » ; canal = taille de la pile |
 | Répéter | violet | rejoue, autant de fois qu'il y a de cartes dans sa pile, les cartes placées entre la carte Début de séquence la plus proche à sa gauche et elle-même ; sans Début de séquence, elle reprend depuis la carte Répéter précédente ou le début du programme |
 | Début de séquence | rose | la carte Répéter suivante reprend d'ici ; sans Répéter après elle, elle ne change rien |
+| Fin | jaune | ne joue aucune étape (la fin vient toujours en dernier) ; clic droit sur l'embouchure d'un [[tuyau|Tuyaux]] avec la carte pour la lier (re-clic : déliée) : à la fin de la partie, les joueurs **sortent de ce tuyau** |
 
 - **Obtenir** (sans forme) : un [plot en plastique](Plastique) de la couleur de la carte + papier + redstone → **4 cartes**.
 - On peut enchaîner plusieurs boucles indépendantes, par exemple : Début de séquence, Tour de jeu, Répéter ×3, Début de séquence, Mini-jeu, Répéter ×2.
@@ -325,6 +326,14 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 | 4 | Tour d'un pion | Seul ce pion peut bouger. Son propriétaire lance un dé, un seul ([un seul lancer](Des#lancer)), le pion avance (voir [Plateau et cases](Plateau-et-cases)). | quand le pion **finit** ses pas sur une case (le rôle de la case s'applique d'abord) |
 | 5 | Mini-jeu | Tirage des équipes et du mini-jeu (voir ci-dessous), puis départ des joueurs par les tuyaux. | [Podiums](#podiums) ou Contrôleur de pas (voir « Fin du mini-jeu et gains ») |
 | 6 | Fin | « La partie est terminée ! » Une carte « Fin de la partie » en haut de l'écran (12 s) et le chat donnent le classement : une place par joueur, avec ses pièces et ses étoiles ; les étoiles d'abord, puis les pièces, puis le meilleur dé de départ. Les pions sont libérés. | un nouveau front redstone relance une partie |
+
+### Fin de la partie
+
+- **Podiums** reliés au Party Controller avec le [[Pinceau|Plateau-et-cases#relier-les-cases]] : les meilleurs pions y montent, un par colonne, le 1er sur la plus haute, tournés vers l'avant. Au-dessus, un **panneau doré « Fin de la partie »** donne le classement (place, nom, étoiles, pièces), jusqu'au lancement de la partie suivante ; il se voit jusqu'à 64 blocs.
+- **Cases Arrivée** reliées au Party Controller : les pions suivants s'y rassemblent (à plusieurs sur une case : en petit, ils tournent lentement).
+- Les autres pions **retournent sur leur case de départ** (ci-dessous). Un pion rassemblé sur un podium ou une case Arrivée **joue quand même la partie suivante** depuis sa case de départ, où il est replacé, à sa taille ; repris à la main (à plus de 2,5 blocs), il n'est plus rassemblé.
+- **Carte Fin** dans le programme, liée à un tuyau : les joueurs sortent de ce tuyau.
+- Chaque partie retient ce que fait chaque joueur (pièces et étoiles au fil des tours, cases où il s'arrête, dés, objets utilisés, mini-jeux gagnés et perdus, cases parcourues), pour un futur bilan de fin de partie ; rien ne l'affiche encore.
 
 **Retour des pions** : à la fin de la partie, chaque pion est libéré et retourne sur **sa** case de départ (celle d'où il est parti), immobile, avec un petit nuage de fumée là où il part et là où il arrive. Il descend de ce qu'il chevauchait (tuyau…) et ce qui le chevauche vient avec lui ; son déplacement en cours est oublié. Un pion dont la case de départ a disparu (cassée ou devenue une autre case) reste où il est. Un pion ou une case de départ dans un chunk non chargé : le pion y retourne dès que les deux sont chargés.
 
