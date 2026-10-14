@@ -147,7 +147,7 @@ Un villageois caché dans un carton déguisé en bloc : il sort la tête quand u
 
 ## Sur le plateau
 
-- Une case [[Boutique|Plateau-et-cases#cartouche-boutique]] fait apparaître **son** Marchand en carton quand un pion s'y arrête (ou passe, sur un point de déclenchement) : un hologramme, sur le Repère de la case ou à côté d'elle, qui vend les offres réglées dans la cartouche et disparaît à la fin des achats.
+- Une case [[Boutique|Plateau-et-cases#cartouche-boutique]] fait apparaître **son** Marchand en carton quand un pion s'y arrête (ou passe, sur un checkpoint) : un hologramme, sur le Repère de la case ou à côté d'elle, qui vend les offres réglées dans la cartouche et disparaît à la fin des achats.
 - On ne peut ni le frapper, ni le tondre, ni lui parler : seul le joueur du pion achète, par l'écran qui s'ouvre tout seul.
 - Un vrai Étal du marchand juste devant lui affiche ses offres le temps de l'arrêt ; sinon il apporte le sien.
 - La limite d'achats par arrêt ne vaut que pour lui. Les marchands du monde (étals, coffres, caisses, Clé du Marchand) restent une boutique libre entre joueurs, sans limite.

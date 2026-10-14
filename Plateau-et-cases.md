@@ -8,7 +8,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 |---|---|---|
 | Tuile (Tile), bord gris | case à un seul rôle, compte comme un pas | 1 cartouche |
 | Tuile avancée (Advanced Tile), bord doré | case dont la redstone choisit le rôle, compte comme un pas | 16 cartouches |
-| Point de déclenchement (Check Point) | point de passage, **ne compte pas** comme un pas | 16 cartouches |
+| Checkpoint | point de passage, **ne compte pas** comme un pas | 16 cartouches |
 | Routeur redstone de cases | pilote la redstone d'autres cases | 1 cartouche |
 | Pinceau lieur de tuiles (Tile Linker Brush) | relie les cases en peignant le chemin, montre le plateau | — |
 | Clé (Wrench) | ouvre les cases et les routeurs, diagnostique le plateau | — |
@@ -36,7 +36,7 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
   (tapis = n'importe quelle couleur)
 - **Utiliser** : comme la Tuile avancée, mais une seule cartouche (la redstone n'a donc aucun effet sur elle).
 
-**Point de déclenchement**
+**Checkpoint**
 - **Obtenir** : 4 points.
 
   | | | |
@@ -105,11 +105,11 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
 *Cartouche, Cartouche de départ, Cartouche Stop, Cartouche Boutique, Cartouche Avancer / Reculer, Cartouche Rejouer, Cartouche Téléportation, Cartouche d'inventaire, Clé.*
 
-Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer d'un coup d'œil sur le plateau : Bonus en bleu, Malus en rouge, case Objet (rien à donner ni à prendre) en orange, Boutique en vert clair, Stop en anthracite, Avancer en vert, Reculer en rose-magenta, Rejouer en cyan et Téléportation en violet, Glandouille en brun ; une Cartouche simple garde la couleur de base de ce qui la tient (blanche sur une tuile, bleue dans un point de déclenchement) et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
+Chaque rôle de case a sa propre couleur par défaut, choisie pour se distinguer d'un coup d'œil sur le plateau : Bonus en bleu, Malus en rouge, case Objet (rien à donner ni à prendre) en orange, Boutique en vert clair, Stop en anthracite, Avancer en vert, Reculer en rose-magenta, Rejouer en cyan et Téléportation en violet, Glandouille en brun ; une Cartouche simple garde la couleur de base de ce qui la tient (blanche sur une tuile, bleue dans un checkpoint) et une case Départ prend la couleur de son joueur. Chaque case porte aussi son pictogramme (visage, flèches et nombre, marchand dans son carton, flèche circulaire, disque barré…), pour rester lisible même sans les couleurs. Les particules et le message d'arrivée reprennent la couleur de la case. Une teinture appliquée sur la cartouche remplace la couleur par défaut (sauf pour Avancer/Reculer, dont la couleur suit toujours le sens).
 
 | Cartouche | Obtenir | Rôle donné à la case | Couleur |
 |---|---|---|---|
-| Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations | couleur de base (tuile blanche, point de déclenchement bleu) |
+| Cartouche | 2 redstone + 2 papier + 2 [granulés de plastique](Plastique) (ci-dessous) | aucun : juste des destinations | couleur de base (tuile blanche, checkpoint bleu) |
 | Cartouche de départ | Cartouche + teinture vert clair (sans forme) | case de départ d'un pion | couleur du joueur |
 | Cartouche Stop | Cartouche + teinture rouge (sans forme) | arrivée forcée du pion qui passe | anthracite #454B5A |
 | Cartouche Boutique | [Cartouche d'inventaire](#cartouche-dinventaire) + [bandana](Marchand-en-carton#bandanas) (sans forme) | arrêt boutique : la case fait apparaître son Marchand en carton | vert clair #A6E22E |
@@ -164,7 +164,7 @@ Accroupi + molette et les teintures sur la case marchent toujours.
 ### Cartouche Stop
 - Sa tuile devient une **case Stop**, anthracite, marquée d'un disque barré « sens interdit » sur son biseau arrondi, à toutes les tailles. Une teinture change sa couleur ; un tampon le remplace.
 - **Utiliser** : un pion qui l'atteint y **termine son déplacement**, qu'il lui reste des pas ou non ; les pas restants sont perdus. C'est une arrivée forcée : l'arrivée Stop se joue (message « ✋ Stop ! … doit s'arrêter ici », niveau 10 du routeur) et le tour continue.
-- Marche aussi sur un Point de déclenchement : le déplacement s'y termine.
+- Marche aussi sur un Checkpoint : le déplacement s'y termine.
 
 ### Cartouche Boutique
 
@@ -172,7 +172,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 
 - **Obtenir** : Cartouche d'inventaire + **bandana** (sans forme, n'importe quelle couleur). Le bandana ne s'obtient qu'en le volant à un Marchand en carton, qui naît d'un Bloc de villageois : REI montre ces étapes.
 
-- **Dans un Point de déclenchement** (il devient un cristal jaune) : tout pion qui passe s'arrête. Le point ne compte toujours pas comme une case.
+- **Dans un Checkpoint** (il devient un cristal jaune) : tout pion qui passe s'arrête. Le checkpoint ne compte toujours pas comme une case.
 - **Dans une Tuile** : la boutique ne s'ouvre que si un pion y **termine** son déplacement. La case Boutique montre le Marchand en carton qui sort la tête de son carton ouvert (bandana, sourcil, yeux et nez au-dessus du bord, ruban adhésif sur le devant, rabats ouverts), dans le jaune de sa cartouche ; sur une petite case, une tête plus petite au-dessus du carton.
 - **Le marchand** : un Marchand en carton **hologramme** surgit (règle des mobs de case : invulnérable, inerte, jamais sauvegardé ; seul le joueur du pion peut le cliquer) sur le [Bulle d'apparition](#bulle-dapparition) de la case (sens, hauteur, « toujours visible » compris), sinon **2 blocs à droite du pion**, tourné vers lui. Il disparaît dans un nuage à la fin de l'arrêt.
 - **L'étal** : si un vrai [Étal du marchand](Boutiques#étal-du-marchand-trading-stall) se trouve juste devant lui, ses offres s'affichent dessus le temps de l'arrêt (son contenu n'est pas touché). Sinon il apporte le sien, dessiné avec lui (pas un bloc : on le traverse, il part avec lui), les objets vendus posés dessus.
@@ -195,7 +195,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 - **Obtenir** : Cartouche + piston (sans forme).
 - **Utiliser** : le pion qui **termine** son déplacement sur la tuile repart de **1 à 6** cases : en avant (face verte, « 3 ⏩ ») ou en arrière (face rose-magenta, « ⏪ 2 »). **Accroupi + molette**, cartouche en main principale : règle le nombre de cases et le sens. Ne fonctionne que pendant une partie.
 - **En avant** : le pion suit les liens comme un déplacement normal : son propriétaire choisit aux embranchements, une case Stop termine le déplacement, une impasse aussi.
-- **En arrière** : il reprend le chemin par lequel il est venu (les 32 dernières cases), puis au-delà remonte les liens (vers la case départ quand plusieurs cases y mènent) ; il s'arrête sur une case départ ou quand plus rien n'y mène. Les points de déclenchement sont traversés sans s'y arrêter. En avant comme en arrière, une case Stop **termine** ce déplacement supplémentaire ; un point de déclenchement Boutique le met en pause le temps des achats.
+- **En arrière** : il reprend le chemin par lequel il est venu (les 32 dernières cases), puis au-delà remonte les liens (vers la case départ quand plusieurs cases y mènent) ; il s'arrête sur une case départ ou quand plus rien n'y mène. Les checkpoints sont traversés sans s'y arrêter. En avant comme en arrière, une case Stop **termine** ce déplacement supplémentaire ; un checkpoint Boutique le met en pause le temps des achats.
 - **Le [Pétaroule](Petaroule)** met en scène ce déplacement. C'est un **hologramme** (règle des mobs de case : invulnérable, inerte, on ne peut pas le viser, jamais sauvegardé) qui sort de la [Bulle d'apparition](#bulle-dapparition) de la case (sens, hauteur, « toujours visible » compris), sinon du chemin lui-même :
   - **En avant** : il arrive en roulant **derrière** le pion, sa mèche siffle et crépite, il tremble de plus en plus… **BOUM** : grosse explosion de dessin animé (éclair, anneau de fumée, étincelles). Le pion est **propulsé** et saute de case en case jusqu'à son arrivée.
   - **En arrière** : il arrive **devant** le pion sur le chemin, rugit, **fonce** sur lui et le percute (bonk, petite explosion, étoiles). Le pion est **projeté en arrière** de case en case, toujours tourné vers le choc.
@@ -250,8 +250,8 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 
 <img src="media/plateau-obstacle-seuil.png" width="480" alt="Un pion arrêté sur un obstacle « 7 ou plus » après un lancer de 3">
 
-- **Obtenir** : *Cartouche Obstacle à seuil* = Cartouche + barreaux de fer (sans forme). Sa case est bleu acier et montre une barrière rayée ; sa condition (« 7 ou plus », « DOUBLE »…) est dans le [panneau de la case](#voir-les-infos-du-plateau), aussi sur un Point de déclenchement.
-- **Utiliser** : un mur sur le chemin. Un pion qui **arrive** sur la case pendant son déplacement, avec des pas restants, ne passe que si **le lancer de ce déplacement** remplit la condition : le total des dés, modules et bonus compris (ce n'est pas le nombre de pas restants). Sinon il **s'arrête ici** : ses pas restants sont perdus, son de choc, barrière, « ⛔ … est arrêté par l'obstacle (7 ou plus, lancer de 3) », et il atterrit sur la case (aussi sur un Point de déclenchement). S'il passe : carillon et il continue.
+- **Obtenir** : *Cartouche Obstacle à seuil* = Cartouche + barreaux de fer (sans forme). Sa case est bleu acier et montre une barrière rayée ; sa condition (« 7 ou plus », « DOUBLE »…) est dans le [panneau de la case](#voir-les-infos-du-plateau), aussi sur un Checkpoint.
+- **Utiliser** : un mur sur le chemin. Un pion qui **arrive** sur la case pendant son déplacement, avec des pas restants, ne passe que si **le lancer de ce déplacement** remplit la condition : le total des dés, modules et bonus compris (ce n'est pas le nombre de pas restants). Sinon il **s'arrête ici** : ses pas restants sont perdus, son de choc, barrière, « ⛔ … est arrêté par l'obstacle (7 ou plus, lancer de 3) », et il atterrit sur la case (aussi sur un Checkpoint). S'il passe : carillon et il continue.
 - C'est un mur : sur une Tuile aussi, le test se fait **au passage** (exception à la règle « une Tuile agit à l'arrivée »). Un pion dont le lancer se termine pile sur l'obstacle s'y arrête sans test.
 - **Au tour suivant**, le pion bloqué repart normalement, sans retester l'obstacle où il se trouve (mode **Passage**, par défaut).
 - **Mode Barrière** : l'obstacle se franchit **une fois**. Un pion qui ne l'a pas encore franchi est testé en passant **ou en s'arrêtant pile dessus**. Réussi : « ✔ … franchit la barrière » et il continue. Raté : il s'arrête dessus, pas restants perdus. À chacun de ses tours suivants, son lancer (dés, modules et bonus compris) est un nouvel essai, annoncé au début du tour (« Barrière : … doit faire ≥ 7 pour passer ») : réussi, il avance avec ce lancer ; raté, « tour passé », il reste devant. Un lancer qui n'avance pas (pièces, échange, recul) n'est pas un essai.
@@ -271,7 +271,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 - Les mises sont des **pièces** (la pièce de la partie ; hors partie, la pièce du mod) ; les objets brillants mis dans le nid reviennent aussi au gagnant. Les pièces volées par un Piège ne passent jamais par un pot.
 - **Réglages** : le **Nid** (icône du nid, ses coordonnées, ou « Aucun » en rouge), puis un compteur par nombre, deux par ligne : **Mise** (0 à 100), **Base** = pièces que le nid reçoit du **stockage de la case** (les coffres d'une cartouche d'Inventaire de la même tuile, sinon la **banque** du [Party Controller](Deroulement-d-une-partie) de la partie en cours) quand il sert pour la première fois et juste après chaque gain (0 par défaut ; rien n'est créé : un stockage qui en manque donne ce qu'il a ; sans stockage, rien), **Max** = plafond (0 : aucun ; le nid n'en prend pas plus). Survoler le nom d'un réglage l'explique.
 - **Fin de partie** : les pièces du nid retournent au stockage de la case (ses coffres, sinon la banque) ; ce qui n'y tient pas reste dans le nid. Les objets brillants restent dans le nid.
-- Plusieurs pots sur le plateau sont indépendants, chacun avec son nid. Sur un Point de déclenchement, personne ne s'arrête : le pot grandit sans jamais être gagné (mettez-le sur une tuile).
+- Plusieurs pots sur le plateau sont indépendants, chacun avec son nid. Sur un Checkpoint, personne ne s'arrête : le pot grandit sans jamais être gagné (mettez-le sur une tuile).
 - **La pie** : elle vient vivre sur le nid relié, va chercher les mises (une pièce au bec) et apporte le pot au gagnant. Chaque objet du nid y fait une pièce de plus sur la pile ; des pièces ou objets brillants mis dans le nid (à la main, par un entonnoir) sont au pot, et le gagnant vide le nid. Détaché, le nid redevient un nid ordinaire et garde ce qu'il contient.
 
 ### Portail à clé
@@ -279,7 +279,7 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 <img src="media/plateau-portail-a-cle.png" width="400" alt="Un portail turquoise sur la sortie d'une case Portail à clé"> <img src="media/plateau-portail-a-cle-choix.png" width="400" alt="« Un portail arrête Rouge » : Utiliser la Clé de portail / Garder la clé">
 
 - **Obtenir** : *Cartouche Portail à clé* = Cartouche + Clé de portail (sans forme). *Clé de portail* = lingot d'or + éclat d'améthyste (sans forme) ; elle se trouve aussi en boutique, en récompense de mini-jeu, dans un pot, sur une case Inventaire, comme n'importe quel objet.
-- Sa case est turquoise (une clé dans un portail). Sur chaque **sortie verrouillée** (vers une destination de la cartouche), un **portail** se dresse au bord de la case : un cadre et un voile qui ondule, dans la couleur de la cartouche (une teinture la change). Marche dans une Tuile comme dans un Point de déclenchement.
+- Sa case est turquoise (une clé dans un portail). Sur chaque **sortie verrouillée** (vers une destination de la cartouche), un **portail** se dresse au bord de la case : un cadre et un voile qui ondule, dans la couleur de la cartouche (une teinture la change). Marche dans une Tuile comme dans un Checkpoint.
 - **Utiliser** : un pion qui quitte la case par une sortie verrouillée, portail fermé, a besoin d'une **Clé de portail** (ou d'un objet du tag `steveparty:gate_keys`, qu'un datapack peut compléter) :
   - **à un embranchement**, les flèches montrent tous les chemins ; choisir le chemin verrouillé affiche « Ce portail demande une Clé de portail » et un choix ; sans clé, ce chemin est refusé (« Prendre un autre chemin ») ;
   - **si le seul chemin est verrouillé**, le pion s'arrête devant le portail et son joueur choisit ;
@@ -373,7 +373,7 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
   | 8 | Téléportation |
   | 7 | Avancer |
   | 6 | Reculer |
-  | 5 | arrêt Boutique (tuile boutique, ou pion retenu par un point de déclenchement boutique) |
+  | 5 | arrêt Boutique (tuile boutique, ou pion retenu par un checkpoint boutique) |
   | 1 | un pion passe |
   | 0 | rien |
 
@@ -389,7 +389,7 @@ La **Bulle d'apparition** (Spawn Bubble) dit où apparaît le mob d'une case à 
 - **Obtenir** : un bloc de verre posé sur un [Bulleur](Bulleur) donne 1 Bulle.
 - **Poser** : une fine plaque bleue, et au-dessus une **bulle de savon** cubique qui sort de la plaque en gonflant. La bulle flotte doucement de haut en bas ; sa pellicule est presque transparente, ses bords irisés (cyan, lavande, rose, une pointe de vert-jaune) changent lentement de teinte, un reflet passe sur ses faces. On la traverse, plaque comprise ; on la vise pour la casser à la main, et sa bulle éclate. **Pendant une partie**, plaque et bulle sont invisibles ; Pinceau, Clé, cartouche en main ou Casque d'explorateur allumé : elles réapparaissent.
 - **Le sens** : le mob regardera vers celui qui l'a posée, dans 16 directions comme un panneau, diagonales comprises. La plaque marque la plus proche des 8 directions principales (le repère jaune) ; dans la bulle, une **flèche bleue** montre la direction exacte.
-- **Dans la bulle** : la flèche tant qu'aucune case n'y est reliée ; reliée, une **miniature du mob** de la case, tournée dans son sens (le Marchand en carton sorti de sa boîte), qui flotte avec la bulle ; plusieurs cases reliées : leurs mobs à tour de rôle, 2 secondes chacun. Au-delà de 8 blocs, la flèche. Un mob « toujours visible » pendant une partie : la bulle est vide, le vrai mob est là.
+- **Dans la bulle** : la flèche tant qu'aucune case n'y est reliée ; reliée, une **miniature du mob** de la case, tournée dans son sens (le Marchand en carton sorti de sa boîte), qui flotte avec la bulle ; plusieurs cases reliées : leurs mobs à tour de rôle, 2 secondes chacun. Au-delà de 8 blocs, la flèche. Un mob « toujours visible » pendant une partie : la bulle est vide, le vrai mob est là ; hors partie, la bulle est vide et le mob se montre **en transparence** là où il se tiendra, à sa vraie taille ; il s'efface en s'éloignant et laisse place à la flèche au-delà de 8 blocs.
 - **Relier** : au [Pinceau lieur](#relier-les-cases), de la case vers la Bulle. Une seule par case.
 - **Clé** (son outil) : clic droit ouvre son **menu** :
   - **Son mob apparaît** : « À l'arrivée » (par défaut : seulement quand un pion s'arrête sur la case) ou « **Toujours visible** » : pendant une partie, le mob **habite le plateau** ; il apparaît sur sa Bulle au début de la partie, attend là sans bouger (animations de repos, il ignore les joueurs), joue sa séquence quand un pion tombe sur sa case, revient sur sa Bulle ensuite et disparaît à la fin de la partie.
@@ -445,7 +445,7 @@ Pinceau en main, son **HUD** se place juste au-dessus de la barre d'objets, à l
 | Secteur | Effet |
 |---|---|
 | Liaison par défaut | lie la cartouche active de chaque tuile |
-| Liaison par courant | ouvre les niveaux 0 à 15 : lie la cartouche d'un emplacement précis des **Tuiles avancées** et points de déclenchement (une tuile simple ignore le niveau) |
+| Liaison par courant | ouvre les niveaux 0 à 15 : lie la cartouche d'un emplacement précis des **Tuiles avancées** et checkpoints (une tuile simple ignore le niveau) |
 | Mode de liaison | « Garder leur cartouche » : les tuiles gardent la leur, une tuile vide reçoit une Cartouche de l'inventaire. Ou une **sorte de cartouche** (avec son nombre) : chaque tuile peinte reçoit celle-ci à la place de la sienne, rendue, liens gardés |
 | Annuler / Rétablir | le dernier lien ; l'ancre suit. Aussi `/steveparty board undo` et `redo` |
 
@@ -506,7 +506,7 @@ Sans casque, on ne voit jamais toutes les cases à la fois. Les mâchoires et l'
 
 <img src="media/plateau-bifurcation.jpg" width="320"> <img src="media/pions-sur-les-cases.jpg" width="320">
 
-- Chaque Tuile ou Tuile avancée atteinte = 1 pas ; un Point de déclenchement = 0 pas. Au passage d'un pion, la tuile lâche quelques scintillements de sa couleur.
+- Chaque Tuile ou Tuile avancée atteinte = 1 pas ; un Checkpoint = 0 pas. Au passage d'un pion, la tuile lâche quelques scintillements de sa couleur.
 - Bifurcation : des flèches apparaissent pour le propriétaire du pion (sinon le joueur le plus proche) ; clic droit **main vide** sur une flèche pour choisir.
 - Destination à plus de 50 blocs : le pion s'y téléporte.
 - Fin des pas sur une case : son rôle s'active (son + effet de la cartouche). Détails : [[Pions|Pions]].
