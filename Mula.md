@@ -53,6 +53,7 @@ Une Mula mange **uniquement ce qui est de sa couleur ET comestible**. Son infobu
 - À 40 : elle **éclate**, lâche **64 fragments d'étoile** de sa couleur (noire : **1**), puis part en **étoile filante**.
 - L'étoile vole 4 à 10 s et retombe à **100-400 blocs** (noire : **500-2000**), dans une direction au hasard ; plus l'arc est haut, plus c'est loin.
 - **Renaissance** là où l'étoile atterrit, dès que le chunk est chargé : même Mula (couleur, propriétaire, nom), ventre vide, 2,5 blocs au-dessus du sol. Survit aux redémarrages.
+- Au plus **4 renaissances par seconde**, et **256 Mulas sauvages** en attente par dimension : au-delà, une Mula sauvage qui éclate ne renaît pas. Une Mula sauvage dont le chunk reste déchargé un jour Minecraft après l'atterrissage est oubliée. Une Mula apprivoisée ou nommée renaît toujours.
 - Si elle vit à une [[Forge à dés|Forge-a-des]] active : l'étoile fait une petite boucle et retombe à 2-4 blocs de la forge (voir [[Mula et Forge à dés|Mula-et-Forge]]).
 
 <img src="media/mula-repas-etapes.jpg" width="100%" alt="Mula vide, pleine (×3), puis qui éclate">
@@ -140,3 +141,5 @@ Sur le plateau, une Mula attend avec l'étoile sur la [case Étoile](Plateau-et-
 | `/mula <cibles> interact <joueur>` | Comme un clic droit du joueur avec ce qu'il tient |
 | `/mula <cibles> tame <joueur> <true\|false>` | Tentative d'apprivoisement au résultat forcé |
 | `/mula ephemeride start` · `nearest` | Voir [Éphéméride](Ephemeride) |
+| `/mula rebirths` | Nombre de Mulas en attente de renaissance dans la dimension |
+| `/mula rebirths clear` | Annule toutes ces renaissances (après un `/kill`, rien ne revient) |

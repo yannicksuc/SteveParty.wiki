@@ -10,6 +10,7 @@ Une [[Forge à dés|Forge-a-des]] avec son noyau de gravité devient la maison d
 
 - **Obtenir** : une Forge à dés **activée** ([[noyau de gravité|Etoiles]] inséré).
 - **Utiliser** : toute Mula à moins de **16 blocs** (à l'horizontale) de la forge y élit domicile. Vérifié une fois par seconde.
+- **64 Mulas au plus** par forge : celles déjà installées d'abord, puis les plus proches. Les autres restent libres.
 - Exceptions : une Mula en laisse, une Mula que son propriétaire emmène, une Mula déjà installée à une autre forge active.
 - Elle reste ensuite dans la zone : **16 blocs** autour, de **4 blocs sous** à **24 blocs au-dessus** de la forge. La nuit, elle scintille au-dessus de la forge.
 - **Quitter la maison** : forge cassée ou noyau retiré, ou Mula emmenée (apprivoisée qui suit son propriétaire, ou en laisse) à plus de **32 blocs**.
@@ -46,8 +47,8 @@ Une [[Forge à dés|Forge-a-des]] avec son noyau de gravité devient la maison d
 
 ## Explosion du noyau : réaction en chaîne
 
-- **Utiliser** : frapper le noyau flottant (main, flèche, explosion…) le fait exploser (puissance 2, ne casse aucun bloc, projette tout dans un rayon de 8 blocs). Le noyau est perdu, la forge redevient inactive.
-- Toutes les Mulas de cette forge éclatent **l'une après l'autre**, de la plus proche du noyau à la plus éloignée (quelques ticks d'écart).
+- **Utiliser** : un joueur qui frappe le noyau flottant (main, flèche, projectile) le fait exploser (puissance 2, ne casse aucun bloc, projette tout dans un rayon de 8 blocs). Le noyau est perdu, la forge redevient inactive. Les explosions, le feu et les monstres ne le déclenchent pas.
+- Toutes les Mulas de cette forge (64 au plus) éclatent **l'une après l'autre**, de la plus proche du noyau à la plus éloignée (une tous les 4 ticks).
 - Elles partent en étoiles filantes **réparties tout autour de la boussole**, à **100-400 blocs** (noires : 500-2000), et renaissent là-bas.
 - Elles ne lâchent **aucun fragment** (une explosion n'est pas un repas).
 

@@ -137,7 +137,7 @@ Comme un cheval, mais seul celui qui **l'a vidé** peut l'apprivoiser.
 - **Relâchez** : les trois têtes crachent leur vapeur vers le bas comme des propulseurs, et il bondit très haut (jusqu'à une quinzaine de blocs), avec un élan vers l'avant.
 - Coût : **1 seau** de lave, **2** pour une charge presque pleine. Il lui faut le sol ou la lave sous les pattes.
 - **Depuis la lave**, le bond part plus haut et plus loin : de quoi sortir d'un lac sur la berge.
-- Ses têtes et sa vapeur amortissent les chutes : il ne se blesse qu'à partir de 12 blocs de plus que la normale.
+- Géant de pierre aux pieds énormes : **aucune chute ne le blesse**. Enfoncé dans le sol (explosion, attraction), il en ressort par le haut.
 
 ### S'agripper aux murs
 

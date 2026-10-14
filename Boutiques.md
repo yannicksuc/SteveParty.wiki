@@ -38,7 +38,7 @@ Tenez une vraie boutique : un [[Marchand en carton|Marchand-en-carton]] vend les
   <img src="media/boutiques-interface-etal.png" width="640" alt="Interface de l'étal annotée">
 
   - **Ligne du haut** : la marchandise vendue (quantité comprise). Elle s'affiche aussi posée sur le dessus de l'étal.
-  - **Prix 1 et Prix 2** : ce que paie le client. Si seul Prix 2 est rempli, il sert de Prix 1.
+  - **Prix 1 et Prix 2** : ce que paie le client. Si seul Prix 2 est rempli, il sert de Prix 1. Sans prix, un bonus se vend à son prix de base en pièces, un dé à 5 pièces (double : 10, triple : 20) ; ce prix s'affiche en transparence dans la case Prix 1 vide.
   - Le prix doit correspondre **exactement** : une épée enchantée n'est pas une épée simple, un objet renommé n'est pas l'objet d'origine.
   - L'objet de la ligne du haut n'est qu'un modèle : la vente prend le même objet (mêmes composants) **dans les coffres liés**. Sans stock, l'offre est grisée.
   - Le seul moyen de rattacher un marchand à un étal est la [Clé du Marchand](#clé-du-marchand-shopkeeper-key) ; un marchand lié reste près de sa boutique.

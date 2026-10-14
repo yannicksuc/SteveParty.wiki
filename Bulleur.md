@@ -31,14 +31,16 @@ Le Bulleur sert aussi à fabriquer la [Bulle d'apparition](Plateau-et-cases#bull
 ## Sortir, éclater
 
 - **Trop de souffles** : voir la tension, plus haut.
-- **Sortir** : frapper (touche d'attaque) depuis l'intérieur : on sort, la bulle éclate. S'accroupir fait de même.
+- **Sortir** : s'accroupir fait sortir seul : la bulle rétrécit autour des autres passagers et n'éclate qu'une fois le dernier sorti. Frapper (touche d'attaque) depuis l'intérieur fait éclater la bulle pour tout le monde.
+- **Laisse** : une laisse (clic droit, depuis l'extérieur) attache la bulle à un joueur, qui la guide depuis le sol : elle flotte au-dessus de sa tête comme un ballon, le suit sans le toucher et ne s'use pas tant qu'elle est tenue. Clic droit main vide pour la détacher ; au-delà de 10 blocs la laisse casse.
 - **Coups** : frapper une bulle de l'extérieur la **pousse** (dans le sens du coup) avec une chance sur 4 de l'éclater. Avec un outil **Toucher de soie**, elle n'éclate **jamais** : elle est seulement poussée.
 - **Projectiles** : une flèche (ou tout autre projectile) venue de l'extérieur l'éclate, **sauf une boule de neige**, qui la pousse dans son sens. Un distributeur qui tire des boules de neige fait un **canon à bulles**. Ce que les passagers tirent ou lancent **depuis l'intérieur** traverse la bulle sans l'éclater ni la pousser (voir [Bulle](#leffet-bulle)).
 - **Contact** : hors de la colonne du Bulleur, une bulle qui **touche un bloc** (mur, sol, plafond ; pas l'eau ni les herbes) ou **un mob, un joueur, un bateau, un wagonnet** éclate. Deux bulles qui se touchent fusionnent au lieu d'éclater.
 - **Immobile** : hors de la colonne du Bulleur, une bulle (y compris celle de l'effet Bulle) qui **ne bouge plus pendant 15 secondes** éclate d'elle-même (son léger balancement ne compte pas). Tant qu'elle voyage, elle ne s'use jamais. Dans ses 3 dernières secondes elle **faiblit** sous les yeux de tous : elle tremble et ondule plus vite, son film pâlit et clignote, des gouttes en tombent, elle grince. La faire bouger annule tout.
 - **Mini-jeux** : une bulle qui franchit la limite d'une zone de mini-jeu éclate.
+- **Potions** : une potion jetable ou persistante venue de l'extérieur qui éclate sur la bulle ou à moins de 2 blocs l'éclate : ses passagers reçoivent la potion comme tout le monde.
 - Le feu, la lave, une explosion l'éclatent aussi.
-- **En éclatant**, les passagers reçoivent **Chute lente** : au moins 3 secondes, plus longtemps s'ils sont haut, assez pour atterrir sans se blesser. Un objet retombe tel quel.
+- **En éclatant** (ou en sortant), les passagers reçoivent **Chute lente** : au moins 3 secondes, plus longtemps s'ils sont haut, assez pour atterrir sans se blesser, quelle que soit la hauteur. Dans la bulle, aucune chute ne s'accumule. Un objet retombe tel quel.
 
 ## Fusion
 

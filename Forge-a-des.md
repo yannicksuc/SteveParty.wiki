@@ -94,10 +94,10 @@ Clic droit sur la forge : l'interface s'ouvre.
 ## 7. Retirer ou faire exploser le noyau
 
 - **Retirer** : **accroupi**, **mains vides**, clic droit sur la forge. Le noyau revient dans l'inventaire (ou tombe au sol). Une production en cours s'arrête **sans rien perdre**. Impossible pendant l'insertion (« Le cœur de gravité se met encore en place… »).
-- **Faire exploser** : frapper le noyau en l'air (coup, flèche, explosion…) :
+- **Faire exploser** : un joueur frappe le noyau en l'air (coup, flèche ou autre projectile qu'il a lancé). Rien d'autre ne le fait exploser : ni explosion (TNT, Nuke, noyau voisin), ni feu, ni monstre.
   - petite explosion (puissance 2) qui blesse mais **ne casse aucun bloc** ;
   - tout ce qui est à **8 blocs** est projeté, d'autant plus fort qu'il est proche ;
   - le **noyau est perdu**, la forge revient au repos ; son contenu est conservé ;
-  - les Mulas de la forge éclatent aussi et s'envolent au loin, **sans fragments** ([[Mula et Forge|Mula-et-Forge]]).
+  - les Mulas de la forge (au plus 64) éclatent aussi et s'envolent au loin, **sans fragments** ([[Mula et Forge|Mula-et-Forge]]).
 - **Casser la forge** : elle lâche tout son contenu **et** son noyau.
 - **Astuces** : pris dans l'orbite sans armure ? Une flèche dans le noyau vous libère, mais le noyau est perdu. Le retirer accroupi est gratuit.

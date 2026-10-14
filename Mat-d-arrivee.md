@@ -51,7 +51,7 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 | Les points viennent de | Effet |
 |---|---|
 | **Arrivées sur ses mâts** (défaut) | 1 point par arrivée sur les mâts **de ce socle**. Chaque plateau compte ses propres arrivées. |
-| **Un critère de scoreboard** | Chaque hausse du critère pour un joueur suivi rapporte autant de points. Préréglages : arrivées sur n'importe quel mât, sauts, morts, joueurs tués, éliminations, `dummy` (commandes seulement). Tout autre critère valide est accepté. |
+| **Un critère de scoreboard** | Un joueur suivi marque 1 point chaque fois que le critère augmente pour lui (l'écran le dit pour chaque préréglage : « 1 point par saut », « 1 point par centimètre parcouru »...). Préréglages : arrivées sur n'importe quel mât, sauts, morts, joueurs tués, éliminations, `dummy` (commandes seulement). Tout autre critère valide est accepté. |
 
 | Joueurs suivis | Qui compte |
 |---|---|

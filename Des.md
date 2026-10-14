@@ -41,7 +41,7 @@ Dans la main, l'inventaire, un cadre ou au sol, les dés roulent sur eux-mêmes 
 
 ## Lancer
 
-- **Clic droit** : le dé part devant vous et vise le **mob le plus proche** dans un rayon de **20 blocs**. **Accroupi** : il vise le **joueur** le plus proche.
+- **Clic droit** : le dé part devant vous et vise **votre pion** (en partie : celui dont c'est le tour, ou qui n'a pas encore lancé pour l'ordre de jeu ; sinon le plus proche, à 64 blocs) ; sans pion à vous, le **mob le plus proche** dans un rayon de **20 blocs**. **Accroupi** : il vise le **joueur** le plus proche.
 - Il se place au-dessus de la tête de sa cible et la suit tant qu'il tourne. Le lanceur en est le **propriétaire**.
 - **Frapper** le dé qui tourne : il s'arrête (un dé ignore les coups de son lanceur pendant ses 10 premiers ticks). Frapper l'un des dés d'un double ou triple les arrête tous (l'un après l'autre : voir plus bas). Un dé **Lent** n'est arrêté que par son lanceur, sur la face affichée. Frapper un dé **déjà arrêté** le fait disparaître (un dé Infini revient à son lanceur) : il ne se relance pas.
 - **Le suspense.** Un dé double ou triple ne s'arrête pas d'un bloc : le 1er dé tombe tout de suite sur sa face, le 2e **0,7 s** après, le 3e encore 0,7 s après, puis le **total** 0,8 s plus tard. Chaque dé qui tombe fait un petit « pop » (une note qui monte d'un dé à l'autre), le total un son plus fort. Un dé simple donne son résultat aussitôt, comme avant ; les faces choisies avec le module **Choix** aussi (pas de suspense sur un choix).

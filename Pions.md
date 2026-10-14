@@ -47,6 +47,12 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
 - Mula ou [[Marchand en carton|Marchand-en-carton]] en pion : ni danse, ni voix, ni animation ; le marchand reste sorti de son carton et ne vend rien.
 - **Redevenir un mob** (op) : `/data merge entity <mob> {Tokenized:0b}` : il retrouve son IA et sa voix.
 
+## Un joueur en pion
+
+- Le pion garde la peau du joueur, même quand il est déconnecté.
+- Le sort sur un **joueur** en fait un pion avec le joueur **dedans** : il voit par les yeux du pion (un pion plus grand qu'un joueur : à hauteur d'yeux de joueur, pas en haut du géant). S'accroupir le fait sortir, à côté du pion.
+- **Rangé dans un Pion (Token)** par un autre joueur, il reste dedans et **voit par les yeux de celui qui le porte** ; reposé, il retrouve la vue du pion. S'accroupir le fait sortir à côté de son porteur, et il sort aussi si le porteur part.
+
 ## Nom, couleur et socle
 
 - **Nom** : le nom personnalisé du mob s'il en a un, sinon votre pseudo.

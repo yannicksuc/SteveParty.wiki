@@ -64,7 +64,7 @@ Un joueur à moins de **24 blocs** qui le regarde droit dans les yeux (pas en sp
 | Attaque | Effet |
 |---|---|
 | Coup au corps à corps | rien : il s'évapore en fumée et réapparaît 2,5 à 4,5 blocs plus loin, en ricanant |
-| Projectile (flèche, trident, boule de neige…) | le blesse normalement |
+| Projectile (flèche, trident, boule de neige…) | rien : il le traverse (c'est un fantôme) ; une potion jetée éclate sur lui |
 | Charge de vent (touché, ou éclatée à côté de lui) | souffle sa flamme : il s'éteint d'un coup |
 | Feu, lave | rien |
 | Potions | agissent normalement |
@@ -99,9 +99,10 @@ Il suit son propriétaire comme une lampe qui flotte, sans jamais gêner. Il cha
 
 | Clic droit, main vide | Effet |
 |---|---|
-| accroupi, sur un Frousseux qui te suit | il **s'assoit** et reste là |
-| simple clic, sur un Frousseux assis | il **se lève** et te suit |
-| accroupi, sur un Frousseux assis | il devient un **bougeoir** |
+| simple clic | il te **suit** |
+| accroupi | il devient un **bougeoir** |
+
+Seul son propriétaire le change en bougeoir, et seul son propriétaire le réveille.
 
 ## Bougeoir de Frousseux
 
@@ -109,7 +110,7 @@ Il suit son propriétaire comme une lampe qui flotte, sans jamais gêner. Il cha
 
 - C'est ton Frousseux **endormi**, devenu un bloc de décoration : il garde tout (couleur, nom, propriétaire, vie), tourné vers qui l'a posé, sa flamme telle qu'elle était.
 - **Lumière** : celle de sa flamme, **15, 12, 9 ou 6**.
-- **Clic droit main vide** : il se réveille, le même Frousseux, et te suit à nouveau. Avec un objet en main, l'objet sert normalement (on peut poser un bloc contre lui).
+- **Clic droit main vide** (son propriétaire seulement) : il se réveille, le même Frousseux, et te suit à nouveau. Avec un objet en main, l'objet sert normalement (on peut poser un bloc contre lui).
 - **Cassé**, il tombe en objet qui le garde (« Un Frousseux endormi, sa bougie sur la tête ») ; reposé, il revient tel quel. Même cassé en créatif il tombe : un Frousseux n'est jamais perdu.
 
 ## Sons
