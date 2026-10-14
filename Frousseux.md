@@ -70,7 +70,7 @@ Un joueur à moins de **24 blocs** qui le regarde droit dans les yeux (pas en sp
 | Potions | agissent normalement |
 | Noyade, suffocation | rien |
 
-- **Briquet** : clic droit dessus, sa flamme se ravive (étincelles) et il regagne **4 points de vie** (2 cœurs). 1 usure de briquet.
+- **Briquet** : clic droit dessus, sa flamme se ravive (étincelles) et il regagne **4 points de vie** (2 cœurs). 1 usure de briquet. Sur un Frousseux apprivoisé en pleine santé : il cherche un partenaire (voir [Bébés](#bébés)).
 - **Butin** : sa bougie, de sa couleur, une fois sur trois ; **toujours avec Butin** (Looting).
 
 ## Apprivoiser
@@ -97,12 +97,15 @@ Il suit son propriétaire comme une lampe qui flotte, sans jamais gêner. Il cha
 
 ### Ta parole (main vide)
 
-| Clic droit, main vide | Effet |
-|---|---|
-| simple clic | il te **suit** |
-| accroupi | il devient un **bougeoir** |
+Deux états, **un clic chacun** (clic droit main vide, accroupi ou non) : il te suit → un clic, il devient un **bougeoir** ; un clic sur le bougeoir, il se réveille et te suit.
 
 Seul son propriétaire le change en bougeoir, et seul son propriétaire le réveille.
+
+## Bébés
+
+- **Briquet** sur deux Frousseux **apprivoisés** en **pleine santé** (à 8 blocs l'un de l'autre au plus) : chacun s'allume d'amour (cœurs) et ils volent l'un vers l'autre. Ensemble, un **bébé Frousseux** naît de leurs deux flammes.
+- Le bébé est **apprivoisé** : son maître est l'un des maîtres des parents (une chance sur deux chacun), sa **couleur** tirée au hasard. Petit et rond (corps de 6 px, mains potelées, petite flamme), il grandit en **20 minutes**.
+- Les parents se reposent **5 minutes** avant de pouvoir recommencer ; un Frousseux blessé est d'abord soigné par le briquet.
 
 ## Bougeoir de Frousseux
 

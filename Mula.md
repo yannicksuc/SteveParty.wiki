@@ -38,7 +38,7 @@ Une Mula mange **uniquement ce qui est de sa couleur ET comestible**. Son infobu
 
 - **Potions** (à boire) : mangées par la Mula dont la couleur est la plus proche de celle du liquide (liquide très sombre = noir). Valeur = somme sur les effets de **minutes × (niveau × 2)** ; un effet instantané compte 1 minute. Ex. Force II 1:30 → 1 × (2 × 2) = **4**. La fiole vide revient au joueur. Une fiole d'eau (sans effet) est refusée.
 - **Utiliser** : clic droit avec l'aliment → la barre d'action affiche `Satiété : X/40 - <objet> : +N`. 1 repas par seconde max.
-- Tout le reste (colorant, minerai, mauvaise couleur, repas trop rapide) : elle secoue la tête.
+- Tout le reste (colorant, minerai, mauvaise couleur, repas trop rapide) : elle secoue la tête. Elle dit pourquoi dans la barre d'action : « Ça ne se mange pas » (rien qu'une Mula mange), ou « Je n'aime pas les nourritures de cette couleur » (la nourriture d'une autre couleur, sans jamais dire laquelle).
 - Un joueur à moins de 5 blocs qui tient sa nourriture : elle se tourne vers lui, les yeux brillants.
 
 <img src="media/mula-potion-1-donnee.jpg" width="240"> <img src="media/mula-potion-2-absorbee.jpg" width="240"> <img src="media/mula-potion-3-apres.jpg" width="240">

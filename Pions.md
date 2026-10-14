@@ -37,7 +37,8 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
 - **Transformation** : flux de formes de la baguette au mob, puis le mob grandit ou rétrécit en gelée (écrasement / étirement, 2 s), avec sons de sort (carillons, « boing », scintillement).
 - **Résultat** : le mob devient un [pion](#un-pion-est-une-figurine), invulnérable, garde son nom affiché ; vous en êtes le propriétaire. Lévitation II pendant 6,5 s. Recharge de la baguette : 0,5 s.
 - **Redimensionner** : même clic droit sur un de vos pions → « Sort de redimensionnement », même tracé (couleur conservée, pas de lévitation).
-- Impossible sur le Dragon de l'Ender et le Wither.
+- Impossible sur le Dragon de l'Ender ; sur le Wither seulement avec la règle de jeu `stevepartyTokenizeBosses`.
+- **Règles du serveur** (règles de jeu, oui par défaut) : `stevepartyTokenizePlayers` (changer les joueurs en pions) et `stevepartyTokenizeHostileMobs` (les monstres : zombies, creepers…). Refusé, le sort le dit dans la barre d'action.
 
 ## Un pion est une figurine
 
@@ -57,7 +58,7 @@ N'importe quel mob devient un pion de jeu d'un coup de Baguette de pions ; on le
 
 - **Nom** : le nom personnalisé du mob s'il en a un, sinon votre pseudo.
 - **Couleur** : calculée d'après la **texture du mob** (sa couleur dominante ; à égalité, tirage au hasard) ; à défaut, la couleur principale de son œuf d'apparition. Le nom prend cette couleur.
-- **Socle** : chaque pion repose sur un socle octogonal de 3 px, teinté de la couleur du nom (gris clair si le nom n'est pas coloré). Son rayon suit la largeur du pion.
+- **Socle** : chaque pion repose sur un socle octogonal de 3 px, teinté de la couleur du nom (gris clair si le nom n'est pas coloré). Son rayon suit la largeur du pion. Le socle se vise comme le pion : un pion énorme se clique (et se touche avec la flammèche) sur son socle, et un Trichaudron en pion par ses têtes, pour le réduire.
 - **Utiliser** : clic droit avec une teinture sur le pion → recolore le nom, donc le socle (et la case de départ s'il y est lié).
 
 ## Pion (l'objet, Token)
