@@ -49,17 +49,24 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   | teinture bleue | sable | teinture rouge |
   | lingot d'or | fiole | lingot d'or |
   | lingot de fer | redstone | lingot de fer |
-- **Utiliser** : clic droit = change de mode. Une impulsion n'interrompt jamais rien : si elle ne peut rien faire maintenant, son d'échec.
+- **Utiliser** : clic droit = change de mode (son nom s'affiche au-dessus de la barre d'objets). Une impulsion n'interrompt jamais rien : si elle ne peut rien faire maintenant, son d'échec.
 
-  | Moment de la partie | Haut : suivant | Côté : rejouer |
-  |---|---|---|
-  | Lancers d'ordre de jeu | clos : qui n'a pas lancé joue en dernier | tout le monde relance |
-  | Tour pas encore lancé (ou pion absent) | tour passé | le joueur rejoue juste après ce tour (une fois) |
-  | Tour lancé (pion en route, choix en cours) | rien : le tour finit seul | le joueur rejoue juste après ce tour (une fois) |
-  | Cloche de fête qui retient la partie | relâchée | rien |
-  | Manche de chauffe | la manche officielle commence | l'entraînement recommence |
-  | Mini-jeu en cours | terminé avec les places des [podiums](#podiums), gains payés | la manche recommence (podiums vidés, sortie des tuyaux) |
-  | Tirage, compte à rebours, résultats du mini-jeu ; fin de partie | rien | rien |
+  | Moment de la partie | Haut : suivant | Côté : rejouer | Bas : précédent |
+  |---|---|---|---|
+  | Lancers d'ordre de jeu | clos : qui n'a pas lancé joue en dernier | tout le monde relance | retour au dernier tour joué |
+  | Tour pas encore lancé (ou pion absent) | tour passé | le tour est défait et recommence | retour au tour d'avant |
+  | Tour lancé, rien en cours | rien : le tour finit seul | le tour est défait et recommence | retour au tour d'avant |
+  | Pion en route, dé qui roule, choix en cours, boutique ouverte | rien | rien | rien |
+  | Cloche de fête qui retient la partie | relâchée | rien | retour au dernier tour joué |
+  | Manche de chauffe | la manche officielle commence | l'entraînement recommence | rien |
+  | Mini-jeu en cours | terminé avec les places des [podiums](#podiums), gains payés | la manche recommence (podiums vidés, sortie des tuyaux) | rien |
+  | Tirage, compte à rebours, résultats du mini-jeu ; fin de partie | rien | rien | rien |
+- **Revenir en arrière** (rejouer un tour, précédent) : la partie tient un journal de ses 12 dernières étapes (tours et mini-jeux), gardé avec le Contrôleur de Party (il survit à un redémarrage).
+  - Le pion revient où il était, tourné pareil ; ce que le jeu a donné ou pris pendant le tour revient d'où il vient : pièces, étoiles, objets des cases et cartouches (Inventaire, Trichaudron, pot et nid, Mistigri, Frousseux…), achats en boutique et étoile achetée, power-ups utilisés et dés dépensés (repris au Stockage), clés de porte. Les cases reviennent comme avant : porte ouverte, compteur « à tour de rôle », piège posé, base du pot. L'étoile revient sur sa case.
+  - **Précédent** défait le tour en cours et celui d'avant, puis rejoue celui d'avant ; chaque impulsion recule d'un tour de plus. Un mini-jeu passé entre les deux est sauté : ses gains sont repris.
+  - **Rien n'est jamais dupliqué** : les objets sont d'abord repris là où ils sont allés, puis rendus à leur source, autant que repris. Ce qui a été utilisé, jeté, rangé ailleurs ou donné n'est pas rendu ; une source pleine garde le reste chez le joueur ; un joueur qui ne rend pas tout ce qu'il a gagné ne récupère rien de ce qu'il a payé (un objet acheté puis donné : le prix reste payé). Une ligne rouge courte par objet le dit dans le chat.
+  - **Pas défait** : ce que le map maker ou les joueurs font eux-mêmes (redstone, commandes, Tirelire, coffres remplis à la main, hoppers).
+  - Un joueur qui quitte la partie (ou un pion exclu) vide le journal : on ne peut plus revenir avant.
 - **Ce qu'il pilote** :
   - **Lié au Pinceau lieur** à n'importe quel élément d'une partie : une case ou tout bloc du plateau qui tient une cartouche (la partie de ce plateau), le Contrôleur de Party, un Contrôleur de mini-jeu, un podium, un socle de mât ou un tuyau d'une page (le mini-jeu de cette page, joué par une partie ou en test), même très loin ou dans une autre dimension. Pinceau tenu : glisser du Contrôleur de pas à l'élément, ou d'une case / du Contrôleur de Party au Contrôleur de pas ; repasser efface le lien, annuler/rétablir du pinceau compris. Un seul élément à la fois. Pinceau en main, le lien se voit en pointillés jaunes.
   - Sinon, **lié à une page** : Page de mini-jeu en main, un clic sur le Contrôleur de pas le lie à cette page (un second clic le délie) ; il apparaît dans l'onglet « Résultats » de la page, et son étiquette « Lié : … » s'affiche quand on le regarde avec la Clé à molette ou une page en main. Il pilote le mini-jeu de cette page.
