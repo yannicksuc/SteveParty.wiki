@@ -293,11 +293,11 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
   | | Fin de mini-jeu | nombre de gagnants (0 : personne) | oui |
 - **Filtre** : toutes les valeurs, ou seulement `=`, `≥` ou `≤` à un nombre (0 à 15) : elle ne sonne que pour celles-là.
 - **Attente** : la partie s'arrête à ce moment jusqu'à ce que **chaque** antenne en attente qui a sonné reçoive un signal redstone. Casser (ou décharger) une antenne en attente la relâche ; le pulse Suivant d'un [Magnéto de Party](#magnéto-de-party-party-rewinder) passe outre. Pendant l'attente, son récepteur clignote.
-- **Copier** : ses réglages (moment et filtre) se copient d'une antenne à l'autre à la Clé, jamais le mode attente.
-- Elle écoute la partie du Contrôleur de Party le plus proche à moins de **64 blocs** : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
-- Sa tête se tourne vers ce Contrôleur de Party ; sans contrôleur à portée, elle balaie lentement de gauche à droite et son récepteur est éteint. Son récepteur brille de la couleur de la famille de son moment ; quand elle capte son moment, il flashe en blanc, sa parabole pulse et elle émet un petit bip.
+- **Copier** : ses réglages (moment, filtre et lien) se copient d'une antenne à l'autre à la Clé, jamais le mode attente.
+- **Liée au [Pinceau lieur](Plateau-et-cases#lier-les-cases)** à n'importe quel élément d'une partie, comme le [Magnéto de Party](#magnéto-de-party-party-rewinder) : une case ou tout bloc du plateau qui tient une cartouche (la partie de ce plateau), le Contrôleur de Party, un Contrôleur de mini-jeu, un podium, un socle de mât ou un tuyau d'une page, même très loin. Pinceau tenu : glisser du bloc à l'élément (ou l'inverse) ; repasser efface le lien. Pinceau en main, le lien se voit en pointillés jaunes. Elle écoute cette partie. **Pas liée, elle n'entend rien.**
+- Sa tête se tourne vers ce à quoi elle est liée ; pas liée, elle balaie lentement de gauche à droite et son récepteur est éteint. Son récepteur brille de la couleur de la famille de son moment ; quand elle capte son moment, il flashe en blanc, sa parabole pulse et elle émet un petit bip.
 - **Clé à molette en main** : au-dessus de chaque antenne à moins de 16 blocs, une bulle montre son moment (l'objet, bordé de la couleur de la famille), son filtre et un sablier si elle attend.
-- Hors partie, elle réagit aux dés, aux carrefours, aux chemins choisis et aux arrivées de pions proches.
+- Liée à un plateau où aucune partie ne tourne, elle réagit aux dés, aux carrefours, aux chemins choisis et aux arrivées de pions proches.
 
 ### Podiums
 
@@ -354,7 +354,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
 - **La regarder** : un petit panneau doré au-dessus montre sa cible et ce que donne sa cartouche (« +N » en vert) ou ce qu'elle prend (« -N » en rouge), un « / » entre les objets quand un seul passe à la fois (aléatoire ou à tour de rôle).
 - En mode « tous les objets », c'est tout ou rien : de quoi vendre une étoile contre des pièces.
 - Comparateur : **15** si la dernière impulsion a réussi.
-- Elle agit sur la partie du Contrôleur de Party le plus proche à moins de **64 blocs** (le joueur « le plus proche » : à 8 blocs) : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
+- **Liée au [Pinceau lieur](Plateau-et-cases#lier-les-cases)** à n'importe quel élément d'une partie, comme le [Magnéto de Party](#magnéto-de-party-party-rewinder) : une case ou tout bloc du plateau qui tient une cartouche (la partie de ce plateau), le Contrôleur de Party, un Contrôleur de mini-jeu, un podium, un socle de mât ou un tuyau d'une page, même très loin. Pinceau tenu : glisser du bloc à l'élément (ou l'inverse) ; repasser efface le lien. Pinceau en main, le lien se voit en pointillés jaunes. Elle agit sur cette partie ; pas liée, sur celle du Contrôleur de Party le plus proche à moins de **64 blocs** (le joueur « le plus proche » : à 8 blocs).
 
 ## Les étapes
 
