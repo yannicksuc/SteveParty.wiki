@@ -268,36 +268,36 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 - **Pendant une partie**, seuls celui qui l'a posée, les joueurs en créatif et les opérateurs la règlent.
 - **Sortie** : une impulsion de 15 quand elle capte son moment ; son **comparateur** donne une valeur liée au moment (au-delà de 15 : 15) :
 
-  | Famille | Moment | Comparateur | Attente |
-  |---|---|---|---|
-  | Partie (or) | La partie commence | nombre de joueurs | oui |
-  | | Une des 3 dernières manches commence | manches restantes, celle-ci comprise (sonne au début des 3 dernières : 3, 2, 1) | oui |
-  | | La partie se termine | nombre de joueurs | oui |
-  | | Le Magnéto ramène la partie en arrière | tours annulés | non |
-  | Manches et tours (cyan) | Une manche commence | numéro de manche | oui |
-  | | Un tour commence | rang du joueur dans l'ordre | oui |
-  | | Un dé est lancé | valeur du dé | non |
-  | | Un pion arrive à un carrefour | nombre de chemins | non |
-  | | Un pion choisit son chemin au carrefour | 1 nord, 2 est, 3 sud, 4 ouest | non |
-  | | Un pion s'arrête sur une case | rôle de la case, comme l'[Aiguilleur de cases](Plateau-et-cases#aiguilleur-de-cases) | non |
-  | | Un tour se termine | rang du joueur dans l'ordre | oui |
-  | Pièces et étoiles (vert) | Un joueur gagne / perd des pièces | combien | non |
-  | | Un joueur gagne une Party Star | Party Stars du joueur | non |
-  | | La Party Star change de case | numéro de sa case Étoile | non |
-  | | Le leader change | son rang dans l'ordre | non |
-  | Évènements (violet) | Un évènement se déclenche (carte ou case) | canal des antennes | oui |
-  | | Un évènement se termine | canal des antennes | oui |
-  | Mini-jeux (orange) | La roulette tire un mini-jeu | 1 chacun pour soi, sinon le nombre d'équipes | oui |
-  | | La manche de chauffe commence | nombre de joueurs | oui |
-  | | Le vrai mini-jeu commence | nombre de joueurs | oui |
-  | | Le mini-jeu se termine | nombre de gagnants (0 : personne) | oui |
+  | Famille | Moment | Comparateur | Attente | Hors partie |
+  |---|---|---|---|---|
+  | Partie (or) | La partie commence | nombre de joueurs | oui | non |
+  | | Une des 3 dernières manches commence | manches restantes, celle-ci comprise (sonne au début des 3 dernières : 3, 2, 1) | oui | non |
+  | | La partie se termine | nombre de joueurs | oui | non |
+  | | Le Magnéto ramène la partie en arrière | tours annulés | non | non |
+  | Manches et tours (cyan) | Une manche commence | numéro de manche | oui | non |
+  | | Un tour commence | rang du joueur dans l'ordre | oui | non |
+  | | Un dé est lancé | valeur du dé | non | oui |
+  | | Un pion arrive à un carrefour | nombre de chemins | non | oui |
+  | | Un pion choisit son chemin au carrefour | 1 nord, 2 est, 3 sud, 4 ouest | non | oui |
+  | | Un pion s'arrête sur une case | rôle de la case, comme l'[Aiguilleur de cases](Plateau-et-cases#aiguilleur-de-cases) | non | oui |
+  | | Un tour se termine | rang du joueur dans l'ordre | oui | oui |
+  | Pièces et étoiles (vert) | Un joueur gagne / perd des pièces | combien | non | non |
+  | | Un joueur gagne une Party Star | Party Stars du joueur | non | non |
+  | | La Party Star change de case | numéro de sa case Étoile | non | non |
+  | | Le leader change | son rang dans l'ordre | non | non |
+  | Évènements (violet) | Un évènement se déclenche (carte ou case) | canal des antennes | oui | non |
+  | | Un évènement se termine | canal des antennes | oui | non |
+  | Mini-jeux (orange) | La roulette tire un mini-jeu | 1 chacun pour soi, sinon le nombre d'équipes | oui | non |
+  | | La manche de chauffe commence | nombre de joueurs | oui | oui |
+  | | Le vrai mini-jeu commence | nombre de joueurs | oui | oui |
+  | | Le mini-jeu se termine | nombre de gagnants (0 : personne) | oui | oui |
 - **Filtre** : toutes les valeurs, ou seulement `=`, `≥` ou `≤` à un nombre (0 à 15) : elle ne sonne que pour celles-là.
 - **Attente** : la partie s'arrête à ce moment jusqu'à ce que **chaque** antenne en attente qui a sonné reçoive un signal redstone. Casser (ou décharger) une antenne en attente la relâche ; le pulse Suivant d'un [Magnéto de Party](#magnéto-de-party-party-rewinder) passe outre. Pendant l'attente, son récepteur clignote.
 - **Copier** : ses réglages (moment, filtre et lien) se copient d'une antenne à l'autre à la Clé, jamais le mode attente.
 - **Liée au [Pinceau lieur](Plateau-et-cases#lier-les-cases)** à n'importe quel élément d'une partie, comme le [Magnéto de Party](#magnéto-de-party-party-rewinder) : une case ou tout bloc du plateau qui tient une cartouche (la partie de ce plateau), le Contrôleur de Party, un Contrôleur de mini-jeu, un podium, un socle de mât ou un tuyau d'une page, même très loin. Pinceau tenu : glisser du bloc à l'élément (ou l'inverse) ; repasser efface le lien. Pinceau en main, le lien se voit en pointillés jaunes. Elle écoute cette partie. **Pas liée, elle n'entend rien** : son écran (au bout de la ligne « dernier moment entendu », au survol : « Liée à aucune partie : relie-la au Pinceau lieur ») et sa bulle, Clé à molette en main, montrent le Pinceau barré d'une croix rouge.
 - Sa tête se tourne vers ce à quoi elle est liée ; pas liée, elle balaie lentement de gauche à droite et son récepteur est éteint. Son récepteur brille de la couleur de la famille de son moment ; quand elle capte son moment, il flashe en blanc, sa parabole pulse et elle émet un petit bip.
 - **Clé à molette en main** : au-dessus de chaque antenne à moins de 16 blocs, une bulle montre son moment (l'objet, bordé de la couleur de la famille), son filtre et un sablier si elle attend.
-- Liée à un plateau où aucune partie ne tourne, elle réagit aux dés, aux carrefours, aux chemins choisis et aux arrivées de pions proches.
+- **Hors partie**, elle n'entend que les moments marqués « Hors partie », et seulement **par son lien**, jamais à distance : liée à un plateau (une case, le Contrôleur de Party...) dont la partie ne tourne pas, les pions libres qui s'y déplacent (« Un tour se termine » : valeur 1) ; liée à un mini-jeu (son Contrôleur de mini-jeu, un podium, un tuyau...), ses parties jouées hors partie (« Jouer » ou « Tester ») : « La manche de chauffe commence » quand elle est lancée, « Le vrai mini-jeu commence » quand les joueurs sortent des tuyaux, « Le mini-jeu se termine » aux résultats. Pas liée, rien. Hors partie, elle n'attend jamais : il n'y a pas de partie à arrêter.
 
 ### Podiums
 
