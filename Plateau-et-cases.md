@@ -482,7 +482,7 @@ La **Bulle d'apparition** (Spawn Bubble) dit où apparaît la créature d'une ca
 
 Pinceau en main, son **HUD** se place juste au-dessus de la barre d'objets, à la place du nom de l'objet (caché pendant ce temps) ; le Marteau à pochoirs utilise la même disposition. Il ne montre que ce que fera le prochain trait :
 
-- **Mode remplacement** (une sorte de cartouche choisie dans « Mode de liaison ») : une pastille **orange** « [cartouche de la tuile visée, ou une Tuile] → [nouvelle cartouche] » (avec le nombre qu'il en reste, en survie), rien d'autre. Visée sur une tuile dont la cartouche a un **rôle** (Trichaudron, Boutique, Mistigri… : tout sauf la Cartouche simple), la pastille passe au **rouge** : ce rôle serait perdu. La case d'où part le trait n'est remplacée qu'une fois le trait parti vers d'autres cases (ou touchée seule) : lier sa **Bulle d'apparition** ou un **coffre** ne la remplace jamais. Une cartouche remplacée revient dans l'inventaire (au sol s'il est plein).
+- **Mode remplacement** (une sorte de cartouche choisie dans « Mode de liaison ») : une pastille **orange** « [cartouche de la tuile visée, ou une Tuile] → [nouvelle cartouche] » (avec le nombre qu'il en reste, en survie), rien d'autre. Visée sur une tuile dont la cartouche a un **rôle** (Trichaudron, Boutique, Mistigri… : tout sauf la Cartouche simple), la pastille passe au **rouge** : ce rôle serait perdu. Seule la case **d'où part** un nouveau chemin est remplacée (vide, elle la reçoit), et seulement **une fois le lien fait** : la case qu'il atteint garde la sienne (vide, elle le reste) ; toucher une case sans rien lier, effacer un lien, lier sa **Bulle d'apparition** ou un **coffre** ne remplace rien. Une cartouche remplacée revient dans l'inventaire (au sol s'il est plein) ; annuler défait le lien et le remplacement ensemble, la cartouche reprise et rendue de nouveau.
 - **Garder leur cartouche** : rien, sauf visée sur une tuile vide : la **cartouche** qu'elle recevra et combien il en reste.
 - Plus aucune cartouche à mettre (survie) : case rouge grisée et « Aucune Cartouche de réserve pour cette tuile ».
 - Une plaque verte avec le **niveau** seulement quand un niveau de **Liaison par courant** est choisi.
@@ -496,7 +496,7 @@ Pinceau en main, son **HUD** se place juste au-dessus de la barre d'objets, à l
 |---|---|
 | Liaison par défaut | lie la cartouche active de chaque tuile |
 | Liaison par courant | ouvre les niveaux 0 à 15 : lie la cartouche d'un emplacement précis des **Tuiles avancées** et checkpoints (une tuile simple ignore le niveau) |
-| Mode de liaison | « Garder leur cartouche » : les tuiles gardent la leur, une tuile vide reçoit une Cartouche de l'inventaire. Ou une **sorte de cartouche** (avec son nombre) : chaque tuile peinte reçoit celle-ci à la place de la sienne, rendue, liens gardés |
+| Mode de liaison | « Garder leur cartouche » : les tuiles gardent la leur, une tuile vide reçoit une Cartouche de l'inventaire. Ou une **sorte de cartouche** (avec son nombre) : la tuile d'où part un nouveau lien reçoit celle-ci à la place de la sienne, rendue, liens gardés ; la tuile atteinte garde la sienne |
 | Annuler / Rétablir | le dernier lien ; l'ancre suit. Aussi `/steveparty board undo` et `redo` |
 
 ### Vue du plateau et diagnostic
