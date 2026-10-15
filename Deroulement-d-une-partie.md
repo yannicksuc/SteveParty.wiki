@@ -270,27 +270,27 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 
   | Famille | Moment | Comparateur | Attente |
   |---|---|---|---|
-  | Partie (or) | Début de partie | nombre de joueurs | oui |
-  | | Dernières manches | manches restantes, celle-ci comprise (sonne au début des 3 dernières : 3, 2, 1) | oui |
-  | | Fin de partie | nombre de joueurs | oui |
-  | | Retour du Magnéto | tours annulés | non |
-  | Manches et tours (cyan) | Début de manche | numéro de manche | oui |
-  | | Début de tour | rang du joueur dans l'ordre | oui |
-  | | Dé lancé | valeur du dé | non |
-  | | Carrefour | nombre de chemins | non |
-  | | Chemin choisi | 1 nord, 2 est, 3 sud, 4 ouest | non |
-  | | Pion sur une case | rôle de la case, comme l'[Aiguilleur de cases](Plateau-et-cases#aiguilleur-de-cases) | non |
-  | | Fin de tour | rang du joueur dans l'ordre | oui |
-  | Pièces et étoiles (vert) | Pièces gagnées / perdues | combien | non |
-  | | Party Star gagnée | Party Stars du joueur | non |
-  | | La Party Star bouge | numéro de sa case Étoile | non |
-  | | Nouveau leader | son rang dans l'ordre | non |
-  | Évènements (violet) | Évènement (carte ou case) | canal des antennes | oui |
-  | | Fin d'évènement | canal des antennes | oui |
-  | Mini-jeux (orange) | Mini-jeu tiré | 1 chacun pour soi, sinon le nombre d'équipes | oui |
-  | | Manche de chauffe | nombre de joueurs | oui |
-  | | Départ du mini-jeu | nombre de joueurs | oui |
-  | | Fin de mini-jeu | nombre de gagnants (0 : personne) | oui |
+  | Partie (or) | La partie commence | nombre de joueurs | oui |
+  | | Une des 3 dernières manches commence | manches restantes, celle-ci comprise (sonne au début des 3 dernières : 3, 2, 1) | oui |
+  | | La partie se termine | nombre de joueurs | oui |
+  | | Le Magnéto ramène la partie en arrière | tours annulés | non |
+  | Manches et tours (cyan) | Une manche commence | numéro de manche | oui |
+  | | Un tour commence | rang du joueur dans l'ordre | oui |
+  | | Un dé est lancé | valeur du dé | non |
+  | | Un pion arrive à un carrefour | nombre de chemins | non |
+  | | Un pion choisit son chemin au carrefour | 1 nord, 2 est, 3 sud, 4 ouest | non |
+  | | Un pion s'arrête sur une case | rôle de la case, comme l'[Aiguilleur de cases](Plateau-et-cases#aiguilleur-de-cases) | non |
+  | | Un tour se termine | rang du joueur dans l'ordre | oui |
+  | Pièces et étoiles (vert) | Un joueur gagne / perd des pièces | combien | non |
+  | | Un joueur gagne une Party Star | Party Stars du joueur | non |
+  | | La Party Star change de case | numéro de sa case Étoile | non |
+  | | Le leader change | son rang dans l'ordre | non |
+  | Évènements (violet) | Un évènement se déclenche (carte ou case) | canal des antennes | oui |
+  | | Un évènement se termine | canal des antennes | oui |
+  | Mini-jeux (orange) | La roulette tire un mini-jeu | 1 chacun pour soi, sinon le nombre d'équipes | oui |
+  | | La manche de chauffe commence | nombre de joueurs | oui |
+  | | Le vrai mini-jeu commence | nombre de joueurs | oui |
+  | | Le mini-jeu se termine | nombre de gagnants (0 : personne) | oui |
 - **Filtre** : toutes les valeurs, ou seulement `=`, `≥` ou `≤` à un nombre (0 à 15) : elle ne sonne que pour celles-là.
 - **Attente** : la partie s'arrête à ce moment jusqu'à ce que **chaque** antenne en attente qui a sonné reçoive un signal redstone. Casser (ou décharger) une antenne en attente la relâche ; le pulse Suivant d'un [Magnéto de Party](#magnéto-de-party-party-rewinder) passe outre. Pendant l'attente, son récepteur clignote.
 - **Copier** : ses réglages (moment, filtre et lien) se copient d'une antenne à l'autre à la Clé, jamais le mode attente.
