@@ -62,7 +62,7 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   | Tour pas encore lancé (ou pion absent) | retour au tour d'avant | le tour est défait et recommence | tour passé |
   | Tour lancé, rien en cours | retour au tour d'avant | le tour est défait et recommence | rien : le tour finit seul |
   | Pion en route, dé qui roule, choix en cours, boutique ouverte | rien | rien | rien |
-  | Antenne de Party qui retient la Party | retour au dernier tour joué | rien | relâchée |
+  | Antenne de Party qui retient la partie | retour au dernier tour joué | rien | relâchée |
   | Manche de chauffe | rien | l'entraînement recommence | la manche officielle commence |
   | Mini-jeu en cours | rien | la manche recommence (podiums vidés, sortie des tuyaux) | terminé avec les places des [podiums](#podiums), gains payés |
   | Tirage, compte à rebours, résultats du mini-jeu ; fin de partie | rien | rien | rien |
@@ -267,7 +267,7 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 
   | Moment | Comparateur |
   |---|---|
-  | Début de Party | nombre de pions |
+  | Début de partie | nombre de pions |
   | Début de manche | numéro de manche |
   | Début de tour | rang du pion |
   | Dé lancé | valeur du dé |
@@ -275,12 +275,12 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
   | Mini-jeu tiré | 1 chacun pour soi, sinon le nombre d'équipes |
   | Fin de mini-jeu | nombre de gagnants |
   | Carte ou case Évènement | canal de la carte ou de la cartouche |
-  | Fin de Party | nombre de pions |
-- **Mode attente** (avec la [Clé à molette](Plateau-et-cases#clé-à-molette)) : la Party se fige à ce moment jusqu'à ce que l'antenne reçoive un signal redstone.
-- Elle écoute la Party du Contrôleur de Party le plus proche à moins de **64 blocs** : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
+  | Fin de partie | nombre de pions |
+- **Mode attente** (avec la [Clé à molette](Plateau-et-cases#clé-à-molette)) : la partie se fige à ce moment jusqu'à ce que l'antenne reçoive un signal redstone.
+- Elle écoute la partie du Contrôleur de Party le plus proche à moins de **64 blocs** : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
 - Sa tête se tourne vers ce Contrôleur de Party ; sans contrôleur à portée, elle balaie lentement de gauche à droite.
 - Quand elle capte son moment : son récepteur s'allume en rouge, sa parabole pulse et elle émet un petit bip.
-- Hors Party, elle réagit aux dés et aux arrivées de pions proches.
+- Hors partie, elle réagit aux dés et aux arrivées de pions proches.
 
 ### Podiums
 
