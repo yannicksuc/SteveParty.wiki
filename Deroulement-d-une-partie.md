@@ -263,24 +263,41 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
   | torche de redstone | [parachute](Bulleur#parachute) | |
   | | paratonnerre | |
   | lingot de fer | redstone | lingot de fer |
-- **Utiliser** : clic droit = choisir le moment où elle envoie une impulsion. Son comparateur donne une valeur liée au moment :
+- **Régler** : clic droit avec la [Clé à molette](Plateau-et-cases#clé-à-molette). L'écran montre tous les moments d'un coup, une rangée par famille (sa couleur à gauche et dans ses boutons, l'objet du moment dans chaque bouton) ; un clic choisit. Dessous : le dernier moment entendu (sa valeur, il y a combien de temps ; barrée si le filtre l'a écartée), puis impulsion ou attente, le filtre et ▶ (une impulsion de test, jamais pendant une partie). Chaque bouton a son infobulle.
+- **Main vide** : rien ne change (lire une antenne ne la dérègle pas) ; elle dit qu'elle se règle à la Clé et clignote.
+- **Pendant une partie**, seuls celui qui l'a posée, les joueurs en créatif et les opérateurs la règlent.
+- **Sortie** : une impulsion de 15 quand elle capte son moment ; son **comparateur** donne une valeur liée au moment (au-delà de 15 : 15) :
 
-  | Moment | Comparateur |
-  |---|---|
-  | Début de partie | nombre de pions |
-  | Début de manche | numéro de manche |
-  | Début de tour | rang du pion |
-  | Dé lancé | valeur du dé |
-  | Fin de tour | rang du pion |
-  | Mini-jeu tiré | 1 chacun pour soi, sinon le nombre d'équipes |
-  | Fin de mini-jeu | nombre de gagnants |
-  | Carte ou case Évènement | canal de la carte ou de la cartouche |
-  | Fin de partie | nombre de pions |
-- **Mode attente** (avec la [Clé à molette](Plateau-et-cases#clé-à-molette)) : la partie se fige à ce moment jusqu'à ce que l'antenne reçoive un signal redstone.
+  | Famille | Moment | Comparateur | Attente |
+  |---|---|---|---|
+  | Partie (or) | Début de partie | nombre de joueurs | oui |
+  | | Dernières manches | manches restantes, celle-ci comprise (sonne au début des 3 dernières : 3, 2, 1) | oui |
+  | | Fin de partie | nombre de joueurs | oui |
+  | | Retour du Magnéto | tours annulés | non |
+  | Manches et tours (cyan) | Début de manche | numéro de manche | oui |
+  | | Début de tour | rang du joueur dans l'ordre | oui |
+  | | Dé lancé | valeur du dé | non |
+  | | Carrefour | nombre de chemins | non |
+  | | Chemin choisi | 1 nord, 2 est, 3 sud, 4 ouest | non |
+  | | Pion sur une case | rôle de la case, comme l'[Aiguilleur de cases](Plateau-et-cases#aiguilleur-de-cases) | non |
+  | | Fin de tour | rang du joueur dans l'ordre | oui |
+  | Pièces et étoiles (vert) | Pièces gagnées / perdues | combien | non |
+  | | Party Star gagnée | Party Stars du joueur | non |
+  | | La Party Star bouge | numéro de sa case Étoile | non |
+  | | Nouveau leader | son rang dans l'ordre | non |
+  | Évènements (violet) | Évènement (carte ou case) | canal des antennes | oui |
+  | | Fin d'évènement | canal des antennes | oui |
+  | Mini-jeux (orange) | Mini-jeu tiré | 1 chacun pour soi, sinon le nombre d'équipes | oui |
+  | | Manche de chauffe | nombre de joueurs | oui |
+  | | Départ du mini-jeu | nombre de joueurs | oui |
+  | | Fin de mini-jeu | nombre de gagnants (0 : personne) | oui |
+- **Filtre** : toutes les valeurs, ou seulement `=`, `≥` ou `≤` à un nombre (0 à 15) : elle ne sonne que pour celles-là.
+- **Attente** : la partie s'arrête à ce moment jusqu'à ce que **chaque** antenne en attente qui a sonné reçoive un signal redstone. Casser (ou décharger) une antenne en attente la relâche ; le pulse Suivant d'un [Magnéto de Party](#magnéto-de-party-party-rewinder) passe outre. Pendant l'attente, son récepteur clignote.
+- **Copier** : ses réglages (moment et filtre) se copient d'une antenne à l'autre à la Clé, jamais le mode attente.
 - Elle écoute la partie du Contrôleur de Party le plus proche à moins de **64 blocs** : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
-- Sa tête se tourne vers ce Contrôleur de Party ; sans contrôleur à portée, elle balaie lentement de gauche à droite.
-- Quand elle capte son moment : son récepteur s'allume en rouge, sa parabole pulse et elle émet un petit bip.
-- Hors partie, elle réagit aux dés et aux arrivées de pions proches.
+- Sa tête se tourne vers ce Contrôleur de Party ; sans contrôleur à portée, elle balaie lentement de gauche à droite et son récepteur est éteint. Son récepteur brille de la couleur de la famille de son moment ; quand elle capte son moment, il flashe en blanc, sa parabole pulse et elle émet un petit bip.
+- **Clé à molette en main** : au-dessus de chaque antenne à moins de 16 blocs, une bulle montre son moment (l'objet, bordé de la couleur de la famille), son filtre et un sablier si elle attend.
+- Hors partie, elle réagit aux dés, aux carrefours, aux chemins choisis et aux arrivées de pions proches.
 
 ### Podiums
 
