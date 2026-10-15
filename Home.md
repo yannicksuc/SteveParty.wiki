@@ -68,6 +68,6 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | [Blocs de construction](Blocs-de-construction) | Terre cuite et béton polis, briques biseautées, carrelages en damier, escaliers, dalles, murets. |
 | [Objets divers](Objets-divers) | Looting Box, bloc de villageois, chaussures de triple saut, ventouse, enchantement Maître du jeu… |
 
-**Blocs de partie et explosions** : les blocs qui composent une partie (cases du plateau, contrôleurs, podiums, socles et mâts d'arrivée, tuyaux de mini-jeu, cloche, forge à dés, télescope, étal, caisse…) ne sont pas détruits par les explosions, le Wither ni le dragon, mais se minent normalement.
+**Blocs de partie et explosions** : les blocs qui composent une partie (cases du plateau, contrôleurs, podiums, socles et mâts d'arrivée, tuyaux de mini-jeu, antenne, forge à dés, télescope, étal, caisse…) ne sont pas détruits par les explosions, le Wither ni le dragon, mais se minent normalement.
 
 **Pour les développeurs** : [[Développement|Developpement]] (compiler, tests, serveur de dev).

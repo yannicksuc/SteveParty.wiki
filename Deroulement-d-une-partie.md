@@ -36,7 +36,7 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
     - Seul un joueur qui peut construire à cet endroit modifie les réglages ; pendant une partie, seuls un opérateur ou un [Maître du jeu](Pions). Arrêter la partie : ceux-là et celui qui l'a lancée depuis le tableau de bord (lancée à la redstone : n'importe quel joueur de la partie) ; pour les autres, le bouton est grisé et son infobulle dit qui peut. Tout le monde peut « Suivre » la partie pour afficher son [interface](#interface-de-partie).
   - Clic droit avec un Catalogue de mini-jeux : l'insère (l'ancien vous revient).
   - Accroupi + clic droit main vide : reprend le catalogue (refusé tant que le contrôleur est alimenté).
-- **Redstone** : un front montant **démarre** la partie aussi (si aucune n'est en cours). Un comparateur lit la **phase** : 0 repos, 1 préparation, 2 tour, 3 mini-jeu, 4 attente d'une cloche, 5 fin.
+- **Redstone** : un front montant **démarre** la partie aussi (si aucune n'est en cours). Un comparateur lit la **phase** : 0 repos, 1 préparation, 2 tour, 3 mini-jeu, 4 attente d'une antenne, 5 fin.
 - **Astuces** : touche **M** (« Configurer l'interface de Party ») pour disposer l'interface. Le contrôleur ne prend que les cases de départ liées à lui au [Pinceau lieur](Plateau-et-cases#lier-les-cases) (du contrôleur vers chaque départ, un par joueur), dans les chunks chargés : sans départ lié, pas de partie. La Clé à molette sur le contrôleur ouvre aussi cet écran.
 - Tant que sa partie est sur une étape de mini-jeu, le Contrôleur de Party garde son propre chunk chargé : le mini-jeu peut se terminer, payer les gains et ramener les joueurs même si tout le monde est loin ou dans une autre dimension. L'endroit du mini-jeu, lui, n'est pas gardé chargé.
 
@@ -62,7 +62,7 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   | Tour pas encore lancé (ou pion absent) | retour au tour d'avant | le tour est défait et recommence | tour passé |
   | Tour lancé, rien en cours | retour au tour d'avant | le tour est défait et recommence | rien : le tour finit seul |
   | Pion en route, dé qui roule, choix en cours, boutique ouverte | rien | rien | rien |
-  | Cloche de Party qui retient la partie | retour au dernier tour joué | rien | relâchée |
+  | Antenne de Party qui retient la Party | retour au dernier tour joué | rien | relâchée |
   | Manche de chauffe | rien | l'entraînement recommence | la manche officielle commence |
   | Mini-jeu en cours | rien | la manche recommence (podiums vidés, sortie des tuyaux) | terminé avec les places des [podiums](#podiums), gains payés |
   | Tirage, compte à rebours, résultats du mini-jeu ; fin de partie | rien | rien | rien |
@@ -76,7 +76,7 @@ Un Contrôleur de Party lance la partie, enchaîne les manches et les mini-jeux 
   - **Lié au Pinceau lieur** à n'importe quel élément d'une partie : une case ou tout bloc du plateau qui tient une cartouche (la partie de ce plateau), le Contrôleur de Party, un Contrôleur de mini-jeu, un podium, un socle de mât ou un tuyau d'une page (le mini-jeu de cette page, joué par une partie ou en test), même très loin ou dans une autre dimension. Pinceau tenu : glisser du Magnéto à l'élément, ou d'une case / du Contrôleur de Party au Magnéto ; repasser efface le lien, annuler/rétablir du pinceau compris. Un seul élément à la fois. Pinceau en main, le lien se voit en pointillés jaunes.
   - Sinon, **lié à une page** : Page de mini-jeu en main, un clic sur le Magnéto le lie à cette page (un second clic le délie) ; il apparaît dans l'onglet « Résultats » de la page, et son étiquette « Lié : … » s'affiche quand on le regarde avec la Clé à molette ou une page en main. Il pilote le mini-jeu de cette page.
   - Sinon, la partie en cours la plus proche à moins de **64 blocs**.
-- **Comparateur** : lit la phase de la partie pilotée, comme sur le Contrôleur de Party (0 aucune, 1 préparation, 2 tour, 3 mini-jeu, 4 cloche, 5 fin).
+- **Comparateur** : lit la phase de la partie pilotée, comme sur le Contrôleur de Party (0 aucune, 1 préparation, 2 tour, 3 mini-jeu, 4 antenne, 5 fin).
 
 ## Catalogue et pages de mini-jeux
 
@@ -245,7 +245,7 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 |---|---|---|
 | Tour de jeu | bleu | chaque pion joue une fois |
 | Mini-jeu | vert clair | un mini-jeu du catalogue |
-| Évènement | orange | un **temps mort** : fait sonner les Cloches « Évènement » (canal = taille de la pile) ; clic droit sur l'embouchure de [[tuyaux|Tuyaux]] avec la carte pour les lier (8 au plus, re-clic : délié) : les joueurs en sortent ; clic droit en l'air : son **sablier** (aucun, 0:30, 1:00, 2:00, 5:00). Fin au sablier, par une cloche en attente ou un Magnéto de Party, puis chacun revient (voir [Case Évènement](Plateau-et-cases#case-évènement)). Shift sur la carte l'explique |
+| Évènement | orange | un **temps mort** : fait capter les Antennes « Évènement » (canal = taille de la pile) ; clic droit sur l'embouchure de [[tuyaux|Tuyaux]] avec la carte pour les lier (8 au plus, re-clic : délié) : les joueurs en sortent ; clic droit en l'air : son **sablier** (aucun, 0:30, 1:00, 2:00, 5:00). Fin au sablier, par une antenne en attente ou un Magnéto de Party, puis chacun revient (voir [Case Évènement](Plateau-et-cases#case-évènement)). Shift sur la carte l'explique |
 | Répéter | violet | rejoue, autant de fois qu'il y a de cartes dans sa pile, les cartes placées entre la carte Début de séquence la plus proche à sa gauche et elle-même ; sans Début de séquence, elle reprend depuis la carte Répéter précédente ou le début du programme |
 | Début de séquence | rose | la carte Répéter suivante reprend d'ici ; sans Répéter après elle, elle ne change rien |
 | Fin | jaune | ne joue aucune étape (la fin vient toujours en dernier) ; clic droit sur l'embouchure d'un [[tuyau|Tuyaux]] avec la carte pour la lier (re-clic : déliée) : à la fin de la partie, les joueurs **sortent de ce tuyau** |
@@ -254,20 +254,20 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 - On peut enchaîner plusieurs boucles indépendantes, par exemple : Début de séquence, Tour de jeu, Répéter ×3, Début de séquence, Mini-jeu, Répéter ×2.
 - Sans carte, la partie enchaîne le nombre de manches réglé, chacun suivi d'un mini-jeu.
 
-### Cloche de Party
+### Antenne de Party
 
-- **Obtenir** : 1 cloche.
+- **Obtenir** : 1 antenne. Le parachute fait la parabole, la torche le récepteur, le paratonnerre le mât, sur la plaque redstone.
 
   | | | |
   |---|---|---|
-  | | lingot d'or | |
-  | lingot d'or | redstone | lingot d'or |
-  | lingot de fer | plaque de pression en pierre | lingot de fer |
+  | torche de redstone | [parachute](Bulleur#parachute) | |
+  | | paratonnerre | |
+  | lingot de fer | redstone | lingot de fer |
 - **Utiliser** : clic droit = choisir le moment où elle envoie une impulsion. Son comparateur donne une valeur liée au moment :
 
   | Moment | Comparateur |
   |---|---|
-  | Début de partie | nombre de pions |
+  | Début de Party | nombre de pions |
   | Début de manche | numéro de manche |
   | Début de tour | rang du pion |
   | Dé lancé | valeur du dé |
@@ -275,10 +275,12 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
   | Mini-jeu tiré | 1 chacun pour soi, sinon le nombre d'équipes |
   | Fin de mini-jeu | nombre de gagnants |
   | Carte ou case Évènement | canal de la carte ou de la cartouche |
-  | Fin de partie | nombre de pions |
-- **Mode attente** (avec la [Clé à molette](Plateau-et-cases#clé-à-molette)) : la partie se fige à ce moment jusqu'à ce que la cloche reçoive un signal redstone.
-- Elle écoute la partie du Contrôleur de Party le plus proche à moins de **64 blocs** : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
-- Hors partie, elle réagit aux dés et aux arrivées de pions proches.
+  | Fin de Party | nombre de pions |
+- **Mode attente** (avec la [Clé à molette](Plateau-et-cases#clé-à-molette)) : la Party se fige à ce moment jusqu'à ce que l'antenne reçoive un signal redstone.
+- Elle écoute la Party du Contrôleur de Party le plus proche à moins de **64 blocs** : à poser près du plateau, pas dans une arène de mini-jeu lointaine.
+- Sa tête se tourne vers ce Contrôleur de Party ; sans contrôleur à portée, elle balaie lentement de gauche à droite.
+- Quand elle capte son moment : son récepteur s'allume en rouge, sa parabole pulse et elle émet un petit bip.
+- Hors Party, elle réagit aux dés et aux arrivées de pions proches.
 
 ### Podiums
 
@@ -327,7 +329,7 @@ La Tirelire est un cochon en céramique aux proportions du cochon de Minecraft, 
   | lingot de fer | redstone | lingot de fer |
 - **Utiliser** : à chaque impulsion redstone, applique sa [Cartouche Bonus / Malus](Plateau-et-cases#cartouche-bonus--malus) : donne les objets des coffres liés, prend au joueur les objets marqués négatifs. Sans coffre lié, elle puise dans le stockage de la partie, comme une case.
 - **Menu** (clic droit main vide, ou à la Clé à molette) : l'emplacement de la cartouche (vide, il montre en transparence la Cartouche Bonus / Malus attendue) et un bouton par cible (le nom au survol) ; à droite, le [menu de la cartouche](Plateau-et-cases#cartouches) insérée, pour régler sur place ce qui est donné ou pris :
-  - dé : le **joueur du tour**. Entre deux tours, celui qui vient de jouer : une cloche « fin de tour » branchée à la tirelire paie le joueur dont le tour se termine, une cloche « début de tour » celui qui commence ; pendant un mini-jeu ou un évènement, le dernier à avoir joué. Hors partie : le joueur le plus proche ;
+  - dé : le **joueur du tour**. Entre deux tours, celui qui vient de jouer : une antenne « fin de tour » branchée à la tirelire paie le joueur dont le tour se termine, une antenne « début de tour » celui qui commence ; pendant un mini-jeu ou un évènement, le dernier à avoir joué. Hors partie : le joueur le plus proche ;
   - podium d'or : les **gagnants du dernier mini-jeu** de la partie (personne avant le premier mini-jeu) ;
   - Contrôleur de Party : **tous les joueurs de la partie** (hors partie : tous les joueurs à 8 blocs) ;
   - boussole : le **joueur le plus proche** (à 8 blocs, spectateurs exclus).
