@@ -35,7 +35,7 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
   - Le personnage se retourne **tête en bas**, bras levé, et la caméra à la 1re personne se retourne aussi, tant qu'il est au sommet (bloc sous les pieds ou celui d'en dessous). Pas pendant l'escalade.
   - Son d'arrivée, et **+1** au score `steveparty:landed_on_pole` (tous les mâts confondus).
 - Rester debout ou sautiller sur place ne compte pas : il faut quitter le mât plus de **2 s** (40 ticks) pour qu'une nouvelle arrivée compte.
-- Arrivée non comptée : un message dans la barre d'action dit pourquoi (socle en pause, objectif inconnu, aucune partie en cours, joueur non suivi).
+- Arrivée non comptée : un message dans la barre d'action dit pourquoi (socle en pause, objectif inconnu, socle lié à aucun mini-jeu, mini-jeu lié pas en cours, joueur non suivi).
 
 <p>
 <img src="media/mat-message-pause.jpg" width="440" alt="Vue renversée et message « Socle en pause : arrivée non comptée »">
@@ -56,12 +56,12 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 
 | Joueurs suivis | Qui compte |
 |---|---|
-| **Les joueurs de la partie** | Socle **lié à une Page de mini-jeu** (cliqué avec la page, ou touché par un podium lié) : les joueurs du mini-jeu de cette page, où que soit la partie qui le joue, même dans une autre dimension ; si aucune partie ne joue ce mini-jeu, personne ne compte. **Sans page liée** : les participants de la partie du **[Contrôleur de Party](Deroulement-d-une-partie)** le plus proche (**100 blocs** max) ; rien ne compte tant qu'elle n'est pas lancée. |
+| **Les joueurs de la partie** | Socle **lié à une Page de mini-jeu** (cliqué avec la page, ou touché par un podium lié) : les joueurs du mini-jeu de cette page, où que soit la partie qui le joue, même dans une autre dimension ; si aucune partie ne joue ce mini-jeu, personne ne compte. **Sans page liée** : personne ne compte ; l'écran le montre (page barrée de rouge, « Lié à aucun mini-jeu : relie-le au Pinceau lieur », « personne ne compte ») et le rappelle dans la barre d'action quand on choisit ce mode. On lie le socle page en main ou au [Pinceau lieur](Deroulement-d-une-partie) depuis le Contrôleur de mini-jeu. |
 | **Tous les joueurs** | Tout le monde. |
 | **Joueurs à proximité** | À moins de N blocs du socle au moment où ils marquent (**1 à 256**, défaut **16**). |
 | **Avancé : un sélecteur** | Sélecteur ou nom de joueur, comme dans les commandes (`@a[team=red]`, `@p`, `Steve`). Vérifié pendant la frappe ; `@s` refusé. |
 
-- **Lien avec la partie** : un socle posé à moins de 100 blocs d'un Contrôleur de Party suit d'office « les joueurs de la partie », sinon « tous les joueurs ». En mode partie, les points reviennent à **0 quand la partie démarre**.
+- **Lien avec le mini-jeu** : un socle posé contre un podium lié à une Page de mini-jeu suit d'office « les joueurs de la partie », sinon « tous les joueurs ». Les points d'un socle lié reviennent à **0 quand son mini-jeu démarre**.
 - Chaque point gagné fait apparaître un **+N** rouge au-dessus du socle.
 - Commandes : les points sont copiés dans l'objectif `steveparty_X_Y_Z` (coordonnées du socle ; nom de la dimension ajouté hors Overworld). `/scoreboard players set` dessus change les points. Casser le socle supprime ses objectifs.
 - Bas de l'écran : total actuel et état (**● compte** / **⏸ en pause**). Entrée valide, Échap annule.
