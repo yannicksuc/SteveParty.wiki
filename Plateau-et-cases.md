@@ -9,9 +9,9 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 | Tuile (Tile), bord gris | case à un seul rôle, compte comme un pas | 1 cartouche |
 | Tuile avancée (Advanced Tile), bord doré | case dont la redstone choisit le rôle, compte comme un pas | 16 cartouches |
 | Checkpoint | point de passage, **ne compte pas** comme un pas | 16 cartouches |
-| Aiguilleur de cases | pilote la redstone d'autres cases | 1 cartouche |
+| Aiguilleur de cases | pilote la redstone d'autres cases | — (ses cases au Pinceau lieur) |
 | Pinceau lieur (Tile Linker Brush) | lie les cases en peignant le chemin, montre le plateau | — |
-| Clé à molette (Wrench) | ouvre les cases, les aiguilleurs et l'écran du Contrôleur de Party | — |
+| Clé à molette (Wrench) | ouvre les cases et l'écran du Contrôleur de Party | — |
 
 ## Cases
 
@@ -400,7 +400,7 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
   | lingot d'or | tuile | lingot d'or |
   | lingot de fer | redstone | lingot de fer |
 - **Aspect** : une petite case sur la plaque redstone, avec un levier d'aiguillage. Le levier montre la puissance reçue : penché d'un côté à 0, de l'autre à 15. La torche s'allume dès qu'il est alimenté.
-- **Utiliser** : mettre une cartouche dont les destinations sont les cases à piloter (clic droit avec une cartouche, ou avec la Clé à molette, pour ouvrir).
+- **Utiliser** : le lier à ses cases au **Pinceau lieur**, de l'aiguilleur vers chaque case (repeindre : délie). Pas de cartouche, pas d'écran : clic droit (main vide ou Clé à molette) le rappelle. Un aiguilleur posé avant, avec une cartouche, garde ses cases et rend la cartouche (posée sur lui).
 - **Redstone (entrée)** : la puissance reçue par l'aiguilleur remplace celle des cases listées : elle choisit leur cartouche active. Retirer l'aiguilleur : les cases reprennent leur propre redstone.
 - **Redstone (sortie)** : un comparateur sur l'aiguilleur **capte les évènements** de ses cases, en partie ou hors partie. Un pion qui s'arrête sur une case liée : impulsion de **10 ticks** au niveau de son rôle ; un pion qui passe dessus : niveau **1** pendant **4 ticks**.
 
@@ -422,7 +422,7 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
 
   Tous les niveaux sont pris : les nouvelles cases réutilisent ceux qui leur ressemblent. Barrage : **15** quand un pion le franchit, rien quand il est arrêté. Portail à clé : **15** portail ouvert, **10** portail fermé. Cagnotte : **14** (Bonus).
 
-  L'info-bulle et l'écran de l'aiguilleur rappellent ce tableau. La sortie du comparateur n'alimente pas l'aiguilleur : menez-la ailleurs.
+  L'info-bulle de l'aiguilleur rappelle ce tableau. La sortie du comparateur n'alimente pas l'aiguilleur : menez-la ailleurs.
 - **Astuces** : un seul levier change tout un plateau à distance ; un comparateur + des lampes ou un piston réagissent à ce qui se passe sur le plateau.
 
 ## Bulle d'apparition
@@ -533,10 +533,10 @@ Sans casque, on ne voit jamais toutes les cases à la fois. Les mâchoires et l'
   | redstone | lingot de fer |
   | redstone | redstone |
   | redstone | |
-- **Clic droit sur une case ou un aiguilleur** : ouvre ses cartouches, sans s'accroupir.
+- **Clic droit sur une case** : ouvre ses cartouches, sans s'accroupir.
 - **Une autre cartouche en main secondaire**, clic droit sur une case : échange sa cartouche, liens gardés.
 - Clic sur le Contrôleur de Party : ouvre son écran. Règle aussi podiums et [[mâts d'arrivée|Mat-d-arrivee]].
-- Main vide sur un bloc qui ne s'édite qu'à la Clé à molette (case, aiguilleur, Bulle d'apparition, socle de mât) : « S'édite avec la Clé à molette » dans la barre d'action.
+- Main vide sur un bloc qui ne s'édite qu'à la Clé à molette (case, Bulle d'apparition, socle de mât) : « S'édite avec la Clé à molette » dans la barre d'action.
 - Casse en un coup tout bloc en [[plastique|Plastique]].
 - Les liens ne se font pas à la Clé à molette : ils se peignent au [Pinceau lieur](#pinceau-lieur).
 
@@ -552,7 +552,7 @@ Accroupi, la Clé à molette copie les réglages d'un bloc et les colle sur les 
 
 | Bloc | Ce qui est copié |
 |---|---|
-| case, Checkpoint, aiguilleur, Interrupteur à saut, Tirelire, Looting Box | les réglages de leurs cartouches (menu de la cartouche), collés sur une cartouche **du même type** déjà là ; sur le même bloc, aussi le mode et la durée de l'Interrupteur, la cible de la Tirelire |
+| case, Checkpoint, Interrupteur à saut, Tirelire, Looting Box | les réglages de leurs cartouches (menu de la cartouche), collés sur une cartouche **du même type** déjà là ; sur le même bloc, aussi le mode et la durée de l'Interrupteur, la cible de la Tirelire |
 | podium | son mode (un mode d'impulsion ne va que sur un podium redstone) |
 | socle de mât | ce qu'il compte, quels joueurs, le rayon |
 | Contrôleur de Party | ses règles (pages Réglages et Gains, manches), pas les coffres de sa banque |

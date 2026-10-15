@@ -124,7 +124,7 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   | redstone | | |
 
 - **Utiliser** (détails sur [[Plateau et cases|Plateau-et-cases]])
-  - Ouvre les blocs à cartouches : clic droit (Looting Box, interrupteur, case, Aiguilleur…).
+  - Ouvre les blocs à cartouches : clic droit (Looting Box, interrupteur, case…).
   - Ouvre l'écran du Contrôleur de Party ; règle podiums et mâts d'arrivée.
   - Accroupi + clic droit : copie les réglages d'un bloc, puis les colle sur les blocs du même type ([détails](Plateau-et-cases#copier-les-réglages)).
   - Main vide sur un bloc qui ne s'édite qu'à elle : « S'édite avec la Clé à molette » dans la barre d'action.
