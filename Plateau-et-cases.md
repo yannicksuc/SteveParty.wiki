@@ -396,9 +396,10 @@ La catégorie **Application de cartouche** explique comment donner un rôle à u
 
   | | | |
   |---|---|---|
-  | lingot d'or | torche de redstone | lingot d'or |
-  | lingot d'or | coffre | lingot d'or |
-  | lingot d'or | éclat d'améthyste | lingot d'or |
+  | torche de redstone | levier | |
+  | lingot d'or | tuile | lingot d'or |
+  | lingot de fer | redstone | lingot de fer |
+- **Aspect** : une petite case sur la plaque redstone, avec un levier d'aiguillage. Le levier montre la puissance reçue : penché d'un côté à 0, de l'autre à 15. La torche s'allume dès qu'il est alimenté.
 - **Utiliser** : mettre une cartouche dont les destinations sont les cases à piloter (clic droit avec une cartouche, ou avec la Clé à molette, pour ouvrir).
 - **Redstone (entrée)** : la puissance reçue par l'aiguilleur remplace celle des cases listées : elle choisit leur cartouche active. Retirer l'aiguilleur : les cases reprennent leur propre redstone.
 - **Redstone (sortie)** : un comparateur sur l'aiguilleur **capte les évènements** de ses cases, en partie ou hors partie. Un pion qui s'arrête sur une case liée : impulsion de **10 ticks** au niveau de son rôle ; un pion qui passe dessus : niveau **1** pendant **4 ticks**.
