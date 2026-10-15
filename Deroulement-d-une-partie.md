@@ -245,7 +245,7 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 |---|---|---|
 | Tour de jeu | bleu | chaque pion joue une fois |
 | Mini-jeu | vert clair | un mini-jeu du catalogue |
-| Évènement | orange | un **temps mort** : fait capter les Antennes « Évènement » (canal = taille de la pile) ; clic droit sur l'embouchure de [[tuyaux|Tuyaux]] avec la carte pour les lier (8 au plus, re-clic : délié) : les joueurs en sortent ; clic droit en l'air : son **sablier** (aucun, 0:30, 1:00, 2:00, 5:00). Fin au sablier, par une antenne en attente ou un Magnéto de Party, puis chacun revient (voir [Case Évènement](Plateau-et-cases#case-évènement)). Shift sur la carte l'explique |
+| Évènement | orange | un **temps mort** : fait capter les Antennes de Party réglées sur Évènement (canal = taille de la pile) ; clic droit sur l'embouchure de [[tuyaux|Tuyaux]] avec la carte pour les lier (8 au plus, re-clic : délié) : les joueurs en sortent ; clic droit en l'air : son **sablier** (aucun, 0:30, 1:00, 2:00, 5:00). Fin au sablier, par une Antenne de Party en attente ou un Magnéto de Party, puis chacun revient (voir [Case Évènement](Plateau-et-cases#case-évènement)). Shift sur la carte l'explique |
 | Répéter | violet | rejoue, autant de fois qu'il y a de cartes dans sa pile, les cartes placées entre la carte Début de séquence la plus proche à sa gauche et elle-même ; sans Début de séquence, elle reprend depuis la carte Répéter précédente ou le début du programme |
 | Début de séquence | rose | la carte Répéter suivante reprend d'ici ; sans Répéter après elle, elle ne change rien |
 | Fin | jaune | ne joue aucune étape (la fin vient toujours en dernier) ; clic droit sur l'embouchure d'un [[tuyau|Tuyaux]] avec la carte pour la lier (re-clic : déliée) : à la fin de la partie, les joueurs **sortent de ce tuyau** |
@@ -256,7 +256,7 @@ Un faisceau de lumière, comme celui de l'[étoile](Etoiles) mais plus fin et **
 
 ### Antenne de Party
 
-- **Obtenir** : 1 antenne. Le parachute fait la parabole, la torche le récepteur, le paratonnerre le mât, sur la plaque redstone.
+- **Obtenir** : 1 antenne. Le parachute fait la parabole, la torche de redstone le récepteur, le paratonnerre le mât, sur la plaque redstone.
 
   | | | |
   |---|---|---|

@@ -122,7 +122,7 @@ Chaque rôle de case a sa propre couleur par défaut : bleu = on gagne (Bonus), 
 | Cartouche Cagnotte | Cartouche + [Nid de pie](Pie) (sans forme) | les pions qui passent misent, celui qui s'arrête gagne la cagnotte (voir [Cagnotte](#cagnotte)) | jaune or #EDBE04 |
 | Cartouche Portail à clé | Cartouche + Clé de portail (sans forme) | des portails ferment des sorties, une Clé de portail les ouvre (voir [Portail à clé](#portail-à-clé)) | acier #5B6C78 |
 | Cartouche Arrivée | Cartouche + n'importe quelle bannière (sans forme) | fin du plateau : le pion s'y arrête et la partie file vers sa fin (voir [Case Arrivée](#case-arrivée)) | gris #545454 |
-| Cartouche Évènement | Cartouche + horloge (sans forme) | un temps mort : les antennes Évènement captent, les joueurs sortent par ses tuyaux, puis tout le monde revient (voir [Case Évènement](#case-évènement)) | violet #7B37DC |
+| Cartouche Évènement | Cartouche + horloge (sans forme) | un temps mort : les Antennes de Party réglées sur Évènement le captent, les joueurs sortent par ses tuyaux, puis tout le monde revient (voir [Case Évènement](#case-évènement)) | violet #7B37DC |
 | Cartouche Mini-jeu | Cartouche + carte de Party Mini-jeu (sans forme) | un mini-jeu juste après le tour : 1 vs 1, 1 vs tous, chacun pour soi, équipes, ou au choix du joueur (voir [Case Mini-jeu](#case-mini-jeu)) | orange #F06D1E |
 | Cartouche Trichaudron | Cartouche Bonus / Malus + seau de lave (sans forme, le seau est rendu) | le [Trichaudron](Trichaudron) sort une tête par lot pris dans ses coffres liés, le joueur en frappe une (voir [Case Trichaudron](#case-trichaudron)) | croûte de magma #64200C |
 
@@ -324,9 +324,9 @@ Transforme une case en arrêt boutique, tenu par un [[Marchand en carton|Marchan
 
 - **Obtenir** : *Cartouche Évènement* = Cartouche + horloge (sans forme). Sa case est violette et porte un point d'exclamation.
 - **Utiliser** (en partie) : un pion qui s'y arrête lance un **temps mort** juste après son tour. Le reste, c'est ta redstone et tes commandes :
-  - les [Antennes de Party](Deroulement-d-une-partie#antenne-de-party) **Évènement** captent, avec le **canal** de la cartouche (1 à 15) ; un [Aiguilleur](#aiguilleur-de-cases) sous la case donne aussi l'arrivée au comparateur ;
+  - les [Antennes de Party](Deroulement-d-une-partie#antenne-de-party) réglées sur **Évènement** le captent, avec le **canal** de la cartouche (1 à 15) ; un [Aiguilleur](#aiguilleur-de-cases) sous la case donne aussi l'arrivée au comparateur ;
   - les joueurs de la partie **sortent par ses tuyaux** (liés au [Pinceau](#lier-les-cases), 8 au plus), un tuyau après l'autre ; sans tuyau, ils restent où ils sont ;
-  - le temps mort finit quand son **sablier** est écoulé (barre en haut de l'écran : « Évènement · encore 0:42 »), quand une antenne Évènement **en attente** reçoit un signal redstone, ou avec un [Magnéto de Party](Deroulement-d-une-partie#magnéto-de-party-party-rewinder) ;
+  - le temps mort finit quand son **sablier** est écoulé (barre en haut de l'écran : « Évènement · encore 0:42 »), quand une Antenne de Party réglée sur Évènement **en attente** reçoit un signal redstone, ou avec un [Magnéto de Party](Deroulement-d-une-partie#magnéto-de-party-party-rewinder) ;
   - puis chacun **revient là où il était** et la partie reprend, dans la même manche.
 - **Menu** : **Sablier** (aucun, 0:30, **1:00** par défaut, 2:00, 5:00), **Canal des antennes**, couleur. Le sablier s'écrit partout de la même façon : boutons, panneau, barre, infobulles.
 - **Panneau de la case** : « Sablier : 1:00 », « Tuyaux : 2 ».
