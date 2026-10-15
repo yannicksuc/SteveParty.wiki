@@ -436,7 +436,8 @@ La **Bulle d'apparition** (Spawn Bubble) dit où apparaît la créature d'une ca
 - **Clé à molette** (son outil) : clic droit ouvre son **menu** :
   - **Sa créature apparaît** : « À l'arrivée » (par défaut : seulement quand un pion s'arrête sur la case) ou « **Toujours visible** » : pendant une partie, la créature **habite le plateau** ; elle apparaît sur sa Bulle au début de la partie, attend là sans bouger (animations de repos, elle ignore les joueurs), joue sa séquence quand un pion tombe sur sa case, revient sur sa Bulle ensuite et disparaît à la fin de la partie.
   - **Hauteur** : 0, la créature est au sol ; de −4 à +8 blocs, par demi-bloc (Maj : par bloc, la molette aussi). La bulle monte (ou descend) d'autant et la créature apparaît sous elle, même au-dessus du vide ou sous le sol. Entre la bulle et la plaque montent de **petites bulles** : chacune sa taille, sa vitesse et son balancement, elles accélèrent en montant et éclatent en haut.
-- Accroupi + clic droit avec la Clé à molette : tourne la Bulle d'un seizième de tour (22,5°) dans le sens des aiguilles d'une montre ; la barre d'action dit où regardera la créature (N, NNE, NE, ENE, E…).
+  - **Orientation** : < / > tournent la Bulle d'un seizième de tour (22,5°) ; entre les deux, un cadran montre où regardera la créature (nord en haut, son nom au survol).
+- Accroupi + clic droit avec la Clé à molette : [copie ses réglages](#copier-les-réglages), puis les colle sur d'autres Bulles.
 - **Pinceau, Clé à molette ou cartouche en main**, ou Casque d'explorateur allumé : une étiquette au-dessus de la bulle, « Bulle d'apparition » (« · toujours visible » quand sa créature habite le plateau).
 - **Sans Bulle** : la créature apparaît à côté de la case, du côté du pion. Une Bulle cassée est oubliée par toutes les cases qui y étaient liées.
 - Comme toutes les créatures invoquées par une case, c'est un **hologramme** : invulnérable, aucun butin ni expérience, on ne peut ni l'apprivoiser, ni le monter, ni le pousser ; il n'est jamais sauvegardé (recréé au rechargement en pleine partie). On ne peut pas le **viser** : le viseur passe à travers jusqu'au bloc derrière (la plaque, une case), sauf quand son spectacle attend des coups (la défense du Frousseux, les têtes du Trichaudron).
@@ -537,6 +538,32 @@ Sans casque, on ne voit jamais toutes les cases à la fois. Les mâchoires et l'
 - Main vide sur un bloc qui ne s'édite qu'à la Clé à molette (case, aiguilleur, Bulle d'apparition, socle de mât) : « S'édite avec la Clé à molette » dans la barre d'action.
 - Casse en un coup tout bloc en [[plastique|Plastique]].
 - Les liens ne se font pas à la Clé à molette : ils se peignent au [Pinceau lieur](#pinceau-lieur).
+
+### Copier les réglages
+
+Accroupi, la Clé à molette copie les réglages d'un bloc et les colle sur les blocs du même type. Le clic droit simple garde son effet (écran, mode…).
+
+| Geste (accroupi + clic droit) | Effet |
+|---|---|
+| sur un bloc, Clé vide (ou réglages d'un autre type) | **copie** ses réglages : « Réglages copiés : … » ; la Clé brille, son infobulle dit « Réglages : … » |
+| sur un bloc du type copié | **colle** : « Réglages collés sur … » |
+| dans le vide | vide la Clé |
+
+| Bloc | Ce qui est copié |
+|---|---|
+| case, Checkpoint, aiguilleur, Interrupteur à saut, Tirelire, Looting Box | les réglages de leurs cartouches (menu de la cartouche), collés sur une cartouche **du même type** déjà là ; sur le même bloc, aussi le mode et la durée de l'Interrupteur, la cible de la Tirelire |
+| podium | son mode (un mode d'impulsion ne va que sur un podium redstone) |
+| socle de mât | ce qu'il compte, quels joueurs, le rayon |
+| Contrôleur de Party | ses règles (pages Réglages et Gains, manches), pas les coffres de sa banque |
+| Bulle d'apparition | quand sa créature apparaît, la hauteur, l'orientation |
+| Magnéto de Party | son mode |
+| Antenne de Party | son moment, jamais l'attente |
+| panneau routier | sa plaque |
+| Contrôleur de mini-jeu | sa page, en créatif seulement |
+
+- **Jamais d'objets en survie** : seuls les réglages passent. Une case vide reste vide (« Mets d'abord une Cartouche … ») ; les objets de la cible ne sont jamais retirés. En **créatif**, une copie des cartouches (ou de la page) remplit ce qui est vide.
+- **Jamais les liens** ni les positions (destinations, coffres, Bulle liée) : ils se peignent au Pinceau lieur. La Pipette des écrans de case fait l'inverse : elle copie les destinations d'une cartouche, pas ses réglages.
+- Coller demande le droit de modifier le bloc, comme son écran (pas en aventure ; en partie, le Contrôleur de Party seulement par un opérateur).
 
 ### Commandes de plateau (opérateurs)
 

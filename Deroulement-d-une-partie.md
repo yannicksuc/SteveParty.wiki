@@ -325,10 +325,11 @@ Une colonne qui mélange les deux familles répond aux deux.
   | dernière place libre | le joueur (pas encore placé) prend la plus basse place libre : le groupe se remplit **par le bas** (le premier éliminé finit dernier) |
   | vider (redstone) | vide ce podium |
   | réinitialiser (redstone) | réinitialise tout le groupe |
+- Accroupi + clic droit avec la Clé : [copie son mode](Plateau-et-cases#copier-les-réglages), puis le colle sur d'autres podiums.
 - Changer de mode le montre pendant quelques secondes : la colonne concernée s'entoure d'un cadre de couleur et une **statue de Steve** y prend la pose, là où le joueur irait (tout le groupe s'encadre pour « réinitialiser »).
 - Comparateur : **15** tant que le podium est occupé.
 - **Compteur** : un [socle de Mât d'arrivée](Mat-d-arrivee) qui touche un podium, ou lié avec la page, est le compteur du groupe ; avec le réglage « But : par joueur » de son mât, chaque joueur qui atteint le but prend la plus haute place libre.
-- **Réinitialiser** (ne touche jamais aux monnaies) : automatique à chaque départ de mini-jeu ; accroupi + clic droit avec la Clé à molette ; socle de mât en mode « Signal arrière : remise à zéro » ; `/steveparty podium reset` (groupe le plus proche à 48 blocs, opérateur) ; impulsion sur un podium réglé sur vider / réinitialiser.
+- **Réinitialiser** (ne touche jamais aux monnaies) : automatique à chaque départ de mini-jeu ; socle de mât en mode « Signal arrière : remise à zéro » ; `/steveparty podium reset` (groupe le plus proche à 48 blocs, opérateur) ; impulsion sur un podium réglé sur vider / réinitialiser.
 - **Bannière** : une colonne de podiums forme un seul bloc visuel : la plaque colorée n'apparaît qu'au sommet, le socle qu'au pied, et la banderole pend depuis le sommet sur un bloc de hauteur dès que la colonne fait au moins un bloc et demi (bloc plein + dalle) ; une dalle seule n'a qu'une étiquette. On la marque avec le [[Marteau à pochoirs|Panneaux-et-pochoirs]], ou avec un pochoir et une teinture (un dans chaque main) ; une éponge mouillée l'efface.
 
 **Exemple « 10 sauts »** : socle de mât avec la source « Un critère du tableau des scores » `minecraft.custom:minecraft.jump`, mât réglé « au moins 10 » + « But : par joueur », et un escalier de podiums contre le socle : bloc plein + dalle (1er), bloc plein (2e), dalle (3e).

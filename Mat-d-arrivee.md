@@ -25,6 +25,7 @@ Un socle qui compte les points, des segments de mât empilés dessus, un drapeau
 - Le segment du haut porte la boule dorée et le **drapeau** : un mât neuf arrive avec son drapeau rouge, en haut, tourné vers vous. Les segments ajoutés dessus le font monter (un seul drapeau par mât).
 - Un segment ne se pose **que sur un socle** ou sur un autre segment ; ailleurs, un message le rappelle.
 - Le socle se règle à la **[[Clé à molette|Objets-divers]]** (clic droit). Sans Clé à molette, un message le rappelle.
+- Accroupi + clic droit avec la Clé : [copie ses réglages](Plateau-et-cases#copier-les-réglages) sur d'autres socles.
 
 ## Atterrir au sommet
 
