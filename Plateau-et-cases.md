@@ -40,10 +40,9 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 
   | | | |
   |---|---|---|
-  | vitre bleu clair | plaque de pression | vitre bleu clair |
-  | vitre bleu clair | coffre | vitre bleu clair |
-
-  (plaque de pression = n'importe laquelle, comme la Tuile)
+  | | vitre bleu clair | |
+  | vitre bleu clair | Cartouche simple | vitre bleu clair |
+  | | vitre bleu clair | |
 - **Utiliser** : petit cube de verre flottant, lumière 7, sans collision. Un pion le traverse **sans dépenser de pas** : sert à faire des virages, des bifurcations ou des détours gratuits. Son rôle n'est jamais déclenché à l'arrivée (sauf « Stop » et « Boutique », voir plus bas).
 
 **Commun à toutes les cases**
