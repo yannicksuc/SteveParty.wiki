@@ -16,34 +16,34 @@ Le plateau se construit avec des cases ; chaque case reçoit des **cartouches** 
 ## Cases
 
 **Tuile avancée**
-- **Obtenir** : 1 tuile avancée.
+- **Obtenir** : 1 tuile avancée, qui garde les cartouches de la grille (1re à gauche, 2e à droite ; celles de la ligne du dessous, facultatives, viennent ensuite).
 
   | | | |
   |---|---|---|
-  | | comparateur | |
-  | lingot d'or | Tuile | lingot d'or |
-  | lingot d'or | coffre | lingot d'or |
+  | dalle de [plastique](Plastique) jaune | plaque de pression légère (or) | dalle de plastique jaune |
+  | cartouche | coffre piégé | cartouche |
 - **Utiliser** : 16 cartouches, la puissance redstone choisit l'active (voir plus bas).
 
 **Tuile**
-- **Obtenir** : 2 tuiles.
+- **Obtenir** : 1 tuile, qui garde la cartouche de la grille telle quelle (couleur, liens, réglages).
 
   | | | |
   |---|---|---|
-  | tapis | tapis | tapis |
-  | [granulés de plastique](Plastique) | plaque de pression légère | granulés de plastique |
+  | dalle de [plastique](Plastique) blanche | plaque de pression | dalle de plastique blanche |
+  | dalle de plastique blanche | cartouche | dalle de plastique blanche |
 
-  (tapis = n'importe quelle couleur)
+  (plaque de pression = n'importe laquelle : bois, pierre, pierre noire polie, légère ou lourde ; tag `steveparty:pressure_plates`)
 - **Utiliser** : comme la Tuile avancée, mais une seule cartouche (la redstone n'a donc aucun effet sur elle).
 
 **Checkpoint**
-- **Obtenir** : 4 points.
+- **Obtenir** : 1 checkpoint.
 
   | | | |
   |---|---|---|
-  | éclat de prismarine | vitre bleu clair | éclat de prismarine |
+  | vitre bleu clair | plaque de pression | vitre bleu clair |
   | vitre bleu clair | coffre | vitre bleu clair |
-  | éclat de prismarine | vitre bleu clair | éclat de prismarine |
+
+  (plaque de pression = n'importe laquelle, comme la Tuile)
 - **Utiliser** : petit cube de verre flottant, lumière 7, sans collision. Un pion le traverse **sans dépenser de pas** : sert à faire des virages, des bifurcations ou des détours gratuits. Son rôle n'est jamais déclenché à l'arrivée (sauf « Stop » et « Boutique », voir plus bas).
 
 **Commun à toutes les cases**
