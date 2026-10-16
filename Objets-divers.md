@@ -146,10 +146,10 @@ Environ **70 réactions**, avec **16 visages** dessinés sur le dessus, animatio
   | | | |
   |---|---|---|
   | | bloc de lapis-lazuli | |
-  | bloc de lapis-lazuli | Party Star | bloc de lapis-lazuli |
+  | bloc de lapis-lazuli | verre | bloc de lapis-lazuli |
   | | bloc de lapis-lazuli | |
 
-- **Utiliser** : seul usage, la baguette de pions (boule / bloc d'or / bâton de blaze, en colonne). Voir [[Pions|Pions]].
+- **Utiliser** : seul usage, la baguette de pions (la boule sur deux lingots d'or, en diagonale). Voir [[Pions|Pions]].
 
 ## Enchantement Maître du jeu (Game Master)
 

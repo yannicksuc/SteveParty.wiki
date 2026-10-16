@@ -8,11 +8,11 @@ N'importe quelle créature devient un pion de jeu d'un coup de Baguette de pions
 
 - **Obtenir** (non empilable) :
 
-  | |
-  |---|
-  | [Boule de cristal en lapis](Objets-divers) |
-  | bloc d'or |
-  | bâton de Blaze |
+  | | | |
+  |---|---|---|
+  | | | [Boule de cristal en lapis](Objets-divers#boule-de-cristal-en-lapis) |
+  | | lingot d'or | |
+  | lingot d'or | | |
 - **Apparence** : baguette dorée à orbe de lapis (manche, collerette, pavillon et joyau bleu lapis, vitreux et lumineux). En main, un carré, deux ronds et un triangle de couleur tournent autour du joyau, en dégradé jusqu'au lapis du joyau.
 - **Couleurs du sort** : toute la magie de la baguette suit un même dégradé, du **fuchsia au bleu lapis** en passant par le violet, avec des reflets lilas et des ombres indigo. Les formes magiques (rond, triangle, carré, étincelle) sont de petites gemmes éclairées en haut à gauche ; le cercle magique, le cercle guide et le trait tracé passent du fuchsia au lapis et reviennent, sans couture ; étincelles et éclairs sont lilas.
 - **Utiliser** : clic droit sur une créature → le **sort de pion** « Pionificus ! » s'ouvre, sans mettre le jeu en pause.
@@ -69,7 +69,7 @@ N'importe quelle créature devient un pion de jeu d'un coup de Baguette de pions
   |---|---|---|
   | [Granulés de plastique](Plastique) | | |
   | Granulés de plastique | | |
-  | Granulés de plastique | boîte de Shulker | Granulés de plastique |
+  | Granulés de plastique | coffre | Granulés de plastique |
 - **Utiliser** :
   - Réceptacle de Pion vide, clic droit sur un pion : il est rangé dedans (l'objet s'appelle « Réceptacle de Pion (…) » et son icône prend la couleur du nom). Seulement **votre** pion (ou en créatif / opérateur). Marche même sur une créature qui a sa propre action (le coffre d'un lama, une monture).
   - Réceptacle de Pion plein, clic droit sur un bloc : le pion réapparaît dessus, taille, propriétaire et couleur conservés.

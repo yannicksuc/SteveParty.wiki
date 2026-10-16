@@ -12,6 +12,7 @@ On lance un dé sur une créature ou un joueur : il flotte au-dessus de sa tête
 
 | Dé | Nombre de dés lancés | Valeurs |
 |---|---|---|
+| **Dé en bois** | 1 | 1 à 6, uniforme |
 | **Dé simple** | 1 | 1 à 10, uniforme |
 | **Dé double** | 2, liés | somme des 2 (2 à 20) |
 | **Dé triple** | 3, liés | somme des 3 (3 à 30) |
@@ -19,23 +20,34 @@ On lance un dé sur une créature ou un joueur : il flotte au-dessus de sa tête
 
 Empilables par 64. Onglet créatif **Steve Party : plateau**.
 
-Dans la main, l'inventaire, un cadre ou au sol, les dés roulent sur eux-mêmes : toutes les secondes environ, chaque dé fait un quart de tour et montre d'autres faces, prises parmi **ses** faces (1 à 10 pour un dé par défaut, les faces gravées pour un dé forgé, avec leurs couleurs : maudites violettes, Pièces, Dette, Échange...). Le Double et le Triple montrent leurs 2 ou 3 dés, légèrement décalés.
+Dans la main, l'inventaire, un cadre ou au sol, les dés roulent sur eux-mêmes : toutes les secondes environ, chaque dé fait un quart de tour et montre d'autres faces, prises parmi **ses** faces (1 à 10 pour un Dé simple, 1 à 6 pour un Dé en bois, les faces gravées pour un dé forgé, avec leurs couleurs : maudites violettes, Pièces, Dette, Échange...). Le Double et le Triple montrent leurs 2 ou 3 dés, légèrement décalés.
 
 ## Obtenir
 
 <p>
-<img src="media/des-recette-de.png" width="336" alt="8 lingots de fer autour d'une charge de vent : 1 dé">
 <img src="media/des-recette-de-double.png" width="336" alt="2 dés : 1 dé double">
 <img src="media/des-recette-de-triple.png" width="336" alt="3 dés : 1 dé triple">
 </p>
 
 | Résultat | Recette |
 |---|---|
-| 1 Dé simple | 8 **lingots de fer** autour d'une **charge de vent** |
+| 1 Dé en bois | 4 **planches** (tout bois) autour d'un **charbon** ou d'un **charbon de bois** |
 | 1 Dé double | 2 Dés simples (sans forme) |
 | 1 Dé triple | 3 Dés simples, ou 1 Dé double + 1 Dé simple (sans forme) |
 | 2 Dés simples | 1 Dé double (sans forme) |
 | 3 Dés simples | 1 Dé triple (sans forme) |
+
+Recette du Dé en bois :
+
+| | | |
+|---|---|---|
+| | planches | |
+| planches | charbon | planches |
+| | planches | |
+
+**Dé en bois.** Le premier dé : il se lance partout comme un Dé simple (ordre de jeu, tours, jeu libre), mais ne fait que **1 à 6**. Il ne prend ni faces gravées ni [modules](#modules-de-dé), et ne sert pas à fabriquer un Dé double ou triple. On en trouve aussi, peu souvent, dans les **coffres des villages** (maisons, cartographe, temple, quelques ateliers).
+
+**Dé simple.** Pas de recette à l'établi : il sort de la [Forge à dés](Forge-a-des), ou d'un Dé double ou triple défait.
 
 **Double et Triple dé.** Fabriqués avec des dés portant des [modules](#modules-de-dé), ils les conservent tous (pour un module cumulable, la plus grande quantité). Des **dés forgés** ne se combinent que s'ils portent exactement les mêmes faces ; chaque dé du Double ou du Triple lance alors ces faces. Les nombres s'additionnent, les pièces aussi, et il n'y a qu'un seul échange.
 

@@ -14,6 +14,7 @@ Tout se construit en survie, bloc par bloc, et se pilote à la redstone.
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.116.17+1.21.1 |
 | [GeckoLib](https://modrinth.com/mod/geckolib) | 4.7.3 ou plus (Fabric 1.21.1) |
 | Recommandé : [REI](https://modrinth.com/mod/rei) | pour lire les recettes en jeu, et voir chaque tuile et sa cartouche ([[Plateau et cases|Plateau-et-cases]]) |
+| Recommandé : [Modonomicon](https://modrinth.com/mod/modonomicon) | le livre guide de Steve Party : un livre + des [granulés de plastique](Plastique) à l'établi (sans forme) |
 | Recommandé : [Sodium](https://modrinth.com/mod/sodium) + [Iris](https://modrinth.com/mod/iris) | performances et shaders |
 
 1. Installer Fabric Loader pour Minecraft 1.21.1.
